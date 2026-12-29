@@ -1,0 +1,106 @@
+{
+ "slug": "desk",
+ "name": "Desk",
+ "group": "desk",
+ "line": "A small ash desk held between two posts by two steel ends.",
+ "groma": "desk",
+ "fit": "bolt-on",
+ "also_fits": [
+  "hook-strip"
+ ],
+ "material": "Mild steel ends, 1/4 in, and an ash top, 3/4 in",
+ "process": "ends laser cut, countersunk, zinc plated; top cut by a woodworker",
+ "changes": [
+  "The hooks are cut off. Each end runs back 0.9 in past the post's front face, in its own plane, with holes for 1/4-20 bolts into the side slot. Three bolts an end.",
+  "The ash top is 0.4 in shorter, 30.32 in, to fit between the ends in our 32 in bay.",
+  "There is now a left and a right end, so the screw heads sink into the outside faces."
+ ],
+ "warning": "It reaches 17.7 in from the wall, 3.7 in past the front feet. Leaning on its front edge, or a heavy load there, can tip the wall forward. Do not use it unless the tethers hold the wall to studs and someone qualified has checked it.",
+ "notes": "A 1/16 in washer goes on each bolt between the end panel and the post, to fill the gap there. Without it, tightening bends the panel. Groma's desk hangs from a wall. Our wall stands on its feet, and design B already has a separate desk on its own legs, which is the better way here. Not made for a 37 in bay: the top hangs on three small screws an end. Nothing here has been built or load tested.",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/desk/desk-end-left.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.250",
+     "blank_in": [
+      16.89,
+      15.7
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 3,
+     "weight_lb": 4.3
+    },
+    {
+     "path": "parts/desk/desk-end-right.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.250",
+     "blank_in": [
+      16.89,
+      15.7
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 3,
+     "weight_lb": 4.3
+    },
+    {
+     "path": "parts/desk/desk-top-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "wood-ash-0.75",
+     "blank_in": [
+      30.32,
+      15.9
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 8.5
+    }
+   ],
+   "size_in": [
+    30.88,
+    16.89,
+    15.7
+   ],
+   "front_from_wall_in": 17.69,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x5/8+nut",
+     "qty": 6
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 6
+    },
+    {
+     "id": "screw-m4x12-flat",
+     "qty": 6
+    },
+    {
+     "id": "insert-m4-wood",
+     "qty": 6
+    }
+   ],
+   "check": {
+    "width": 30.88,
+    "solids": 3,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 391.38,
+    "ok": true,
+    "changed_features_in3": 0.0,
+    "strip_overlap_in3": 0.0,
+    "bolt_spacing_in": 14.2,
+    "top_to_end_gap_in": 0.03,
+    "top_overlap_in3": 0.0
+   }
+  }
+ }
+}

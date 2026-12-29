@@ -1,0 +1,103 @@
+{
+ "slug": "short-bar",
+ "name": "Short bar",
+ "group": "bars",
+ "line": "A 5/8 in bar between two plates, for towels or hangers.",
+ "groma": "short-bar",
+ "fit": "rail",
+ "also_fits": [
+  "hook-strip"
+ ],
+ "material": "Mild steel, 1/4 in",
+ "process": "ends laser cut flat and countersunk, bar cut and tapped at both ends",
+ "changes": [
+  "None. Groma's file as it is, on our rail."
+ ],
+ "warning": null,
+ "notes": "Its clips are 16.2 in apart, so it needs the 24 in rail or longer. It also clips on Groma's cross rail, which hangs on two hook strips.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "groma/parts/short-bar/short-bar-end-left.step",
+     "qty": 1,
+     "source": "groma",
+     "material": "steel-0.25",
+     "blank_in": [
+      3.23,
+      1.13
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 1,
+     "weight_lb": 0.22
+    },
+    {
+     "path": "groma/parts/short-bar/short-bar-end-right.step",
+     "qty": 1,
+     "source": "groma",
+     "material": "steel-0.25",
+     "blank_in": [
+      3.23,
+      1.13
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 1,
+     "weight_lb": 0.22
+    },
+    {
+     "path": "groma/parts/short-bar/short-bar-rod.step",
+     "qty": 1,
+     "source": "groma",
+     "material": "rod-steel-0.625",
+     "blank_in": [
+      15.75,
+      0.625
+     ],
+     "bends": 0,
+     "holes_tapped": 2,
+     "countersinks": 0,
+     "weight_lb": 1.37
+    }
+   ],
+   "size_in": [
+    16.25,
+    3.23,
+    1.16
+   ],
+   "front_from_wall_in": 4.95,
+   "hardware": [
+    {
+     "id": "screw-m4x12-flat",
+     "qty": 2
+    }
+   ],
+   "check": {
+    "seated_overlap_in3": 0.0,
+    "seated_over_a_bolt_in3": 0.0,
+    "on_groma_rail_in3": 0.0,
+    "on_cross_rail_in3": 3e-05,
+    "lift_needed_in": 0.134,
+    "lift_path_clash_in3": 0.0,
+    "bears_ours": {
+     "on_top_in2": 0.125,
+     "on_front_in2": 0.469,
+     "behind_in2": 0.08
+    },
+    "bears_groma": {
+     "on_top_in2": 0.125,
+     "on_front_in2": 0.314,
+     "behind_in2": 0.08
+    },
+    "clear_of_bar_in": 0.024,
+    "rail_bays": [
+     24,
+     32,
+     37
+    ],
+    "ok": true
+   }
+  }
+ }
+}

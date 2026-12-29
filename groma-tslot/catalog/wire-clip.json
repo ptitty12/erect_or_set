@@ -1,0 +1,72 @@
+{
+ "slug": "wire-clip",
+ "name": "Wire clip",
+ "group": "rail",
+ "line": "Hooks into a slot of the hook strip and holds a cord beside the post.",
+ "groma": "wire-clip",
+ "fit": "hook-strip",
+ "also_fits": [],
+ "material": "Mild steel, 14 gauge",
+ "process": "laser cut, 1 bend, zinc plated",
+ "changes": [
+  "None. Groma's file as it is, on our hook strip."
+ ],
+ "warning": null,
+ "notes": "Right and left. It hooks into an upright's slot. It does not seat on our rail, or on Groma's level rail, because the spacer behind the plate is in its way. On posts without a hook strip, a plain slot cover or a zip-tie block in the T-slot does the job.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "groma/parts/wire-clip/wire-clip-right.step",
+     "qty": 1,
+     "source": "groma",
+     "material": "steel-0.075",
+     "blank_in": [
+      1.4,
+      0.7
+     ],
+     "bends": 1,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.01
+    },
+    {
+     "path": "groma/parts/wire-clip/wire-clip-left.step",
+     "qty": 1,
+     "source": "groma",
+     "material": "steel-0.075",
+     "blank_in": [
+      1.4,
+      0.7
+     ],
+     "bends": 1,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.01
+    }
+   ],
+   "size_in": [
+    0.83,
+    0.69,
+    0.63
+   ],
+   "front_from_wall_in": 2.42,
+   "hardware": [],
+   "check": {
+    "right": {
+     "seated_overlap_in3": 0.0,
+     "down_0_01_in3": 0.00019,
+     "lift_path_clash_in3": 0.0
+    },
+    "left": {
+     "seated_overlap_in3": 0.0,
+     "down_0_01_in3": 0.00019,
+     "lift_path_clash_in3": 0.0
+    },
+    "on_our_rail_in3": 0.00083,
+    "on_groma_rail_in3": 0.00083,
+    "ok": true
+   }
+  }
+ }
+}

@@ -1,0 +1,207 @@
+{
+ "slug": "display-shelf",
+ "name": "Display shelf",
+ "group": "shelves",
+ "line": "A face that leans back 15 degrees, with a ledge, for books and records shown cover out.",
+ "groma": "display-shelf",
+ "fit": "bolt-on",
+ "also_fits": [
+  "hook-strip"
+ ],
+ "material": "Mild steel, 3/16 in",
+ "process": "laser cut, 3 bends, zinc plated",
+ "changes": [
+  "Hooks cut off.",
+  "Each end panel carries back beside the post, with two bolt holes.",
+  "Narrowed by 0.34 in so it drops between the posts.",
+  "Added a 37 in size."
+ ],
+ "warning": "Nothing here has been built or load tested. The 37 in size is wider than anything Groma offers. Its sag and strength have not been checked.",
+ "notes": "There is 0.06 in of air between each end and the post. A 1/16 in washer on each bolt, between shelf and post, fills it so the bolts do not bend the ends outward. The bolts sit behind the leaning face. Reach the top ones from above and the bottom ones from below, with a short L key. A shelf close above will block the top ones, so fit this one first. On the hook strip, use Groma's own file. That works for 32, 24 and 16 in bays only.",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/display-shelf/display-shelf-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      38.9,
+      10.6
+     ],
+     "bends": 3,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 20.2
+    }
+   ],
+   "size_in": [
+    30.88,
+    6.06,
+    9.38
+   ],
+   "front_from_wall_in": 6.9,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 30.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 71.16,
+    "ok": true,
+    "ends_differ_from_groma_in3": 0.0,
+    "extra_faces_at_joint": 0,
+    "bolt_head_overlap_in3": 0.0
+   }
+  },
+  "24": {
+   "files": [
+    {
+     "path": "parts/display-shelf/display-shelf-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      30.9,
+      10.6
+     ],
+     "bends": 3,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 15.7
+    }
+   ],
+   "size_in": [
+    22.88,
+    6.06,
+    9.38
+   ],
+   "front_from_wall_in": 6.9,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 22.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 55.29,
+    "ok": true,
+    "ends_differ_from_groma_in3": 0.0,
+    "extra_faces_at_joint": 0,
+    "bolt_head_overlap_in3": 0.0
+   }
+  },
+  "16": {
+   "files": [
+    {
+     "path": "parts/display-shelf/display-shelf-16-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      22.9,
+      10.6
+     ],
+     "bends": 3,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 11.2
+    }
+   ],
+   "size_in": [
+    14.88,
+    6.06,
+    9.38
+   ],
+   "front_from_wall_in": 6.9,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 14.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 39.42,
+    "ok": true,
+    "ends_differ_from_groma_in3": 0.0,
+    "extra_faces_at_joint": 0,
+    "bolt_head_overlap_in3": 0.0
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/display-shelf/display-shelf-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      43.9,
+      10.6
+     ],
+     "bends": 3,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 23.0
+    }
+   ],
+   "size_in": [
+    35.88,
+    6.06,
+    9.38
+   ],
+   "front_from_wall_in": 6.9,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 35.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 81.08,
+    "ok": true,
+    "ends_differ_from_groma_in3": 0.0,
+    "extra_faces_at_joint": 0,
+    "bolt_head_overlap_in3": 0.0
+   }
+  }
+ }
+}

@@ -1,0 +1,7515 @@
+{
+ "asof": "2026-12-29",
+ "about": "Estimates in US dollars, before tax and freight. Not quotes. 'each' is one part made, with its bolts and bought items, when you order 1, 2 or 10 of it; low and high are the likely range for one. 'confidence' is the weakest word among lines worth 15 percent or more of the price, for one. Unchanged Groma files use the price OSH Cut asked for that file. The rest come from a model of those prices. Prices for 2 and 10 lean on one SendCutSend quote for steel. Zinc is a guess and assumes everything is plated in one batch: a plating shop's lot minimum, about $125, is not included. Hardware uses the cheaper TNUTZ prices; high uses 80/20's.",
+ "fit": {
+  "by_group": {
+   "OSH Cut al5052, not in the fit": {
+    "prices": 1,
+    "mean_miss": 0.337,
+    "worst_miss": -0.337,
+    "worst": "aligner"
+   },
+   "OSH Cut steel": {
+    "prices": 98,
+    "mean_miss": 0.059,
+    "worst_miss": 0.284,
+    "worst": "long"
+   },
+   "SendCutSend al5052": {
+    "prices": 20,
+    "mean_miss": 0.022,
+    "worst_miss": -0.096,
+    "worst": "plain plate, four holes"
+   },
+   "SendCutSend galv": {
+    "prices": 1,
+    "mean_miss": 0.012,
+    "worst_miss": 0.012,
+    "worst": "plain plate 35.9 x 11"
+   },
+   "SendCutSend steel, not in the fit": {
+    "prices": 5,
+    "mean_miss": 0.099,
+    "worst_miss": 0.176,
+    "worst": "Groma shelf, cut only (screenshot)"
+   }
+  },
+  "left_out_test_steel": 0.07,
+  "prices": 125,
+  "mean_miss": 0.057
+ },
+ "parts": {
+  "bay-bridge": {
+   "37": {
+    "made": {
+     "1": 98.92,
+     "2": 83.7,
+     "10": 57.96
+    },
+    "hardware": 44.02,
+    "bought": 0.0,
+    "each": {
+     "1": 142.94,
+     "2": 127.72,
+     "10": 101.98
+    },
+    "low": 101.87,
+    "high": 219.68,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "hook-strip-single-plate-16-in",
+      "qty": 2,
+      "each": 28.95,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "hook-strip-single-spacer-16-in",
+      "qty": 2,
+      "each": 14.51,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 12,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/4+nut",
+      "qty": 4,
+      "each": 0.36,
+      "source": "the 1/2 in price plus 5 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bar-1010-per-in",
+      "qty": 72,
+      "each": 0.26,
+      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "Saw cut",
+      "qty": 1,
+      "each": 0.5,
+      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "corner-bracket-10s",
+      "qty": 8,
+      "each": 2.92,
+      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "confidence": "listed"
+     }
+    ]
+   }
+  },
+  "big-hook": {
+   "one": {
+    "made": {
+     "1": 26.67,
+     "2": 19.95,
+     "10": 13.31
+    },
+    "hardware": 0.0,
+    "bought": 0.0,
+    "each": {
+     "1": 26.67,
+     "2": 19.95,
+     "10": 13.31
+    },
+    "low": 11.58,
+    "high": 30.85,
+    "confidence": "quoted",
+    "lines": [
+     {
+      "what": "big-hook",
+      "qty": 1,
+      "each": 23.67,
+      "source": "OSH Cut's price for this Groma file, big-hook. More than one: scaled",
+      "confidence": "quoted"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 3,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "bin-strip": {
+   "one": {
+    "made": {
+     "1": 45.96,
+     "2": 31.78,
+     "10": 18.62
+    },
+    "hardware": 0.0,
+    "bought": 0.0,
+    "each": {
+     "1": 45.96,
+     "2": 31.78,
+     "10": 18.62
+    },
+    "low": 29.51,
+    "high": 51.11,
+    "confidence": "quoted",
+    "lines": [
+     {
+      "what": "bin-strip",
+      "qty": 1,
+      "each": 42.96,
+      "source": "OSH Cut's price for this Groma file, bin-strip. More than one: scaled",
+      "confidence": "quoted"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 3,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "bookend-shelf": {
+   "32": {
+    "made": {
+     "1": 178.9,
+     "2": 142.59,
+     "10": 103.45
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 180.46,
+     "2": 144.15,
+     "10": 105.01
+    },
+    "low": 117.9,
+    "high": 226.33,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "bookend-shelf-32-in",
+      "qty": 1,
+      "each": 153.85,
+      "source": "Model, set against OSH Cut's $167.19 for Groma's bookend-shelf-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 25.05,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "24": {
+    "made": {
+     "1": 151.91,
+     "2": 120.1,
+     "10": 86.08
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 153.47,
+     "2": 121.66,
+     "10": 87.64
+    },
+    "low": 100.43,
+    "high": 190.94,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "bookend-shelf-24-in",
+      "qty": 1,
+      "each": 132.71,
+      "source": "Model, set against OSH Cut's $145.81 for Groma's bookend-shelf-24-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 19.2,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 194.0,
+     "2": 155.27,
+     "10": 113.37
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 195.56,
+     "2": 156.83,
+     "10": 114.93
+    },
+    "low": 127.65,
+    "high": 246.4,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "bookend-shelf-37-in",
+      "qty": 1,
+      "each": 165.35,
+      "source": "Model, set against OSH Cut's $167.19 for Groma's bookend-shelf-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 28.65,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "cable-cover": {
+   "one": {
+    "made": {
+     "1": 32.21,
+     "2": 21.74,
+     "10": 12.34
+    },
+    "hardware": 0.0,
+    "bought": 0.0,
+    "each": {
+     "1": 32.21,
+     "2": 21.74,
+     "10": 12.34
+    },
+    "low": 20.42,
+    "high": 39.59,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "cable-cover",
+      "qty": 1,
+      "each": 29.21,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 3,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "coat-hook": {
+   "one": {
+    "made": {
+     "1": 20.96,
+     "2": 15.41,
+     "10": 10.11
+    },
+    "hardware": 0.0,
+    "bought": 0.0,
+    "each": {
+     "1": 20.96,
+     "2": 15.41,
+     "10": 10.11
+    },
+    "low": 8.73,
+    "high": 24.86,
+    "confidence": "quoted",
+    "lines": [
+     {
+      "what": "coat-hook",
+      "qty": 1,
+      "each": 17.96,
+      "source": "OSH Cut's price for this Groma file, coat-hook. More than one: scaled",
+      "confidence": "quoted"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 3,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "cord-cleat": {
+   "one": {
+    "made": {
+     "1": 18.51,
+     "2": 13.47,
+     "10": 8.76
+    },
+    "hardware": 0.0,
+    "bought": 0.0,
+    "each": {
+     "1": 18.51,
+     "2": 13.47,
+     "10": 8.76
+    },
+    "low": 7.57,
+    "high": 22.29,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "cord-cleat",
+      "qty": 1,
+      "each": 15.51,
+      "source": "OSH Cut's price for this Groma file, cord-cleat. More than one: scaled",
+      "confidence": "quoted"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 3,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "corner-shelf-deep": {
+   "one": {
+    "made": {
+     "1": 324.1,
+     "2": 254.53,
+     "10": 181.01
+    },
+    "hardware": 2.34,
+    "bought": 0.2,
+    "each": {
+     "1": 326.64,
+     "2": 257.07,
+     "10": 183.55
+    },
+    "low": 257.32,
+    "high": 413.79,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "corner-shelf-deep-shelf",
+      "qty": 1,
+      "each": 235.91,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "corner-shelf-deep-arm",
+      "qty": 1,
+      "each": 47.09,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 41.1,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 6,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 6,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x8-button",
+      "qty": 1,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "corner-shelf-l": {
+   "one": {
+    "made": {
+     "1": 319.07,
+     "2": 249.07,
+     "10": 175.07
+    },
+    "hardware": 2.34,
+    "bought": 0.2,
+    "each": {
+     "1": 321.61,
+     "2": 251.61,
+     "10": 177.61
+    },
+    "low": 254.8,
+    "high": 402.01,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "corner-shelf-l-shelf",
+      "qty": 1,
+      "each": 237.93,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "corner-shelf-l-arm",
+      "qty": 1,
+      "each": 47.09,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 34.05,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 6,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 6,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x8-button",
+      "qty": 1,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "corner-shelf-outside": {
+   "one": {
+    "made": {
+     "1": 441.5,
+     "2": 353.12,
+     "10": 247.22
+    },
+    "hardware": 3.12,
+    "bought": 0.8,
+    "each": {
+     "1": 445.42,
+     "2": 357.04,
+     "10": 251.14
+    },
+    "low": 337.68,
+    "high": 560.24,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "corner-outside",
+      "qty": 1,
+      "each": 258.73,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "corner-shelf-outside-arm",
+      "qty": 2,
+      "each": 32.87,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "corner-shelf-outside-arm-mirrored",
+      "qty": 2,
+      "each": 32.87,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 51.3,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 8,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 8,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x8-button",
+      "qty": 4,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "crate-arms": {
+   "16": {
+    "made": {
+     "1": 231.97,
+     "2": 172.78,
+     "10": 112.33
+    },
+    "hardware": 1.56,
+    "bought": 100.4,
+    "each": {
+     "1": 333.93,
+     "2": 274.74,
+     "10": 214.29
+    },
+    "low": 272.09,
+    "high": 402.76,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "crate-arm-left-16-in",
+      "qty": 1,
+      "each": 110.27,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "crate-arm-right-16-in",
+      "qty": 1,
+      "each": 113.61,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 8.1,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "drawer-slides-350mm-pair",
+      "qty": 1,
+      "each": 41.4,
+      "source": "Sugatsune ESR-3813-14, a pair",
+      "confidence": "listed",
+      "link": "https://www.sugatsune.com/s-s-38mm-slide-14-esr-3813-14/"
+     },
+     {
+      "what": "screw-m4x6-button",
+      "qty": 6,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x8-button",
+      "qty": 6,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "nut-m4-cap",
+      "qty": 6,
+      "each": 0.35,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x12-flat",
+      "qty": 2,
+      "each": 0.25,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://accu-components.com/us/torx-countersunk-screws/474375-SHK-M4-12-V2-A2"
+     },
+     {
+      "what": "sidiocrate-2",
+      "qty": 1,
+      "each": 54,
+      "source": "a third of the $162 three-crate pack in a B&H search result",
+      "confidence": "estimate",
+      "link": "https://sidiocrate.com/products/copy-of-half-size-sidiocrate-2-0-builder"
+     }
+    ]
+   }
+  },
+  "cross-rail": {
+   "16": {
+    "made": {
+     "1": 62.11,
+     "2": 44.91,
+     "10": 28.08
+    },
+    "hardware": 1.64,
+    "bought": 0.0,
+    "each": {
+     "1": 63.75,
+     "2": 46.55,
+     "10": 29.72
+    },
+    "low": 41.88,
+    "high": 76.63,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "cross-rail-16-in",
+      "qty": 1,
+      "each": 59.11,
+      "source": "Model, set against OSH Cut's $58.23 for Groma's cross-rail-16-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 3,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x5/8+nut",
+      "qty": 4,
+      "each": 0.33,
+      "source": "the 1/2 in price plus 2 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "24": {
+    "made": {
+     "1": 77.89,
+     "2": 57.33,
+     "10": 36.72
+    },
+    "hardware": 1.64,
+    "bought": 0.0,
+    "each": {
+     "1": 79.53,
+     "2": 58.97,
+     "10": 38.36
+    },
+    "low": 52.28,
+    "high": 94.57,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "cross-rail-24-in",
+      "qty": 1,
+      "each": 74.59,
+      "source": "Model, set against OSH Cut's $72.45 for Groma's cross-rail-24-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 3.3,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x5/8+nut",
+      "qty": 4,
+      "each": 0.33,
+      "source": "the 1/2 in price plus 2 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "32": {
+    "made": {
+     "1": 92.77,
+     "2": 69.16,
+     "10": 45.11
+    },
+    "hardware": 1.64,
+    "bought": 0.0,
+    "each": {
+     "1": 94.41,
+     "2": 70.8,
+     "10": 46.75
+    },
+    "low": 62.05,
+    "high": 111.9,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "cross-rail-32-in",
+      "qty": 1,
+      "each": 88.72,
+      "source": "Model, set against OSH Cut's $86.65 for Groma's cross-rail-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 4.05,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x5/8+nut",
+      "qty": 4,
+      "each": 0.33,
+      "source": "the 1/2 in price plus 2 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 101.29,
+     "2": 76.01,
+     "10": 50.07
+    },
+    "hardware": 1.64,
+    "bought": 0.0,
+    "each": {
+     "1": 102.93,
+     "2": 77.65,
+     "10": 51.71
+    },
+    "low": 67.64,
+    "high": 121.97,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "cross-rail-37-in",
+      "qty": 1,
+      "each": 96.64,
+      "source": "Model, set against OSH Cut's $86.65 for Groma's cross-rail-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 4.65,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x5/8+nut",
+      "qty": 4,
+      "each": 0.33,
+      "source": "the 1/2 in price plus 2 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "cup-ring": {
+   "one": {
+    "made": {
+     "1": 53.85,
+     "2": 37.23,
+     "10": 21.75
+    },
+    "hardware": 0.0,
+    "bought": 0.0,
+    "each": {
+     "1": 53.85,
+     "2": 37.23,
+     "10": 21.75
+    },
+    "low": 31.99,
+    "high": 59.39,
+    "confidence": "quoted",
+    "lines": [
+     {
+      "what": "cup-ring",
+      "qty": 1,
+      "each": 50.85,
+      "source": "OSH Cut's price for this Groma file, cup-ring. More than one: scaled",
+      "confidence": "quoted"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 3,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "desk": {
+   "32": {
+    "made": {
+     "1": 275.89,
+     "2": 229.08,
+     "10": 178.03
+    },
+    "hardware": 2.46,
+    "bought": 6.9,
+    "each": {
+     "1": 285.25,
+     "2": 238.44,
+     "10": 187.39
+    },
+    "low": 222.41,
+    "high": 359.15,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "desk-end-left",
+      "qty": 1,
+      "each": 101.58,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "desk-end-right",
+      "qty": 1,
+      "each": 101.58,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "desk-top-32-in",
+      "qty": 1,
+      "each": 59.82,
+      "source": "4/4 ash at $4 to $10 a board foot in two price guides. The $25 for cutting, sanding and oil is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 12.9,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x5/8+nut",
+      "qty": 6,
+      "each": 0.33,
+      "source": "the 1/2 in price plus 2 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 6,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x12-flat",
+      "qty": 6,
+      "each": 0.25,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://accu-components.com/us/torx-countersunk-screws/474375-SHK-M4-12-V2-A2"
+     },
+     {
+      "what": "insert-m4-wood",
+      "qty": 6,
+      "each": 0.9,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://www.mcmaster.com/95807A500/"
+     }
+    ]
+   }
+  },
+  "display-shelf": {
+   "32": {
+    "made": {
+     "1": 170.87,
+     "2": 137.13,
+     "10": 101.07
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 172.43,
+     "2": 138.69,
+     "10": 102.63
+    },
+    "low": 112.28,
+    "high": 221.95,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "display-shelf-32-in",
+      "qty": 1,
+      "each": 140.57,
+      "source": "Model, set against OSH Cut's $141.60 for Groma's display-shelf-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 30.3,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "24": {
+    "made": {
+     "1": 141.27,
+     "2": 112.38,
+     "10": 81.82
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 142.83,
+     "2": 113.94,
+     "10": 83.38
+    },
+    "low": 93.15,
+    "high": 182.86,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "display-shelf-24-in",
+      "qty": 1,
+      "each": 117.72,
+      "source": "Model, set against OSH Cut's $118.63 for Groma's display-shelf-24-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 23.55,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "16": {
+    "made": {
+     "1": 111.13,
+     "2": 87.22,
+     "10": 62.32
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 112.69,
+     "2": 88.78,
+     "10": 63.88
+    },
+    "low": 73.66,
+    "high": 143.16,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "display-shelf-16-in",
+      "qty": 1,
+      "each": 94.33,
+      "source": "Model, set against OSH Cut's $95.12 for Groma's display-shelf-16-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 16.8,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 188.45,
+     "2": 151.9,
+     "10": 112.63
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 190.01,
+     "2": 153.46,
+     "10": 114.19
+    },
+    "low": 123.63,
+    "high": 245.33,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "display-shelf-37-in",
+      "qty": 1,
+      "each": 153.95,
+      "source": "Model, set against OSH Cut's $141.60 for Groma's display-shelf-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 34.5,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "drawer-unit": {
+   "24": {
+    "made": {
+     "1": 151.79,
+     "2": 119.01,
+     "10": 85.04
+    },
+    "hardware": 1.56,
+    "bought": 21.8,
+    "each": {
+     "1": 175.15,
+     "2": 142.37,
+     "10": 108.4
+    },
+    "low": 147.64,
+    "high": 219.08,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "drawer-unit-24-in",
+      "qty": 1,
+      "each": 127.94,
+      "source": "Model, set against OSH Cut's $142.84 for Groma's drawer-unit-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 23.85,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "drawer-slides-200mm-pair",
+      "qty": 1,
+      "each": 21,
+      "source": "Sugatsune ESR-3813-8, a pair",
+      "confidence": "listed",
+      "link": "https://www.sugatsune.com/s-s-38mm-slide-8-esr-3813-8/"
+     },
+     {
+      "what": "screw-m4x6-button",
+      "qty": 4,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "24-two-drawers": {
+    "made": {
+     "1": 188.51,
+     "2": 149.69,
+     "10": 108.77
+    },
+    "hardware": 2.34,
+    "bought": 43.6,
+    "each": {
+     "1": 234.45,
+     "2": 195.63,
+     "10": 154.71
+    },
+    "low": 193.22,
+    "high": 297.66,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "drawer-unit-two-drawers-24-in",
+      "qty": 1,
+      "each": 157.16,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 31.35,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 6,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 6,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "drawer-slides-200mm-pair",
+      "qty": 2,
+      "each": 21,
+      "source": "Sugatsune ESR-3813-8, a pair",
+      "confidence": "listed",
+      "link": "https://www.sugatsune.com/s-s-38mm-slide-8-esr-3813-8/"
+     },
+     {
+      "what": "screw-m4x6-button",
+      "qty": 8,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "24-three-drawers": {
+    "made": {
+     "1": 225.28,
+     "2": 180.35,
+     "10": 132.44
+    },
+    "hardware": 2.34,
+    "bought": 65.4,
+    "each": {
+     "1": 293.02,
+     "2": 248.09,
+     "10": 200.18
+    },
+    "low": 241.98,
+    "high": 370.63,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "drawer-unit-three-drawers-24-in",
+      "qty": 1,
+      "each": 186.28,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 39.0,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 6,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 6,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "drawer-slides-200mm-pair",
+      "qty": 3,
+      "each": 21,
+      "source": "Sugatsune ESR-3813-8, a pair",
+      "confidence": "listed",
+      "link": "https://www.sugatsune.com/s-s-38mm-slide-8-esr-3813-8/"
+     },
+     {
+      "what": "screw-m4x6-button",
+      "qty": 12,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "32": {
+    "made": {
+     "1": 171.17,
+     "2": 135.39,
+     "10": 97.99
+    },
+    "hardware": 1.56,
+    "bought": 21.8,
+    "each": {
+     "1": 194.53,
+     "2": 158.75,
+     "10": 121.35
+    },
+    "low": 163.27,
+    "high": 245.28,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "drawer-unit-32-in",
+      "qty": 1,
+      "each": 142.22,
+      "source": "Model, set against OSH Cut's $142.84 for Groma's drawer-unit-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 28.95,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "drawer-slides-200mm-pair",
+      "qty": 1,
+      "each": 21,
+      "source": "Sugatsune ESR-3813-8, a pair",
+      "confidence": "listed",
+      "link": "https://www.sugatsune.com/s-s-38mm-slide-8-esr-3813-8/"
+     },
+     {
+      "what": "screw-m4x6-button",
+      "qty": 4,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 186.19,
+     "2": 147.95,
+     "10": 107.74
+    },
+    "hardware": 1.56,
+    "bought": 21.8,
+    "each": {
+     "1": 209.55,
+     "2": 171.31,
+     "10": 131.1
+    },
+    "low": 175.56,
+    "high": 265.01,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "drawer-unit-37-in",
+      "qty": 1,
+      "each": 153.94,
+      "source": "Model, set against OSH Cut's $142.84 for Groma's drawer-unit-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 32.25,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "drawer-slides-200mm-pair",
+      "qty": 1,
+      "each": 21,
+      "source": "Sugatsune ESR-3813-8, a pair",
+      "confidence": "listed",
+      "link": "https://www.sugatsune.com/s-s-38mm-slide-8-esr-3813-8/"
+     },
+     {
+      "what": "screw-m4x6-button",
+      "qty": 4,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "drawer": {
+   "24": {
+    "made": {
+     "1": 101.3,
+     "2": 78.02,
+     "10": 53.98
+    },
+    "hardware": 0.0,
+    "bought": 3.2,
+    "each": {
+     "1": 104.5,
+     "2": 81.22,
+     "10": 57.18
+    },
+    "low": 66.24,
+    "high": 130.25,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "drawer-24-in",
+      "qty": 1,
+      "each": 90.2,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 11.1,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x6-button",
+      "qty": 4,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "nut-m4-press-in",
+      "qty": 4,
+      "each": 0.6,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://www.mcmaster.com/95185A610/"
+     }
+    ]
+   },
+   "32": {
+    "made": {
+     "1": 122.77,
+     "2": 95.81,
+     "10": 67.55
+    },
+    "hardware": 0.0,
+    "bought": 3.2,
+    "each": {
+     "1": 125.97,
+     "2": 99.01,
+     "10": 70.75
+    },
+    "low": 79.78,
+    "high": 158.26,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "drawer-32-in",
+      "qty": 1,
+      "each": 107.77,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 15.0,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x6-button",
+      "qty": 4,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "nut-m4-press-in",
+      "qty": 4,
+      "each": 0.6,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://www.mcmaster.com/95185A610/"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 135.97,
+     "2": 106.73,
+     "10": 75.89
+    },
+    "hardware": 0.0,
+    "bought": 3.2,
+    "each": {
+     "1": 139.17,
+     "2": 109.93,
+     "10": 79.09
+    },
+    "low": 88.11,
+    "high": 175.47,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "drawer-37-in",
+      "qty": 1,
+      "each": 118.57,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 17.4,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x6-button",
+      "qty": 4,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "nut-m4-press-in",
+      "qty": 4,
+      "each": 0.6,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://www.mcmaster.com/95185A610/"
+     }
+    ]
+   }
+  },
+  "fork": {
+   "one": {
+    "made": {
+     "1": 39.02,
+     "2": 27.51,
+     "10": 16.69
+    },
+    "hardware": 0.0,
+    "bought": 0.0,
+    "each": {
+     "1": 39.02,
+     "2": 27.51,
+     "10": 16.69
+    },
+    "low": 33.32,
+    "high": 43.82,
+    "confidence": "quoted",
+    "lines": [
+     {
+      "what": "fork",
+      "qty": 1,
+      "each": 36.02,
+      "source": "OSH Cut's price for this Groma file, fork. More than one: scaled",
+      "confidence": "quoted"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 3,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "glass-shelf": {
+   "32": {
+    "made": {
+     "1": 192.71,
+     "2": 152.88,
+     "10": 109.93
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 194.27,
+     "2": 154.44,
+     "10": 111.49
+    },
+    "low": 127.09,
+    "high": 240.6,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "glass-shelf-32-in",
+      "qty": 1,
+      "each": 169.01,
+      "source": "Model, set against OSH Cut's $168.04 for Groma's glass-shelf-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 23.7,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "24": {
+    "made": {
+     "1": 160.26,
+     "2": 126.13,
+     "10": 89.68
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 161.82,
+     "2": 127.69,
+     "10": 91.24
+    },
+    "low": 106.0,
+    "high": 199.51,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "glass-shelf-24-in",
+      "qty": 1,
+      "each": 141.96,
+      "source": "Model, set against OSH Cut's $140.78 for Groma's glass-shelf-24-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 18.3,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "16": {
+    "made": {
+     "1": 124.74,
+     "2": 97.07,
+     "10": 67.92
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 126.3,
+     "2": 98.63,
+     "10": 69.48
+    },
+    "low": 82.88,
+    "high": 154.97,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "glass-shelf-16-in",
+      "qty": 1,
+      "each": 111.84,
+      "source": "Model, set against OSH Cut's $110.47 for Groma's glass-shelf-16-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 12.9,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 211.28,
+     "2": 168.25,
+     "10": 121.63
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 212.84,
+     "2": 169.81,
+     "10": 123.19
+    },
+    "low": 139.15,
+    "high": 264.31,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "glass-shelf-37-in",
+      "qty": 1,
+      "each": 184.28,
+      "source": "Model, set against OSH Cut's $168.04 for Groma's glass-shelf-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 27.0,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "globe-light": {
+   "one": {
+    "made": {
+     "1": 42.28,
+     "2": 29.97,
+     "10": 18.3
+    },
+    "hardware": 0.0,
+    "bought": 64.05,
+    "each": {
+     "1": 106.33,
+     "2": 94.02,
+     "10": 82.35
+    },
+    "low": 76.1,
+    "high": 133.71,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "globe-light",
+      "qty": 1,
+      "each": 39.28,
+      "source": "OSH Cut's price for this Groma file, globe-light. More than one: scaled",
+      "confidence": "quoted"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 3,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Plug-in cord set, nickel socket",
+      "qty": 1,
+      "each": 49.5,
+      "source": "colorcord.com, other colors of the same set, in a search result",
+      "confidence": "estimate",
+      "link": "https://www.colorcord.com/products/aio-chroma-plug-in-cord-set"
+     },
+     {
+      "what": "Globe bulb, G40, milky, 2700 K",
+      "qty": 1,
+      "each": 14.55,
+      "source": "lightbulbwholesaler.com, in a search result. Others ask $10.81 to $21.84",
+      "confidence": "estimate",
+      "link": "https://bulbrite.com/products/776897"
+     }
+    ]
+   }
+  },
+  "hook-strip-single": {
+   "16": {
+    "made": {
+     "1": 64.85,
+     "2": 49.46,
+     "10": 33.67
+    },
+    "hardware": 1.44,
+    "bought": 0.0,
+    "each": {
+     "1": 66.29,
+     "2": 50.9,
+     "10": 35.11
+    },
+    "low": 42.05,
+    "high": 84.07,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "hook-strip-single-plate-16-in",
+      "qty": 1,
+      "each": 38.56,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "hook-strip-single-spacer-16-in",
+      "qty": 1,
+      "each": 20.29,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 6,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/4+nut",
+      "qty": 4,
+      "each": 0.36,
+      "source": "the 1/2 in price plus 5 cents",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "24": {
+    "made": {
+     "1": 85.61,
+     "2": 65.93,
+     "10": 45.23
+    },
+    "hardware": 1.8,
+    "bought": 0.0,
+    "each": {
+     "1": 87.41,
+     "2": 67.73,
+     "10": 47.03
+    },
+    "low": 55.51,
+    "high": 109.31,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "hook-strip-single-plate-24-in",
+      "qty": 1,
+      "each": 52.91,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "hook-strip-single-spacer-24-in",
+      "qty": 1,
+      "each": 26.4,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 6.3,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/4+nut",
+      "qty": 5,
+      "each": 0.36,
+      "source": "the 1/2 in price plus 5 cents",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "48": {
+    "made": {
+     "1": 149.46,
+     "2": 117.07,
+     "10": 81.83
+    },
+    "hardware": 3.24,
+    "bought": 0.0,
+    "each": {
+     "1": 152.7,
+     "2": 120.31,
+     "10": 85.07
+    },
+    "low": 97.03,
+    "high": 189.95,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "hook-strip-single-plate-48-in",
+      "qty": 1,
+      "each": 95.42,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "hook-strip-single-spacer-48-in",
+      "qty": 1,
+      "each": 44.43,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 9.62,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/4+nut",
+      "qty": 9,
+      "each": 0.36,
+      "source": "the 1/2 in price plus 5 cents",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "hook-strip": {
+   "16": {
+    "made": {
+     "1": 78.18,
+     "2": 60.0,
+     "10": 41.01
+    },
+    "hardware": 1.44,
+    "bought": 0.0,
+    "each": {
+     "1": 79.62,
+     "2": 61.44,
+     "10": 42.45
+    },
+    "low": 50.55,
+    "high": 99.41,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "hook-strip-plate-16-in",
+      "qty": 1,
+      "each": 51.9,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "hook-strip-spacer-16-in",
+      "qty": 1,
+      "each": 20.29,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 6,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/4+nut",
+      "qty": 4,
+      "each": 0.36,
+      "source": "the 1/2 in price plus 5 cents",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "24": {
+    "made": {
+     "1": 106.04,
+     "2": 82.23,
+     "10": 56.81
+    },
+    "hardware": 1.8,
+    "bought": 0.0,
+    "each": {
+     "1": 107.84,
+     "2": 84.03,
+     "10": 58.61
+    },
+    "low": 68.5,
+    "high": 133.46,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "hook-strip-plate-24-in",
+      "qty": 1,
+      "each": 72.56,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "hook-strip-spacer-24-in",
+      "qty": 1,
+      "each": 26.4,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 7.08,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/4+nut",
+      "qty": 5,
+      "each": 0.36,
+      "source": "the 1/2 in price plus 5 cents",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "48": {
+    "made": {
+     "1": 189.49,
+     "2": 149.02,
+     "10": 104.56
+    },
+    "hardware": 3.24,
+    "bought": 0.0,
+    "each": {
+     "1": 192.73,
+     "2": 152.26,
+     "10": 107.8
+    },
+    "low": 122.48,
+    "high": 237.32,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "hook-strip-plate-48-in",
+      "qty": 1,
+      "each": 133.87,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "hook-strip-spacer-48-in",
+      "qty": 1,
+      "each": 44.43,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 11.19,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/4+nut",
+      "qty": 9,
+      "each": 0.36,
+      "source": "the 1/2 in price plus 5 cents",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "key-shelf": {
+   "one": {
+    "made": {
+     "1": 42.09,
+     "2": 29.72,
+     "10": 18.04
+    },
+    "hardware": 0.0,
+    "bought": 0.0,
+    "each": {
+     "1": 42.09,
+     "2": 29.72,
+     "10": 18.04
+    },
+    "low": 34.37,
+    "high": 47.04,
+    "confidence": "quoted",
+    "lines": [
+     {
+      "what": "key-shelf",
+      "qty": 1,
+      "each": 39.09,
+      "source": "OSH Cut's price for this Groma file, key-shelf. More than one: scaled",
+      "confidence": "quoted"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 3,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "lamp-arm": {
+   "one": {
+    "made": {
+     "1": 36.81,
+     "2": 28.37,
+     "10": 19.52
+    },
+    "hardware": 0.62,
+    "bought": 54.5,
+    "each": {
+     "1": 91.93,
+     "2": 83.49,
+     "10": 74.64
+    },
+    "low": 60.1,
+    "high": 119.18,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "lamp-arm",
+      "qty": 1,
+      "each": 33.81,
+      "source": "Model, set against OSH Cut's $33.57 for Groma's lamp-arm",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 3,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 2,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "pendant-cord-set",
+      "qty": 1,
+      "each": 54.5,
+      "source": "price of a sister model in a search result",
+      "confidence": "estimate",
+      "link": "https://www.colorcord.com/products/pendulum-chroma-plug-in-cord-set"
+     }
+    ]
+   }
+  },
+  "lamp-shelf": {
+   "24": {
+    "made": {
+     "1": 147.17,
+     "2": 116.01,
+     "10": 82.94
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 148.73,
+     "2": 117.57,
+     "10": 84.5
+    },
+    "low": 97.3,
+    "high": 185.63,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "lamp-shelf-24-in",
+      "qty": 1,
+      "each": 127.97,
+      "source": "Model, set against OSH Cut's $127.02 for Groma's lamp-shelf-24-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 19.2,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "16": {
+    "made": {
+     "1": 117.39,
+     "2": 91.41,
+     "10": 64.15
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 118.95,
+     "2": 92.97,
+     "10": 65.71
+    },
+    "low": 78.0,
+    "high": 147.14,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "lamp-shelf-16-in",
+      "qty": 1,
+      "each": 104.04,
+      "source": "Model, set against OSH Cut's $102.91 for Groma's lamp-shelf-16-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 13.35,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "32": {
+    "made": {
+     "1": 172.77,
+     "2": 137.44,
+     "10": 99.59
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 174.33,
+     "2": 139.0,
+     "10": 101.15
+    },
+    "low": 113.86,
+    "high": 219.32,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "lamp-shelf-32-in",
+      "qty": 1,
+      "each": 147.87,
+      "source": "Model, set against OSH Cut's $127.02 for Groma's lamp-shelf-24-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 24.9,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 188.98,
+     "2": 151.03,
+     "10": 110.19
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 190.54,
+     "2": 152.59,
+     "10": 111.75
+    },
+    "low": 124.33,
+    "high": 240.78,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "lamp-shelf-37-in",
+      "qty": 1,
+      "each": 160.33,
+      "source": "Model, set against OSH Cut's $127.02 for Groma's lamp-shelf-24-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 28.65,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "ledge": {
+   "one": {
+    "made": {
+     "1": 14.02,
+     "2": 10.4,
+     "10": 7.03
+    },
+    "hardware": 0.0,
+    "bought": 0.0,
+    "each": {
+     "1": 14.02,
+     "2": 10.4,
+     "10": 7.03
+    },
+    "low": 7.59,
+    "high": 17.57,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "ledge",
+      "qty": 1,
+      "each": 11.02,
+      "source": "OSH Cut's price for this Groma file, ledge. More than one: scaled",
+      "confidence": "quoted"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 3,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "line-light": {
+   "one": {
+    "made": {
+     "1": 34.29,
+     "2": 25.7,
+     "10": 16.16
+    },
+    "hardware": 1.24,
+    "bought": 310.9,
+    "each": {
+     "1": 346.43,
+     "2": 337.84,
+     "10": 328.3
+    },
+    "low": 300.2,
+    "high": 392.15,
+    "confidence": "listed",
+    "lines": [
+     {
+      "what": "line-light",
+      "qty": 2,
+      "each": 14.14,
+      "source": "Model, set against OSH Cut's $22.67 for Groma's line-light",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 6,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "led-bar-32-in",
+      "qty": 1,
+      "each": 199.95,
+      "source": "lightingdesign.com, WAC LS-LED32P",
+      "confidence": "listed",
+      "link": "https://lightingdesign.com/products/w-a-c-lighting-ls-led32p-27-wt"
+     },
+     {
+      "what": "led-supply-plug-in",
+      "qty": 1,
+      "each": 98.95,
+      "source": "lightingdesign.com, WAC EN-2460-P-AR-S",
+      "confidence": "listed",
+      "link": "https://lightingdesign.com/products/w-a-c-lighting-en-2460-p-ar-s"
+     },
+     {
+      "what": "foam-tape-1/2-in",
+      "qty": 1,
+      "each": 12,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://www.mcmaster.com/8127A51/"
+     }
+    ]
+   }
+  },
+  "lit-shelf": {
+   "32": {
+    "made": {
+     "1": 203.64,
+     "2": 162.23,
+     "10": 117.53
+    },
+    "hardware": 1.56,
+    "bought": 107.0,
+    "each": {
+     "1": 312.2,
+     "2": 270.79,
+     "10": 226.09
+    },
+    "low": 227.37,
+    "high": 376.98,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "lit-shelf-32-in",
+      "qty": 1,
+      "each": 176.04,
+      "source": "Model, set against OSH Cut's $167.39 for Groma's lit-shelf-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 27.6,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "led-bar-24-in",
+      "qty": 1,
+      "each": 30,
+      "source": "IKEA MITTLED, 24 in",
+      "confidence": "listed",
+      "link": "https://www.ikea.com/us/en/p/mittled-led-kitchen-cntrtp-lighting-strip-dimmable-white-00455420/"
+     },
+     {
+      "what": "led-driver-30w",
+      "qty": 1,
+      "each": 45,
+      "source": "IKEA TRÅDFRI driver",
+      "confidence": "listed",
+      "link": "https://www.ikea.com/us/en/p/tradfri-driver-for-wireless-control-smart-gray-60342661/"
+     },
+     {
+      "what": "led-power-cord-11ft",
+      "qty": 1,
+      "each": 12,
+      "source": "IKEA ANSLUTA",
+      "confidence": "listed",
+      "link": "https://www.ikea.com/us/en/p/ansluta-power-supply-cord-30121411/"
+     },
+     {
+      "what": "led-connection-cord",
+      "qty": 1,
+      "each": 8,
+      "source": "IKEA VÅGDAL",
+      "confidence": "listed",
+      "link": "https://www.ikea.com/us/en/p/vagdal-connection-cord-white-70463600/"
+     },
+     {
+      "what": "foam-tape-1/2-in",
+      "qty": 1,
+      "each": 12,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://www.mcmaster.com/8127A51/"
+     }
+    ]
+   },
+   "24": {
+    "made": {
+     "1": 166.45,
+     "2": 131.62,
+     "10": 94.36
+    },
+    "hardware": 1.56,
+    "bought": 105.0,
+    "each": {
+     "1": 273.01,
+     "2": 238.18,
+     "10": 200.92
+    },
+    "low": 201.41,
+    "high": 327.45,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "lit-shelf-24-in",
+      "qty": 1,
+      "each": 145.3,
+      "source": "Model, set against OSH Cut's $137.92 for Groma's lit-shelf-24-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 21.15,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "led-bar-18-in",
+      "qty": 1,
+      "each": 28,
+      "source": "IKEA MITTLED, 18 in",
+      "confidence": "listed",
+      "link": "https://www.ikea.com/us/en/p/mittled-led-kitchen-cntrtp-lighting-strip-dimmable-white-50455427/"
+     },
+     {
+      "what": "led-driver-30w",
+      "qty": 1,
+      "each": 45,
+      "source": "IKEA TRÅDFRI driver",
+      "confidence": "listed",
+      "link": "https://www.ikea.com/us/en/p/tradfri-driver-for-wireless-control-smart-gray-60342661/"
+     },
+     {
+      "what": "led-power-cord-11ft",
+      "qty": 1,
+      "each": 12,
+      "source": "IKEA ANSLUTA",
+      "confidence": "listed",
+      "link": "https://www.ikea.com/us/en/p/ansluta-power-supply-cord-30121411/"
+     },
+     {
+      "what": "led-connection-cord",
+      "qty": 1,
+      "each": 8,
+      "source": "IKEA VÅGDAL",
+      "confidence": "listed",
+      "link": "https://www.ikea.com/us/en/p/vagdal-connection-cord-white-70463600/"
+     },
+     {
+      "what": "foam-tape-1/2-in",
+      "qty": 1,
+      "each": 12,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://www.mcmaster.com/8127A51/"
+     }
+    ]
+   },
+   "16": {
+    "made": {
+     "1": 137.23,
+     "2": 107.02,
+     "10": 75.12
+    },
+    "hardware": 1.56,
+    "bought": 101.0,
+    "each": {
+     "1": 239.79,
+     "2": 209.58,
+     "10": 177.68
+    },
+    "low": 178.92,
+    "high": 284.52,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "lit-shelf-16-in",
+      "qty": 1,
+      "each": 122.68,
+      "source": "Model, set against OSH Cut's $116.15 for Groma's lit-shelf-16-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 14.55,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "led-bar-12-in",
+      "qty": 1,
+      "each": 24,
+      "source": "IKEA MITTLED, 12 in",
+      "confidence": "listed",
+      "link": "https://www.ikea.com/us/en/p/mittled-led-kitchen-cntrtp-lighting-strip-dimmable-white-90472514/"
+     },
+     {
+      "what": "led-driver-30w",
+      "qty": 1,
+      "each": 45,
+      "source": "IKEA TRÅDFRI driver",
+      "confidence": "listed",
+      "link": "https://www.ikea.com/us/en/p/tradfri-driver-for-wireless-control-smart-gray-60342661/"
+     },
+     {
+      "what": "led-power-cord-11ft",
+      "qty": 1,
+      "each": 12,
+      "source": "IKEA ANSLUTA",
+      "confidence": "listed",
+      "link": "https://www.ikea.com/us/en/p/ansluta-power-supply-cord-30121411/"
+     },
+     {
+      "what": "led-connection-cord",
+      "qty": 1,
+      "each": 8,
+      "source": "IKEA VÅGDAL",
+      "confidence": "listed",
+      "link": "https://www.ikea.com/us/en/p/vagdal-connection-cord-white-70463600/"
+     },
+     {
+      "what": "foam-tape-1/2-in",
+      "qty": 1,
+      "each": 12,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://www.mcmaster.com/8127A51/"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 223.87,
+     "2": 179.06,
+     "10": 130.48
+    },
+    "hardware": 1.56,
+    "bought": 107.0,
+    "each": {
+     "1": 332.43,
+     "2": 287.62,
+     "10": 239.04
+    },
+    "low": 240.48,
+    "high": 403.19,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "lit-shelf-37-in",
+      "qty": 1,
+      "each": 192.22,
+      "source": "Model, set against OSH Cut's $167.39 for Groma's lit-shelf-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 31.65,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "led-bar-24-in",
+      "qty": 1,
+      "each": 30,
+      "source": "IKEA MITTLED, 24 in",
+      "confidence": "listed",
+      "link": "https://www.ikea.com/us/en/p/mittled-led-kitchen-cntrtp-lighting-strip-dimmable-white-00455420/"
+     },
+     {
+      "what": "led-driver-30w",
+      "qty": 1,
+      "each": 45,
+      "source": "IKEA TRÅDFRI driver",
+      "confidence": "listed",
+      "link": "https://www.ikea.com/us/en/p/tradfri-driver-for-wireless-control-smart-gray-60342661/"
+     },
+     {
+      "what": "led-power-cord-11ft",
+      "qty": 1,
+      "each": 12,
+      "source": "IKEA ANSLUTA",
+      "confidence": "listed",
+      "link": "https://www.ikea.com/us/en/p/ansluta-power-supply-cord-30121411/"
+     },
+     {
+      "what": "led-connection-cord",
+      "qty": 1,
+      "each": 8,
+      "source": "IKEA VÅGDAL",
+      "confidence": "listed",
+      "link": "https://www.ikea.com/us/en/p/vagdal-connection-cord-white-70463600/"
+     },
+     {
+      "what": "foam-tape-1/2-in",
+      "qty": 1,
+      "each": 12,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://www.mcmaster.com/8127A51/"
+     }
+    ]
+   }
+  },
+  "long-arm": {
+   "one": {
+    "made": {
+     "1": 104.85,
+     "2": 90.16,
+     "10": 62.09
+    },
+    "hardware": 1.24,
+    "bought": 0.0,
+    "each": {
+     "1": 106.09,
+     "2": 91.4,
+     "10": 63.33
+    },
+    "low": 69.87,
+    "high": 127.51,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "long-arm",
+      "qty": 2,
+      "each": 48.68,
+      "source": "Model, set against OSH Cut's $63.27 for Groma's long-arm",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 7.5,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     }
+    ]
+   }
+  },
+  "long-bar": {
+   "16": {
+    "made": {
+     "1": 67.16,
+     "2": 52.38,
+     "10": 37.94
+    },
+    "hardware": 1.56,
+    "bought": 9.5,
+    "each": {
+     "1": 78.22,
+     "2": 63.44,
+     "10": 49.0
+    },
+    "low": 62.56,
+    "high": 99.6,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "long-bar-end-left",
+      "qty": 1,
+      "each": 25.33,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "long-bar-end-right",
+      "qty": 1,
+      "each": 25.33,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "long-bar-rod-16-in",
+      "qty": 1,
+      "each": 10.51,
+      "source": "5/8 in bar by length: Zoro, 5/8 in 304 rod, $22.69 for 36 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 6,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x12-flat",
+      "qty": 2,
+      "each": 0.25,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://accu-components.com/us/torx-countersunk-screws/474375-SHK-M4-12-V2-A2"
+     },
+     {
+      "what": "threadlocker",
+      "qty": 1,
+      "each": 9,
+      "source": "guess for a small bottle",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "24": {
+    "made": {
+     "1": 72.96,
+     "2": 58.18,
+     "10": 43.73
+    },
+    "hardware": 1.56,
+    "bought": 9.5,
+    "each": {
+     "1": 84.02,
+     "2": 69.24,
+     "10": 54.79
+    },
+    "low": 67.2,
+    "high": 106.55,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "long-bar-end-left",
+      "qty": 1,
+      "each": 25.33,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "long-bar-end-right",
+      "qty": 1,
+      "each": 25.33,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "long-bar-rod-24-in",
+      "qty": 1,
+      "each": 16.3,
+      "source": "5/8 in bar by length: Zoro, 5/8 in 304 rod, $22.69 for 36 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 6,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x12-flat",
+      "qty": 2,
+      "each": 0.25,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://accu-components.com/us/torx-countersunk-screws/474375-SHK-M4-12-V2-A2"
+     },
+     {
+      "what": "threadlocker",
+      "qty": 1,
+      "each": 9,
+      "source": "guess for a small bottle",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "32": {
+    "made": {
+     "1": 78.75,
+     "2": 63.97,
+     "10": 49.53
+    },
+    "hardware": 1.56,
+    "bought": 9.5,
+    "each": {
+     "1": 89.81,
+     "2": 75.03,
+     "10": 60.59
+    },
+    "low": 71.84,
+    "high": 113.51,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "long-bar-end-left",
+      "qty": 1,
+      "each": 25.33,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "long-bar-end-right",
+      "qty": 1,
+      "each": 25.33,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "long-bar-rod-32-in",
+      "qty": 1,
+      "each": 22.1,
+      "source": "5/8 in bar by length: Zoro, 5/8 in 304 rod, $22.69 for 36 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 6,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x12-flat",
+      "qty": 2,
+      "each": 0.25,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://accu-components.com/us/torx-countersunk-screws/474375-SHK-M4-12-V2-A2"
+     },
+     {
+      "what": "threadlocker",
+      "qty": 1,
+      "each": 9,
+      "source": "guess for a small bottle",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 82.38,
+     "2": 67.59,
+     "10": 53.15
+    },
+    "hardware": 1.56,
+    "bought": 9.5,
+    "each": {
+     "1": 93.44,
+     "2": 78.65,
+     "10": 64.21
+    },
+    "low": 74.73,
+    "high": 117.86,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "long-bar-end-left",
+      "qty": 1,
+      "each": 25.33,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "long-bar-end-right",
+      "qty": 1,
+      "each": 25.33,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "long-bar-rod-37-in",
+      "qty": 1,
+      "each": 25.72,
+      "source": "5/8 in bar by length: Zoro, 5/8 in 304 rod, $22.69 for 36 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 6,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x12-flat",
+      "qty": 2,
+      "each": 0.25,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://accu-components.com/us/torx-countersunk-screws/474375-SHK-M4-12-V2-A2"
+     },
+     {
+      "what": "threadlocker",
+      "qty": 1,
+      "each": 9,
+      "source": "guess for a small bottle",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "long-hook": {
+   "one": {
+    "made": {
+     "1": 15.38,
+     "2": 11.61,
+     "10": 7.99
+    },
+    "hardware": 0.0,
+    "bought": 0.0,
+    "each": {
+     "1": 15.38,
+     "2": 11.61,
+     "10": 7.99
+    },
+    "low": 8.94,
+    "high": 19.0,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "long-hook",
+      "qty": 1,
+      "each": 12.38,
+      "source": "OSH Cut's price for this Groma file, long-hook. More than one: scaled",
+      "confidence": "quoted"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 3,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "magnet-board": {
+   "16": {
+    "made": {
+     "1": 112.4,
+     "2": 87.8,
+     "10": 62.25
+    },
+    "hardware": 1.56,
+    "bought": 10.2,
+    "each": {
+     "1": 124.16,
+     "2": 99.56,
+     "10": 74.01
+    },
+    "low": 81.19,
+    "high": 157.56,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "magnet-board-16-in",
+      "qty": 1,
+      "each": 96.5,
+      "source": "Model, set against OSH Cut's $90.71 for Groma's magnet-board-16-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 15.9,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "magnet-3/8x3/8",
+      "qty": 6,
+      "each": 1.7,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "24": {
+    "made": {
+     "1": 146.27,
+     "2": 115.74,
+     "10": 83.52
+    },
+    "hardware": 1.56,
+    "bought": 10.2,
+    "each": {
+     "1": 158.03,
+     "2": 127.5,
+     "10": 95.28
+    },
+    "low": 103.15,
+    "high": 201.17,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "magnet-board-24-in",
+      "qty": 1,
+      "each": 123.92,
+      "source": "Model, set against OSH Cut's $118.08 for Groma's magnet-board-24-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 22.35,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "magnet-3/8x3/8",
+      "qty": 6,
+      "each": 1.7,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "32": {
+    "made": {
+     "1": 177.68,
+     "2": 141.85,
+     "10": 103.61
+    },
+    "hardware": 1.56,
+    "bought": 10.2,
+    "each": {
+     "1": 189.44,
+     "2": 153.61,
+     "10": 115.37
+    },
+    "low": 123.49,
+    "high": 242.03,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "magnet-board-32-in",
+      "qty": 1,
+      "each": 148.88,
+      "source": "Model, set against OSH Cut's $143.10 for Groma's magnet-board-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 28.8,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "magnet-3/8x3/8",
+      "qty": 6,
+      "each": 1.7,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 195.6,
+     "2": 156.86,
+     "10": 115.28
+    },
+    "hardware": 1.56,
+    "bought": 10.2,
+    "each": {
+     "1": 207.36,
+     "2": 168.62,
+     "10": 127.04
+    },
+    "low": 135.08,
+    "high": 265.66,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "magnet-board-37-in",
+      "qty": 1,
+      "each": 162.75,
+      "source": "Model, set against OSH Cut's $143.10 for Groma's magnet-board-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 32.85,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "magnet-3/8x3/8",
+      "qty": 6,
+      "each": 1.7,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "picture-hook": {
+   "one": {
+    "made": {
+     "1": 15.53,
+     "2": 10.94,
+     "10": 6.85
+    },
+    "hardware": 0.0,
+    "bought": 0.0,
+    "each": {
+     "1": 15.53,
+     "2": 10.94,
+     "10": 6.85
+    },
+    "low": 6.47,
+    "high": 19.16,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "picture-hook",
+      "qty": 1,
+      "each": 12.53,
+      "source": "OSH Cut's price for this Groma file, picture-hook. More than one: scaled",
+      "confidence": "quoted"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 3,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "picture-light": {
+   "one": {
+    "made": {
+     "1": 95.67,
+     "2": 74.0,
+     "10": 51.68
+    },
+    "hardware": 0.0,
+    "bought": 105.0,
+    "each": {
+     "1": 200.67,
+     "2": 179.0,
+     "10": 156.68
+    },
+    "low": 160.92,
+    "high": 230.5,
+    "confidence": "listed",
+    "lines": [
+     {
+      "what": "picture-light",
+      "qty": 1,
+      "each": 83.52,
+      "source": "OSH Cut's price for this Groma file, picture-light. More than one: scaled",
+      "confidence": "quoted"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 12.15,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "LED light bar, 2700 K, 18 in",
+      "qty": 1,
+      "each": 28,
+      "source": "IKEA MITTLED, 18 in",
+      "confidence": "listed",
+      "link": "https://www.ikea.com/us/en/p/mittled-led-kitchen-cntrtp-lighting-strip-dimmable-white-50455427/"
+     },
+     {
+      "what": "Driver, 30 W",
+      "qty": 1,
+      "each": 45,
+      "source": "IKEA TRÅDFRI driver",
+      "confidence": "listed",
+      "link": "https://www.ikea.com/us/en/p/tradfri-driver-for-wireless-control-smart-gray-60342661/"
+     },
+     {
+      "what": "Power cord, 11 ft 6 in",
+      "qty": 1,
+      "each": 12,
+      "source": "IKEA ANSLUTA",
+      "confidence": "listed",
+      "link": "https://www.ikea.com/us/en/p/ansluta-power-supply-cord-30121411/"
+     },
+     {
+      "what": "Connection cord",
+      "qty": 1,
+      "each": 8,
+      "source": "IKEA VÅGDAL",
+      "confidence": "listed",
+      "link": "https://www.ikea.com/us/en/p/vagdal-connection-cord-white-70463600/"
+     },
+     {
+      "what": "Foam tape, 1/2 in wide, one roll",
+      "qty": 1,
+      "each": 12,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://www.mcmaster.com/8127A51/"
+     }
+    ]
+   }
+  },
+  "pot-shelf": {
+   "32": {
+    "made": {
+     "1": 183.3,
+     "2": 144.88,
+     "10": 103.57
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 184.86,
+     "2": 146.44,
+     "10": 105.13
+    },
+    "low": 121.02,
+    "high": 227.95,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "pot-shelf-32-in",
+      "qty": 1,
+      "each": 162.0,
+      "source": "Model, set against OSH Cut's $161.02 for Groma's pot-shelf-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 21.3,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "24": {
+    "made": {
+     "1": 153.59,
+     "2": 120.48,
+     "10": 85.23
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 155.15,
+     "2": 122.04,
+     "10": 86.79
+    },
+    "low": 101.69,
+    "high": 190.72,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "pot-shelf-24-in",
+      "qty": 1,
+      "each": 136.79,
+      "source": "Model, set against OSH Cut's $135.59 for Groma's pot-shelf-24-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 16.8,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "16": {
+    "made": {
+     "1": 119.1,
+     "2": 92.49,
+     "10": 64.55
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 120.66,
+     "2": 94.05,
+     "10": 66.11
+    },
+    "low": 79.19,
+    "high": 148.13,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "pot-shelf-16-in",
+      "qty": 1,
+      "each": 106.8,
+      "source": "Model, set against OSH Cut's $105.43 for Groma's pot-shelf-16-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 12.3,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 202.37,
+     "2": 160.45,
+     "10": 115.14
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 203.93,
+     "2": 162.01,
+     "10": 116.7
+    },
+    "low": 133.47,
+    "high": 251.42,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "pot-shelf-37-in",
+      "qty": 1,
+      "each": 178.67,
+      "source": "Model, set against OSH Cut's $161.02 for Groma's pot-shelf-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 23.7,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "rail": {
+   "37": {
+    "made": {
+     "1": 98.74,
+     "2": 75.77,
+     "10": 51.64
+    },
+    "hardware": 23.94,
+    "bought": 0.0,
+    "each": {
+     "1": 122.68,
+     "2": 99.71,
+     "10": 75.58
+    },
+    "low": 95.92,
+    "high": 173.38,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "rail-front-37-in",
+      "qty": 1,
+      "each": 57.75,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "rail-spacer-37-in",
+      "qty": 1,
+      "each": 34.56,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 6.44,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/4-flat+nut",
+      "qty": 6,
+      "each": 0.4,
+      "source": "the 1/2 in price plus 9 cents for a flat head",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bar-1010-per-in",
+      "qty": 36,
+      "each": 0.26,
+      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "Saw cut",
+      "qty": 1,
+      "each": 0.5,
+      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "corner-bracket-10s",
+      "qty": 4,
+      "each": 2.92,
+      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "confidence": "listed"
+     }
+    ]
+   },
+   "32": {
+    "made": {
+     "1": 87.46,
+     "2": 66.77,
+     "10": 45.24
+    },
+    "hardware": 22.24,
+    "bought": 0.0,
+    "each": {
+     "1": 109.7,
+     "2": 89.01,
+     "10": 67.48
+    },
+    "low": 85.82,
+    "high": 156.59,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "rail-front-32-in",
+      "qty": 1,
+      "each": 50.71,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "rail-spacer-32-in",
+      "qty": 1,
+      "each": 30.74,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 6,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/4-flat+nut",
+      "qty": 5,
+      "each": 0.4,
+      "source": "the 1/2 in price plus 9 cents for a flat head",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bar-1010-per-in",
+      "qty": 31,
+      "each": 0.26,
+      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "Saw cut",
+      "qty": 1,
+      "each": 0.5,
+      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "corner-bracket-10s",
+      "qty": 4,
+      "each": 2.92,
+      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "confidence": "listed"
+     }
+    ]
+   },
+   "24": {
+    "made": {
+     "1": 71.56,
+     "2": 54.21,
+     "10": 36.5
+    },
+    "hardware": 19.76,
+    "bought": 0.0,
+    "each": {
+     "1": 91.32,
+     "2": 73.97,
+     "10": 56.26
+    },
+    "low": 71.46,
+    "high": 133.51,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "rail-front-24-in",
+      "qty": 1,
+      "each": 40.83,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "rail-spacer-24-in",
+      "qty": 1,
+      "each": 24.73,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 6,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/4-flat+nut",
+      "qty": 4,
+      "each": 0.4,
+      "source": "the 1/2 in price plus 9 cents for a flat head",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bar-1010-per-in",
+      "qty": 23,
+      "each": 0.26,
+      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "Saw cut",
+      "qty": 1,
+      "each": 0.5,
+      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "corner-bracket-10s",
+      "qty": 4,
+      "each": 2.92,
+      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "confidence": "listed"
+     }
+    ]
+   },
+   "16": {
+    "made": {
+     "1": 55.36,
+     "2": 41.41,
+     "10": 27.58
+    },
+    "hardware": 17.28,
+    "bought": 0.0,
+    "each": {
+     "1": 72.64,
+     "2": 58.69,
+     "10": 44.86
+    },
+    "low": 56.86,
+    "high": 110.07,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "rail-front-16-in",
+      "qty": 1,
+      "each": 30.78,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "rail-spacer-16-in",
+      "qty": 1,
+      "each": 18.57,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 6,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/4-flat+nut",
+      "qty": 3,
+      "each": 0.4,
+      "source": "the 1/2 in price plus 9 cents for a flat head",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bar-1010-per-in",
+      "qty": 15,
+      "each": 0.26,
+      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "Saw cut",
+      "qty": 1,
+      "each": 0.5,
+      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "corner-bracket-10s",
+      "qty": 4,
+      "each": 2.92,
+      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "confidence": "listed"
+     }
+    ]
+   }
+  },
+  "reading-light": {
+   "one": {
+    "made": {
+     "1": 28.58,
+     "2": 20.26,
+     "10": 12.5
+    },
+    "hardware": 0.62,
+    "bought": 39.39,
+    "each": {
+     "1": 68.59,
+     "2": 60.27,
+     "10": 52.51
+    },
+    "low": 57.97,
+    "high": 82.07,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "reading-light",
+      "qty": 1,
+      "each": 25.58,
+      "source": "Model, set against OSH Cut's $25.00 for Groma's reading-light",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 3,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 2,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "screw-m4x10-pan",
+      "qty": 2,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "ikea-navlinge-light",
+      "qty": 1,
+      "each": 29.99,
+      "source": "IKEA NÄVLINGE",
+      "confidence": "listed",
+      "link": "https://www.ikea.com/us/en/p/naevlinge-led-wall-clamp-spotlight-black-30408328/"
+     },
+     {
+      "what": "threadlocker",
+      "qty": 1,
+      "each": 9,
+      "source": "guess for a small bottle",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "record-shelf": {
+   "32": {
+    "made": {
+     "1": 279.86,
+     "2": 224.24,
+     "10": 163.46
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 281.42,
+     "2": 225.8,
+     "10": 165.02
+    },
+    "low": 183.78,
+    "high": 350.36,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "record-shelf-32-in",
+      "qty": 1,
+      "each": 242.36,
+      "source": "Model, set against OSH Cut's $236.60 for Groma's record-shelf-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 37.5,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "24": {
+    "made": {
+     "1": 238.45,
+     "2": 189.9,
+     "10": 137.12
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 240.01,
+     "2": 191.46,
+     "10": 138.68
+    },
+    "low": 156.95,
+    "high": 296.58,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "record-shelf-24-in",
+      "qty": 1,
+      "each": 209.35,
+      "source": "Model, set against OSH Cut's $203.64 for Groma's record-shelf-24-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 29.1,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 301.54,
+     "2": 242.47,
+     "10": 177.75
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 303.1,
+     "2": 244.03,
+     "10": 179.31
+    },
+    "low": 197.78,
+    "high": 379.26,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "record-shelf-37-in",
+      "qty": 1,
+      "each": 258.79,
+      "source": "Model, set against OSH Cut's $236.60 for Groma's record-shelf-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 42.75,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "ridge-shelf": {
+   "32": {
+    "made": {
+     "1": 136.44,
+     "2": 107.62,
+     "10": 77.21
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 138.0,
+     "2": 109.18,
+     "10": 78.77
+    },
+    "low": 90.2,
+    "high": 173.88,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "ridge-shelf-32-in",
+      "qty": 1,
+      "each": 116.94,
+      "source": "Model, set against OSH Cut's $117.19 for Groma's ridge-shelf-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 19.5,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "24": {
+    "made": {
+     "1": 113.3,
+     "2": 88.34,
+     "10": 62.33
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 114.86,
+     "2": 89.9,
+     "10": 63.89
+    },
+    "low": 75.22,
+    "high": 143.75,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "ridge-shelf-24-in",
+      "qty": 1,
+      "each": 98.6,
+      "source": "Model, set against OSH Cut's $98.73 for Groma's ridge-shelf-24-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 14.7,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "16": {
+    "made": {
+     "1": 90.66,
+     "2": 69.46,
+     "10": 47.75
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 92.22,
+     "2": 71.02,
+     "10": 49.31
+    },
+    "low": 60.56,
+    "high": 114.3,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "ridge-shelf-16-in",
+      "qty": 1,
+      "each": 80.61,
+      "source": "Model, set against OSH Cut's $80.64 for Groma's ridge-shelf-16-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 10.05,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 150.7,
+     "2": 119.52,
+     "10": 86.4
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 152.26,
+     "2": 121.08,
+     "10": 87.96
+    },
+    "low": 99.44,
+    "high": 192.5,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "ridge-shelf-37-in",
+      "qty": 1,
+      "each": 128.2,
+      "source": "Model, set against OSH Cut's $117.19 for Groma's ridge-shelf-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 22.5,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "screen-bar-for-a-cable-cover": {
+   "32": {
+    "made": {
+     "1": 181.71,
+     "2": 141.8,
+     "10": 98.75
+    },
+    "hardware": 2.06,
+    "bought": 0.8,
+    "each": {
+     "1": 184.57,
+     "2": 144.66,
+     "10": 101.61
+    },
+    "low": 117.55,
+    "high": 225.09,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "screen-bar-for-a-cable-cover-32-in",
+      "qty": 1,
+      "each": 169.41,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 12.3,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x10-pan",
+      "qty": 4,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bumper-pad-1/8-in",
+      "qty": 2,
+      "each": 0.25,
+      "source": "guess, stick-on pads from a sheet",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 201.09,
+     "2": 157.39,
+     "10": 110.02
+    },
+    "hardware": 2.06,
+    "bought": 0.8,
+    "each": {
+     "1": 203.95,
+     "2": 160.25,
+     "10": 112.88
+    },
+    "low": 129.85,
+    "high": 248.52,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "screen-bar-for-a-cable-cover-37-in",
+      "qty": 1,
+      "each": 187.44,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 13.65,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x10-pan",
+      "qty": 4,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bumper-pad-1/8-in",
+      "qty": 2,
+      "each": 0.25,
+      "source": "guess, stick-on pads from a sheet",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "screen-bar": {
+   "32": {
+    "made": {
+     "1": 180.91,
+     "2": 141.27,
+     "10": 98.52
+    },
+    "hardware": 1.81,
+    "bought": 0.8,
+    "each": {
+     "1": 183.52,
+     "2": 143.88,
+     "10": 101.13
+    },
+    "low": 116.86,
+    "high": 224.22,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "screen-bar-32-in",
+      "qty": 1,
+      "each": 168.16,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 12.75,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x10-pan",
+      "qty": 4,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bumper-pad-1/8-in",
+      "qty": 1,
+      "each": 0.25,
+      "source": "guess, stick-on pads from a sheet",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 200.14,
+     "2": 156.71,
+     "10": 109.63
+    },
+    "hardware": 1.81,
+    "bought": 0.8,
+    "each": {
+     "1": 202.75,
+     "2": 159.32,
+     "10": 112.24
+    },
+    "low": 129.07,
+    "high": 247.35,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "screen-bar-37-in",
+      "qty": 1,
+      "each": 186.19,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 13.95,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x10-pan",
+      "qty": 4,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bumper-pad-1/8-in",
+      "qty": 1,
+      "each": 0.25,
+      "source": "guess, stick-on pads from a sheet",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "shelf-with-a-rail": {
+   "32": {
+    "made": {
+     "1": 206.1,
+     "2": 164.0,
+     "10": 118.55
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 207.66,
+     "2": 165.56,
+     "10": 120.11
+    },
+    "low": 135.72,
+    "high": 258.64,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "shelf-with-a-rail-32-in",
+      "qty": 1,
+      "each": 178.95,
+      "source": "Model, set against OSH Cut's $170.87 for Groma's shelf-with-a-rail-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 27.15,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "24": {
+    "made": {
+     "1": 172.91,
+     "2": 136.44,
+     "10": 97.43
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 174.47,
+     "2": 138.0,
+     "10": 98.99
+    },
+    "low": 114.2,
+    "high": 215.92,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "shelf-with-a-rail-24-in",
+      "qty": 1,
+      "each": 152.06,
+      "source": "Model, set against OSH Cut's $144.91 for Groma's shelf-with-a-rail-24-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 20.85,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "16": {
+    "made": {
+     "1": 133.45,
+     "2": 104.09,
+     "10": 73.11
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 135.01,
+     "2": 105.65,
+     "10": 74.67
+    },
+    "low": 88.53,
+    "high": 166.04,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "shelf-with-a-rail-16-in",
+      "qty": 1,
+      "each": 119.05,
+      "source": "Model, set against OSH Cut's $113.11 for Groma's shelf-with-a-rail-16-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 14.4,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 227.26,
+     "2": 181.56,
+     "10": 132.01
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 228.82,
+     "2": 183.12,
+     "10": 133.57
+    },
+    "low": 149.44,
+    "high": 285.9,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "shelf-with-a-rail-37-in",
+      "qty": 1,
+      "each": 196.06,
+      "source": "Model, set against OSH Cut's $170.87 for Groma's shelf-with-a-rail-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 31.2,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "short-bar": {
+   "one": {
+    "made": {
+     "1": 41.62,
+     "2": 31.2,
+     "10": 21.71
+    },
+    "hardware": 0.0,
+    "bought": 0.5,
+    "each": {
+     "1": 42.12,
+     "2": 31.7,
+     "10": 22.21
+    },
+    "low": 20.02,
+    "high": 46.09,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "short-bar-end-left",
+      "qty": 1,
+      "each": 14.66,
+      "source": "OSH Cut's price for this Groma file, short-bar-end-left. More than one: scaled",
+      "confidence": "quoted"
+     },
+     {
+      "what": "short-bar-end-right",
+      "qty": 1,
+      "each": 15.55,
+      "source": "OSH Cut's price for this Groma file, short-bar-end-right. More than one: scaled",
+      "confidence": "quoted"
+     },
+     {
+      "what": "short-bar-rod",
+      "qty": 1,
+      "each": 11.41,
+      "source": "5/8 in bar by length: Zoro, 5/8 in 304 rod, $22.69 for 36 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x12-flat",
+      "qty": 2,
+      "each": 0.25,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://accu-components.com/us/torx-countersunk-screws/474375-SHK-M4-12-V2-A2"
+     }
+    ]
+   }
+  },
+  "slide-on-bookend-tall-grip": {
+   "one": {
+    "made": {
+     "1": 49.98,
+     "2": 36.04,
+     "10": 22.66
+    },
+    "hardware": 0.0,
+    "bought": 0.0,
+    "each": {
+     "1": 49.98,
+     "2": 36.04,
+     "10": 22.66
+    },
+    "low": 31.71,
+    "high": 61.05,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "slide-on-bookend-tall-grip",
+      "qty": 1,
+      "each": 45.78,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 4.2,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "slide-on-bookend": {
+   "one": {
+    "made": {
+     "1": 48.38,
+     "2": 34.77,
+     "10": 21.78
+    },
+    "hardware": 0.0,
+    "bought": 0.0,
+    "each": {
+     "1": 48.38,
+     "2": 34.77,
+     "10": 21.78
+    },
+    "low": 30.69,
+    "high": 59.21,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "slide-on-bookend",
+      "qty": 1,
+      "each": 44.18,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 4.2,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "slim-shelf": {
+   "32": {
+    "made": {
+     "1": 125.94,
+     "2": 98.38,
+     "10": 69.38
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 127.5,
+     "2": 99.94,
+     "10": 70.94
+    },
+    "low": 83.55,
+    "high": 158.03,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "slim-shelf-32-in",
+      "qty": 1,
+      "each": 111.09,
+      "source": "Model, set against OSH Cut's $110.17 for Groma's slim-shelf-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 14.85,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "24": {
+    "made": {
+     "1": 107.05,
+     "2": 82.77,
+     "10": 57.52
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 108.61,
+     "2": 84.33,
+     "10": 59.08
+    },
+    "low": 71.28,
+    "high": 133.97,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "slim-shelf-24-in",
+      "qty": 1,
+      "each": 95.5,
+      "source": "Model, set against OSH Cut's $94.35 for Groma's slim-shelf-24-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 11.55,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "16": {
+    "made": {
+     "1": 86.76,
+     "2": 66.12,
+     "10": 44.98
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 88.32,
+     "2": 67.68,
+     "10": 46.54
+    },
+    "low": 58.09,
+    "high": 108.34,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "slim-shelf-16-in",
+      "qty": 1,
+      "each": 78.51,
+      "source": "Model, set against OSH Cut's $77.15 for Groma's slim-shelf-16-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 8.25,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 137.43,
+     "2": 107.9,
+     "10": 76.65
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 138.99,
+     "2": 109.46,
+     "10": 78.21
+    },
+    "low": 91.01,
+    "high": 172.75,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "slim-shelf-37-in",
+      "qty": 1,
+      "each": 120.48,
+      "source": "Model, set against OSH Cut's $110.17 for Groma's slim-shelf-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 16.95,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "slot-bar": {
+   "16": {
+    "made": {
+     "1": 64.84,
+     "2": 47.84,
+     "10": 31.07
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 66.4,
+     "2": 49.4,
+     "10": 32.63
+    },
+    "low": 43.8,
+    "high": 81.15,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "slot-bar-16-in",
+      "qty": 1,
+      "each": 59.59,
+      "source": "Model, set against OSH Cut's $57.92 for Groma's slot-bar-16-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 5.25,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "24": {
+    "made": {
+     "1": 82.27,
+     "2": 61.97,
+     "10": 41.46
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 83.83,
+     "2": 63.53,
+     "10": 43.02
+    },
+    "low": 55.19,
+    "high": 102.39,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "slot-bar-24-in",
+      "qty": 1,
+      "each": 75.07,
+      "source": "Model, set against OSH Cut's $73.49 for Groma's slot-bar-24-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 7.2,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "32": {
+    "made": {
+     "1": 94.17,
+     "2": 72.02,
+     "10": 49.25
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 95.73,
+     "2": 73.58,
+     "10": 50.81
+    },
+    "low": 62.92,
+    "high": 117.43,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "slot-bar-32-in",
+      "qty": 1,
+      "each": 85.02,
+      "source": "Model, set against OSH Cut's $83.60 for Groma's slot-bar-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 9.15,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 103.34,
+     "2": 79.52,
+     "10": 54.83
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 104.9,
+     "2": 81.08,
+     "10": 56.39
+    },
+    "low": 68.91,
+    "high": 128.76,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "slot-bar-37-in",
+      "qty": 1,
+      "each": 92.99,
+      "source": "Model, set against OSH Cut's $83.60 for Groma's slot-bar-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 10.35,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "small-hook": {
+   "one": {
+    "made": {
+     "1": 16.82,
+     "2": 12.03,
+     "10": 7.67
+    },
+    "hardware": 0.0,
+    "bought": 0.0,
+    "each": {
+     "1": 16.82,
+     "2": 12.03,
+     "10": 7.67
+    },
+    "low": 6.8,
+    "high": 20.51,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "small-hook",
+      "qty": 1,
+      "each": 13.82,
+      "source": "OSH Cut's price for this Groma file, small-hook. More than one: scaled",
+      "confidence": "quoted"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 3,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "step-shelf": {
+   "32": {
+    "made": {
+     "1": 211.92,
+     "2": 168.64,
+     "10": 121.88
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 213.48,
+     "2": 170.2,
+     "10": 123.44
+    },
+    "low": 139.53,
+    "high": 265.55,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "step-shelf-32-in",
+      "qty": 1,
+      "each": 184.32,
+      "source": "Model, set against OSH Cut's $165.03 for Groma's step-shelf-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 27.6,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "24": {
+    "made": {
+     "1": 176.54,
+     "2": 139.3,
+     "10": 99.45
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 178.1,
+     "2": 140.86,
+     "10": 101.01
+    },
+    "low": 116.58,
+    "high": 220.12,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "step-shelf-24-in",
+      "qty": 1,
+      "each": 155.54,
+      "source": "Model, set against OSH Cut's $139.15 for Groma's step-shelf-24-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 21.0,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "16": {
+    "made": {
+     "1": 146.14,
+     "2": 113.67,
+     "10": 79.39
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 147.7,
+     "2": 115.23,
+     "10": 80.95
+    },
+    "low": 96.92,
+    "high": 180.12,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "step-shelf-16-in",
+      "qty": 1,
+      "each": 131.89,
+      "source": "Model, set against OSH Cut's $117.85 for Groma's step-shelf-16-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 14.25,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 233.99,
+     "2": 186.95,
+     "10": 135.91
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 235.55,
+     "2": 188.51,
+     "10": 137.47
+    },
+    "low": 153.85,
+    "high": 293.96,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "step-shelf-37-in",
+      "qty": 1,
+      "each": 202.19,
+      "source": "Model, set against OSH Cut's $165.03 for Groma's step-shelf-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 31.8,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "thin-screen-bar-for-a-cable-cover": {
+   "32": {
+    "made": {
+     "1": 158.16,
+     "2": 122.37,
+     "10": 84.04
+    },
+    "hardware": 2.06,
+    "bought": 0.8,
+    "each": {
+     "1": 161.02,
+     "2": 125.23,
+     "10": 86.9
+    },
+    "low": 102.68,
+    "high": 194.69,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "thin-screen-bar-for-a-cable-cover-32-in",
+      "qty": 1,
+      "each": 149.76,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 8.4,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x10-pan",
+      "qty": 4,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bumper-pad-1/8-in",
+      "qty": 2,
+      "each": 0.25,
+      "source": "guess, stick-on pads from a sheet",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 174.02,
+     "2": 135.03,
+     "10": 93.04
+    },
+    "hardware": 2.06,
+    "bought": 0.8,
+    "each": {
+     "1": 176.88,
+     "2": 137.89,
+     "10": 95.9
+    },
+    "low": 112.77,
+    "high": 213.44,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "thin-screen-bar-for-a-cable-cover-37-in",
+      "qty": 1,
+      "each": 165.02,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 9.0,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x10-pan",
+      "qty": 4,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bumper-pad-1/8-in",
+      "qty": 2,
+      "each": 0.25,
+      "source": "guess, stick-on pads from a sheet",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "thin-screen-bar": {
+   "32": {
+    "made": {
+     "1": 157.33,
+     "2": 121.81,
+     "10": 83.79
+    },
+    "hardware": 1.81,
+    "bought": 0.8,
+    "each": {
+     "1": 159.94,
+     "2": 124.42,
+     "10": 86.4
+    },
+    "low": 101.97,
+    "high": 193.78,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "thin-screen-bar-32-in",
+      "qty": 1,
+      "each": 148.48,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 8.85,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x10-pan",
+      "qty": 4,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bumper-pad-1/8-in",
+      "qty": 1,
+      "each": 0.25,
+      "source": "guess, stick-on pads from a sheet",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 173.19,
+     "2": 134.47,
+     "10": 92.78
+    },
+    "hardware": 1.81,
+    "bought": 0.8,
+    "each": {
+     "1": 175.8,
+     "2": 137.08,
+     "10": 95.39
+    },
+    "low": 112.06,
+    "high": 212.53,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "thin-screen-bar-37-in",
+      "qty": 1,
+      "each": 163.74,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 9.45,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x10-pan",
+      "qty": 4,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bumper-pad-1/8-in",
+      "qty": 1,
+      "each": 0.25,
+      "source": "guess, stick-on pads from a sheet",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "tilted-shelf": {
+   "32": {
+    "made": {
+     "1": 225.2,
+     "2": 180.27,
+     "10": 131.6
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 226.76,
+     "2": 181.83,
+     "10": 133.16
+    },
+    "low": 147.98,
+    "high": 285.04,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "tilted-shelf-32-in",
+      "qty": 1,
+      "each": 192.35,
+      "source": "Model, set against OSH Cut's $191.86 for Groma's tilted-shelf-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 32.85,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "24": {
+    "made": {
+     "1": 187.01,
+     "2": 148.71,
+     "10": 107.49
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 188.57,
+     "2": 150.27,
+     "10": 109.05
+    },
+    "low": 123.24,
+    "high": 235.54,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "tilted-shelf-24-in",
+      "qty": 1,
+      "each": 161.81,
+      "source": "Model, set against OSH Cut's $158.75 for Groma's tilted-shelf-24-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 25.2,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "16": {
+    "made": {
+     "1": 147.18,
+     "2": 115.77,
+     "10": 82.37
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 148.74,
+     "2": 117.33,
+     "10": 83.93
+    },
+    "low": 97.4,
+    "high": 184.33,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "tilted-shelf-16-in",
+      "qty": 1,
+      "each": 129.48,
+      "source": "Model, set against OSH Cut's $131.24 for Groma's tilted-shelf-16-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 17.7,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 248.03,
+     "2": 199.28,
+     "10": 146.25
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 249.59,
+     "2": 200.84,
+     "10": 147.81
+    },
+    "low": 162.77,
+    "high": 314.71,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "tilted-shelf-37-in",
+      "qty": 1,
+      "each": 210.53,
+      "source": "Model, set against OSH Cut's $191.86 for Groma's tilted-shelf-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 37.5,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "turntable-shelf": {
+   "24": {
+    "made": {
+     "1": 284.35,
+     "2": 227.41,
+     "10": 165.09
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 285.91,
+     "2": 228.97,
+     "10": 166.65
+    },
+    "low": 186.87,
+    "high": 353.54,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "turntable-shelf-24-in",
+      "qty": 1,
+      "each": 248.95,
+      "source": "Model, set against OSH Cut's $242.62 for Groma's turntable-shelf-24-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 35.4,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "32": {
+    "made": {
+     "1": 324.44,
+     "2": 261.25,
+     "10": 191.79
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 326.0,
+     "2": 262.81,
+     "10": 193.35
+    },
+    "low": 212.71,
+    "high": 407.55,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "turntable-shelf-32-in",
+      "qty": 1,
+      "each": 278.69,
+      "source": "Model, set against OSH Cut's $242.62 for Groma's turntable-shelf-24-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 45.75,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 349.37,
+     "2": 282.27,
+     "10": 208.34
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 350.93,
+     "2": 283.83,
+     "10": 209.9
+    },
+    "low": 228.79,
+    "high": 441.01,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "turntable-shelf-37-in",
+      "qty": 1,
+      "each": 297.32,
+      "source": "Model, set against OSH Cut's $242.62 for Groma's turntable-shelf-24-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 52.05,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "tv-mount": {
+   "32": {
+    "made": {
+     "1": 212.86,
+     "2": 169.5,
+     "10": 122.5
+    },
+    "hardware": 2.34,
+    "bought": 4.8,
+    "each": {
+     "1": 220.0,
+     "2": 176.64,
+     "10": 129.64
+    },
+    "low": 139.79,
+    "high": 280.09,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "tv-mount-32-in",
+      "qty": 1,
+      "each": 185.86,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 27.0,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 6,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 6,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m6x20-pan",
+      "qty": 4,
+      "each": 0.4,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-m6-wide",
+      "qty": 4,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m8x20-button",
+      "qty": 4,
+      "each": 0.6,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 230.85,
+     "2": 184.06,
+     "10": 133.14
+    },
+    "hardware": 2.34,
+    "bought": 4.8,
+    "each": {
+     "1": 237.99,
+     "2": 191.2,
+     "10": 140.28
+    },
+    "low": 151.2,
+    "high": 302.18,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "tv-mount-37-in",
+      "qty": 1,
+      "each": 202.2,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 28.65,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 6,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 6,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m6x20-pan",
+      "qty": 4,
+      "each": 0.4,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-m6-wide",
+      "qty": 4,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m8x20-button",
+      "qty": 4,
+      "each": 0.6,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "two-way-shelf": {
+   "32": {
+    "made": {
+     "1": 176.96,
+     "2": 140.68,
+     "10": 101.84
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 178.52,
+     "2": 142.24,
+     "10": 103.4
+    },
+    "low": 116.6,
+    "high": 224.42,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "two-way-shelf-32-in",
+      "qty": 1,
+      "each": 151.61,
+      "source": "Model, set against OSH Cut's $150.86 for Groma's two-way-shelf-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 25.35,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "24": {
+    "made": {
+     "1": 142.58,
+     "2": 112.54,
+     "10": 80.7
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 144.14,
+     "2": 114.1,
+     "10": 82.26
+    },
+    "low": 94.25,
+    "high": 180.76,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "two-way-shelf-24-in",
+      "qty": 1,
+      "each": 123.08,
+      "source": "Model, set against OSH Cut's $122.15 for Groma's two-way-shelf-24-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 19.5,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "16": {
+    "made": {
+     "1": 118.36,
+     "2": 92.12,
+     "10": 64.65
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 119.92,
+     "2": 93.68,
+     "10": 66.21
+    },
+    "low": 78.62,
+    "high": 148.49,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "two-way-shelf-16-in",
+      "qty": 1,
+      "each": 104.71,
+      "source": "Model, set against OSH Cut's $103.55 for Groma's two-way-shelf-16-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 13.65,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 193.31,
+     "2": 154.35,
+     "10": 112.45
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 194.87,
+     "2": 155.91,
+     "10": 114.01
+    },
+    "low": 127.17,
+    "high": 245.9,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "two-way-shelf-37-in",
+      "qty": 1,
+      "each": 164.36,
+      "source": "Model, set against OSH Cut's $150.86 for Groma's two-way-shelf-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 28.95,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "under-desk-drawer": {
+   "one-drawer": {
+    "made": {
+     "1": 250.85,
+     "2": 194.86,
+     "10": 137.12
+    },
+    "hardware": 17.72,
+    "bought": 25.0,
+    "each": {
+     "1": 293.57,
+     "2": 237.58,
+     "10": 179.84
+    },
+    "low": 228.36,
+    "high": 374.36,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "under-desk-drawer-housing-one",
+      "qty": 1,
+      "each": 116.8,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "drawer-24-in",
+      "qty": 1,
+      "each": 99.55,
+      "source": "OSH Cut's price for this Groma file, drawer-24-in. More than one: scaled",
+      "confidence": "quoted"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 34.5,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "bar-1010-per-in",
+      "qty": 39,
+      "each": 0.26,
+      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "Saw cut",
+      "qty": 1,
+      "each": 0.5,
+      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "corner-bracket-10s",
+      "qty": 2,
+      "each": 2.92,
+      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "confidence": "listed"
+     },
+     {
+      "what": "drawer-slides-200mm-pair",
+      "qty": 1,
+      "each": 21,
+      "source": "Sugatsune ESR-3813-8, a pair",
+      "confidence": "listed",
+      "link": "https://www.sugatsune.com/s-s-38mm-slide-8-esr-3813-8/"
+     },
+     {
+      "what": "screw-m4x6-button",
+      "qty": 8,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "nut-m4-press-in",
+      "qty": 4,
+      "each": 0.6,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://www.mcmaster.com/95185A610/"
+     }
+    ]
+   },
+   "two-drawers": {
+    "made": {
+     "1": 346.21,
+     "2": 284.64,
+     "10": 203.09
+    },
+    "hardware": 17.72,
+    "bought": 50.0,
+    "each": {
+     "1": 413.93,
+     "2": 352.36,
+     "10": 270.81
+    },
+    "low": 319.48,
+    "high": 524.02,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "under-desk-drawer-housing-two",
+      "qty": 1,
+      "each": 144.71,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "drawer-24-in",
+      "qty": 2,
+      "each": 73.9,
+      "source": "OSH Cut's price for this Groma file, drawer-24-in. More than one: scaled",
+      "confidence": "quoted"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 53.7,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "bar-1010-per-in",
+      "qty": 39,
+      "each": 0.26,
+      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "Saw cut",
+      "qty": 1,
+      "each": 0.5,
+      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "corner-bracket-10s",
+      "qty": 2,
+      "each": 2.92,
+      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "confidence": "listed"
+     },
+     {
+      "what": "drawer-slides-200mm-pair",
+      "qty": 2,
+      "each": 21,
+      "source": "Sugatsune ESR-3813-8, a pair",
+      "confidence": "listed",
+      "link": "https://www.sugatsune.com/s-s-38mm-slide-8-esr-3813-8/"
+     },
+     {
+      "what": "screw-m4x6-button",
+      "qty": 16,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "nut-m4-press-in",
+      "qty": 8,
+      "each": 0.6,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://www.mcmaster.com/95185A610/"
+     }
+    ]
+   }
+  },
+  "valley-shelf": {
+   "32": {
+    "made": {
+     "1": 194.02,
+     "2": 155.4,
+     "10": 113.82
+    },
+    "hardware": 1.64,
+    "bought": 0.0,
+    "each": {
+     "1": 195.66,
+     "2": 157.04,
+     "10": 115.46
+    },
+    "low": 123.6,
+    "high": 253.69,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "valley-shelf-32-in",
+      "qty": 1,
+      "each": 163.27,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 30.75,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x5/8+nut",
+      "qty": 4,
+      "each": 0.33,
+      "source": "the 1/2 in price plus 2 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "24": {
+    "made": {
+     "1": 167.15,
+     "2": 132.72,
+     "10": 95.94
+    },
+    "hardware": 1.64,
+    "bought": 0.0,
+    "each": {
+     "1": 168.79,
+     "2": 134.36,
+     "10": 97.58
+    },
+    "low": 106.73,
+    "high": 216.93,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "valley-shelf-24-in",
+      "qty": 1,
+      "each": 143.3,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 23.85,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x5/8+nut",
+      "qty": 4,
+      "each": 0.33,
+      "source": "the 1/2 in price plus 2 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "16": {
+    "made": {
+     "1": 137.93,
+     "2": 108.19,
+     "10": 76.76
+    },
+    "hardware": 1.64,
+    "bought": 0.0,
+    "each": {
+     "1": 139.57,
+     "2": 109.83,
+     "10": 78.4
+    },
+    "low": 88.36,
+    "high": 177.45,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "valley-shelf-16-in",
+      "qty": 1,
+      "each": 120.98,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 16.95,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x5/8+nut",
+      "qty": 4,
+      "each": 0.33,
+      "source": "the 1/2 in price plus 2 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 210.64,
+     "2": 169.45,
+     "10": 124.93
+    },
+    "hardware": 1.64,
+    "bought": 0.0,
+    "each": {
+     "1": 212.28,
+     "2": 171.09,
+     "10": 126.57
+    },
+    "low": 134.04,
+    "high": 276.51,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "valley-shelf-37-in",
+      "qty": 1,
+      "each": 175.54,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 35.1,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x5/8+nut",
+      "qty": 4,
+      "each": 0.33,
+      "source": "the 1/2 in price plus 2 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "wall-washer": {
+   "32": {
+    "made": {
+     "1": 144.26,
+     "2": 113.78,
+     "10": 81.2
+    },
+    "hardware": 1.56,
+    "bought": 286.9,
+    "each": {
+     "1": 432.72,
+     "2": 402.24,
+     "10": 369.66
+    },
+    "low": 350.71,
+    "high": 499.25,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "wall-washer-32-in",
+      "qty": 1,
+      "each": 127.01,
+      "source": "Model, set against OSH Cut's $125.88 for Groma's wall-washer-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 17.25,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "led-bar-26-in",
+      "qty": 1,
+      "each": 175.95,
+      "source": "lightingdesign.com, WAC LS-LED26P",
+      "confidence": "listed",
+      "link": "https://lightingdesign.com/products/w-a-c-lighting-ls-led26p-27-wt"
+     },
+     {
+      "what": "led-supply-plug-in",
+      "qty": 1,
+      "each": 98.95,
+      "source": "lightingdesign.com, WAC EN-2460-P-AR-S",
+      "confidence": "listed",
+      "link": "https://lightingdesign.com/products/w-a-c-lighting-en-2460-p-ar-s"
+     },
+     {
+      "what": "foam-tape-1/2-in",
+      "qty": 1,
+      "each": 12,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://www.mcmaster.com/8127A51/"
+     }
+    ]
+   },
+   "24": {
+    "made": {
+     "1": 126.19,
+     "2": 98.45,
+     "10": 69.12
+    },
+    "hardware": 1.56,
+    "bought": 239.9,
+    "each": {
+     "1": 367.65,
+     "2": 339.91,
+     "10": 310.58
+    },
+    "low": 296.73,
+    "high": 423.76,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "wall-washer-24-in",
+      "qty": 1,
+      "each": 112.99,
+      "source": "Model, set against OSH Cut's $111.70 for Groma's wall-washer-24-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 13.2,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "led-bar-20-in",
+      "qty": 1,
+      "each": 128.95,
+      "source": "lightingdesign.com, WAC LS-LED20P",
+      "confidence": "listed",
+      "link": "https://lightingdesign.com/products/w-a-c-lighting-ls-led20p-27-wt"
+     },
+     {
+      "what": "led-supply-plug-in",
+      "qty": 1,
+      "each": 98.95,
+      "source": "lightingdesign.com, WAC EN-2460-P-AR-S",
+      "confidence": "listed",
+      "link": "https://lightingdesign.com/products/w-a-c-lighting-en-2460-p-ar-s"
+     },
+     {
+      "what": "foam-tape-1/2-in",
+      "qty": 1,
+      "each": 12,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://www.mcmaster.com/8127A51/"
+     }
+    ]
+   },
+   "16": {
+    "made": {
+     "1": 99.58,
+     "2": 76.64,
+     "10": 52.76
+    },
+    "hardware": 1.56,
+    "bought": 180.9,
+    "each": {
+     "1": 282.04,
+     "2": 259.1,
+     "10": 235.22
+    },
+    "low": 226.31,
+    "high": 325.48,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "wall-washer-16-in",
+      "qty": 1,
+      "each": 90.43,
+      "source": "Model, set against OSH Cut's $89.05 for Groma's wall-washer-16-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 9.15,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "led-bar-8-in",
+      "qty": 1,
+      "each": 69.95,
+      "source": "lightingdesign.com, WAC LS-LED08P",
+      "confidence": "listed",
+      "link": "https://lightingdesign.com/products/w-a-c-lighting-ls-led08p-27-wt"
+     },
+     {
+      "what": "led-supply-plug-in",
+      "qty": 1,
+      "each": 98.95,
+      "source": "lightingdesign.com, WAC EN-2460-P-AR-S",
+      "confidence": "listed",
+      "link": "https://lightingdesign.com/products/w-a-c-lighting-en-2460-p-ar-s"
+     },
+     {
+      "what": "foam-tape-1/2-in",
+      "qty": 1,
+      "each": 12,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://www.mcmaster.com/8127A51/"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 159.11,
+     "2": 126.05,
+     "10": 90.52
+    },
+    "hardware": 1.56,
+    "bought": 286.9,
+    "each": {
+     "1": 447.57,
+     "2": 414.51,
+     "10": 378.98
+    },
+    "low": 360.36,
+    "high": 518.13,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "wall-washer-37-in",
+      "qty": 1,
+      "each": 139.31,
+      "source": "Model, set against OSH Cut's $125.88 for Groma's wall-washer-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 19.8,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "led-bar-26-in",
+      "qty": 1,
+      "each": 175.95,
+      "source": "lightingdesign.com, WAC LS-LED26P",
+      "confidence": "listed",
+      "link": "https://lightingdesign.com/products/w-a-c-lighting-ls-led26p-27-wt"
+     },
+     {
+      "what": "led-supply-plug-in",
+      "qty": 1,
+      "each": 98.95,
+      "source": "lightingdesign.com, WAC EN-2460-P-AR-S",
+      "confidence": "listed",
+      "link": "https://lightingdesign.com/products/w-a-c-lighting-en-2460-p-ar-s"
+     },
+     {
+      "what": "foam-tape-1/2-in",
+      "qty": 1,
+      "each": 12,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://www.mcmaster.com/8127A51/"
+     }
+    ]
+   }
+  },
+  "wine-shelf": {
+   "32": {
+    "made": {
+     "1": 140.12,
+     "2": 110.15,
+     "10": 78.34
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 141.68,
+     "2": 111.71,
+     "10": 79.9
+    },
+    "low": 92.78,
+    "high": 175.9,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "wine-shelf-32-in",
+      "qty": 1,
+      "each": 123.02,
+      "source": "Model, set against OSH Cut's $123.34 for Groma's wine-shelf-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 17.1,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "24": {
+    "made": {
+     "1": 113.41,
+     "2": 88.32,
+     "10": 62.03
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 114.97,
+     "2": 89.88,
+     "10": 63.59
+    },
+    "low": 75.39,
+    "high": 142.41,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "wine-shelf-24-in",
+      "qty": 1,
+      "each": 100.36,
+      "source": "Model, set against OSH Cut's $100.47 for Groma's wine-shelf-24-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 13.05,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "16": {
+    "made": {
+     "1": 92.6,
+     "2": 70.96,
+     "10": 48.66
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 94.16,
+     "2": 72.52,
+     "10": 50.22
+    },
+    "low": 61.89,
+    "high": 115.68,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "wine-shelf-16-in",
+      "qty": 1,
+      "each": 83.45,
+      "source": "Model, set against OSH Cut's $83.36 for Groma's wine-shelf-16-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 9.15,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 154.68,
+     "2": 122.22,
+     "10": 87.57
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 156.24,
+     "2": 123.78,
+     "10": 89.13
+    },
+    "low": 102.23,
+    "high": 194.58,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "wine-shelf-37-in",
+      "qty": 1,
+      "each": 134.88,
+      "source": "Model, set against OSH Cut's $123.34 for Groma's wine-shelf-32-in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 19.8,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "wire-clip": {
+   "one": {
+    "made": {
+     "1": 40.46,
+     "2": 24.56,
+     "10": 11.51
+    },
+    "hardware": 0.0,
+    "bought": 0.0,
+    "each": {
+     "1": 40.46,
+     "2": 24.56,
+     "10": 11.51
+    },
+    "low": 25.57,
+    "high": 51.63,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "wire-clip-right",
+      "qty": 1,
+      "each": 17.23,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "wire-clip-left",
+      "qty": 1,
+      "each": 17.23,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 6,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  }
+ },
+ "problems": [
+  "drawer-unit 24: 'press-nut-m4' is in Groma's list but not in the catalog's, so it is not counted",
+  "drawer-unit 24-two-drawers: 'press-nut-m4' is in Groma's list but not in the catalog's, so it is not counted",
+  "drawer-unit 24-three-drawers: 'press-nut-m4' is in Groma's list but not in the catalog's, so it is not counted",
+  "drawer-unit 32: 'press-nut-m4' is in Groma's list but not in the catalog's, so it is not counted",
+  "drawer-unit 37: 'press-nut-m4' is in Groma's list but not in the catalog's, so it is not counted",
+  "drawer 24: 'slides-200mm-pair' is in Groma's list but not in the catalog's, so it is not counted",
+  "drawer 32: 'slides-200mm-pair' is in Groma's list but not in the catalog's, so it is not counted",
+  "drawer 37: 'slides-200mm-pair' is in Groma's list but not in the catalog's, so it is not counted",
+  "short-bar one: 'threadlocker' is in Groma's list but not in the catalog's, so it is not counted"
+ ]
+}

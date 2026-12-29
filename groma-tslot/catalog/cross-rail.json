@@ -1,0 +1,212 @@
+{
+ "slug": "cross-rail",
+ "name": "Cross rail",
+ "group": "rail",
+ "line": "A flat bar between two posts that Groma's rail hooks, lights and small shelves clip over.",
+ "groma": "cross-rail",
+ "fit": "bolt-on",
+ "also_fits": [
+  "hook-strip"
+ ],
+ "material": "Mild steel, 1/4 in",
+ "process": "laser cut, 2 bends, zinc plated",
+ "changes": [
+  "The hooks are cut off.",
+  "Both end panels run back beside the posts as flat tabs, with 0.28 in holes for 1/4-20 bolts into the side slots.",
+  "It is 0.4 in narrower than Groma's in the same bay, so it fits between the posts. The plain metal near each end was taken out; every hole and cutout keeps its place from the middle.",
+  "The bar itself is exactly Groma's section, so the clip-on parts fit as they are.",
+  "The 37 in size is new."
+ ],
+ "warning": "The 37 in size is wider than anything Groma drew. That span has not been tested.",
+ "notes": "A 1/16 in washer goes on each bolt between the end panel and the post, to fill the gap there. Without it, tightening bends the panel. This is the simplest way to use Groma's rail parts on our posts: no other adapter is needed. Nothing here has been built or load tested.",
+ "sizes": {
+  "16": {
+   "files": [
+    {
+     "path": "parts/cross-rail/cross-rail-16-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.250",
+     "blank_in": [
+      18.34,
+      3.21
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 1.7
+    }
+   ],
+   "size_in": [
+    14.88,
+    2.17,
+    3.21
+   ],
+   "front_from_wall_in": 2.97,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x5/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 14.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 5.91,
+    "ok": true,
+    "changed_features_in3": 0.0,
+    "bolt_spacing_in": 2.3,
+    "bar_section_change_in3": 0.0,
+    "strip_overlap_in3": 0.0
+   }
+  },
+  "24": {
+   "files": [
+    {
+     "path": "parts/cross-rail/cross-rail-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.250",
+     "blank_in": [
+      26.34,
+      3.21
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 2.2
+    }
+   ],
+   "size_in": [
+    22.88,
+    2.17,
+    3.21
+   ],
+   "front_from_wall_in": 2.97,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x5/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 22.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 7.79,
+    "ok": true,
+    "changed_features_in3": 0.0,
+    "bolt_spacing_in": 2.3,
+    "bar_section_change_in3": 0.0,
+    "strip_overlap_in3": 0.0
+   }
+  },
+  "32": {
+   "files": [
+    {
+     "path": "parts/cross-rail/cross-rail-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.250",
+     "blank_in": [
+      34.34,
+      3.21
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 2.7
+    }
+   ],
+   "size_in": [
+    30.88,
+    2.17,
+    3.21
+   ],
+   "front_from_wall_in": 2.97,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x5/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 30.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 9.66,
+    "ok": true,
+    "changed_features_in3": 0.0,
+    "bolt_spacing_in": 2.3,
+    "bar_section_change_in3": 0.0,
+    "strip_overlap_in3": 0.0
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/cross-rail/cross-rail-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.250",
+     "blank_in": [
+      39.34,
+      3.21
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 3.1
+    }
+   ],
+   "size_in": [
+    35.88,
+    2.17,
+    3.21
+   ],
+   "front_from_wall_in": 2.97,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x5/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 35.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 10.83,
+    "ok": true,
+    "changed_features_in3": 0.0,
+    "bolt_spacing_in": 2.3,
+    "bar_section_change_in3": 0.0,
+    "strip_overlap_in3": null
+   }
+  }
+ }
+}

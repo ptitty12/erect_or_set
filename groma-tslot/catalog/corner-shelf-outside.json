@@ -1,0 +1,98 @@
+{
+ "slug": "corner-shelf-outside",
+ "name": "Corner shelf, outside",
+ "group": "corners",
+ "line": "A shelf that goes round an outside corner, 24 in each way.",
+ "groma": "corner-shelf-outside",
+ "fit": "bolt-on",
+ "also_fits": [
+  "hook-strip"
+ ],
+ "material": "Mild steel, 3/16 in",
+ "process": "laser cut, bent, zinc plated",
+ "changes": [
+  "The shelf itself is Groma's file, unchanged.",
+  "Hooks cut off all four arms. Each arm carries back beside its post, with two bolt holes."
+ ],
+ "warning": "Nothing here has been built or load tested. The posts on the second wall need their own floor bars and tethers. How the two frames steady each other has not been checked.",
+ "notes": "There is 0.06 in of air between each end and the post. A 1/16 in washer on each bolt, between shelf and post, fills it so the bolts do not bend the ends outward. Four posts, two on each wall, front faces 1.7 in from the wall. Post centres are 0.64 in and 23.4 in from the wall corner, along each wall, so each wall must run at least 23.9 in from the corner. Posts stand on the far side of each arm; the two nearest the corner would run into each other on the near side. In our room the corner column (about 16.6 in along the main wall and 17.4 in out, read off a photo) is in the way: its two faces are shorter than that, so this shelf does not fit round it as drawn. Use it on a longer outside corner, or have the two legs redrawn shorter. The shelf is fixed to each arm by an M4 screw from below, as in Groma. Groma's own files also hang on the hook strip, with the posts about half an inch from these places.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "groma/parts/corner-shelf-outside/corner-outside.step",
+     "qty": 1,
+     "source": "groma",
+     "material": "steel-0.188",
+     "blank_in": [
+      32.6,
+      32.6
+     ],
+     "bends": 2,
+     "holes_tapped": 4,
+     "countersinks": 0,
+     "weight_lb": 26.2
+    },
+    {
+     "path": "parts/corner-shelf-outside/corner-shelf-outside-arm.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      9.0,
+      7.4
+     ],
+     "bends": 1,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 1.5
+    },
+    {
+     "path": "parts/corner-shelf-outside/corner-shelf-outside-arm-mirrored.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      9.0,
+      7.4
+     ],
+     "bends": 1,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 1.5
+    }
+   ],
+   "size_in": [
+    32.608,
+    32.608,
+    6.7
+   ],
+   "front_from_wall_in": 9.8,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 8
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 8
+    },
+    {
+     "id": "screw-m4x8-button",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "post_to_post_overlap_in3": 0.0,
+    "part_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "bolts": 8,
+    "screw_overlap_arm_in3": 0.0,
+    "screws": 4,
+    "ok": true
+   }
+  }
+ }
+}

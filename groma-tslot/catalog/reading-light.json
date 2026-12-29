@@ -1,0 +1,74 @@
+{
+ "slug": "reading-light",
+ "name": "Reading light",
+ "group": "lights",
+ "line": "A small plate on one post that carries a plug-in reading light.",
+ "groma": "reading-light",
+ "fit": "bolt-on",
+ "also_fits": [
+  "hook-strip"
+ ],
+ "material": "Mild steel, 3/16 in",
+ "process": "laser cut, no bends, tapped M4, zinc plated",
+ "changes": [
+  "The hooks are cut off. The plate runs back 0.9 in past the post's front face, in its own plane, with holes for 1/4-20 bolts into the side slot. The two lamp holes have not moved."
+ ],
+ "warning": null,
+ "notes": "The light is bought: IKEA's N\u00c4VLINGE clamp light, in Groma's list. Groma has not tried its screws in the lamp. Nothing here has been built or load tested.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/reading-light/reading-light.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      3.74,
+      5.07
+     ],
+     "bends": 0,
+     "holes_tapped": 2,
+     "countersinks": 0,
+     "weight_lb": 1.0
+    }
+   ],
+   "size_in": [
+    0.19,
+    3.74,
+    5.07
+   ],
+   "front_from_wall_in": 4.54,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 2
+    },
+    {
+     "id": "screw-m4x10-pan",
+     "qty": 2
+    },
+    {
+     "id": "ikea-navlinge-light",
+     "qty": 1
+    },
+    {
+     "id": "threadlocker",
+     "qty": 1
+    }
+   ],
+   "check": {
+    "thickness": 0.1875,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "bolt_spacing_in": 3.9,
+    "volume_in3": 3.48,
+    "ok": true,
+    "changed_features_in3": 0.0,
+    "strip_overlap_in3": 0.0
+   }
+  }
+ }
+}

@@ -1,0 +1,280 @@
+{
+ "slug": "wine-shelf",
+ "name": "Wine shelf",
+ "group": "shelves",
+ "line": "A folded cradle that holds wine bottles on their sides.",
+ "groma": "wine-shelf",
+ "fit": "bolt-on",
+ "also_fits": [
+  "hook-strip"
+ ],
+ "material": "Mild steel, 3/16 in",
+ "process": "laser cut, 3 bends, zinc plated",
+ "changes": [
+  "Hooks cut off",
+  "Both end panels carried back 0.9 in beside the posts, with two bolt holes each, 2.4 in apart. Same flat piece, no new bend",
+  "0.17 in of plain steel taken out near each end, so it fits between the posts",
+  "37 in: made from the 32 in shelf with one more bottle place at the same spacing"
+ ],
+ "warning": "The 37 in size is a longer span than Groma drew. It has not been load tested, and will bend more than the 32 in one under the same load.",
+ "notes": "Bottles are not included. It holds 7 in the 32 in size, 5 in 24, 3 in 16, 8 in 37. The end panels are short, so the two bolts are 2.4 in apart, not 4. There is 0.06 in of air between each end and the post. Put a 1/16 in washer on each bolt, between panel and post, so tightening does not bend the panel. Nobody has built or load tested this part. The upper bolts sit behind the shelf's back edge: reach them with a short hex key from the side, before the shelf is loaded.",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/wine-shelf/wine-shelf-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      40.0,
+      7.6
+     ],
+     "bends": 3,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 11.4
+    }
+   ],
+   "size_in": [
+    30.88,
+    7.45,
+    5.09
+   ],
+   "front_from_wall_in": 8.2,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 30.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 40.21,
+    "ok": true,
+    "holes_native": 0,
+    "holes_ours": 4,
+    "depth_and_height_kept": true,
+    "extra_faces_at_joints": 0,
+    "differs_from_groma_in3": 0.0,
+    "bolt_head_overlap_in3": 0.0,
+    "healed": false,
+    "features_native": 7,
+    "features_ours": 7,
+    "feature_x": [
+     -12.579,
+     -8.386,
+     -4.193,
+     0.0,
+     4.193,
+     8.386,
+     12.579
+    ],
+    "evenly_spaced": true,
+    "centred": true,
+    "features_moved_in": 0.0,
+    "groma_part_on_hook_strip_overlap_in3": 0.0,
+    "failed": []
+   }
+  },
+  "24": {
+   "files": [
+    {
+     "path": "parts/wine-shelf/wine-shelf-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      32.0,
+      7.6
+     ],
+     "bends": 3,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 8.7
+    }
+   ],
+   "size_in": [
+    22.88,
+    7.45,
+    5.09
+   ],
+   "front_from_wall_in": 8.2,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 22.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 30.76,
+    "ok": true,
+    "holes_native": 0,
+    "holes_ours": 4,
+    "depth_and_height_kept": true,
+    "extra_faces_at_joints": 0,
+    "differs_from_groma_in3": 0.0,
+    "bolt_head_overlap_in3": 0.0,
+    "healed": false,
+    "features_native": 5,
+    "features_ours": 5,
+    "feature_x": [
+     -8.386,
+     -4.193,
+     0.0,
+     4.193,
+     8.386
+    ],
+    "evenly_spaced": true,
+    "centred": true,
+    "features_moved_in": 0.0,
+    "groma_part_on_hook_strip_overlap_in3": 0.0,
+    "failed": []
+   }
+  },
+  "16": {
+   "files": [
+    {
+     "path": "parts/wine-shelf/wine-shelf-16-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      24.0,
+      7.6
+     ],
+     "bends": 3,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 6.1
+    }
+   ],
+   "size_in": [
+    14.88,
+    7.45,
+    5.09
+   ],
+   "front_from_wall_in": 8.2,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 14.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 21.31,
+    "ok": true,
+    "holes_native": 0,
+    "holes_ours": 4,
+    "depth_and_height_kept": true,
+    "extra_faces_at_joints": 0,
+    "differs_from_groma_in3": 0.0,
+    "bolt_head_overlap_in3": 0.0,
+    "healed": false,
+    "features_native": 3,
+    "features_ours": 3,
+    "feature_x": [
+     -4.193,
+     0.0,
+     4.193
+    ],
+    "evenly_spaced": true,
+    "centred": true,
+    "features_moved_in": 0.0,
+    "groma_part_on_hook_strip_overlap_in3": 0.0,
+    "failed": []
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/wine-shelf/wine-shelf-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      45.0,
+      7.6
+     ],
+     "bends": 3,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 13.2
+    }
+   ],
+   "size_in": [
+    35.88,
+    7.45,
+    5.09
+   ],
+   "front_from_wall_in": 8.2,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 35.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 46.32,
+    "ok": true,
+    "holes_native": 0,
+    "holes_ours": 4,
+    "depth_and_height_kept": true,
+    "extra_faces_at_joints": 0,
+    "differs_from_groma_in3": 0.0,
+    "bolt_head_overlap_in3": 0.0,
+    "healed": false,
+    "features_native": 7,
+    "features_ours": 8,
+    "feature_x": [
+     -14.675,
+     -10.482,
+     -6.289,
+     -2.096,
+     2.096,
+     6.289,
+     10.482,
+     14.675
+    ],
+    "evenly_spaced": true,
+    "centred": true,
+    "failed": []
+   }
+  }
+ }
+}
