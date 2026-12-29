@@ -1,0 +1,52 @@
+[
+ {
+  "groma": "upright-16-in",
+  "name": "Upright, 16 in",
+  "why": "Our T-slot post does this job. A hook strip gives it the same slots where a part needs them."
+ },
+ {
+  "groma": "upright-24-in",
+  "name": "Upright, 24 in",
+  "why": "Our T-slot post does this job. A hook strip gives it the same slots where a part needs them."
+ },
+ {
+  "groma": "upright-48-in",
+  "name": "Upright, 48 in",
+  "why": "Our T-slot post does this job. A hook strip gives it the same slots where a part needs them."
+ },
+ {
+  "groma": "double-upright-16-in",
+  "name": "Double upright, 16 in",
+  "why": "One post carries both bays, with parts in its two side slots or on a two-column hook strip."
+ },
+ {
+  "groma": "double-upright-24-in",
+  "name": "Double upright, 24 in",
+  "why": "One post carries both bays, with parts in its two side slots or on a two-column hook strip."
+ },
+ {
+  "groma": "double-upright-48-in",
+  "name": "Double upright, 48 in",
+  "why": "One post carries both bays, with parts in its two side slots or on a two-column hook strip."
+ },
+ {
+  "groma": "back-plate",
+  "name": "Back plate",
+  "why": "It screws an upright to the wall. Our posts stand on the floor, and only the anti-tip tethers go into the wall."
+ },
+ {
+  "groma": "level-rail",
+  "name": "Level rail",
+  "why": "It screws to studs. Our rail has the same edge and bolts to a T-slot bar between two posts."
+ },
+ {
+  "groma": "joining-key",
+  "name": "Joining key",
+  "why": "It lines up two back plates end to end. Our posts are one length of bar, and stacked hook strips are lined up by the bolts and a 1/16 in gap."
+ },
+ {
+  "groma": "aligner",
+  "name": "Aligner",
+  "why": "It sets the distance between uprights on a bare wall. A shelf or a cut bar sets ours, and the feet level the posts."
+ }
+]

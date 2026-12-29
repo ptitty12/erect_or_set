@@ -1,0 +1,227 @@
+{
+ "slug": "magnet-board",
+ "name": "Magnet board",
+ "group": "bars",
+ "line": "A steel board for magnets, with a row of hook slots along its foot.",
+ "groma": "magnet-board",
+ "fit": "bolt-on",
+ "also_fits": [
+  "hook-strip"
+ ],
+ "material": "Mild steel, 3/16 in",
+ "process": "laser cut, 2 bends, zinc plated",
+ "changes": [
+  "The hooks are cut off.",
+  "Both end panels run back beside the posts as flat tabs, with 0.28 in holes for 1/4-20 bolts into the side slots.",
+  "It is 0.34 in narrower than Groma's in the same bay, so it fits between the posts. The plain metal near each end was taken out; every hole and cutout keeps its place from the middle.",
+  "The 37 in size is new. It has two more slots at each end, at the same 1 in spacing."
+ ],
+ "warning": "The 37 in size is wider than anything Groma drew. That span has not been tested.",
+ "notes": "A 1/16 in washer goes on each bolt between the end panel and the post, to fill the gap there. Without it, tightening bends the panel. Small magnets are dangerous if swallowed. The slots only fit Groma's hooks. Nothing here has been built or load tested.",
+ "sizes": {
+  "16": {
+   "files": [
+    {
+     "path": "parts/magnet-board/magnet-board-16-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      21.07,
+      10.19
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 10.6
+    }
+   ],
+   "size_in": [
+    14.88,
+    3.41,
+    10.19
+   ],
+   "front_from_wall_in": 4.21,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "magnet-3/8x3/8",
+     "qty": 6
+    }
+   ],
+   "check": {
+    "width": 14.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 37.51,
+    "ok": true,
+    "changed_features_in3": 0.0,
+    "bolt_spacing_in": 9.05,
+    "hook_slots": 11,
+    "strip_overlap_in3": 0.0
+   }
+  },
+  "24": {
+   "files": [
+    {
+     "path": "parts/magnet-board/magnet-board-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      29.07,
+      10.19
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 14.9
+    }
+   ],
+   "size_in": [
+    22.88,
+    3.41,
+    10.19
+   ],
+   "front_from_wall_in": 4.21,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "magnet-3/8x3/8",
+     "qty": 6
+    }
+   ],
+   "check": {
+    "width": 22.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 52.59,
+    "ok": true,
+    "changed_features_in3": 0.0,
+    "bolt_spacing_in": 9.05,
+    "hook_slots": 19,
+    "strip_overlap_in3": 0.0
+   }
+  },
+  "32": {
+   "files": [
+    {
+     "path": "parts/magnet-board/magnet-board-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      37.07,
+      10.19
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 19.2
+    }
+   ],
+   "size_in": [
+    30.88,
+    3.41,
+    10.19
+   ],
+   "front_from_wall_in": 4.21,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "magnet-3/8x3/8",
+     "qty": 6
+    }
+   ],
+   "check": {
+    "width": 30.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 67.66,
+    "ok": true,
+    "changed_features_in3": 0.0,
+    "bolt_spacing_in": 9.05,
+    "hook_slots": 27,
+    "strip_overlap_in3": 0.0
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/magnet-board/magnet-board-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      42.07,
+      10.19
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 21.9
+    }
+   ],
+   "size_in": [
+    35.88,
+    3.41,
+    10.19
+   ],
+   "front_from_wall_in": 4.21,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "magnet-3/8x3/8",
+     "qty": 6
+    }
+   ],
+   "check": {
+    "width": 35.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 77.11,
+    "ok": true,
+    "changed_features_in3": 0.0,
+    "bolt_spacing_in": 9.05,
+    "hook_slots": 31,
+    "strip_overlap_in3": null
+   }
+  }
+ }
+}

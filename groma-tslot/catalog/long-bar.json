@@ -1,0 +1,363 @@
+{
+ "slug": "long-bar",
+ "name": "Long bar",
+ "group": "bars",
+ "line": "A 5/8 in round bar between two flat ends, for towels or clothes.",
+ "groma": "long-bar",
+ "fit": "bolt-on",
+ "also_fits": [
+  "hook-strip"
+ ],
+ "material": "Mild steel ends, 3/16 in, and a 5/8 in stainless rod",
+ "process": "ends laser cut and countersunk, zinc plated; rod cut and tapped M4",
+ "changes": [
+  "The hooks are cut off the flat ends, and each end runs back beside its post with two holes for 1/4-20 bolts.",
+  "The rod is 0.34 in shorter than Groma's in the same bay. Its tapped ends are the same.",
+  "There is now a left and a right end, so the screw heads sink into the outside faces.",
+  "The 37 in rod is new, and still cuts from a 36 in bar."
+ ],
+ "warning": "The 37 in size is wider than anything Groma drew. That span has not been tested.",
+ "notes": "A 1/16 in washer goes on each bolt between the end panel and the post, to fill the gap there. Without it, tightening bends the panel. Screw the rod to the ends first, then bolt the ends to the posts. Nothing here has been built or load tested.",
+ "sizes": {
+  "16": {
+   "files": [
+    {
+     "path": "parts/long-bar/long-bar-end-left.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      4.59,
+      6.19
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 1,
+     "weight_lb": 0.8
+    },
+    {
+     "path": "parts/long-bar/long-bar-end-right.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      4.59,
+      6.19
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 1,
+     "weight_lb": 0.8
+    },
+    {
+     "path": "parts/long-bar/long-bar-rod-16-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "rod-steel-0.625",
+     "blank_in": [
+      14.505,
+      0.625
+     ],
+     "bends": 0,
+     "holes_tapped": 2,
+     "countersinks": 0,
+     "weight_lb": 1.3
+    }
+   ],
+   "size_in": [
+    14.88,
+    4.59,
+    6.19
+   ],
+   "front_from_wall_in": 5.39,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "screw-m4x12-flat",
+     "qty": 2
+    },
+    {
+     "id": "threadlocker",
+     "qty": 1
+    }
+   ],
+   "check": {
+    "width": 14.88,
+    "solids": 3,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 10.12,
+    "ok": true,
+    "rod_length_in": 14.505,
+    "rod_to_end_overlap_in3": 0.0,
+    "screw_overlap_in3": 0.0,
+    "changed_features_in3": 0.0,
+    "bolt_spacing_in": 5.15,
+    "strip_overlap_in3": 0.0
+   }
+  },
+  "24": {
+   "files": [
+    {
+     "path": "parts/long-bar/long-bar-end-left.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      4.59,
+      6.19
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 1,
+     "weight_lb": 0.8
+    },
+    {
+     "path": "parts/long-bar/long-bar-end-right.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      4.59,
+      6.19
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 1,
+     "weight_lb": 0.8
+    },
+    {
+     "path": "parts/long-bar/long-bar-rod-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "rod-steel-0.625",
+     "blank_in": [
+      22.505,
+      0.625
+     ],
+     "bends": 0,
+     "holes_tapped": 2,
+     "countersinks": 0,
+     "weight_lb": 2.0
+    }
+   ],
+   "size_in": [
+    22.88,
+    4.59,
+    6.19
+   ],
+   "front_from_wall_in": 5.39,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "screw-m4x12-flat",
+     "qty": 2
+    },
+    {
+     "id": "threadlocker",
+     "qty": 1
+    }
+   ],
+   "check": {
+    "width": 22.88,
+    "solids": 3,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 12.58,
+    "ok": true,
+    "rod_length_in": 22.505,
+    "rod_to_end_overlap_in3": 0.0,
+    "screw_overlap_in3": 0.0,
+    "changed_features_in3": 0.0,
+    "bolt_spacing_in": 5.15,
+    "strip_overlap_in3": 0.0
+   }
+  },
+  "32": {
+   "files": [
+    {
+     "path": "parts/long-bar/long-bar-end-left.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      4.59,
+      6.19
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 1,
+     "weight_lb": 0.8
+    },
+    {
+     "path": "parts/long-bar/long-bar-end-right.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      4.59,
+      6.19
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 1,
+     "weight_lb": 0.8
+    },
+    {
+     "path": "parts/long-bar/long-bar-rod-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "rod-steel-0.625",
+     "blank_in": [
+      30.505,
+      0.625
+     ],
+     "bends": 0,
+     "holes_tapped": 2,
+     "countersinks": 0,
+     "weight_lb": 2.7
+    }
+   ],
+   "size_in": [
+    30.88,
+    4.59,
+    6.19
+   ],
+   "front_from_wall_in": 5.39,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "screw-m4x12-flat",
+     "qty": 2
+    },
+    {
+     "id": "threadlocker",
+     "qty": 1
+    }
+   ],
+   "check": {
+    "width": 30.88,
+    "solids": 3,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 15.03,
+    "ok": true,
+    "rod_length_in": 30.505,
+    "rod_to_end_overlap_in3": 0.0,
+    "screw_overlap_in3": 0.0,
+    "changed_features_in3": 0.0,
+    "bolt_spacing_in": 5.15,
+    "strip_overlap_in3": 0.0
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/long-bar/long-bar-end-left.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      4.59,
+      6.19
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 1,
+     "weight_lb": 0.8
+    },
+    {
+     "path": "parts/long-bar/long-bar-end-right.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      4.59,
+      6.19
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 1,
+     "weight_lb": 0.8
+    },
+    {
+     "path": "parts/long-bar/long-bar-rod-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "rod-steel-0.625",
+     "blank_in": [
+      35.505,
+      0.625
+     ],
+     "bends": 0,
+     "holes_tapped": 2,
+     "countersinks": 0,
+     "weight_lb": 3.1
+    }
+   ],
+   "size_in": [
+    35.88,
+    4.59,
+    6.19
+   ],
+   "front_from_wall_in": 5.39,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "screw-m4x12-flat",
+     "qty": 2
+    },
+    {
+     "id": "threadlocker",
+     "qty": 1
+    }
+   ],
+   "check": {
+    "width": 35.88,
+    "solids": 3,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 16.57,
+    "ok": true,
+    "rod_length_in": 35.505,
+    "rod_to_end_overlap_in3": 0.0,
+    "screw_overlap_in3": 0.0,
+    "changed_features_in3": 0.0,
+    "bolt_spacing_in": 5.15,
+    "strip_overlap_in3": null
+   }
+  }
+ }
+}

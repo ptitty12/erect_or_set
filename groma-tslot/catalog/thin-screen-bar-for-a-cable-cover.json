@@ -1,0 +1,142 @@
+{
+ "slug": "thin-screen-bar-for-a-cable-cover",
+ "name": "Thin screen bar for a cable cover",
+ "group": "screens",
+ "line": "A bar between two posts that holds a monitor by its 75 or 100 mm VESA holes, split at the foot for a cable cover.",
+ "groma": "thin-screen-bar-for-a-cable-cover",
+ "fit": "bolt-on",
+ "also_fits": [
+  "hook-strip"
+ ],
+ "material": "Mild steel, 3/16 in",
+ "process": "laser cut, 5 bends, zinc plated",
+ "changes": [
+  "The hooks are cut off.",
+  "Both end panels run back beside the posts as flat tabs, with 0.28 in holes for 1/4-20 bolts into the side slots.",
+  "0.34 in narrower than Groma's in a 32 in bay, taken out of the plain bar on each side. The screen holes have not moved.",
+  "The foot is 1.14 in longer. Groma's wall is close behind the bar; ours is 1.7 in behind the post's front face, so the old foot touched nothing.",
+  "The 37 in size is new."
+ ],
+ "warning": "The 37 in size is wider than Groma's one size, 32 in. That span has not been tested.",
+ "notes": "A 1/16 in washer goes on each bolt between the end panel and the post, to fill the gap there. Without it, tightening bends the panel. The foot stops 1/8 in short of the wall for a stick-on pad. That needs posts 0.7 in off the wall: for another gap, change the foot. On the hook strip, use Groma's file and put a 1.7 in block behind its foot. The bends beside the split foot are close together: ask the shop. Nothing here has been built or load tested.",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/thin-screen-bar-for-a-cable-cover/thin-screen-bar-for-a-cable-cover-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      33.59,
+      12.59
+     ],
+     "bends": 5,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 5.6
+    }
+   ],
+   "size_in": [
+    30.88,
+    2.37,
+    9.84
+   ],
+   "front_from_wall_in": 2.49,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "screw-m4x10-pan",
+     "qty": 4
+    },
+    {
+     "id": "bumper-pad-1/8-in",
+     "qty": 2
+    }
+   ],
+   "check": {
+    "width": 30.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 19.77,
+    "ok": true,
+    "changed_features_in3": 0.0,
+    "bolt_spacing_in": 3.85,
+    "foot_reaches_y_in": 1.325,
+    "foot_to_wall_in": 0.125,
+    "foot_volume_ok": true,
+    "cable_cover_overlap_in3": 0.0,
+    "cable_cover_overlap_groma_in3": 0.0,
+    "strip_overlap_in3": 0.0
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/thin-screen-bar-for-a-cable-cover/thin-screen-bar-for-a-cable-cover-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      38.59,
+      12.59
+     ],
+     "bends": 5,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 6.0
+    }
+   ],
+   "size_in": [
+    35.88,
+    2.37,
+    9.84
+   ],
+   "front_from_wall_in": 2.49,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "screw-m4x10-pan",
+     "qty": 4
+    },
+    {
+     "id": "bumper-pad-1/8-in",
+     "qty": 2
+    }
+   ],
+   "check": {
+    "width": 35.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 21.14,
+    "ok": true,
+    "changed_features_in3": 0.0,
+    "bolt_spacing_in": 3.85,
+    "foot_reaches_y_in": 1.325,
+    "foot_to_wall_in": 0.125,
+    "foot_volume_ok": true,
+    "cable_cover_overlap_in3": 0.0,
+    "cable_cover_overlap_groma_in3": 0.0,
+    "strip_overlap_in3": null
+   }
+  }
+ }
+}

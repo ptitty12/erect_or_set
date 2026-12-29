@@ -1,0 +1,255 @@
+{
+ "slug": "wall-washer",
+ "name": "Wall washer",
+ "group": "lights",
+ "line": "A trough for a light bar that lights the wall above it.",
+ "groma": "wall-washer",
+ "fit": "bolt-on",
+ "also_fits": [
+  "hook-strip"
+ ],
+ "material": "Mild steel, 3/16 in",
+ "process": "laser cut, 4 bends, zinc plated",
+ "changes": [
+  "Hooks cut off.",
+  "Each end panel carries back beside the post, with two bolt holes.",
+  "Narrowed by 0.34 in so it drops between the posts.",
+  "Added a 37 in size."
+ ],
+ "warning": "Nothing here has been built or load tested. The 37 in size is wider than anything Groma offers. Its sag and strength have not been checked.",
+ "notes": "There is 0.06 in of air between each end and the post. A 1/16 in washer on each bolt, between shelf and post, fills it so the bolts do not bend the ends outward. Drawn open side down. Bolt it the other way up to light the wall above. The light, its power supply and the foam tape are Groma's picks: 26, 20 and 8 in bars for the 32, 24 and 16 in bays. No bar was picked for 37 in; the 26 in one fits with room left over. On the hook strip, use Groma's own file. That works for 32, 24 and 16 in bays only.",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/wall-washer/wall-washer-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      43.6,
+      7.2
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 11.5
+    }
+   ],
+   "size_in": [
+    30.88,
+    5.04,
+    6.7
+   ],
+   "front_from_wall_in": 5.8,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "led-bar-26-in",
+     "qty": 1
+    },
+    {
+     "id": "led-supply-plug-in",
+     "qty": 1
+    },
+    {
+     "id": "foam-tape-1/2-in",
+     "qty": 1
+    }
+   ],
+   "check": {
+    "width": 30.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 40.54,
+    "ok": true,
+    "ends_differ_from_groma_in3": 0.0,
+    "extra_faces_at_joint": 0,
+    "bolt_head_overlap_in3": 0.0
+   }
+  },
+  "24": {
+   "files": [
+    {
+     "path": "parts/wall-washer/wall-washer-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      35.6,
+      7.2
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 8.8
+    }
+   ],
+   "size_in": [
+    22.88,
+    5.04,
+    6.7
+   ],
+   "front_from_wall_in": 5.8,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "led-bar-20-in",
+     "qty": 1
+    },
+    {
+     "id": "led-supply-plug-in",
+     "qty": 1
+    },
+    {
+     "id": "foam-tape-1/2-in",
+     "qty": 1
+    }
+   ],
+   "check": {
+    "width": 22.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 31.1,
+    "ok": true,
+    "ends_differ_from_groma_in3": 0.0,
+    "extra_faces_at_joint": 0,
+    "bolt_head_overlap_in3": 0.0
+   }
+  },
+  "16": {
+   "files": [
+    {
+     "path": "parts/wall-washer/wall-washer-16-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      27.6,
+      7.2
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 6.1
+    }
+   ],
+   "size_in": [
+    14.88,
+    5.04,
+    6.7
+   ],
+   "front_from_wall_in": 5.8,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "led-bar-8-in",
+     "qty": 1
+    },
+    {
+     "id": "led-supply-plug-in",
+     "qty": 1
+    },
+    {
+     "id": "foam-tape-1/2-in",
+     "qty": 1
+    }
+   ],
+   "check": {
+    "width": 14.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 21.67,
+    "ok": true,
+    "ends_differ_from_groma_in3": 0.0,
+    "extra_faces_at_joint": 0,
+    "bolt_head_overlap_in3": 0.0
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/wall-washer/wall-washer-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      48.6,
+      7.2
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 13.2
+    }
+   ],
+   "size_in": [
+    35.88,
+    5.04,
+    6.7
+   ],
+   "front_from_wall_in": 5.8,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "led-bar-26-in",
+     "qty": 1
+    },
+    {
+     "id": "led-supply-plug-in",
+     "qty": 1
+    },
+    {
+     "id": "foam-tape-1/2-in",
+     "qty": 1
+    }
+   ],
+   "check": {
+    "width": 35.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 46.43,
+    "ok": true,
+    "ends_differ_from_groma_in3": 0.0,
+    "extra_faces_at_joint": 0,
+    "bolt_head_overlap_in3": 0.0
+   }
+  }
+ }
+}

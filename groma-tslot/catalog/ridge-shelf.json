@@ -1,0 +1,207 @@
+{
+ "slug": "ridge-shelf",
+ "name": "Ridge shelf",
+ "group": "shelves",
+ "line": "A ridge that holds a magazine or an open book over it.",
+ "groma": "ridge-shelf",
+ "fit": "bolt-on",
+ "also_fits": [
+  "hook-strip"
+ ],
+ "material": "Mild steel, 3/16 in",
+ "process": "laser cut, 3 bends, zinc plated",
+ "changes": [
+  "Hooks cut off.",
+  "Each end panel carries back beside the post, with two bolt holes.",
+  "Narrowed by 0.34 in so it drops between the posts.",
+  "Added a 37 in size."
+ ],
+ "warning": "Nothing here has been built or load tested. The 37 in size is wider than anything Groma offers. Its sag and strength have not been checked.",
+ "notes": "There is 0.06 in of air between each end and the post. A 1/16 in washer on each bolt, between shelf and post, fills it so the bolts do not bend the ends outward. Bolts are 3 in apart, because the end panels are short. On the hook strip, use Groma's own file. That works for 32, 24 and 16 in bays only.",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/ridge-shelf/ridge-shelf-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      38.7,
+      7.4
+     ],
+     "bends": 3,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 13.0
+    }
+   ],
+   "size_in": [
+    30.88,
+    6.36,
+    5.33
+   ],
+   "front_from_wall_in": 7.2,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 30.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 45.83,
+    "ok": true,
+    "ends_differ_from_groma_in3": 0.0,
+    "extra_faces_at_joint": 0,
+    "bolt_head_overlap_in3": 0.0
+   }
+  },
+  "24": {
+   "files": [
+    {
+     "path": "parts/ridge-shelf/ridge-shelf-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      30.7,
+      7.4
+     ],
+     "bends": 3,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 9.8
+    }
+   ],
+   "size_in": [
+    22.88,
+    6.36,
+    5.33
+   ],
+   "front_from_wall_in": 7.2,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 22.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 34.73,
+    "ok": true,
+    "ends_differ_from_groma_in3": 0.0,
+    "extra_faces_at_joint": 0,
+    "bolt_head_overlap_in3": 0.0
+   }
+  },
+  "16": {
+   "files": [
+    {
+     "path": "parts/ridge-shelf/ridge-shelf-16-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      22.7,
+      7.4
+     ],
+     "bends": 3,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 6.7
+    }
+   ],
+   "size_in": [
+    14.88,
+    6.36,
+    5.33
+   ],
+   "front_from_wall_in": 7.2,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 14.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 23.63,
+    "ok": true,
+    "ends_differ_from_groma_in3": 0.0,
+    "extra_faces_at_joint": 0,
+    "bolt_head_overlap_in3": 0.0
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/ridge-shelf/ridge-shelf-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      43.7,
+      7.4
+     ],
+     "bends": 3,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 15.0
+    }
+   ],
+   "size_in": [
+    35.88,
+    6.36,
+    5.33
+   ],
+   "front_from_wall_in": 7.2,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 35.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 52.77,
+    "ok": true,
+    "ends_differ_from_groma_in3": 0.0,
+    "extra_faces_at_joint": 0,
+    "bolt_head_overlap_in3": 0.0
+   }
+  }
+ }
+}

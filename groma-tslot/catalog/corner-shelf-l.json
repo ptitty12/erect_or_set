@@ -1,0 +1,85 @@
+{
+ "slug": "corner-shelf-l",
+ "name": "Corner shelf, L",
+ "group": "corners",
+ "line": "An L-shaped shelf for an inside corner, 24 in each way.",
+ "groma": "corner-shelf-l",
+ "fit": "bolt-on",
+ "also_fits": [
+  "hook-strip"
+ ],
+ "material": "Mild steel, 3/16 in",
+ "process": "laser cut, bent, zinc plated",
+ "changes": [
+  "Hooks cut off the shelf and its arm.",
+  "Both shelf ends and the arm carry back beside the posts, with two bolt holes each."
+ ],
+ "warning": "Nothing here has been built or load tested. The posts on the second wall need their own floor bars and tethers. How the two frames steady each other has not been checked.",
+ "notes": "There is 0.06 in of air between each end and the post. A 1/16 in washer on each bolt, between shelf and post, fills it so the bolts do not bend the ends outward. Three posts, front faces 1.7 in from their wall. Main wall: post centres 1.2 in and 25.9 in from the second wall. Second wall: one post, centred 25.9 in from the main wall. Any second post you add there to steady that side must stay clear of the shelf. In our room the corner column (about 16.6 in along the main wall and 17.4 in out, read off a photo) is in the way: the nooks beside it are only 17.4 and 16.6 in deep and this needs 26.4 in clear on both walls. It suits a plain corner, such as the far end of the wall, once that is measured. The shelf is fixed to each arm by an M4 screw from below, as in Groma. Groma's own files also hang on the hook strip, with the posts about half an inch from these places.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/corner-shelf-l/corner-shelf-l-shelf.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      36.3,
+      24.7
+     ],
+     "bends": 3,
+     "holes_tapped": 1,
+     "countersinks": 0,
+     "weight_lb": 20.7
+    },
+    {
+     "path": "parts/corner-shelf-l/corner-shelf-l-arm.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      9.0,
+      7.4
+     ],
+     "bends": 1,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 1.5
+    }
+   ],
+   "size_in": [
+    24.556,
+    24.556,
+    6.7
+   ],
+   "front_from_wall_in": 9.8,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 6
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 6
+    },
+    {
+     "id": "screw-m4x8-button",
+     "qty": 1
+    }
+   ],
+   "check": {
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "post_to_post_overlap_in3": 0.0,
+    "part_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "bolts": 6,
+    "screw_overlap_arm_in3": 0.0,
+    "screws": 1,
+    "ok": true,
+    "front_differs_from_groma_in3": 0.0
+   }
+  }
+ }
+}

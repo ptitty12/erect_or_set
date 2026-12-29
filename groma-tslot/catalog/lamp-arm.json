@@ -1,0 +1,66 @@
+{
+ "slug": "lamp-arm",
+ "name": "Lamp arm",
+ "group": "lights",
+ "line": "A thin arm on one post that holds a hanging lamp by its cord.",
+ "groma": "lamp-arm",
+ "fit": "bolt-on",
+ "also_fits": [
+  "hook-strip"
+ ],
+ "material": "Mild steel, 3/16 in",
+ "process": "laser cut, no bends, zinc plated",
+ "changes": [
+  "The hooks are cut off. The plate runs back 0.9 in past the post's front face, in its own plane, with holes for 1/4-20 bolts into the side slot. The four cord notches have not moved."
+ ],
+ "warning": "It reaches 14.7 in from the wall, 0.8 in past the front feet. Hang only a light pendant from it, never plants or bags.",
+ "notes": "The lamp and cord are bought. Nothing here has been built or load tested.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/lamp-arm/lamp-arm.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      13.9,
+      6.07
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 1.1
+    }
+   ],
+   "size_in": [
+    0.19,
+    13.9,
+    6.07
+   ],
+   "front_from_wall_in": 14.7,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 2
+    },
+    {
+     "id": "pendant-cord-set",
+     "qty": 1
+    }
+   ],
+   "check": {
+    "thickness": 0.1875,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "bolt_spacing_in": 4.9,
+    "volume_in3": 3.74,
+    "ok": true,
+    "changed_features_in3": 0.0,
+    "strip_overlap_in3": 0.0
+   }
+  }
+ }
+}

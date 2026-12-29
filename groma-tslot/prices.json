@@ -1,0 +1,5242 @@
+{
+ "asof": "2026-12-29",
+ "currency": "USD",
+ "about": "What costs.py assumes. confidence: quoted = a shop's own price for that exact file; listed = on a shop's page or in the repo's notes; estimate = worked out or guessed. No tax or freight.",
+ "sheet": {
+  "steel": {
+   "one_piece": {
+    "fixed": 5.2172,
+    "vol": 0.6865,
+    "root": 1.095,
+    "edge_t": 0.4537,
+    "edge": 0.0528,
+    "bend": 0.0,
+    "bend_setup": 9.7249,
+    "tap_setup": 5.096,
+    "tap": 1.3345,
+    "csk_setup": 1.9291,
+    "csk": 1.8321
+   },
+   "features": "dollars for one piece = fixed + vol x blank area x thickness (in3) + root x sqrt(blank area) + edge_t x edge length x thickness + edge x edge length + each bend, tapped hole and countersink. Edge length is every edge in the STEP file, in inches, about twice the cut length.",
+   "variable_at": {
+    "1": 1,
+    "2": 0.79,
+    "10": 0.55,
+    "50": 0.35
+   },
+   "setup_terms": [
+    "fixed",
+    "bend_setup",
+    "tap_setup",
+    "csk_setup"
+   ],
+   "typical_miss": 0.07,
+   "thickness_with_prices": [
+    0.075,
+    0.188,
+    0.25
+   ],
+   "thickness_lightly_covered": [
+    0.048,
+    0.075
+   ],
+   "source": "98 one-piece OSH Cut prices for Groma's own files (website/order.json, A36 pickled and oiled, deburred), plus SendCutSend prices for quantity",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "quantity_confidence": "estimate",
+   "quantity_note": "The drop from 1 to 2, 10 and 50 comes from ONE SendCutSend quote (Groma shelf, cut only) and three of its flat plate prices at ten, and is applied to every steel part."
+  },
+  "al5052": {
+   "at": {
+    "1": {
+     "fixed": 11.8736,
+     "vol": 1.7073,
+     "root": 0.0,
+     "bend": 5.8241
+    },
+    "2": {
+     "fixed": 7.0974,
+     "vol": 1.2267,
+     "root": 0.0,
+     "bend": 3.9378
+    },
+    "10": {
+     "fixed": 3.5534,
+     "vol": 1.1625,
+     "root": 0.0,
+     "bend": 2.858
+    }
+   },
+   "typical_miss": 0.05,
+   "thickness_with_prices": [
+    0.063,
+    0.08,
+    0.09
+   ],
+   "source": "SendCutSend prices in handoff/04-costs.md and generator/tabs.py, and one on its blog",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "note": "No charge for cut length: a shelf with three big holes cost the same as one without. Slotted parts will cost more than this says."
+  },
+  "galv_factor": {
+   "value": 1.185,
+   "source": "SendCutSend, 35.9 x 11 x 0.048 in: $32 against $27",
+   "seen": "2026-12-29",
+   "confidence": "listed"
+  },
+  "other_metal_factor": {
+   "value": 2.5,
+   "source": "guess for stainless and anything else, times mild steel",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "slow_service_factor": {
+   "value": 0.75,
+   "source": "median of OSH Cut Standby against normal price on Groma's files. Not open to threads or countersinks",
+   "seen": "2026-12-29",
+   "confidence": "listed"
+  }
+ },
+ "finish": {
+  "zinc": {
+   "per_lb": 1.5,
+   "min_each": 3,
+   "lot_minimum": 125,
+   "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "note": "Assumes the whole order goes to one local shop in one batch. One part alone costs the lot minimum."
+  },
+  "powder": {
+   "per_in2_at": {
+    "1": 0.16,
+    "2": 0.14,
+    "10": 0.117
+   },
+   "min_each": 15,
+   "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  }
+ },
+ "wood": {
+  "per_board_foot": 8,
+  "waste": 1.3,
+  "work_each": 25,
+  "source": "4/4 ash at $4 to $10 a board foot in two price guides. The $25 for cutting, sanding and oil is a guess",
+  "seen": "2026-12-29",
+  "confidence": "estimate"
+ },
+ "rod": {
+  "per_in": 0.63,
+  "waste": 1.15,
+  "source": "Zoro, 5/8 in 304 rod, $22.69 for 36 in",
+  "seen": "2026-12-29",
+  "confidence": "listed",
+  "note": "Cut and tapped at home."
+ },
+ "glass": {
+  "per_ft2": 35,
+  "each": 15,
+  "source": "guess. Bendheim says $15 to $70 a square foot for its patterned glass; no price for this one was found",
+  "seen": "2026-12-29",
+  "confidence": "estimate"
+ },
+ "hardware": {
+  "bolt-1/4-20x3/8+nut": {
+   "price": 0.31,
+   "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "note": "Taken as the same price as the 1/2 in one. 80/20 asks $1.03 (part 3386).",
+   "high": 1.03
+  },
+  "bolt-1/4-20x1/2+nut": {
+   "price": 0.31,
+   "source": "TNUTZ price kept in generator/tabs.py",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "note": "80/20 asks $0.87 (part 3321).",
+   "high": 0.87
+  },
+  "bolt-1/4-20x3/4+nut": {
+   "price": 0.36,
+   "source": "the 1/2 in price plus 5 cents",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "high": 1.1
+  },
+  "bolt-1/4-20x3/4-flat+nut": {
+   "price": 0.4,
+   "source": "the 1/2 in price plus 9 cents for a flat head",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "high": 1.2
+  },
+  "corner-bracket-10s": {
+   "price": 2.92,
+   "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "note": "80/20 asks $5.25 for its 4119, with no bolts.",
+   "high": 6.99
+  },
+  "corner-plate-10s": {
+   "price": 5.44,
+   "source": "TNUTZ price kept in generator/tabs.py: JP-010-G at $4.20 with four bolts and nuts",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "high": 14.82
+  },
+  "bar-1010-per-in": {
+   "price": 0.26,
+   "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "note": "80/20 1010 is $0.45 an inch plus $3 a cut.",
+   "fee": 0.5,
+   "high": 0.45,
+   "high_fee": 3.0
+  },
+  "nut-1/4-20-slide-in": {
+   "price": 0.16,
+   "source": "TNUTZ price kept in generator/tabs.py",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "high": 1.3
+  },
+  "nut-1/4-20-roll-in": {
+   "price": 2.73,
+   "source": "80/20 3923, in handoff/05-research-and-links.md",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://8020.net/3923.html"
+  },
+  "end-cap-10s": {
+   "price": 0.35,
+   "source": "TNUTZ price kept in generator/tabs.py",
+   "seen": "2026-12-29",
+   "confidence": "listed"
+  },
+  "foot-10s": {
+   "price": 2.5,
+   "source": "TNUTZ price kept in generator/tabs.py: LF-010-A at $1.75 and a $0.75 end tap",
+   "seen": "2026-12-29",
+   "confidence": "listed"
+  },
+  "bumper": {
+   "price": 1.0,
+   "source": "generator/tabs.py",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "anti-tip-tether": {
+   "price": 2.5,
+   "source": "generator/tabs.py",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "bolt-1/4-20x5/8+nut": {
+   "price": 0.33,
+   "source": "the 1/2 in price plus 2 cents",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "high": 1.0
+  },
+  "washer-1/4-1/16-thick": {
+   "price": 0.08,
+   "source": "guess",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "bumper-pad-1/8-in": {
+   "price": 0.25,
+   "source": "guess, stick-on pads from a sheet",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "washer-1/4": {
+   "price": 0.08,
+   "source": "guess",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "bolt-1/4-20": {
+   "price": 0.2,
+   "source": "guess",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  }
+ },
+ "bought": {
+  "led-bar-lit": {
+   "price": {
+    "32": 30,
+    "24": 28,
+    "16": 24
+   },
+   "source": "IKEA MITTLED, 24, 18 and 12 in",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://www.ikea.com/us/en/p/mittled-led-kitchen-cntrtp-lighting-strip-dimmable-white-00455420/"
+  },
+  "led-bar-18": {
+   "price": 28,
+   "source": "IKEA MITTLED, 18 in",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://www.ikea.com/us/en/p/mittled-led-kitchen-cntrtp-lighting-strip-dimmable-white-50455427/"
+  },
+  "led-driver-30w": {
+   "price": 45,
+   "source": "IKEA TRÅDFRI driver",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://www.ikea.com/us/en/p/tradfri-driver-for-wireless-control-smart-gray-60342661/",
+   "note": "One runs up to nine lights, so share it."
+  },
+  "led-power-cord": {
+   "price": 12,
+   "source": "IKEA ANSLUTA",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://www.ikea.com/us/en/p/ansluta-power-supply-cord-30121411/"
+  },
+  "led-connection-cord": {
+   "price": 8,
+   "source": "IKEA VÅGDAL",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://www.ikea.com/us/en/p/vagdal-connection-cord-white-70463600/"
+  },
+  "led-dimmer": {
+   "price": 6.99,
+   "source": "IKEA BILRESA",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://www.ikea.com/us/en/p/bilresa-remote-control-white-smart-dual-button-80617876/"
+  },
+  "led-spotlight": {
+   "price": 20,
+   "source": "IKEA MITTLED spotlight",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://www.ikea.com/us/en/p/mittled-led-spotlight-dimmable-black-50472139/"
+  },
+  "reading-light": {
+   "price": 29.99,
+   "source": "IKEA NÄVLINGE",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://www.ikea.com/us/en/p/naevlinge-led-wall-clamp-spotlight-black-30408328/"
+  },
+  "led-bar-washer": {
+   "price": {
+    "32": 175.95,
+    "24": 128.95,
+    "16": 69.95
+   },
+   "source": "lightingdesign.com, WAC Straight Edge",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://lightingdesign.com/products/w-a-c-lighting-ls-led26p-27-wt"
+  },
+  "led-bar-26-in": {
+   "price": 175.95,
+   "source": "lightingdesign.com, WAC LS-LED26P",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://lightingdesign.com/products/w-a-c-lighting-ls-led26p-27-wt"
+  },
+  "led-bar-20-in": {
+   "price": 128.95,
+   "source": "lightingdesign.com, WAC LS-LED20P",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://lightingdesign.com/products/w-a-c-lighting-ls-led20p-27-wt"
+  },
+  "led-bar-8-in": {
+   "price": 69.95,
+   "source": "lightingdesign.com, WAC LS-LED08P",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://lightingdesign.com/products/w-a-c-lighting-ls-led08p-27-wt"
+  },
+  "led-bar-2700k-24in": {
+   "price": 30,
+   "source": "IKEA MITTLED, 24 in",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://www.ikea.com/us/en/p/mittled-led-kitchen-cntrtp-lighting-strip-dimmable-white-00455420/"
+  },
+  "led-bar-2700k-18in": {
+   "price": 28,
+   "source": "IKEA MITTLED, 18 in",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://www.ikea.com/us/en/p/mittled-led-kitchen-cntrtp-lighting-strip-dimmable-white-50455427/"
+  },
+  "led-bar-2700k-12in": {
+   "price": 24,
+   "source": "IKEA MITTLED, 12 in",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://www.ikea.com/us/en/p/mittled-led-kitchen-cntrtp-lighting-strip-dimmable-white-90472514/"
+  },
+  "led-bar-32": {
+   "price": 199.95,
+   "source": "lightingdesign.com, WAC LS-LED32P",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://lightingdesign.com/products/w-a-c-lighting-ls-led32p-27-wt"
+  },
+  "led-supply-wac": {
+   "price": 98.95,
+   "source": "lightingdesign.com, WAC EN-2460-P-AR-S",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://lightingdesign.com/products/w-a-c-lighting-en-2460-p-ar-s"
+  },
+  "foam-tape-roll": {
+   "price": 12,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://www.mcmaster.com/8127A51/"
+  },
+  "slides-200mm-pair": {
+   "price": 21,
+   "source": "Sugatsune ESR-3813-8, a pair",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://www.sugatsune.com/s-s-38mm-slide-8-esr-3813-8/"
+  },
+  "slides-350mm-pair": {
+   "price": 41.4,
+   "source": "Sugatsune ESR-3813-14, a pair",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://www.sugatsune.com/s-s-38mm-slide-14-esr-3813-14/"
+  },
+  "hinge-pin-left": {
+   "price": 8,
+   "source": "Sugatsune PP-L",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://www.sugatsune.com/s-s-hinge-l-pp-l/"
+  },
+  "hinge-pin-right": {
+   "price": 8,
+   "source": "same price as the left one, assumed",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://www.sugatsune.com/s-s-hinge-r-pp-r/"
+  },
+  "hinge-torque": {
+   "price": 40.5,
+   "source": "Sugatsune HG-TP30",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://www.sugatsune.com/stainless-steel-torque-hinge-hg-tp30/"
+  },
+  "crate": {
+   "price": 54,
+   "source": "a third of the $162 three-crate pack in a B&H search result",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://sidiocrate.com/products/copy-of-half-size-sidiocrate-2-0-builder",
+   "note": "The single price could not be read. Half and full size differ."
+  },
+  "monitor-arm": {
+   "price": 236,
+   "source": "ergodirect.com, Ergotron LX Pro wall",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://www.ergodirect.com/20503-ergotron-45-683-026-lx-pro-wall-monitor-arm-aluminum.html"
+  },
+  "pendant-cord-set": {
+   "price": 54.5,
+   "source": "price of a sister model in a search result",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://www.colorcord.com/products/pendulum-chroma-plug-in-cord-set"
+  },
+  "globe-cord-set": {
+   "price": 49.5,
+   "source": "colorcord.com, other colors of the same set, in a search result",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://www.colorcord.com/products/aio-chroma-plug-in-cord-set"
+  },
+  "globe-bulb": {
+   "price": 14.55,
+   "source": "lightbulbwholesaler.com, in a search result. Others ask $10.81 to $21.84",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://bulbrite.com/products/776897"
+  },
+  "table-lamp": {
+   "price": 298,
+   "source": "Flos Mini Glo-Ball at Dwell, in a search result",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://professional.flos.com/en-US/us/product/mini-glo-ball-table-fu419109/",
+   "note": "An example. Any small lamp works, from about $20.",
+   "optional": true
+  },
+  "rod-5/8x36": {
+   "price": 22.69,
+   "source": "Zoro, 304 rod, 5/8 in x 3 ft",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://www.zoro.com/zoro-select-rod-ss-304-58-in-dia-x-3-ft-l-4r625-36/i/G1609772/"
+  },
+  "threadlocker": {
+   "price": 9,
+   "source": "guess for a small bottle",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "wall-screw-10x3": {
+   "price": 0.18,
+   "source": "Home Depot, SPAX, 72 for $12.63, in a search result",
+   "seen": "2026-12-29",
+   "confidence": "listed"
+  },
+  "toggle-10-24": {
+   "price": 1.5,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://www.mcmaster.com/97802A314/"
+  },
+  "wall-plug": {
+   "price": 0.3,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "bubble-level": {
+   "price": 1,
+   "source": "guess: sold in tens",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "glue": {
+   "price": 6,
+   "source": "guess",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "cabinet-track": {
+   "price": 25,
+   "source": "guess: not chosen yet",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "pivots-and-stays": {
+   "price": 40,
+   "source": "guess: not chosen yet",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "screw-m4x12-flat": {
+   "price": 0.25,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://accu-components.com/us/torx-countersunk-screws/474375-SHK-M4-12-V2-A2"
+  },
+  "screw-m4x10-flat": {
+   "price": 0.25,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "insert-m4": {
+   "price": 0.9,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://www.mcmaster.com/95807A500/"
+  },
+  "screw-m4x6-button": {
+   "price": 0.2,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "screw-m4x8-button": {
+   "price": 0.2,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "screw-m4x10-button": {
+   "price": 0.2,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "screw-m4x10-pan": {
+   "price": 0.2,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "screw-m4x12-button": {
+   "price": 0.2,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "screw-6-32-flat": {
+   "price": 0.2,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "locknut-6-32": {
+   "price": 0.1,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "magnet-1/2x1/2": {
+   "price": 3.5,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "magnet-1/2x1/8": {
+   "price": 0.8,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "magnet-15/32": {
+   "price": 3,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "magnet-3/8x3/8": {
+   "price": 1.7,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "press-nut-m4": {
+   "price": 0.6,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://www.mcmaster.com/95185A610/"
+  },
+  "shoulder-screw-8-32": {
+   "price": 4,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://www.mcmaster.com/90337A181/"
+  },
+  "screw-m5-button": {
+   "price": 0.25,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "spacer-m5": {
+   "price": 1.2,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "locknut-m5": {
+   "price": 0.15,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "capnut-m4": {
+   "price": 0.35,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "screw-10-24": {
+   "price": 0.3,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "flange-nut-10-24": {
+   "price": 0.15,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "screw-m6x20-pan": {
+   "price": 0.4,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "washer-m6-wide": {
+   "price": 0.2,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  "screw-m8x20-button": {
+   "price": 0.6,
+   "source": "pack price split, guess: the shop page would not load",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  }
+ },
+ "aliases": {"led-bar-24-in": "led-bar-2700k-24in", "led-bar-18-in": "led-bar-2700k-18in", "led-bar-12-in": "led-bar-2700k-12in", 
+  "led-bar-32-in": "led-bar-32",
+  "led-supply-plug-in": "led-supply-wac",
+  "led-power-cord-11ft": "led-power-cord",
+  "foam-tape-1/2-in": "foam-tape-roll",
+  "foam-tape-1/2in-roll": "foam-tape-roll",
+  "drawer-slides-350mm-pair": "slides-350mm-pair",
+  "drawer-slides-200mm-pair": "slides-200mm-pair",
+  "nut-m4-cap": "capnut-m4",
+  "nut-m4-press-in": "press-nut-m4",
+  "insert-m4-wood": "insert-m4",
+  "sidiocrate-2": "crate",
+  "ikea-navlinge-light": "reading-light"
+ },
+ "bought_by_groma_part": {
+  "lit-shelf": [
+   {
+    "id": "led-bar-lit",
+    "qty": 1,
+    "what": "LED light bar, 2700 K, 24, 18 or 12 in"
+   },
+   {
+    "id": "led-driver-30w",
+    "qty": 1,
+    "what": "Driver, 30 W"
+   },
+   {
+    "id": "led-power-cord",
+    "qty": 1,
+    "what": "Power cord, 11 ft 6 in"
+   },
+   {
+    "id": "led-connection-cord",
+    "qty": 1,
+    "what": "Connection cord"
+   },
+   {
+    "id": "foam-tape-roll",
+    "qty": 1,
+    "what": "Foam tape, 1/2 in wide, one roll"
+   },
+   {
+    "id": "led-dimmer",
+    "qty": 1,
+    "what": "Wireless dimmer",
+    "optional": true
+   }
+  ],
+  "ash-shelf": [
+   {
+    "id": "screw-m4x12-flat",
+    "qty": 6,
+    "what": "Flat screw, M4 x 12, Torx T20"
+   },
+   {
+    "id": "insert-m4",
+    "qty": 6,
+    "what": "Threaded insert, M4, stainless"
+   }
+  ],
+  "corner-shelf-l": [
+   {
+    "id": "screw-m4x8-button",
+    "qty": 1,
+    "what": "Button screw, M4 x 8, Torx T20"
+   }
+  ],
+  "corner-shelf-deep": [
+   {
+    "id": "screw-m4x8-button",
+    "qty": 1,
+    "what": "Button screw, M4 x 8, Torx T20"
+   }
+  ],
+  "corner-shelf-outside": [
+   {
+    "id": "screw-m4x8-button",
+    "qty": 4,
+    "what": "Button screw, M4 x 8, Torx T20"
+   }
+  ],
+  "cabinet-two-doors": [
+   {
+    "id": "hinge-pin-left",
+    "qty": 2,
+    "what": "Pin hinge, left"
+   },
+   {
+    "id": "hinge-pin-right",
+    "qty": 2,
+    "what": "Pin hinge, right"
+   },
+   {
+    "id": "screw-6-32-flat",
+    "qty": 12,
+    "what": "Flat screw, 6-32 x 1/4 in, Torx"
+   },
+   {
+    "id": "screw-6-32-flat",
+    "qty": 12,
+    "what": "Flat screw, 6-32 x 3/8 in, Torx"
+   },
+   {
+    "id": "locknut-6-32",
+    "qty": 12,
+    "what": "Locknut, 6-32"
+   },
+   {
+    "id": "magnet-1/2x1/2",
+    "qty": 2,
+    "what": "Magnet, 1/2 x 1/2 in"
+   },
+   {
+    "id": "magnet-1/2x1/8",
+    "qty": 2,
+    "what": "Magnet, 1/2 x 1/8 in"
+   },
+   {
+    "id": "screw-m4x10-button",
+    "qty": 4,
+    "what": "Button screw, M4 x 10, Torx"
+   },
+   {
+    "id": "insert-m4",
+    "qty": 4,
+    "what": "Threaded insert, M4, stainless"
+   },
+   {
+    "id": "screw-m4x12-flat",
+    "qty": 4,
+    "what": "Flat screw, M4 x 12, Torx T20"
+   },
+   {
+    "id": "press-nut-m4",
+    "qty": 4,
+    "what": "Press-in nut, M4"
+   }
+  ],
+  "cabinet-sliding": [
+   {
+    "id": "cabinet-track",
+    "qty": 1,
+    "what": "Track for 1/4 in panels, upper and lower"
+   },
+   {
+    "id": "screw-m4x12-flat",
+    "qty": 6,
+    "what": "Flat screw, M4 x 12, Torx T20"
+   },
+   {
+    "id": "insert-m4",
+    "qty": 6,
+    "what": "Threaded insert, M4, stainless"
+   }
+  ],
+  "cabinet-drop-front": [
+   {
+    "id": "pivots-and-stays",
+    "qty": 1,
+    "what": "Pivots and stays"
+   },
+   {
+    "id": "magnet-15/32",
+    "qty": 2,
+    "what": "Press-fit magnet, 15/32 in"
+   },
+   {
+    "id": "screw-m4x12-flat",
+    "qty": 6,
+    "what": "Flat screw, M4 x 12, Torx T20"
+   },
+   {
+    "id": "insert-m4",
+    "qty": 6,
+    "what": "Threaded insert, M4, stainless"
+   }
+  ],
+  "cabinet-tip-out-bins": [
+   {
+    "id": "shoulder-screw-8-32",
+    "qty": 8,
+    "what": "Shoulder screw, 3/16 x 1/8 in, 8-32"
+   },
+   {
+    "id": "screw-m4x12-flat",
+    "qty": 6,
+    "what": "Flat screw, M4 x 12, Torx T20"
+   },
+   {
+    "id": "insert-m4",
+    "qty": 6,
+    "what": "Threaded insert, M4, stainless"
+   }
+  ],
+  "cabinet-lift-up": [
+   {
+    "id": "hinge-torque",
+    "qty": 2,
+    "what": "Torque hinge"
+   },
+   {
+    "id": "screw-m5-button",
+    "qty": 4,
+    "what": "Button screw, M5 x 12, Torx T25"
+   },
+   {
+    "id": "spacer-m5",
+    "qty": 4,
+    "what": "Spacer, 5 mm, for M5"
+   },
+   {
+    "id": "screw-m5-button",
+    "qty": 4,
+    "what": "Button screw, M5 x 10, Torx T25"
+   },
+   {
+    "id": "locknut-m5",
+    "qty": 4,
+    "what": "Locknut, M5"
+   },
+   {
+    "id": "screw-m4x12-flat",
+    "qty": 6,
+    "what": "Flat screw, M4 x 12, Torx T20"
+   },
+   {
+    "id": "insert-m4",
+    "qty": 6,
+    "what": "Threaded insert, M4, stainless"
+   }
+  ],
+  "open-cabinet": [
+   {
+    "id": "screw-m4x12-flat",
+    "qty": 6,
+    "what": "Flat screw, M4 x 12, Torx T20"
+   },
+   {
+    "id": "insert-m4",
+    "qty": 6,
+    "what": "Threaded insert, M4, stainless"
+   }
+  ],
+  "drawer-unit": [
+   {
+    "id": "slides-200mm-pair",
+    "qty": {
+     "32": 1,
+     "24": 3
+    },
+    "what": "Drawer slides, 200 mm, pair"
+   },
+   {
+    "id": "screw-m4x6-button",
+    "qty": {
+     "32": 8,
+     "24": 24
+    },
+    "what": "Button screw, M4 x 6, Torx"
+   },
+   {
+    "id": "press-nut-m4",
+    "qty": {
+     "32": 4,
+     "24": 12
+    },
+    "what": "Press-in nut, M4"
+   }
+  ],
+  "drawer-housing": [
+   {
+    "id": "slides-200mm-pair",
+    "qty": {
+     "32": 1,
+     "24": 3
+    },
+    "what": "Drawer slides, 200 mm, pair"
+   },
+   {
+    "id": "screw-m4x6-button",
+    "qty": {
+     "32": 4,
+     "24": 12
+    },
+    "what": "Button screw, M4 x 6, Torx"
+   }
+  ],
+  "drawer": [
+   {
+    "id": "slides-200mm-pair",
+    "qty": 1,
+    "what": "Drawer slides, 200 mm, pair"
+   },
+   {
+    "id": "screw-m4x6-button",
+    "qty": 4,
+    "what": "Button screw, M4 x 6, Torx"
+   },
+   {
+    "id": "press-nut-m4",
+    "qty": 4,
+    "what": "Press-in nut, M4"
+   }
+  ],
+  "crate-drawer": [
+   {
+    "id": "crate",
+    "qty": 1,
+    "what": "SidioCrate 2.0, half or full size"
+   },
+   {
+    "id": "slides-350mm-pair",
+    "qty": 1,
+    "what": "Drawer slides, 350 mm, pair"
+   },
+   {
+    "id": "screw-m4x6-button",
+    "qty": 6,
+    "what": "Button screw, M4 x 6, Torx"
+   },
+   {
+    "id": "screw-m4x8-button",
+    "qty": 6,
+    "what": "Button screw, M4 x 8, Torx"
+   },
+   {
+    "id": "capnut-m4",
+    "qty": 6,
+    "what": "Cap nut, M4"
+   },
+   {
+    "id": "screw-m4x12-flat",
+    "qty": 2,
+    "what": "Flat screw, M4 x 12, Torx T20"
+   }
+  ],
+  "crate-arms": [
+   {
+    "id": "crate",
+    "qty": 1,
+    "what": "SidioCrate 2.0, half or full size"
+   },
+   {
+    "id": "slides-350mm-pair",
+    "qty": 1,
+    "what": "Drawer slides, 350 mm, pair"
+   },
+   {
+    "id": "screw-m4x6-button",
+    "qty": 6,
+    "what": "Button screw, M4 x 6, Torx"
+   },
+   {
+    "id": "screw-m4x8-button",
+    "qty": 6,
+    "what": "Button screw, M4 x 8, Torx"
+   },
+   {
+    "id": "capnut-m4",
+    "qty": 6,
+    "what": "Cap nut, M4"
+   },
+   {
+    "id": "screw-m4x12-flat",
+    "qty": 2,
+    "what": "Flat screw, M4 x 12, Torx T20"
+   }
+  ],
+  "desk": [
+   {
+    "id": "screw-m4x12-flat",
+    "qty": 6,
+    "what": "Flat screw, M4 x 12, Torx T20"
+   },
+   {
+    "id": "insert-m4",
+    "qty": 6,
+    "what": "Threaded insert, M4, stainless"
+   }
+  ],
+  "screen-bar": [
+   {
+    "id": "screw-m4x10-pan",
+    "qty": 4,
+    "what": "Pan screw, M4 x 10, Torx T20",
+    "either": "screen",
+    "choice": "Screen on the bar",
+    "first": true
+   },
+   {
+    "id": "monitor-arm",
+    "qty": 1,
+    "what": "Monitor wall arm",
+    "either": "screen",
+    "choice": "Screen on an arm",
+    "first": false
+   },
+   {
+    "id": "screw-10-24",
+    "qty": 4,
+    "what": "Button screw, 10-24 x 3/4 in, Torx",
+    "either": "screen",
+    "choice": "Screen on an arm",
+    "first": false
+   },
+   {
+    "id": "flange-nut-10-24",
+    "qty": 4,
+    "what": "Flange nut, 10-24",
+    "either": "screen",
+    "choice": "Screen on an arm",
+    "first": false
+   }
+  ],
+  "thin-screen-bar": [
+   {
+    "id": "screw-m4x10-pan",
+    "qty": 4,
+    "what": "Pan screw, M4 x 10, Torx T20"
+   }
+  ],
+  "tv-mount": [
+   {
+    "id": "screw-m6x20-pan",
+    "qty": 4,
+    "what": "Pan screw, M6 x 20, Torx T30",
+    "either": "tv",
+    "choice": "TV with M6 holes",
+    "first": true
+   },
+   {
+    "id": "washer-m6-wide",
+    "qty": 4,
+    "what": "Wide washer, M6",
+    "either": "tv",
+    "choice": "TV with M6 holes",
+    "first": true
+   },
+   {
+    "id": "screw-m8x20-button",
+    "qty": 4,
+    "what": "Button screw, M8 x 20, Torx T40",
+    "either": "tv",
+    "choice": "TV with M8 holes",
+    "first": false
+   }
+  ],
+  "lamp-arm": [
+   {
+    "id": "pendant-cord-set",
+    "qty": 1,
+    "what": "Pendant cord set with plug and switch, nickel"
+   }
+  ],
+  "key-shelf": [
+   {
+    "id": "led-spotlight",
+    "qty": 1,
+    "what": "LED spotlight, 2700 K, black",
+    "optional": true
+   },
+   {
+    "id": "led-driver-30w",
+    "qty": 1,
+    "what": "Driver, 30 W",
+    "optional": true
+   },
+   {
+    "id": "led-power-cord",
+    "qty": 1,
+    "what": "Power cord, 11 ft 6 in",
+    "optional": true
+   },
+   {
+    "id": "foam-tape-roll",
+    "qty": 1,
+    "what": "Foam tape, 1/2 in wide, one roll",
+    "optional": true
+   },
+   {
+    "id": "led-dimmer",
+    "qty": 1,
+    "what": "Wireless dimmer",
+    "optional": true
+   }
+  ],
+  "short-bar": [
+   {
+    "id": "rod-5/8x36",
+    "qty": 1,
+    "what": "Round bar, 5/8 in x 36 in, stainless"
+   },
+   {
+    "id": "screw-m4x12-flat",
+    "qty": 2,
+    "what": "Flat screw, M4 x 12, Torx T20"
+   },
+   {
+    "id": "threadlocker",
+    "qty": 1,
+    "what": "Threadlocker, one small bottle"
+   }
+  ],
+  "long-bar": [
+   {
+    "id": "rod-5/8x36",
+    "qty": 1,
+    "what": "Round bar, 5/8 in x 36 in, stainless"
+   },
+   {
+    "id": "screw-m4x12-flat",
+    "qty": 2,
+    "what": "Flat screw, M4 x 12, Torx T20"
+   },
+   {
+    "id": "threadlocker",
+    "qty": 1,
+    "what": "Threadlocker, one small bottle"
+   }
+  ],
+  "magnet-board": [
+   {
+    "id": "magnet-3/8x3/8",
+    "qty": 6,
+    "what": "Magnet, 3/8 x 3/8 in",
+    "optional": true
+   }
+  ],
+  "wall-washer": [
+   {
+    "id": "led-bar-washer",
+    "qty": 1,
+    "what": "LED light bar, 2700 K, 26, 20 or 8 in"
+   },
+   {
+    "id": "led-supply-wac",
+    "qty": 1,
+    "what": "Plug-in supply, 6 ft cord"
+   },
+   {
+    "id": "foam-tape-roll",
+    "qty": 1,
+    "what": "Foam tape, 1/2 in wide, one roll"
+   }
+  ],
+  "lamp-shelf": [
+   {
+    "id": "table-lamp",
+    "qty": 1,
+    "what": "Small table lamp, for example Mini Glo-Ball",
+    "optional": true
+   }
+  ],
+  "picture-light": [
+   {
+    "id": "led-bar-18",
+    "qty": 1,
+    "what": "LED light bar, 2700 K, 18 in"
+   },
+   {
+    "id": "led-driver-30w",
+    "qty": 1,
+    "what": "Driver, 30 W"
+   },
+   {
+    "id": "led-power-cord",
+    "qty": 1,
+    "what": "Power cord, 11 ft 6 in"
+   },
+   {
+    "id": "led-connection-cord",
+    "qty": 1,
+    "what": "Connection cord"
+   },
+   {
+    "id": "foam-tape-roll",
+    "qty": 1,
+    "what": "Foam tape, 1/2 in wide, one roll"
+   },
+   {
+    "id": "led-dimmer",
+    "qty": 1,
+    "what": "Wireless dimmer",
+    "optional": true
+   }
+  ],
+  "globe-light": [
+   {
+    "id": "globe-cord-set",
+    "qty": 1,
+    "what": "Plug-in cord set, nickel socket"
+   },
+   {
+    "id": "globe-bulb",
+    "qty": 1,
+    "what": "Globe bulb, G40, milky, 2700 K"
+   }
+  ],
+  "reading-light": [
+   {
+    "id": "reading-light",
+    "qty": 1,
+    "what": "Reading light, black, 2700 K"
+   },
+   {
+    "id": "screw-m4x10-pan",
+    "qty": 2,
+    "what": "Pan screw, M4 x 10, Torx T20"
+   },
+   {
+    "id": "threadlocker",
+    "qty": 1,
+    "what": "Threadlocker, one small bottle"
+   }
+  ],
+  "line-light": [
+   {
+    "id": "led-bar-32",
+    "qty": 1,
+    "what": "LED light bar, 2700 K, 32 in"
+   },
+   {
+    "id": "led-supply-wac",
+    "qty": 1,
+    "what": "Plug-in supply, 6 ft cord"
+   },
+   {
+    "id": "foam-tape-roll",
+    "qty": 1,
+    "what": "Foam tape, 1/2 in wide, one roll"
+   }
+  ],
+  "upright-48-in": [
+   {
+    "id": "screw-m4x10-flat",
+    "qty": 7,
+    "what": "Flat screw, M4 x 10, Torx T20"
+   },
+   {
+    "id": "wall-screw-10x3",
+    "qty": 6,
+    "what": "Wall screw, No. 10 x 3 in, Torx",
+    "either": "wall",
+    "choice": "Wood studs",
+    "first": true
+   },
+   {
+    "id": "toggle-10-24",
+    "qty": 6,
+    "what": "Hollow-wall toggle, 10-24",
+    "either": "wall",
+    "choice": "Hollow wall",
+    "first": false
+   },
+   {
+    "id": "screw-10-24",
+    "qty": 6,
+    "what": "Flat screw, 10-24 x 1 1/2 in, Torx T20",
+    "either": "wall",
+    "choice": "Hollow wall",
+    "first": false
+   },
+   {
+    "id": "wall-plug",
+    "qty": 6,
+    "what": "Plug for concrete and brick",
+    "either": "wall",
+    "choice": "Concrete or brick",
+    "first": false
+   },
+   {
+    "id": "wall-screw-10x3",
+    "qty": 6,
+    "what": "Wall screw, No. 10 x 3 in, Torx",
+    "either": "wall",
+    "choice": "Concrete or brick",
+    "first": false
+   }
+  ],
+  "upright-24-in": [
+   {
+    "id": "screw-m4x10-flat",
+    "qty": 4,
+    "what": "Flat screw, M4 x 10, Torx T20"
+   },
+   {
+    "id": "wall-screw-10x3",
+    "qty": 3,
+    "what": "Wall screw, No. 10 x 3 in, Torx",
+    "either": "wall",
+    "choice": "Wood studs",
+    "first": true
+   },
+   {
+    "id": "toggle-10-24",
+    "qty": 3,
+    "what": "Hollow-wall toggle, 10-24",
+    "either": "wall",
+    "choice": "Hollow wall",
+    "first": false
+   },
+   {
+    "id": "screw-10-24",
+    "qty": 3,
+    "what": "Flat screw, 10-24 x 1 1/2 in, Torx T20",
+    "either": "wall",
+    "choice": "Hollow wall",
+    "first": false
+   },
+   {
+    "id": "wall-plug",
+    "qty": 3,
+    "what": "Plug for concrete and brick",
+    "either": "wall",
+    "choice": "Concrete or brick",
+    "first": false
+   },
+   {
+    "id": "wall-screw-10x3",
+    "qty": 3,
+    "what": "Wall screw, No. 10 x 3 in, Torx",
+    "either": "wall",
+    "choice": "Concrete or brick",
+    "first": false
+   }
+  ],
+  "upright-16-in": [
+   {
+    "id": "screw-m4x10-flat",
+    "qty": 3,
+    "what": "Flat screw, M4 x 10, Torx T20"
+   },
+   {
+    "id": "wall-screw-10x3",
+    "qty": 2,
+    "what": "Wall screw, No. 10 x 3 in, Torx",
+    "either": "wall",
+    "choice": "Wood studs",
+    "first": true
+   },
+   {
+    "id": "toggle-10-24",
+    "qty": 2,
+    "what": "Hollow-wall toggle, 10-24",
+    "either": "wall",
+    "choice": "Hollow wall",
+    "first": false
+   },
+   {
+    "id": "screw-10-24",
+    "qty": 2,
+    "what": "Flat screw, 10-24 x 1 1/2 in, Torx T20",
+    "either": "wall",
+    "choice": "Hollow wall",
+    "first": false
+   },
+   {
+    "id": "wall-plug",
+    "qty": 2,
+    "what": "Plug for concrete and brick",
+    "either": "wall",
+    "choice": "Concrete or brick",
+    "first": false
+   },
+   {
+    "id": "wall-screw-10x3",
+    "qty": 2,
+    "what": "Wall screw, No. 10 x 3 in, Torx",
+    "either": "wall",
+    "choice": "Concrete or brick",
+    "first": false
+   }
+  ],
+  "double-upright-48-in": [
+   {
+    "id": "screw-m4x10-flat",
+    "qty": 7,
+    "what": "Flat screw, M4 x 10, Torx T20"
+   },
+   {
+    "id": "wall-screw-10x3",
+    "qty": 12,
+    "what": "Wall screw, No. 10 x 3 in, Torx",
+    "either": "wall",
+    "choice": "Wood studs",
+    "first": true
+   },
+   {
+    "id": "toggle-10-24",
+    "qty": 12,
+    "what": "Hollow-wall toggle, 10-24",
+    "either": "wall",
+    "choice": "Hollow wall",
+    "first": false
+   },
+   {
+    "id": "screw-10-24",
+    "qty": 12,
+    "what": "Flat screw, 10-24 x 1 1/2 in, Torx T20",
+    "either": "wall",
+    "choice": "Hollow wall",
+    "first": false
+   },
+   {
+    "id": "wall-plug",
+    "qty": 12,
+    "what": "Plug for concrete and brick",
+    "either": "wall",
+    "choice": "Concrete or brick",
+    "first": false
+   },
+   {
+    "id": "wall-screw-10x3",
+    "qty": 12,
+    "what": "Wall screw, No. 10 x 3 in, Torx",
+    "either": "wall",
+    "choice": "Concrete or brick",
+    "first": false
+   }
+  ],
+  "double-upright-24-in": [
+   {
+    "id": "screw-m4x10-flat",
+    "qty": 4,
+    "what": "Flat screw, M4 x 10, Torx T20"
+   },
+   {
+    "id": "wall-screw-10x3",
+    "qty": 7,
+    "what": "Wall screw, No. 10 x 3 in, Torx",
+    "either": "wall",
+    "choice": "Wood studs",
+    "first": true
+   },
+   {
+    "id": "toggle-10-24",
+    "qty": 7,
+    "what": "Hollow-wall toggle, 10-24",
+    "either": "wall",
+    "choice": "Hollow wall",
+    "first": false
+   },
+   {
+    "id": "screw-10-24",
+    "qty": 7,
+    "what": "Flat screw, 10-24 x 1 1/2 in, Torx T20",
+    "either": "wall",
+    "choice": "Hollow wall",
+    "first": false
+   },
+   {
+    "id": "wall-plug",
+    "qty": 7,
+    "what": "Plug for concrete and brick",
+    "either": "wall",
+    "choice": "Concrete or brick",
+    "first": false
+   },
+   {
+    "id": "wall-screw-10x3",
+    "qty": 7,
+    "what": "Wall screw, No. 10 x 3 in, Torx",
+    "either": "wall",
+    "choice": "Concrete or brick",
+    "first": false
+   }
+  ],
+  "double-upright-16-in": [
+   {
+    "id": "screw-m4x10-flat",
+    "qty": 3,
+    "what": "Flat screw, M4 x 10, Torx T20"
+   },
+   {
+    "id": "wall-screw-10x3",
+    "qty": 4,
+    "what": "Wall screw, No. 10 x 3 in, Torx",
+    "either": "wall",
+    "choice": "Wood studs",
+    "first": true
+   },
+   {
+    "id": "toggle-10-24",
+    "qty": 4,
+    "what": "Hollow-wall toggle, 10-24",
+    "either": "wall",
+    "choice": "Hollow wall",
+    "first": false
+   },
+   {
+    "id": "screw-10-24",
+    "qty": 4,
+    "what": "Flat screw, 10-24 x 1 1/2 in, Torx T20",
+    "either": "wall",
+    "choice": "Hollow wall",
+    "first": false
+   },
+   {
+    "id": "wall-plug",
+    "qty": 4,
+    "what": "Plug for concrete and brick",
+    "either": "wall",
+    "choice": "Concrete or brick",
+    "first": false
+   },
+   {
+    "id": "wall-screw-10x3",
+    "qty": 4,
+    "what": "Wall screw, No. 10 x 3 in, Torx",
+    "either": "wall",
+    "choice": "Concrete or brick",
+    "first": false
+   }
+  ],
+  "back-plate": [
+   {
+    "id": "screw-m4x10-flat",
+    "qty": 7,
+    "what": "Flat screw, M4 x 10, Torx T20"
+   },
+   {
+    "id": "wall-screw-10x3",
+    "qty": 6,
+    "what": "Wall screw, No. 10 x 3 in, Torx",
+    "either": "wall",
+    "choice": "Wood studs",
+    "first": true
+   },
+   {
+    "id": "toggle-10-24",
+    "qty": 6,
+    "what": "Hollow-wall toggle, 10-24",
+    "either": "wall",
+    "choice": "Hollow wall",
+    "first": false
+   },
+   {
+    "id": "screw-10-24",
+    "qty": 6,
+    "what": "Flat screw, 10-24 x 1 1/2 in, Torx T20",
+    "either": "wall",
+    "choice": "Hollow wall",
+    "first": false
+   },
+   {
+    "id": "wall-plug",
+    "qty": 6,
+    "what": "Plug for concrete and brick",
+    "either": "wall",
+    "choice": "Concrete or brick",
+    "first": false
+   },
+   {
+    "id": "wall-screw-10x3",
+    "qty": 6,
+    "what": "Wall screw, No. 10 x 3 in, Torx",
+    "either": "wall",
+    "choice": "Concrete or brick",
+    "first": false
+   }
+  ],
+  "level-rail": [
+   {
+    "id": "screw-m4x10-flat",
+    "qty": 7,
+    "what": "Flat screw, M4 x 10, Torx T20"
+   },
+   {
+    "id": "wall-screw-10x3",
+    "qty": 3,
+    "what": "Wall screw, No. 10 x 3 in, Torx",
+    "either": "wall",
+    "choice": "Wood studs",
+    "first": true
+   },
+   {
+    "id": "toggle-10-24",
+    "qty": 3,
+    "what": "Hollow-wall toggle, 10-24",
+    "either": "wall",
+    "choice": "Hollow wall",
+    "first": false
+   },
+   {
+    "id": "screw-10-24",
+    "qty": 3,
+    "what": "Flat screw, 10-24 x 1 1/2 in, Torx T20",
+    "either": "wall",
+    "choice": "Hollow wall",
+    "first": false
+   },
+   {
+    "id": "wall-plug",
+    "qty": 3,
+    "what": "Plug for concrete and brick",
+    "either": "wall",
+    "choice": "Concrete or brick",
+    "first": false
+   },
+   {
+    "id": "wall-screw-10x3",
+    "qty": 3,
+    "what": "Wall screw, No. 10 x 3 in, Torx",
+    "either": "wall",
+    "choice": "Concrete or brick",
+    "first": false
+   }
+  ],
+  "aligner": [
+   {
+    "id": "bubble-level",
+    "qty": 2,
+    "what": "Bubble level block, 10 x 10 x 29 mm"
+   },
+   {
+    "id": "glue",
+    "qty": 1,
+    "what": "Glue"
+   },
+   {
+    "id": "magnet-1/2x1/8",
+    "qty": 1,
+    "what": "Magnet, 1/2 x 1/8 in",
+    "optional": true
+   }
+  ]
+ },
+ "known_prices": [
+  {
+   "name": "aligner",
+   "shop": "OSH Cut",
+   "material": "al5052",
+   "t": 0.25,
+   "blank_in": [
+    32.0,
+    1.7
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 162.2,
+   "usd": {
+    "1": 52.92
+   },
+   "in_fit": false
+  },
+  {
+   "name": "big-hook",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.25,
+   "blank_in": [
+    4.4,
+    4.4
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 42.7,
+   "usd": {
+    "1": 23.67
+   },
+   "in_fit": true
+  },
+  {
+   "name": "bin-strip",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.075,
+   "blank_in": [
+    18.7,
+    3
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 115.5,
+   "usd": {
+    "1": 42.96
+   },
+   "in_fit": true
+  },
+  {
+   "name": "board-16",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    18.3,
+    10.2
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 266.1,
+   "usd": {
+    "1": 90.71
+   },
+   "in_fit": true
+  },
+  {
+   "name": "board-24",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    26.3,
+    10.2
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 333.5,
+   "usd": {
+    "1": 118.08
+   },
+   "in_fit": true
+  },
+  {
+   "name": "board-32",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    34.3,
+    10.2
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 401.0,
+   "usd": {
+    "1": 143.1
+   },
+   "in_fit": true
+  },
+  {
+   "name": "bookends-24",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    45.6,
+    9.3
+   ],
+   "bends": 5,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 493.5,
+   "usd": {
+    "1": 145.81
+   },
+   "in_fit": true
+  },
+  {
+   "name": "bookends-32",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    53.6,
+    9.3
+   ],
+   "bends": 5,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 557.5,
+   "usd": {
+    "1": 167.19
+   },
+   "in_fit": true
+  },
+  {
+   "name": "coat-hook",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.25,
+   "blank_in": [
+    3.2,
+    2.9
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 30.7,
+   "usd": {
+    "1": 17.96
+   },
+   "in_fit": true
+  },
+  {
+   "name": "cord-cleat",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.25,
+   "blank_in": [
+    2.9,
+    1.8
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 27.2,
+   "usd": {
+    "1": 15.51
+   },
+   "in_fit": true
+  },
+  {
+   "name": "crate-arm-left",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    26.2,
+    10.7
+   ],
+   "bends": 3,
+   "tap": 5,
+   "csk": 0,
+   "edge_in": 180.9,
+   "usd": {
+    "1": 112.83
+   },
+   "in_fit": true
+  },
+  {
+   "name": "crate-arm-right",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    26.2,
+    10.7
+   ],
+   "bends": 3,
+   "tap": 3,
+   "csk": 2,
+   "edge_in": 183.9,
+   "usd": {
+    "1": 117.91
+   },
+   "in_fit": true
+  },
+  {
+   "name": "cross-rail-16",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.25,
+   "blank_in": [
+    18.3,
+    3.2
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 116.4,
+   "usd": {
+    "1": 58.23
+   },
+   "in_fit": true
+  },
+  {
+   "name": "cross-rail-24",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.25,
+   "blank_in": [
+    26.3,
+    3.2
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 148.4,
+   "usd": {
+    "1": 72.45
+   },
+   "in_fit": true
+  },
+  {
+   "name": "cross-rail-32",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.25,
+   "blank_in": [
+    34.3,
+    3.2
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 180.4,
+   "usd": {
+    "1": 86.65
+   },
+   "in_fit": true
+  },
+  {
+   "name": "cup-ring",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    6.9,
+    3.9
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 93.7,
+   "usd": {
+    "1": 50.85
+   },
+   "in_fit": true
+  },
+  {
+   "name": "desk-end",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.25,
+   "blank_in": [
+    16.4,
+    15.7
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 3,
+   "edge_in": 145.6,
+   "usd": {
+    "1": 104.39
+   },
+   "in_fit": true
+  },
+  {
+   "name": "display-16",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    23.0,
+    10.7
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 265.7,
+   "usd": {
+    "1": 95.12
+   },
+   "in_fit": true
+  },
+  {
+   "name": "display-24",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    31.0,
+    10.7
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 329.7,
+   "usd": {
+    "1": 118.63
+   },
+   "in_fit": true
+  },
+  {
+   "name": "display-32",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    39.0,
+    10.7
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 393.7,
+   "usd": {
+    "1": 141.6
+   },
+   "in_fit": true
+  },
+  {
+   "name": "double-16-back",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    15.9,
+    1.6
+   ],
+   "bends": 0,
+   "tap": 3,
+   "csk": 4,
+   "edge_in": 208.3,
+   "usd": {
+    "1": 58.57
+   },
+   "in_fit": true
+  },
+  {
+   "name": "double-16-front",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.25,
+   "blank_in": [
+    15.9,
+    1.9
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 3,
+   "edge_in": 207.4,
+   "usd": {
+    "1": 56.21
+   },
+   "in_fit": true
+  },
+  {
+   "name": "double-24-back",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    23.9,
+    1.6
+   ],
+   "bends": 0,
+   "tap": 4,
+   "csk": 7,
+   "edge_in": 316.1,
+   "usd": {
+    "1": 79.18
+   },
+   "in_fit": true
+  },
+  {
+   "name": "double-24-front",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.25,
+   "blank_in": [
+    23.9,
+    1.9
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 4,
+   "edge_in": 314.8,
+   "usd": {
+    "1": 88.53
+   },
+   "in_fit": true
+  },
+  {
+   "name": "double-48-back",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    47.9,
+    1.6
+   ],
+   "bends": 0,
+   "tap": 7,
+   "csk": 12,
+   "edge_in": 628.5,
+   "usd": {
+    "1": 137.86
+   },
+   "in_fit": true
+  },
+  {
+   "name": "double-48-front",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.25,
+   "blank_in": [
+    47.9,
+    1.9
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 7,
+   "edge_in": 637.1,
+   "usd": {
+    "1": 151.56
+   },
+   "in_fit": true
+  },
+  {
+   "name": "drawer",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.075,
+   "blank_in": [
+    25.2,
+    14.8
+   ],
+   "bends": 4,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 404.6,
+   "usd": {
+    "1": 99.55
+   },
+   "in_fit": true
+  },
+  {
+   "name": "drawer-32",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.075,
+   "blank_in": [
+    33.2,
+    14.8
+   ],
+   "bends": 4,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 500.6,
+   "usd": {
+    "1": 113.82
+   },
+   "in_fit": true
+  },
+  {
+   "name": "fork",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    6.9,
+    4.9
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 100.2,
+   "usd": {
+    "1": 36.02
+   },
+   "in_fit": true
+  },
+  {
+   "name": "glass-16",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    27.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 352.1,
+   "usd": {
+    "1": 110.47
+   },
+   "in_fit": true
+  },
+  {
+   "name": "glass-24",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    35.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 460.7,
+   "usd": {
+    "1": 140.78
+   },
+   "in_fit": true
+  },
+  {
+   "name": "glass-32",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    43.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 569.2,
+   "usd": {
+    "1": 168.04
+   },
+   "in_fit": true
+  },
+  {
+   "name": "globe-light",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    6.9,
+    5.6
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 109.6,
+   "usd": {
+    "1": 39.28
+   },
+   "in_fit": true
+  },
+  {
+   "name": "housing-1",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    35.7,
+    9.3
+   ],
+   "bends": 2,
+   "tap": 4,
+   "csk": 0,
+   "edge_in": 260.7,
+   "usd": {
+    "1": 124.89
+   },
+   "in_fit": true
+  },
+  {
+   "name": "housing-1-32",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    43.7,
+    9.3
+   ],
+   "bends": 2,
+   "tap": 4,
+   "csk": 0,
+   "edge_in": 292.7,
+   "usd": {
+    "1": 142.84
+   },
+   "in_fit": true
+  },
+  {
+   "name": "housing-2",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    47.7,
+    9.3
+   ],
+   "bends": 2,
+   "tap": 8,
+   "csk": 0,
+   "edge_in": 312.7,
+   "usd": {
+    "1": 156.41
+   },
+   "in_fit": true
+  },
+  {
+   "name": "housing-3",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    59.7,
+    9.3
+   ],
+   "bends": 2,
+   "tap": 12,
+   "csk": 0,
+   "edge_in": 364.7,
+   "usd": {
+    "1": 186.88
+   },
+   "in_fit": true
+  },
+  {
+   "name": "key-shelf",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    10.9,
+    3.9
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 94.7,
+   "usd": {
+    "1": 39.09
+   },
+   "in_fit": true
+  },
+  {
+   "name": "key-stack",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    0.5,
+    0.3
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 5.0,
+   "usd": {
+    "1": 5.85
+   },
+   "in_fit": true
+  },
+  {
+   "name": "lamp-arm",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    13.4,
+    6.1
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 90.0,
+   "usd": {
+    "1": 33.57
+   },
+   "in_fit": true
+  },
+  {
+   "name": "lamp-shelf-16",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    27.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 304.2,
+   "usd": {
+    "1": 102.91
+   },
+   "in_fit": true
+  },
+  {
+   "name": "lamp-shelf-24",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    35.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 368.2,
+   "usd": {
+    "1": 127.02
+   },
+   "in_fit": true
+  },
+  {
+   "name": "ledge",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.25,
+   "blank_in": [
+    2.6,
+    2.1
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 23.9,
+   "usd": {
+    "1": 11.02
+   },
+   "in_fit": true
+  },
+  {
+   "name": "level-rail-back",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    47.9,
+    0.6
+   ],
+   "bends": 0,
+   "tap": 7,
+   "csk": 6,
+   "edge_in": 413.3,
+   "usd": {
+    "1": 99.23
+   },
+   "in_fit": true
+  },
+  {
+   "name": "level-rail-front",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.25,
+   "blank_in": [
+    47.9,
+    0.9
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 7,
+   "edge_in": 423.5,
+   "usd": {
+    "1": 107.23
+   },
+   "in_fit": true
+  },
+  {
+   "name": "line-light-arm",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    3.4,
+    3.0
+   ],
+   "bends": 1,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 42.2,
+   "usd": {
+    "1": 22.67
+   },
+   "in_fit": true
+  },
+  {
+   "name": "lit-16",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    27.7,
+    9.3
+   ],
+   "bends": 4,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 342.6,
+   "usd": {
+    "1": 116.15
+   },
+   "in_fit": true
+  },
+  {
+   "name": "lit-24",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    35.7,
+    9.3
+   ],
+   "bends": 4,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 438.6,
+   "usd": {
+    "1": 137.92
+   },
+   "in_fit": true
+  },
+  {
+   "name": "lit-32",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    43.7,
+    9.3
+   ],
+   "bends": 4,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 534.6,
+   "usd": {
+    "1": 167.39
+   },
+   "in_fit": true
+  },
+  {
+   "name": "long",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.25,
+   "blank_in": [
+    3.9,
+    2.6
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 32.8,
+   "usd": {
+    "1": 12.38
+   },
+   "in_fit": true
+  },
+  {
+   "name": "long-arm",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.25,
+   "blank_in": [
+    14.4,
+    10.3
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 110.9,
+   "usd": {
+    "1": 63.27
+   },
+   "in_fit": true
+  },
+  {
+   "name": "long-bar-end",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    6.2,
+    4.1
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 1,
+   "edge_in": 51.3,
+   "usd": {
+    "1": 24.09
+   },
+   "in_fit": true
+  },
+  {
+   "name": "monitor-bar",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    33.2,
+    11.8
+   ],
+   "bends": 5,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 520.2,
+   "usd": {
+    "1": 158.08
+   },
+   "in_fit": true
+  },
+  {
+   "name": "picture",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.25,
+   "blank_in": [
+    1.6,
+    1.2
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 15.8,
+   "usd": {
+    "1": 12.53
+   },
+   "in_fit": true
+  },
+  {
+   "name": "picture-light",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    24.9,
+    6.9
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 261.2,
+   "usd": {
+    "1": 83.52
+   },
+   "in_fit": true
+  },
+  {
+   "name": "pots-16",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    27.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 314.1,
+   "usd": {
+    "1": 105.43
+   },
+   "in_fit": true
+  },
+  {
+   "name": "pots-24",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    35.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 407.0,
+   "usd": {
+    "1": 135.59
+   },
+   "in_fit": true
+  },
+  {
+   "name": "pots-32",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    43.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 499.9,
+   "usd": {
+    "1": 161.02
+   },
+   "in_fit": true
+  },
+  {
+   "name": "reading-light",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    5.1,
+    3.3
+   ],
+   "bends": 0,
+   "tap": 2,
+   "csk": 0,
+   "edge_in": 41.5,
+   "usd": {
+    "1": 25.0
+   },
+   "in_fit": true
+  },
+  {
+   "name": "record-24",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    49.7,
+    13.2
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 468.1,
+   "usd": {
+    "1": 203.64
+   },
+   "in_fit": true
+  },
+  {
+   "name": "record-32",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    57.7,
+    13.2
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 532.1,
+   "usd": {
+    "1": 236.6
+   },
+   "in_fit": true
+  },
+  {
+   "name": "ridge-16",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    22.8,
+    7.5
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 220.0,
+   "usd": {
+    "1": 80.64
+   },
+   "in_fit": true
+  },
+  {
+   "name": "ridge-24",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    30.8,
+    7.5
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 283.9,
+   "usd": {
+    "1": 98.73
+   },
+   "in_fit": true
+  },
+  {
+   "name": "ridge-32",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    38.8,
+    7.5
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 348.0,
+   "usd": {
+    "1": 117.19
+   },
+   "in_fit": true
+  },
+  {
+   "name": "short-bar-end",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.25,
+   "blank_in": [
+    3.2,
+    1.1
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 1,
+   "edge_in": 22.1,
+   "usd": {
+    "1": 15.55
+   },
+   "in_fit": true
+  },
+  {
+   "name": "short-bar-end-left",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.25,
+   "blank_in": [
+    3.2,
+    1.1
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 1,
+   "edge_in": 22.1,
+   "usd": {
+    "1": 14.66
+   },
+   "in_fit": true
+  },
+  {
+   "name": "slim-16",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    27.7,
+    5.4
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 238.0,
+   "usd": {
+    "1": 77.15
+   },
+   "in_fit": true
+  },
+  {
+   "name": "slim-24",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    35.7,
+    5.4
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 302.0,
+   "usd": {
+    "1": 94.35
+   },
+   "in_fit": true
+  },
+  {
+   "name": "slim-32",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    43.7,
+    5.4
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 366.0,
+   "usd": {
+    "1": 110.17
+   },
+   "in_fit": true
+  },
+  {
+   "name": "slot-bar-16",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    18.3,
+    3.2
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 182.1,
+   "usd": {
+    "1": 57.92
+   },
+   "in_fit": true
+  },
+  {
+   "name": "slot-bar-24",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    26.3,
+    3.2
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 249.5,
+   "usd": {
+    "1": 73.49
+   },
+   "in_fit": true
+  },
+  {
+   "name": "slot-bar-32",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    34.3,
+    3.2
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 317.0,
+   "usd": {
+    "1": 83.6
+   },
+   "in_fit": true
+  },
+  {
+   "name": "small",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.25,
+   "blank_in": [
+    2.0,
+    1.7
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 19.7,
+   "usd": {
+    "1": 13.82
+   },
+   "in_fit": true
+  },
+  {
+   "name": "standard-16",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    27.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 288.6,
+   "usd": {
+    "1": 103.55
+   },
+   "in_fit": true
+  },
+  {
+   "name": "standard-24",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    35.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 352.6,
+   "usd": {
+    "1": 122.15
+   },
+   "in_fit": true
+  },
+  {
+   "name": "standard-32",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    43.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 416.6,
+   "usd": {
+    "1": 150.86
+   },
+   "in_fit": true
+  },
+  {
+   "name": "step-16",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    27.7,
+    8.9
+   ],
+   "bends": 4,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 312.4,
+   "usd": {
+    "1": 117.85
+   },
+   "in_fit": true
+  },
+  {
+   "name": "step-24",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    35.7,
+    8.9
+   ],
+   "bends": 4,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 408.4,
+   "usd": {
+    "1": 139.15
+   },
+   "in_fit": true
+  },
+  {
+   "name": "step-32",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    43.7,
+    8.9
+   ],
+   "bends": 4,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 504.4,
+   "usd": {
+    "1": 165.03
+   },
+   "in_fit": true
+  },
+  {
+   "name": "tilted-16",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    32.9,
+    12.5
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 323.5,
+   "usd": {
+    "1": 131.24
+   },
+   "in_fit": true
+  },
+  {
+   "name": "tilted-24",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    40.9,
+    12.5
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 387.5,
+   "usd": {
+    "1": 158.75
+   },
+   "in_fit": true
+  },
+  {
+   "name": "tilted-32",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    48.9,
+    12.5
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 451.5,
+   "usd": {
+    "1": 191.86
+   },
+   "in_fit": true
+  },
+  {
+   "name": "turntable-24",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    51.7,
+    16.2
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 512.0,
+   "usd": {
+    "1": 242.62
+   },
+   "in_fit": true
+  },
+  {
+   "name": "tv-mount",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    31.2,
+    18.2
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 586.3,
+   "usd": {
+    "1": 193.9
+   },
+   "in_fit": true
+  },
+  {
+   "name": "upright-16-back",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    15.9,
+    0.6
+   ],
+   "bends": 0,
+   "tap": 3,
+   "csk": 2,
+   "edge_in": 137.2,
+   "usd": {
+    "1": 45.18
+   },
+   "in_fit": true
+  },
+  {
+   "name": "upright-16-front",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.25,
+   "blank_in": [
+    15.9,
+    0.9
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 3,
+   "edge_in": 139.7,
+   "usd": {
+    "1": 43.33
+   },
+   "in_fit": true
+  },
+  {
+   "name": "upright-24-back",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    23.9,
+    0.6
+   ],
+   "bends": 0,
+   "tap": 4,
+   "csk": 3,
+   "edge_in": 206.2,
+   "usd": {
+    "1": 60.53
+   },
+   "in_fit": true
+  },
+  {
+   "name": "upright-24-front",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.25,
+   "blank_in": [
+    23.9,
+    0.9
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 4,
+   "edge_in": 210.7,
+   "usd": {
+    "1": 65.88
+   },
+   "in_fit": true
+  },
+  {
+   "name": "upright-48-back",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    47.9,
+    0.6
+   ],
+   "bends": 0,
+   "tap": 7,
+   "csk": 6,
+   "edge_in": 413.3,
+   "usd": {
+    "1": 98.62
+   },
+   "in_fit": true
+  },
+  {
+   "name": "upright-48-front",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.25,
+   "blank_in": [
+    47.9,
+    0.9
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 7,
+   "edge_in": 423.5,
+   "usd": {
+    "1": 111.91
+   },
+   "in_fit": true
+  },
+  {
+   "name": "wall-washer-16",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    27.6,
+    7.3
+   ],
+   "bends": 4,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 298.8,
+   "usd": {
+    "1": 89.05
+   },
+   "in_fit": true
+  },
+  {
+   "name": "wall-washer-24",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    35.6,
+    7.3
+   ],
+   "bends": 4,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 394.8,
+   "usd": {
+    "1": 111.7
+   },
+   "in_fit": true
+  },
+  {
+   "name": "wall-washer-32",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    43.6,
+    7.3
+   ],
+   "bends": 4,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 490.8,
+   "usd": {
+    "1": 125.88
+   },
+   "in_fit": true
+  },
+  {
+   "name": "wine-16",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    24.5,
+    7.8
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 239.1,
+   "usd": {
+    "1": 83.36
+   },
+   "in_fit": true
+  },
+  {
+   "name": "wine-24",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    32.5,
+    7.8
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 315.2,
+   "usd": {
+    "1": 100.47
+   },
+   "in_fit": true
+  },
+  {
+   "name": "wine-32",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    40.5,
+    7.8
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 391.2,
+   "usd": {
+    "1": 123.34
+   },
+   "in_fit": true
+  },
+  {
+   "name": "with-rail-16",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    27.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 338.0,
+   "usd": {
+    "1": 113.11
+   },
+   "in_fit": true
+  },
+  {
+   "name": "with-rail-24",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    35.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 437.5,
+   "usd": {
+    "1": 144.91
+   },
+   "in_fit": true
+  },
+  {
+   "name": "with-rail-32",
+   "shop": "OSH Cut",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    43.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 536.9,
+   "usd": {
+    "1": 170.87
+   },
+   "in_fit": true
+  },
+  {
+   "name": "plain plate, four holes",
+   "shop": "SendCutSend",
+   "material": "al5052",
+   "t": 0.09,
+   "blank_in": [
+    42.7,
+    13.6
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 225.20000000000002,
+   "usd": {
+    "1": 103.87,
+    "2": 75.98,
+    "10": 71.14
+   },
+   "in_fit": true
+  },
+  {
+   "name": "plain plate, four holes",
+   "shop": "SendCutSend",
+   "material": "al5052",
+   "t": 0.08,
+   "blank_in": [
+    42.7,
+    13.6
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 225.20000000000002,
+   "usd": {
+    "1": 92.22,
+    "2": 64.56,
+    "10": 56.73
+   },
+   "in_fit": true
+  },
+  {
+   "name": "plain plate, four holes",
+   "shop": "SendCutSend",
+   "material": "al5052",
+   "t": 0.08,
+   "blank_in": [
+    42.6,
+    11.8
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 217.60000000000002,
+   "usd": {
+    "1": 80.67,
+    "2": 56.35,
+    "10": 49.62
+   },
+   "in_fit": true
+  },
+  {
+   "name": "plain plate, four holes",
+   "shop": "SendCutSend",
+   "material": "al5052",
+   "t": 0.063,
+   "blank_in": [
+    42.6,
+    11.8
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 217.60000000000002,
+   "usd": {
+    "1": 63.3,
+    "2": 43.25,
+    "10": 38.18
+   },
+   "in_fit": true
+  },
+  {
+   "name": "design B base shelf, folded",
+   "shop": "SendCutSend",
+   "material": "al5052",
+   "t": 0.09,
+   "blank_in": [
+    42.7,
+    13.6
+   ],
+   "bends": 4,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 225.20000000000002,
+   "usd": {
+    "1": 124.4,
+    "2": 86.27,
+    "10": 75.34
+   },
+   "in_fit": true
+  },
+  {
+   "name": "design B pot shelf, folded",
+   "shop": "SendCutSend",
+   "material": "al5052",
+   "t": 0.09,
+   "blank_in": [
+    42.7,
+    13.6
+   ],
+   "bends": 4,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 225.20000000000002,
+   "usd": {
+    "2": 86.13,
+    "10": 76.23
+   },
+   "in_fit": true
+  },
+  {
+   "name": "design B display shelf, folded",
+   "shop": "SendCutSend",
+   "material": "al5052",
+   "t": 0.09,
+   "blank_in": [
+    38.4,
+    12.6
+   ],
+   "bends": 4,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 204.0,
+   "usd": {
+    "2": 77.5,
+    "10": 65.55
+   },
+   "in_fit": true
+  },
+  {
+   "name": "SendCutSend blog example, 5052, cut only",
+   "shop": "SendCutSend",
+   "material": "al5052",
+   "t": 0.063,
+   "blank_in": [
+    9,
+    6.6
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 62.4,
+   "usd": {
+    "1": 18.35
+   },
+   "in_fit": true
+  },
+  {
+   "name": "plain plate 35.9 x 11",
+   "shop": "SendCutSend",
+   "material": "steel",
+   "t": 0.048,
+   "blank_in": [
+    35.9,
+    11
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 187.6,
+   "usd": {
+    "10": 27
+   },
+   "in_fit": false
+  },
+  {
+   "name": "plain plate 35.9 x 11",
+   "shop": "SendCutSend",
+   "material": "galv",
+   "t": 0.048,
+   "blank_in": [
+    35.9,
+    11
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 187.6,
+   "usd": {
+    "10": 32
+   },
+   "in_fit": true
+  },
+  {
+   "name": "plain plate 35.9 x 11",
+   "shop": "SendCutSend",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    35.9,
+    11
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 187.6,
+   "usd": {
+    "10": 61
+   },
+   "in_fit": false
+  },
+  {
+   "name": "Groma shelf, cut only (screenshot)",
+   "shop": "SendCutSend",
+   "material": "steel",
+   "t": 0.188,
+   "blank_in": [
+    35.98,
+    9.1
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0,
+   "edge_in": 250,
+   "usd": {
+    "1": 92.14,
+    "2": 71.87,
+    "10": 45.61
+   },
+   "in_fit": false,
+   "note": "Only the change with quantity was used. Material taken from the brief, outline guessed."
+  }
+ ],
+ "groma_files": {
+  "aligner/aligner": {
+   "edge_in": 162.2,
+   "usd": 52.92,
+   "slow": 24.06,
+   "t": 0.25,
+   "blank_in": [
+    32.0,
+    1.7
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0
+  },
+  "back-plate/back-plate-plain": {
+   "edge_in": 405.7
+  },
+  "back-plate/back-plate": {
+   "edge_in": 413.3,
+   "usd": 98.62,
+   "slow": 32.95,
+   "t": 0.188,
+   "blank_in": [
+    47.9,
+    0.6
+   ],
+   "bends": 0,
+   "tap": 7,
+   "csk": 6
+  },
+  "big-hook/big-hook": {
+   "edge_in": 42.7,
+   "usd": 23.67,
+   "slow": 10.29,
+   "t": 0.25,
+   "blank_in": [
+    4.4,
+    4.4
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0
+  },
+  "bin-strip/bin-strip": {
+   "edge_in": 115.5,
+   "usd": 42.96,
+   "slow": 29.17,
+   "t": 0.075,
+   "blank_in": [
+    18.7,
+    3
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0
+  },
+  "bookend-shelf/bookend-shelf-24-in": {
+   "edge_in": 493.5,
+   "usd": 145.81,
+   "slow": null,
+   "t": 0.188,
+   "blank_in": [
+    45.6,
+    9.3
+   ],
+   "bends": 5,
+   "tap": 0,
+   "csk": 0
+  },
+  "bookend-shelf/bookend-shelf-32-in": {
+   "edge_in": 557.5,
+   "usd": 167.19,
+   "slow": null,
+   "t": 0.188,
+   "blank_in": [
+    53.6,
+    9.3
+   ],
+   "bends": 5,
+   "tap": 0,
+   "csk": 0
+  },
+  "cable-cover/cable-cover": {
+   "edge_in": 88.9
+  },
+  "coat-hook/coat-hook": {
+   "edge_in": 30.7,
+   "usd": 17.96,
+   "slow": 7.29,
+   "t": 0.25,
+   "blank_in": [
+    3.2,
+    2.9
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0
+  },
+  "cord-cleat/cord-cleat": {
+   "edge_in": 27.2,
+   "usd": 15.51,
+   "slow": 6.07,
+   "t": 0.25,
+   "blank_in": [
+    2.9,
+    1.8
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0
+  },
+  "corner-shelf-deep/corner-arm": {
+   "edge_in": 105.5
+  },
+  "corner-shelf-deep/corner-deep": {
+   "edge_in": 452.9
+  },
+  "corner-shelf-l/corner-arm": {
+   "edge_in": 105.5
+  },
+  "corner-shelf-l/corner-l": {
+   "edge_in": 467.5
+  },
+  "corner-shelf-outside/corner-arm-mirrored": {
+   "edge_in": 105.5
+  },
+  "corner-shelf-outside/corner-arm": {
+   "edge_in": 105.5
+  },
+  "corner-shelf-outside/corner-outside": {
+   "edge_in": 438.1
+  },
+  "crate-arms/crate-arm-left": {
+   "edge_in": 180.9,
+   "usd": 112.83,
+   "slow": 78.36,
+   "t": 0.188,
+   "blank_in": [
+    26.2,
+    10.7
+   ],
+   "bends": 3,
+   "tap": 5,
+   "csk": 0
+  },
+  "crate-arms/crate-arm-right-plain": {
+   "edge_in": 182.3
+  },
+  "crate-arms/crate-arm-right": {
+   "edge_in": 183.9,
+   "usd": 117.91,
+   "slow": 78.09,
+   "t": 0.188,
+   "blank_in": [
+    26.2,
+    10.7
+   ],
+   "bends": 3,
+   "tap": 3,
+   "csk": 2
+  },
+  "cross-rail/cross-rail-16-in": {
+   "edge_in": 116.4,
+   "usd": 58.23,
+   "slow": 41.31,
+   "t": 0.25,
+   "blank_in": [
+    18.3,
+    3.2
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0
+  },
+  "cross-rail/cross-rail-24-in": {
+   "edge_in": 148.4,
+   "usd": 72.45,
+   "slow": 48.8,
+   "t": 0.25,
+   "blank_in": [
+    26.3,
+    3.2
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0
+  },
+  "cross-rail/cross-rail-32-in": {
+   "edge_in": 180.4,
+   "usd": 86.65,
+   "slow": 56.28,
+   "t": 0.25,
+   "blank_in": [
+    34.3,
+    3.2
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0
+  },
+  "cup-ring/cup-ring": {
+   "edge_in": 93.7,
+   "usd": 50.85,
+   "slow": 31.78,
+   "t": 0.188,
+   "blank_in": [
+    6.9,
+    3.9
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0
+  },
+  "desk/desk-end-plain": {
+   "edge_in": 141.0
+  },
+  "desk/desk-end": {
+   "edge_in": 145.6,
+   "usd": 104.39,
+   "slow": 63.62,
+   "t": 0.25,
+   "blank_in": [
+    16.4,
+    15.7
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 3
+  },
+  "desk/desk-top": {
+   "edge_in": 189.5
+  },
+  "display-shelf/display-shelf-16-in": {
+   "edge_in": 265.7,
+   "usd": 95.12,
+   "slow": 74.56,
+   "t": 0.188,
+   "blank_in": [
+    23.0,
+    10.7
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "display-shelf/display-shelf-24-in": {
+   "edge_in": 329.7,
+   "usd": 118.63,
+   "slow": 90.98,
+   "t": 0.188,
+   "blank_in": [
+    31.0,
+    10.7
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "display-shelf/display-shelf-32-in": {
+   "edge_in": 393.7,
+   "usd": 141.6,
+   "slow": 107.55,
+   "t": 0.188,
+   "blank_in": [
+    39.0,
+    10.7
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "double-upright-16-in/double-16-back-plain": {
+   "edge_in": 203.2
+  },
+  "double-upright-16-in/double-16-back": {
+   "edge_in": 208.3,
+   "usd": 58.57,
+   "slow": 18.79,
+   "t": 0.188,
+   "blank_in": [
+    15.9,
+    1.6
+   ],
+   "bends": 0,
+   "tap": 3,
+   "csk": 4
+  },
+  "double-upright-16-in/double-16-front-plain": {
+   "edge_in": 204.0
+  },
+  "double-upright-16-in/double-16-front": {
+   "edge_in": 207.4,
+   "usd": 56.21,
+   "slow": 20.91,
+   "t": 0.25,
+   "blank_in": [
+    15.9,
+    1.9
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 3
+  },
+  "double-upright-24-in/double-24-back-plain": {
+   "edge_in": 307.2
+  },
+  "double-upright-24-in/double-24-back": {
+   "edge_in": 316.1,
+   "usd": 79.18,
+   "slow": 25.91,
+   "t": 0.188,
+   "blank_in": [
+    23.9,
+    1.6
+   ],
+   "bends": 0,
+   "tap": 4,
+   "csk": 7
+  },
+  "double-upright-24-in/double-24-front-plain": {
+   "edge_in": 310.3
+  },
+  "double-upright-24-in/double-24-front": {
+   "edge_in": 314.8,
+   "usd": 88.53,
+   "slow": 29.09,
+   "t": 0.25,
+   "blank_in": [
+    23.9,
+    1.9
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 4
+  },
+  "double-upright-48-in/double-48-back-plain": {
+   "edge_in": 613.2
+  },
+  "double-upright-48-in/double-48-back": {
+   "edge_in": 628.5,
+   "usd": 137.86,
+   "slow": 48.4,
+   "t": 0.188,
+   "blank_in": [
+    47.9,
+    1.6
+   ],
+   "bends": 0,
+   "tap": 7,
+   "csk": 12
+  },
+  "double-upright-48-in/double-48-front-plain": {
+   "edge_in": 629.2
+  },
+  "double-upright-48-in/double-48-front": {
+   "edge_in": 637.1,
+   "usd": 151.56,
+   "slow": 54.97,
+   "t": 0.25,
+   "blank_in": [
+    47.9,
+    1.9
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 7
+  },
+  "drawer/drawer-24-in": {
+   "edge_in": 404.6,
+   "usd": 99.55,
+   "slow": null,
+   "t": 0.075,
+   "blank_in": [
+    25.2,
+    14.8
+   ],
+   "bends": 4,
+   "tap": 0,
+   "csk": 0
+  },
+  "drawer/drawer-32-in": {
+   "edge_in": 500.6,
+   "usd": 113.82,
+   "slow": null,
+   "t": 0.075,
+   "blank_in": [
+    33.2,
+    14.8
+   ],
+   "bends": 4,
+   "tap": 0,
+   "csk": 0
+  },
+  "drawer-unit/drawer-unit-32-in": {
+   "edge_in": 292.7,
+   "usd": 142.84,
+   "slow": 95.8,
+   "t": 0.188,
+   "blank_in": [
+    43.7,
+    9.3
+   ],
+   "bends": 2,
+   "tap": 4,
+   "csk": 0
+  },
+  "drawer-unit/housing-one-drawer": {
+   "edge_in": 260.7,
+   "usd": 124.89,
+   "slow": 83.69,
+   "t": 0.188,
+   "blank_in": [
+    35.7,
+    9.3
+   ],
+   "bends": 2,
+   "tap": 4,
+   "csk": 0
+  },
+  "drawer-unit/housing-three-drawers": {
+   "edge_in": 364.7,
+   "usd": 186.88,
+   "slow": 124.79,
+   "t": 0.188,
+   "blank_in": [
+    59.7,
+    9.3
+   ],
+   "bends": 2,
+   "tap": 12,
+   "csk": 0
+  },
+  "drawer-unit/housing-two-drawers": {
+   "edge_in": 312.7,
+   "usd": 156.41,
+   "slow": 105.47,
+   "t": 0.188,
+   "blank_in": [
+    47.7,
+    9.3
+   ],
+   "bends": 2,
+   "tap": 8,
+   "csk": 0
+  },
+  "fork/fork": {
+   "edge_in": 100.2,
+   "usd": 36.02,
+   "slow": 33.18,
+   "t": 0.188,
+   "blank_in": [
+    6.9,
+    4.9
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0
+  },
+  "glass-shelf/glass-shelf-16-in": {
+   "edge_in": 352.1,
+   "usd": 110.47,
+   "slow": 82.05,
+   "t": 0.188,
+   "blank_in": [
+    27.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "glass-shelf/glass-shelf-24-in": {
+   "edge_in": 460.7,
+   "usd": 140.78,
+   "slow": 98.55,
+   "t": 0.188,
+   "blank_in": [
+    35.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "glass-shelf/glass-shelf-32-in": {
+   "edge_in": 569.2,
+   "usd": 168.04,
+   "slow": 115.16,
+   "t": 0.188,
+   "blank_in": [
+    43.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "globe-light/globe-light": {
+   "edge_in": 109.6,
+   "usd": 39.28,
+   "slow": 34.39,
+   "t": 0.188,
+   "blank_in": [
+    6.9,
+    5.6
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0
+  },
+  "joining-key/joining-key": {
+   "edge_in": 5.0,
+   "usd": 5.85,
+   "slow": 4.01,
+   "t": 0.188,
+   "blank_in": [
+    0.5,
+    0.3
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0
+  },
+  "key-shelf/key-shelf": {
+   "edge_in": 94.7,
+   "usd": 39.09,
+   "slow": 34.28,
+   "t": 0.188,
+   "blank_in": [
+    10.9,
+    3.9
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0
+  },
+  "lamp-arm/lamp-arm": {
+   "edge_in": 90.0,
+   "usd": 33.57,
+   "slow": 22.04,
+   "t": 0.188,
+   "blank_in": [
+    13.4,
+    6.1
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0
+  },
+  "lamp-shelf/lamp-shelf-16-in": {
+   "edge_in": 304.2,
+   "usd": 102.91,
+   "slow": 80.11,
+   "t": 0.188,
+   "blank_in": [
+    27.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "lamp-shelf/lamp-shelf-24-in": {
+   "edge_in": 368.2,
+   "usd": 127.02,
+   "slow": 94.88,
+   "t": 0.188,
+   "blank_in": [
+    35.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "ledge/ledge": {
+   "edge_in": 23.9,
+   "usd": 11.02,
+   "slow": 6.09,
+   "t": 0.25,
+   "blank_in": [
+    2.6,
+    2.1
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0
+  },
+  "level-rail/level-rail-back-plain": {
+   "edge_in": 405.7
+  },
+  "level-rail/level-rail-back": {
+   "edge_in": 413.3,
+   "usd": 99.23,
+   "slow": 32.94,
+   "t": 0.188,
+   "blank_in": [
+    47.9,
+    0.6
+   ],
+   "bends": 0,
+   "tap": 7,
+   "csk": 6
+  },
+  "level-rail/level-rail-front-plain": {
+   "edge_in": 415.6
+  },
+  "level-rail/level-rail-front": {
+   "edge_in": 423.5,
+   "usd": 107.23,
+   "slow": 38.17,
+   "t": 0.25,
+   "blank_in": [
+    47.9,
+    0.9
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 7
+  },
+  "line-light/line-light": {
+   "edge_in": 42.2,
+   "usd": 22.67,
+   "slow": 23.58,
+   "t": 0.188,
+   "blank_in": [
+    3.4,
+    3.0
+   ],
+   "bends": 1,
+   "tap": 0,
+   "csk": 0
+  },
+  "lit-shelf/lit-shelf-16-in": {
+   "edge_in": 342.6,
+   "usd": 116.15,
+   "slow": 90.18,
+   "t": 0.188,
+   "blank_in": [
+    27.7,
+    9.3
+   ],
+   "bends": 4,
+   "tap": 0,
+   "csk": 0
+  },
+  "lit-shelf/lit-shelf-24-in": {
+   "edge_in": 438.6,
+   "usd": 137.92,
+   "slow": 108.12,
+   "t": 0.188,
+   "blank_in": [
+    35.7,
+    9.3
+   ],
+   "bends": 4,
+   "tap": 0,
+   "csk": 0
+  },
+  "lit-shelf/lit-shelf-32-in": {
+   "edge_in": 534.6,
+   "usd": 167.39,
+   "slow": 126.3,
+   "t": 0.188,
+   "blank_in": [
+    43.7,
+    9.3
+   ],
+   "bends": 4,
+   "tap": 0,
+   "csk": 0
+  },
+  "long-arm/long-arm": {
+   "edge_in": 110.9,
+   "usd": 63.27,
+   "slow": 40.8,
+   "t": 0.25,
+   "blank_in": [
+    14.4,
+    10.3
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0
+  },
+  "long-bar/long-bar-end-plain": {
+   "edge_in": 49.2
+  },
+  "long-bar/long-bar-end": {
+   "edge_in": 51.3,
+   "usd": 24.09,
+   "slow": 11.84,
+   "t": 0.188,
+   "blank_in": [
+    6.2,
+    4.1
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 1
+  },
+  "long-bar/long-bar-rod-16-in": {
+   "edge_in": 21.5
+  },
+  "long-bar/long-bar-rod-24-in": {
+   "edge_in": 29.5
+  },
+  "long-bar/long-bar-rod-32-in": {
+   "edge_in": 37.5
+  },
+  "long-hook/long-hook": {
+   "edge_in": 32.8,
+   "usd": 12.38,
+   "slow": 7.52,
+   "t": 0.25,
+   "blank_in": [
+    3.9,
+    2.6
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0
+  },
+  "magnet-board/magnet-board-16-in": {
+   "edge_in": 266.1,
+   "usd": 90.71,
+   "slow": 67.32,
+   "t": 0.188,
+   "blank_in": [
+    18.3,
+    10.2
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0
+  },
+  "magnet-board/magnet-board-24-in": {
+   "edge_in": 333.5,
+   "usd": 118.08,
+   "slow": 82.92,
+   "t": 0.188,
+   "blank_in": [
+    26.3,
+    10.2
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0
+  },
+  "magnet-board/magnet-board-32-in": {
+   "edge_in": 401.0,
+   "usd": 143.1,
+   "slow": 98.44,
+   "t": 0.188,
+   "blank_in": [
+    34.3,
+    10.2
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0
+  },
+  "picture-hook/picture-hook": {
+   "edge_in": 15.8,
+   "usd": 12.53,
+   "slow": 4.92,
+   "t": 0.25,
+   "blank_in": [
+    1.6,
+    1.2
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0
+  },
+  "picture-light/picture-light": {
+   "edge_in": 261.2,
+   "usd": 83.52,
+   "slow": 65.4,
+   "t": 0.188,
+   "blank_in": [
+    24.9,
+    6.9
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "pot-shelf/pot-shelf-16-in": {
+   "edge_in": 314.1,
+   "usd": 105.43,
+   "slow": 80.7,
+   "t": 0.188,
+   "blank_in": [
+    27.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "pot-shelf/pot-shelf-24-in": {
+   "edge_in": 407.0,
+   "usd": 135.59,
+   "slow": 96.73,
+   "t": 0.188,
+   "blank_in": [
+    35.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "pot-shelf/pot-shelf-32-in": {
+   "edge_in": 499.9,
+   "usd": 161.02,
+   "slow": 112.81,
+   "t": 0.188,
+   "blank_in": [
+    43.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "reading-light/reading-light": {
+   "edge_in": 41.5,
+   "usd": 25.0,
+   "slow": 10.01,
+   "t": 0.188,
+   "blank_in": [
+    5.1,
+    3.3
+   ],
+   "bends": 0,
+   "tap": 2,
+   "csk": 0
+  },
+  "record-shelf/record-shelf-24-in": {
+   "edge_in": 468.1,
+   "usd": 203.64,
+   "slow": 154.61,
+   "t": 0.188,
+   "blank_in": [
+    49.7,
+    13.2
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "record-shelf/record-shelf-32-in": {
+   "edge_in": 532.1,
+   "usd": 236.6,
+   "slow": 175.2,
+   "t": 0.188,
+   "blank_in": [
+    57.7,
+    13.2
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "ridge-shelf/ridge-shelf-16-in": {
+   "edge_in": 220.0,
+   "usd": 80.64,
+   "slow": 62.31,
+   "t": 0.188,
+   "blank_in": [
+    22.8,
+    7.5
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "ridge-shelf/ridge-shelf-24-in": {
+   "edge_in": 283.9,
+   "usd": 98.73,
+   "slow": 74.87,
+   "t": 0.188,
+   "blank_in": [
+    30.8,
+    7.5
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "ridge-shelf/ridge-shelf-32-in": {
+   "edge_in": 348.0,
+   "usd": 117.19,
+   "slow": 87.54,
+   "t": 0.188,
+   "blank_in": [
+    38.8,
+    7.5
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "screen-bar/screen-bar": {
+   "edge_in": 520.2,
+   "usd": 158.08,
+   "slow": null,
+   "t": 0.188,
+   "blank_in": [
+    33.2,
+    11.8
+   ],
+   "bends": 5,
+   "tap": 0,
+   "csk": 0
+  },
+  "screen-bar-for-a-cable-cover/screen-bar-for-a-cable-cover": {
+   "edge_in": 525.4
+  },
+  "shelf-with-a-rail/shelf-with-a-rail-16-in": {
+   "edge_in": 338.0,
+   "usd": 113.11,
+   "slow": 86.53,
+   "t": 0.188,
+   "blank_in": [
+    27.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "shelf-with-a-rail/shelf-with-a-rail-24-in": {
+   "edge_in": 437.5,
+   "usd": 144.91,
+   "slow": 104.02,
+   "t": 0.188,
+   "blank_in": [
+    35.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "shelf-with-a-rail/shelf-with-a-rail-32-in": {
+   "edge_in": 536.9,
+   "usd": 170.87,
+   "slow": 121.56,
+   "t": 0.188,
+   "blank_in": [
+    43.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "short-bar/short-bar-end-left-plain": {
+   "edge_in": 21.0
+  },
+  "short-bar/short-bar-end-left": {
+   "edge_in": 22.1,
+   "usd": 14.66,
+   "slow": 5.47,
+   "t": 0.25,
+   "blank_in": [
+    3.2,
+    1.1
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 1
+  },
+  "short-bar/short-bar-end-right-plain": {
+   "edge_in": 21.0
+  },
+  "short-bar/short-bar-end-right": {
+   "edge_in": 22.1,
+   "usd": 15.55,
+   "slow": 5.65,
+   "t": 0.25,
+   "blank_in": [
+    3.2,
+    1.1
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 1
+  },
+  "short-bar/short-bar-rod": {
+   "edge_in": 21.6
+  },
+  "slide-on-bookend/slide-on-bookend": {
+   "edge_in": 84.8
+  },
+  "slim-shelf/slim-shelf-16-in": {
+   "edge_in": 238.0,
+   "usd": 77.15,
+   "slow": 58.87,
+   "t": 0.188,
+   "blank_in": [
+    27.7,
+    5.4
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "slim-shelf/slim-shelf-24-in": {
+   "edge_in": 302.0,
+   "usd": 94.35,
+   "slow": 68.51,
+   "t": 0.188,
+   "blank_in": [
+    35.7,
+    5.4
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "slim-shelf/slim-shelf-32-in": {
+   "edge_in": 366.0,
+   "usd": 110.17,
+   "slow": 80.58,
+   "t": 0.188,
+   "blank_in": [
+    43.7,
+    5.4
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "slot-bar/slot-bar-16-in": {
+   "edge_in": 182.1,
+   "usd": 57.92,
+   "slow": 40.92,
+   "t": 0.188,
+   "blank_in": [
+    18.3,
+    3.2
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0
+  },
+  "slot-bar/slot-bar-24-in": {
+   "edge_in": 249.5,
+   "usd": 73.49,
+   "slow": 47.99,
+   "t": 0.188,
+   "blank_in": [
+    26.3,
+    3.2
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0
+  },
+  "slot-bar/slot-bar-32-in": {
+   "edge_in": 317.0,
+   "usd": 83.6,
+   "slow": 55.07,
+   "t": 0.188,
+   "blank_in": [
+    34.3,
+    3.2
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0
+  },
+  "small-hook/small-hook": {
+   "edge_in": 19.7,
+   "usd": 13.82,
+   "slow": 5.26,
+   "t": 0.25,
+   "blank_in": [
+    2.0,
+    1.7
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 0
+  },
+  "step-shelf/step-shelf-16-in": {
+   "edge_in": 312.4,
+   "usd": 117.85,
+   "slow": 91.93,
+   "t": 0.188,
+   "blank_in": [
+    27.7,
+    8.9
+   ],
+   "bends": 4,
+   "tap": 0,
+   "csk": 0
+  },
+  "step-shelf/step-shelf-24-in": {
+   "edge_in": 408.4,
+   "usd": 139.15,
+   "slow": 110.71,
+   "t": 0.188,
+   "blank_in": [
+    35.7,
+    8.9
+   ],
+   "bends": 4,
+   "tap": 0,
+   "csk": 0
+  },
+  "step-shelf/step-shelf-32-in": {
+   "edge_in": 504.4,
+   "usd": 165.03,
+   "slow": 129.75,
+   "t": 0.188,
+   "blank_in": [
+    43.7,
+    8.9
+   ],
+   "bends": 4,
+   "tap": 0,
+   "csk": 0
+  },
+  "thin-screen-bar/thin-screen-bar": {
+   "edge_in": 384.8
+  },
+  "thin-screen-bar-for-a-cable-cover/thin-screen-bar-for-a-cable-cover": {
+   "edge_in": 391.3
+  },
+  "tilted-shelf/tilted-shelf-16-in": {
+   "edge_in": 323.5,
+   "usd": 131.24,
+   "slow": 101.69,
+   "t": 0.188,
+   "blank_in": [
+    32.9,
+    12.5
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "tilted-shelf/tilted-shelf-24-in": {
+   "edge_in": 387.5,
+   "usd": 158.75,
+   "slow": 121.32,
+   "t": 0.188,
+   "blank_in": [
+    40.9,
+    12.5
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "tilted-shelf/tilted-shelf-32-in": {
+   "edge_in": 451.5,
+   "usd": 191.86,
+   "slow": 144.09,
+   "t": 0.188,
+   "blank_in": [
+    48.9,
+    12.5
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "turntable-shelf/turntable-shelf-24-in": {
+   "edge_in": 512.0,
+   "usd": 242.62,
+   "slow": 187.13,
+   "t": 0.188,
+   "blank_in": [
+    51.7,
+    16.2
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "tv-mount/tv-mount": {
+   "edge_in": 586.3,
+   "usd": 193.9,
+   "slow": 127.46,
+   "t": 0.188,
+   "blank_in": [
+    31.2,
+    18.2
+   ],
+   "bends": 2,
+   "tap": 0,
+   "csk": 0
+  },
+  "two-way-shelf/two-way-shelf-16-in": {
+   "edge_in": 288.6,
+   "usd": 103.55,
+   "slow": 77.0,
+   "t": 0.188,
+   "blank_in": [
+    27.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "two-way-shelf/two-way-shelf-24-in": {
+   "edge_in": 352.6,
+   "usd": 122.15,
+   "slow": 91.31,
+   "t": 0.188,
+   "blank_in": [
+    35.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "two-way-shelf/two-way-shelf-32-in": {
+   "edge_in": 416.6,
+   "usd": 150.86,
+   "slow": 113.44,
+   "t": 0.188,
+   "blank_in": [
+    43.7,
+    9.3
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "upright-16-in/back-16-plain": {
+   "edge_in": 134.7
+  },
+  "upright-16-in/back-16": {
+   "edge_in": 137.2,
+   "usd": 45.18,
+   "slow": 14.01,
+   "t": 0.188,
+   "blank_in": [
+    15.9,
+    0.6
+   ],
+   "bends": 0,
+   "tap": 3,
+   "csk": 2
+  },
+  "upright-16-in/front-16-plain": {
+   "edge_in": 136.3
+  },
+  "upright-16-in/front-16": {
+   "edge_in": 139.7,
+   "usd": 43.33,
+   "slow": 15.7,
+   "t": 0.25,
+   "blank_in": [
+    15.9,
+    0.9
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 3
+  },
+  "upright-24-in/back-24-plain": {
+   "edge_in": 202.4
+  },
+  "upright-24-in/back-24": {
+   "edge_in": 206.2,
+   "usd": 60.53,
+   "slow": 18.39,
+   "t": 0.188,
+   "blank_in": [
+    23.9,
+    0.6
+   ],
+   "bends": 0,
+   "tap": 4,
+   "csk": 3
+  },
+  "upright-24-in/front-24-plain": {
+   "edge_in": 206.2
+  },
+  "upright-24-in/front-24": {
+   "edge_in": 210.7,
+   "usd": 65.88,
+   "slow": 20.91,
+   "t": 0.25,
+   "blank_in": [
+    23.9,
+    0.9
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 4
+  },
+  "upright-48-in/upright-48-in-plain": {
+   "edge_in": 415.6
+  },
+  "upright-48-in/upright-48-in": {
+   "edge_in": 423.5,
+   "usd": 111.91,
+   "slow": 38.06,
+   "t": 0.25,
+   "blank_in": [
+    47.9,
+    0.9
+   ],
+   "bends": 0,
+   "tap": 0,
+   "csk": 7
+  },
+  "valley-shelf/valley-shelf-16-in": {
+   "edge_in": 265.9
+  },
+  "valley-shelf/valley-shelf-24-in": {
+   "edge_in": 298.1
+  },
+  "valley-shelf/valley-shelf-32-in": {
+   "edge_in": 330.4
+  },
+  "wall-washer/wall-washer-16-in": {
+   "edge_in": 298.8,
+   "usd": 89.05,
+   "slow": 70.97,
+   "t": 0.188,
+   "blank_in": [
+    27.6,
+    7.3
+   ],
+   "bends": 4,
+   "tap": 0,
+   "csk": 0
+  },
+  "wall-washer/wall-washer-24-in": {
+   "edge_in": 394.8,
+   "usd": 111.7,
+   "slow": 83.86,
+   "t": 0.188,
+   "blank_in": [
+    35.6,
+    7.3
+   ],
+   "bends": 4,
+   "tap": 0,
+   "csk": 0
+  },
+  "wall-washer/wall-washer-32-in": {
+   "edge_in": 490.8,
+   "usd": 125.88,
+   "slow": 99.81,
+   "t": 0.188,
+   "blank_in": [
+    43.6,
+    7.3
+   ],
+   "bends": 4,
+   "tap": 0,
+   "csk": 0
+  },
+  "wine-shelf/wine-shelf-16-in": {
+   "edge_in": 239.1,
+   "usd": 83.36,
+   "slow": 64.22,
+   "t": 0.188,
+   "blank_in": [
+    24.5,
+    7.8
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "wine-shelf/wine-shelf-24-in": {
+   "edge_in": 315.2,
+   "usd": 100.47,
+   "slow": 77.09,
+   "t": 0.188,
+   "blank_in": [
+    32.5,
+    7.8
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "wine-shelf/wine-shelf-32-in": {
+   "edge_in": 391.2,
+   "usd": 123.34,
+   "slow": 90.08,
+   "t": 0.188,
+   "blank_in": [
+    40.5,
+    7.8
+   ],
+   "bends": 3,
+   "tap": 0,
+   "csk": 0
+  },
+  "wire-clip/wire-clip-left": {
+   "edge_in": 13.3
+  },
+  "wire-clip/wire-clip-right": {
+   "edge_in": 13.3
+  },
+  "ash-shelf/side-left-16-in": {
+   "edge_in": 70.1
+  },
+  "ash-shelf/side-left-24-in": {
+   "edge_in": 70.1
+  },
+  "ash-shelf/side-left-32-in": {
+   "edge_in": 70.1
+  },
+  "ash-shelf/side-right-16-in": {
+   "edge_in": 70.1
+  },
+  "ash-shelf/side-right-24-in": {
+   "edge_in": 70.1
+  },
+  "ash-shelf/side-right-32-in": {
+   "edge_in": 70.1
+  },
+  "ash-shelf/wood-16-in": {
+   "edge_in": 166.0
+  },
+  "ash-shelf/wood-24-in": {
+   "edge_in": 230.0
+  },
+  "ash-shelf/wood-32-in": {
+   "edge_in": 294.0
+  },
+  "cabinet-drop-front/divider": {
+   "edge_in": 118.5
+  },
+  "cabinet-drop-front/drop-floor": {
+   "edge_in": 134.4
+  },
+  "cabinet-drop-front/drop-front": {
+   "edge_in": 276.8
+  },
+  "cabinet-drop-front/shell-drop": {
+   "edge_in": 324.1
+  },
+  "cabinet-lift-up/flap-hung": {
+   "edge_in": 144.4
+  },
+  "cabinet-lift-up/floor": {
+   "edge_in": 134.9
+  },
+  "cabinet-lift-up/shell-flap": {
+   "edge_in": 324.1
+  },
+  "cabinet-sliding/floor-to-front": {
+   "edge_in": 138.0
+  },
+  "cabinet-sliding/shell-track": {
+   "edge_in": 322.2
+  },
+  "cabinet-sliding/slide-panel-front": {
+   "edge_in": 108.8
+  },
+  "cabinet-sliding/slide-panel-rear": {
+   "edge_in": 108.8
+  },
+  "cabinet-tip-out-bins/bin": {
+   "edge_in": 392.5
+  },
+  "cabinet-tip-out-bins/floor-to-front": {
+   "edge_in": 138.0
+  },
+  "cabinet-tip-out-bins/shell-bins": {
+   "edge_in": 327.6
+  },
+  "cabinet-two-doors/door-shelf": {
+   "edge_in": 261.3
+  },
+  "cabinet-two-doors/floor-doors": {
+   "edge_in": 145.2
+  },
+  "cabinet-two-doors/gap-door-left": {
+   "edge_in": 234.7
+  },
+  "cabinet-two-doors/gap-door-right": {
+   "edge_in": 234.7
+  },
+  "cabinet-two-doors/shell-steel-doors": {
+   "edge_in": 412.2
+  },
+  "open-cabinet/floor": {
+   "edge_in": 134.9
+  },
+  "open-cabinet/shell-cubby": {
+   "edge_in": 319.2
+  }
+ }
+}

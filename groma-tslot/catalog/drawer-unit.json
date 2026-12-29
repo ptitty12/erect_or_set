@@ -1,0 +1,303 @@
+{
+ "slug": "drawer-unit",
+ "name": "Drawer unit",
+ "group": "storage",
+ "line": "A steel housing between two posts that holds one, two or three drawers on slides.",
+ "groma": "drawer-unit",
+ "fit": "bolt-on",
+ "also_fits": [
+  "hook-strip"
+ ],
+ "material": "Mild steel, 3/16 in",
+ "process": "laser cut, 2 bends, tapped M4, zinc plated",
+ "changes": [
+  "The hooks are cut off.",
+  "Both end panels run back beside the posts as flat tabs, with 0.28 in holes for 1/4-20 bolts into the side slots. The two and three drawer units have three small tabs an end.",
+  "The housing is 0.34 in narrower than Groma's in the same bay, so it fits between the posts. The plain metal near each end was taken out; every hole and cutout keeps its place from the middle. The drawer shrinks by the same amount.",
+  "The 37 in size is new."
+ ],
+ "warning": "The 37 in size is wider than anything Groma drew. That span has not been tested. A closed drawer stays behind the front feet, but an open one reaches about 17.7 in from the wall, 3.7 in past them. A full open drawer pulls the wall forward. Keep the tethers on, and open one drawer at a time.",
+ "notes": "A 1/16 in washer goes on each bolt between the end panel and the post, to fill the gap there. Without it, tightening bends the panel. Order the drawers separately, in the same bay size. The slides, 200 mm, one pair a drawer, are listed here and not with the drawer. The M4 press-in nuts go in the drawers and are listed there; the holes in this housing are tapped. Each part lists its own four screws a drawer. The bolts sit behind the drawer, so take the drawer out to reach them. Nothing here has been built or load tested.",
+ "sizes": {
+  "24": {
+   "files": [
+    {
+     "path": "parts/drawer-unit/drawer-unit-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      35.65,
+      8.98
+     ],
+     "bends": 2,
+     "holes_tapped": 4,
+     "countersinks": 0,
+     "weight_lb": 15.9
+    }
+   ],
+   "size_in": [
+    22.88,
+    8.98,
+    6.7
+   ],
+   "front_from_wall_in": 9.78,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "drawer-slides-200mm-pair",
+     "qty": 1
+    },
+    {
+     "id": "screw-m4x6-button",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 22.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 56.03,
+    "ok": true,
+    "changed_features_in3": 0.00245,
+    "bolt_spacing_in": 5.2,
+    "slide_room_each_side_in": 0.5,
+    "drawer_overlap_in3": 0.0,
+    "groma_slide_room_in": 0.5
+   }
+  },
+  "24-two-drawers": {
+   "files": [
+    {
+     "path": "parts/drawer-unit/drawer-unit-two-drawers-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      47.65,
+      8.98
+     ],
+     "bends": 2,
+     "holes_tapped": 8,
+     "countersinks": 0,
+     "weight_lb": 20.9
+    }
+   ],
+   "size_in": [
+    22.88,
+    8.98,
+    12.7
+   ],
+   "front_from_wall_in": 9.78,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 6
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 6
+    },
+    {
+     "id": "drawer-slides-200mm-pair",
+     "qty": 2
+    },
+    {
+     "id": "screw-m4x6-button",
+     "qty": 8
+    }
+   ],
+   "check": {
+    "width": 22.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 73.56,
+    "ok": true,
+    "changed_features_in3": 0.00245,
+    "bolt_spacing_in": 11.2,
+    "slide_room_each_side_in": 0.5,
+    "drawer_overlap_in3": 0.0,
+    "groma_slide_room_in": 0.5
+   }
+  },
+  "24-three-drawers": {
+   "files": [
+    {
+     "path": "parts/drawer-unit/drawer-unit-three-drawers-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      59.65,
+      8.98
+     ],
+     "bends": 2,
+     "holes_tapped": 12,
+     "countersinks": 0,
+     "weight_lb": 26.0
+    }
+   ],
+   "size_in": [
+    22.88,
+    8.98,
+    18.7
+   ],
+   "front_from_wall_in": 9.78,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 6
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 6
+    },
+    {
+     "id": "drawer-slides-200mm-pair",
+     "qty": 3
+    },
+    {
+     "id": "screw-m4x6-button",
+     "qty": 12
+    }
+   ],
+   "check": {
+    "width": 22.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 91.71,
+    "ok": true,
+    "changed_features_in3": 0.00245,
+    "bolt_spacing_in": 17.2,
+    "slide_room_each_side_in": 0.5,
+    "drawer_overlap_in3": 0.0,
+    "groma_slide_room_in": 0.5
+   }
+  },
+  "32": {
+   "files": [
+    {
+     "path": "parts/drawer-unit/drawer-unit-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      43.65,
+      8.98
+     ],
+     "bends": 2,
+     "holes_tapped": 4,
+     "countersinks": 0,
+     "weight_lb": 19.3
+    }
+   ],
+   "size_in": [
+    30.88,
+    8.98,
+    6.7
+   ],
+   "front_from_wall_in": 9.78,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "drawer-slides-200mm-pair",
+     "qty": 1
+    },
+    {
+     "id": "screw-m4x6-button",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 30.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 68.14,
+    "ok": true,
+    "changed_features_in3": 0.00335,
+    "bolt_spacing_in": 5.2,
+    "slide_room_each_side_in": 0.5,
+    "drawer_overlap_in3": 0.0,
+    "groma_slide_room_in": 0.5
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/drawer-unit/drawer-unit-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      48.65,
+      8.98
+     ],
+     "bends": 2,
+     "holes_tapped": 4,
+     "countersinks": 0,
+     "weight_lb": 21.5
+    }
+   ],
+   "size_in": [
+    35.88,
+    8.98,
+    6.7
+   ],
+   "front_from_wall_in": 9.78,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "drawer-slides-200mm-pair",
+     "qty": 1
+    },
+    {
+     "id": "screw-m4x6-button",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 35.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 75.71,
+    "ok": true,
+    "changed_features_in3": 0.00339,
+    "bolt_spacing_in": 5.2,
+    "slide_room_each_side_in": 0.5,
+    "drawer_overlap_in3": 0.0,
+    "groma_slide_room_in": 0.5
+   }
+  }
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "slug": "under-desk-drawer",
+ "name": "Under-desk drawer",
+ "group": "desk",
+ "line": "One or two steel drawers that hang under the side part of our desk and open toward the chair.",
+ "groma": "drawer-unit",
+ "fit": "bolt-on",
+ "also_fits": [],
+ "material": "Mild steel, 3/16 in housing and 0.075 in drawer",
+ "process": "laser cut, 2 and 4 bends, tapped M4, press-in nuts, zinc plated",
+ "changes": [
+  "Groma's 24 in housing with the hooks cut off and four 0.28 in holes in its top. The width has not changed, so Groma's own 24 in drawer fits.",
+  "It bolts up into the bottom slots of two bars: the desk's own jut rail nearest the chair, and one new 39 in bar beside it, 6 in away middle to middle, with a corner bracket at each end."
+ ],
+ "warning": "The steel and what is in the drawers hang from the desk's rails, which nobody has checked for this. Open drawers pull that side of the desk down.",
+ "notes": "Where it fits: under the jut, 24 in of the 39 in rail between the desk's front rail and end rail. Its underside is 19.8 in above the floor with one drawer and 13.8 in with two, so knees and chair arms do not go under it. Where it does not fit: between the two long arms under the main top. It would fill the only knee space, and a front leg stands in the way of a full-width drawer. The drawers are Groma's, 8 in front to back. A deeper one needs longer slides, and Groma gives no drawer holes for those. The corner plates were checked as simple shapes. Nothing here has been built or load tested.",
+ "sizes": {
+  "one-drawer": {
+   "files": [
+    {
+     "path": "parts/under-desk-drawer/under-desk-drawer-housing-one.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      35.99,
+      8.07
+     ],
+     "bends": 2,
+     "holes_tapped": 4,
+     "countersinks": 0,
+     "weight_lb": 15.4
+    },
+    {
+     "path": "groma/parts/drawer/drawer-24-in.step",
+     "qty": 1,
+     "source": "groma",
+     "material": "steel-0.075",
+     "blank_in": [
+      25.58,
+      14.84
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 7.6
+    }
+   ],
+   "size_in": [
+    23.22,
+    8.07,
+    6.7
+   ],
+   "front_from_wall_in": null,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "bar-1010-per-in",
+     "qty": 39
+    },
+    {
+     "id": "corner-bracket-10s",
+     "qty": 2
+    },
+    {
+     "id": "drawer-slides-200mm-pair",
+     "qty": 1
+    },
+    {
+     "id": "screw-m4x6-button",
+     "qty": 8
+    },
+    {
+     "id": "nut-m4-press-in",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 23.219,
+    "solids": 1,
+    "valid": true,
+    "desk_overlap_in3": 0.0,
+    "open_drawer_overlap_in3": 0.0,
+    "bolt_head_overlap_in3": 7e-05,
+    "bolt_rows_off_bar_middle_in": 0.0,
+    "changed_features_in3": 0.0,
+    "slide_room_each_side_in": 0.5,
+    "drawer_overlap_in3": 0.0,
+    "underside_from_floor_in": 19.8,
+    "volume_in3": 54.45,
+    "ok": true
+   }
+  },
+  "two-drawers": {
+   "files": [
+    {
+     "path": "parts/under-desk-drawer/under-desk-drawer-housing-two.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      47.99,
+      8.07
+     ],
+     "bends": 2,
+     "holes_tapped": 8,
+     "countersinks": 0,
+     "weight_lb": 20.6
+    },
+    {
+     "path": "groma/parts/drawer/drawer-24-in.step",
+     "qty": 2,
+     "source": "groma",
+     "material": "steel-0.075",
+     "blank_in": [
+      25.58,
+      14.84
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 7.6
+    }
+   ],
+   "size_in": [
+    23.22,
+    8.07,
+    12.7
+   ],
+   "front_from_wall_in": null,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "bar-1010-per-in",
+     "qty": 39
+    },
+    {
+     "id": "corner-bracket-10s",
+     "qty": 2
+    },
+    {
+     "id": "drawer-slides-200mm-pair",
+     "qty": 2
+    },
+    {
+     "id": "screw-m4x6-button",
+     "qty": 16
+    },
+    {
+     "id": "nut-m4-press-in",
+     "qty": 8
+    }
+   ],
+   "check": {
+    "width": 23.219,
+    "solids": 1,
+    "valid": true,
+    "desk_overlap_in3": 0.0,
+    "open_drawer_overlap_in3": 0.0,
+    "bolt_head_overlap_in3": 7e-05,
+    "bolt_rows_off_bar_middle_in": 0.0,
+    "changed_features_in3": 0.0,
+    "slide_room_each_side_in": 0.5,
+    "drawer_overlap_in3": 0.0,
+    "underside_from_floor_in": 13.8,
+    "volume_in3": 72.59,
+    "ok": true
+   }
+  }
+ }
+}

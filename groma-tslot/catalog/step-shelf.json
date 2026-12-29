@@ -1,0 +1,230 @@
+{
+ "slug": "step-shelf",
+ "name": "Step shelf",
+ "group": "shelves",
+ "line": "A shelf on two levels, 3 in apart.",
+ "groma": "step-shelf",
+ "fit": "bolt-on",
+ "also_fits": [
+  "hook-strip"
+ ],
+ "material": "Mild steel, 3/16 in",
+ "process": "laser cut, 4 bends, zinc plated",
+ "changes": [
+  "Hooks cut off",
+  "Both end panels carried back 0.9 in beside the posts, with two bolt holes each, 4 in apart. Same flat piece, no new bend",
+  "0.17 in of plain steel taken out near each end, so it fits between the posts",
+  "37 in: made from Groma's 32 in shelf by adding plain steel"
+ ],
+ "warning": "The 37 in size is a longer span than Groma drew. It has not been load tested, and will bend more than the 32 in one under the same load.",
+ "notes": "There is 0.06 in of air between each end and the post. Put a 1/16 in washer on each bolt, between panel and post, so tightening does not bend the panel. Nobody has built or load tested this part. The upper bolts sit behind the shelf's back edge: reach them with a short hex key from the side, before the shelf is loaded.",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/step-shelf/step-shelf-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      43.6,
+      11.3
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 18.4
+    }
+   ],
+   "size_in": [
+    30.88,
+    8.54,
+    6.7
+   ],
+   "front_from_wall_in": 9.3,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 30.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 64.85,
+    "ok": true,
+    "holes_native": 0,
+    "holes_ours": 4,
+    "depth_and_height_kept": true,
+    "extra_faces_at_joints": 0,
+    "differs_from_groma_in3": 0.0,
+    "bolt_head_overlap_in3": 0.0,
+    "healed": false,
+    "groma_part_on_hook_strip_overlap_in3": 0.0,
+    "failed": []
+   }
+  },
+  "24": {
+   "files": [
+    {
+     "path": "parts/step-shelf/step-shelf-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      35.6,
+      11.3
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 14.0
+    }
+   ],
+   "size_in": [
+    22.88,
+    8.54,
+    6.7
+   ],
+   "front_from_wall_in": 9.3,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 22.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 49.22,
+    "ok": true,
+    "holes_native": 0,
+    "holes_ours": 4,
+    "depth_and_height_kept": true,
+    "extra_faces_at_joints": 0,
+    "differs_from_groma_in3": 0.0,
+    "bolt_head_overlap_in3": 0.0,
+    "healed": false,
+    "groma_part_on_hook_strip_overlap_in3": 0.0,
+    "failed": []
+   }
+  },
+  "16": {
+   "files": [
+    {
+     "path": "parts/step-shelf/step-shelf-16-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      27.6,
+      11.3
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 9.5
+    }
+   ],
+   "size_in": [
+    14.88,
+    8.54,
+    6.7
+   ],
+   "front_from_wall_in": 9.3,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 14.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 33.59,
+    "ok": true,
+    "holes_native": 0,
+    "holes_ours": 4,
+    "depth_and_height_kept": true,
+    "extra_faces_at_joints": 0,
+    "differs_from_groma_in3": 0.0,
+    "bolt_head_overlap_in3": 0.0,
+    "healed": false,
+    "groma_part_on_hook_strip_overlap_in3": 0.0,
+    "failed": []
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/step-shelf/step-shelf-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      48.6,
+      11.3
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 21.2
+    }
+   ],
+   "size_in": [
+    35.88,
+    8.54,
+    6.7
+   ],
+   "front_from_wall_in": 9.3,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 35.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 74.62,
+    "ok": true,
+    "holes_native": 0,
+    "holes_ours": 4,
+    "depth_and_height_kept": true,
+    "extra_faces_at_joints": 0,
+    "differs_from_groma_in3": 0.0,
+    "bolt_head_overlap_in3": 0.0,
+    "healed": false,
+    "failed": []
+   }
+  }
+ }
+}

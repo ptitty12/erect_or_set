@@ -1,0 +1,350 @@
+{
+ "slug": "shelf-with-a-rail",
+ "name": "Shelf with a rail",
+ "group": "shelves",
+ "line": "A shelf with a row of slots along its back edge for Groma hooks.",
+ "groma": "shelf-with-a-rail",
+ "fit": "bolt-on",
+ "also_fits": [
+  "hook-strip"
+ ],
+ "material": "Mild steel, 3/16 in",
+ "process": "laser cut, 3 bends, zinc plated",
+ "changes": [
+  "Hooks cut off",
+  "Both end panels carried back 0.9 in beside the posts, with two bolt holes each, 4 in apart. Same flat piece, no new bend",
+  "0.17 in of plain steel taken out near each end, so it fits between the posts",
+  "37 in: made from the 32 in shelf with five more hook slots at the same spacing"
+ ],
+ "warning": "The 37 in size is a longer span than Groma drew. It has not been load tested, and will bend more than the 32 in one under the same load.",
+ "notes": "Slots: 27 in the 32 in size, 19 in 24, 11 in 16, 32 in 37, all 1 in apart. Groma's coat hook was placed in every slot in CAD, resting on the slot's lower edge, and touches neither shelf, posts nor bolt heads. Other hooks were not tried. The slotted edge hides the upper bolts, so fit those before the hooks. There is 0.06 in of air between each end and the post. Put a 1/16 in washer on each bolt, between panel and post, so tightening does not bend the panel. Nobody has built or load tested this part. The upper bolts sit behind the shelf's back edge: reach them with a short hex key from the side, before the shelf is loaded.",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/shelf-with-a-rail/shelf-with-a-rail-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      43.6,
+      10.1
+     ],
+     "bends": 3,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 18.1
+    }
+   ],
+   "size_in": [
+    30.88,
+    8.98,
+    6.7
+   ],
+   "front_from_wall_in": 9.8,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 30.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 63.82,
+    "ok": true,
+    "holes_native": 27,
+    "holes_ours": 31,
+    "depth_and_height_kept": true,
+    "extra_faces_at_joints": 0,
+    "differs_from_groma_in3": 0.0,
+    "bolt_head_overlap_in3": 0.0,
+    "healed": false,
+    "features_native": 27,
+    "features_ours": 27,
+    "feature_x": [
+     -13.0,
+     -12.0,
+     -11.0,
+     -10.0,
+     -9.0,
+     -8.0,
+     -7.0,
+     -6.0,
+     -5.0,
+     -4.0,
+     -3.0,
+     -2.0,
+     -1.0,
+     0.0,
+     1.0,
+     2.0,
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0,
+     9.0,
+     10.0,
+     11.0,
+     12.0,
+     13.0
+    ],
+    "evenly_spaced": true,
+    "centred": true,
+    "features_moved_in": 0.0,
+    "coat_hook_overlap_in3": 0.0,
+    "groma_part_on_hook_strip_overlap_in3": 0.0,
+    "failed": []
+   }
+  },
+  "24": {
+   "files": [
+    {
+     "path": "parts/shelf-with-a-rail/shelf-with-a-rail-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      35.6,
+      10.1
+     ],
+     "bends": 3,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 13.9
+    }
+   ],
+   "size_in": [
+    22.88,
+    8.98,
+    6.7
+   ],
+   "front_from_wall_in": 9.8,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 22.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 48.81,
+    "ok": true,
+    "holes_native": 19,
+    "holes_ours": 23,
+    "depth_and_height_kept": true,
+    "extra_faces_at_joints": 0,
+    "differs_from_groma_in3": 0.0,
+    "bolt_head_overlap_in3": 0.0,
+    "healed": false,
+    "features_native": 19,
+    "features_ours": 19,
+    "feature_x": [
+     -9.0,
+     -8.0,
+     -7.0,
+     -6.0,
+     -5.0,
+     -4.0,
+     -3.0,
+     -2.0,
+     -1.0,
+     0.0,
+     1.0,
+     2.0,
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0,
+     9.0
+    ],
+    "evenly_spaced": true,
+    "centred": true,
+    "features_moved_in": 0.0,
+    "coat_hook_overlap_in3": 0.0,
+    "groma_part_on_hook_strip_overlap_in3": 0.0,
+    "failed": []
+   }
+  },
+  "16": {
+   "files": [
+    {
+     "path": "parts/shelf-with-a-rail/shelf-with-a-rail-16-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      27.6,
+      10.1
+     ],
+     "bends": 3,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 9.6
+    }
+   ],
+   "size_in": [
+    14.88,
+    8.98,
+    6.7
+   ],
+   "front_from_wall_in": 9.8,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 14.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 33.8,
+    "ok": true,
+    "holes_native": 11,
+    "holes_ours": 15,
+    "depth_and_height_kept": true,
+    "extra_faces_at_joints": 0,
+    "differs_from_groma_in3": 0.0,
+    "bolt_head_overlap_in3": 0.0,
+    "healed": false,
+    "features_native": 11,
+    "features_ours": 11,
+    "feature_x": [
+     -5.0,
+     -4.0,
+     -3.0,
+     -2.0,
+     -1.0,
+     0.0,
+     1.0,
+     2.0,
+     3.0,
+     4.0,
+     5.0
+    ],
+    "evenly_spaced": true,
+    "centred": true,
+    "features_moved_in": 0.0,
+    "coat_hook_overlap_in3": 0.0,
+    "groma_part_on_hook_strip_overlap_in3": 0.0,
+    "failed": []
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/shelf-with-a-rail/shelf-with-a-rail-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      48.6,
+      10.1
+     ],
+     "bends": 3,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 20.8
+    }
+   ],
+   "size_in": [
+    35.88,
+    8.98,
+    6.7
+   ],
+   "front_from_wall_in": 9.8,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 35.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 73.21,
+    "ok": true,
+    "holes_native": 27,
+    "holes_ours": 36,
+    "depth_and_height_kept": true,
+    "extra_faces_at_joints": 0,
+    "differs_from_groma_in3": 0.0,
+    "bolt_head_overlap_in3": 0.0,
+    "healed": false,
+    "features_native": 27,
+    "features_ours": 32,
+    "feature_x": [
+     -15.5,
+     -14.5,
+     -13.5,
+     -12.5,
+     -11.5,
+     -10.5,
+     -9.5,
+     -8.5,
+     -7.5,
+     -6.5,
+     -5.5,
+     -4.5,
+     -3.5,
+     -2.5,
+     -1.5,
+     -0.5,
+     0.5,
+     1.5,
+     2.5,
+     3.5,
+     4.5,
+     5.5,
+     6.5,
+     7.5,
+     8.5,
+     9.5,
+     10.5,
+     11.5,
+     12.5,
+     13.5,
+     14.5,
+     15.5
+    ],
+    "evenly_spaced": true,
+    "centred": true,
+    "coat_hook_overlap_in3": 0.0,
+    "failed": []
+   }
+  }
+ }
+}

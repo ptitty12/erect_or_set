@@ -1,0 +1,62 @@
+{
+ "slug": "long-arm",
+ "name": "Long arm",
+ "group": "storage",
+ "line": "A flat steel arm with a raised tip, used in pairs to hold timber or a board.",
+ "groma": "long-arm",
+ "fit": "bolt-on",
+ "also_fits": [
+  "hook-strip"
+ ],
+ "material": "Mild steel, 1/4 in",
+ "process": "laser cut, no bends, zinc plated",
+ "changes": [
+  "The hooks are cut off. The plate runs back 0.9 in past the post's front face, in its own plane, with holes for 1/4-20 bolts into the side slot."
+ ],
+ "warning": "It reaches 15.7 in from the wall, 1.8 in past the front feet. Timber stacked to the tip pulls the wall forward. Keep heavy pieces against the posts and keep the tethers on.",
+ "notes": "The files and bolts listed are for one pair. The arms can go on either side of a post, in any bay. Nothing here has been built or load tested.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/long-arm/long-arm.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "steel-0.250",
+     "blank_in": [
+      14.92,
+      10.29
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 2.5
+    }
+   ],
+   "size_in": [
+    0.25,
+    14.92,
+    10.29
+   ],
+   "front_from_wall_in": 15.72,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "thickness": 0.25,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "bolt_spacing_in": 8.1,
+    "volume_in3": 8.94,
+    "ok": true,
+    "changed_features_in3": 0.0,
+    "strip_overlap_in3": 0.0
+   }
+  }
+ }
+}
