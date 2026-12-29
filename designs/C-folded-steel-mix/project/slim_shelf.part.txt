@@ -1,0 +1,50 @@
+partdown 3
+part "Slim shelf" {
+  material "Galvanized steel" (density: 0.284 lb/in3, modulus: 29000000 psi, yield: 33000 psi, ultimate: 45000 psi)
+  color "#aeb4b6"
+  made by laser then bend
+  or made by shear then bend
+
+  // why: leaves a hair of room between two posts 32 in apart
+  param width = 30.88 inch in 14..40 inch "Width"
+  param depth = 12 inch in 6..16 inch "Depth"
+  // why: the ends fold down out of sight, and this is how far apart they can set the bolts
+  param ends = 3.2 inch in 2.5..9 inch "Height of the ends"
+  // why: thin galvanized steel is the cheap option. It is about three times as stiff as aluminum, but nobody has load tested this size
+  param sheet = 0.048 inch in 0.04..0.13 inch "Metal thickness"
+  // why: without these folds the shelf would sag. They do most of the work
+  param lip = 1 inch in 0.6..1.5 inch "Front and back folds"
+  // why: the bolt holes must meet the slot in the side of the post, and this is how far that slot is from the wall
+  param slot = 1.2 inch in 0.4..2 inch "Bolt holes from the wall"
+  // Room behind the shelf for cables
+  let gap = 0.12 inch
+
+  // Four folds in one flat sheet, with small notches where they meet, so a shop can cut and bend it as drawn
+  // rough: the inside radius of the bends. The shop may use its own
+  let bend = 0.06 inch
+  let notch = 0.18 inch
+  sketch deck_plan on xy(-sheet) { deck = rect(width, depth - gap, center: [0, -(depth + gap) / 2]) }
+  deck = extrude(deck_plan, sheet)
+  // why: these corners can be at head height over the desk, so they're rounded
+  front = flange(deck.front, lip, angle: -90 deg, radius: bend, flush: true, inset: notch, corner: 0.5 inch)
+  back = flange(deck.back, lip, angle: -90 deg, radius: bend, flush: true, inset: notch)
+  left_end = flange(deck.left, ends, angle: -90 deg, radius: bend, flush: true, inset: notch, wider: notch)
+  right_end = flange(deck.right, ends, angle: -90 deg, radius: bend, flush: true, inset: notch, wider: notch)
+  // The ends are only deep at the wall, so from the room you see a thin edge
+  let heel = slot + 2.7 inch
+  sketch heel_plan on yz { away = path([-heel, -2 * ends], line([-heel, -lip - 0.9 inch]), arc([-heel - 0.9 inch, -lip], radius: 0.9 inch, way: ccw), line([-2 * depth, -lip]), line([-2 * depth, -2 * ends])) }
+  heels = cut(heel_plan)
+  // why: rounds the front corners of the ends, which can be at head height
+  let r = 0.5 inch
+  sketch right_nose on yz(width / 2) { corner = rect(2 * r, 2 * r, center: [-depth, -lip]) - circle(r: r, center: [-depth + r, -lip + r]) - rect(2 * r, 4 * r, center: [-depth + 2 * r, -lip]) - rect(4 * r, 2 * r, center: [-depth, -lip + 2 * r]) }
+  sketch left_nose on yz(-width / 2) { corner = rect(2 * r, 2 * r, center: [-depth, -lip]) - circle(r: r, center: [-depth + r, -lip + r]) - rect(2 * r, 4 * r, center: [-depth + 2 * r, -lip]) - rect(4 * r, 2 * r, center: [-depth, -lip + 2 * r]) }
+  right_soft = cut(right_nose, 0.15 inch, both: true)
+  left_soft = cut(left_nose, 0.15 inch, both: true)
+  // These line up with the slot in the side of each post
+  left_holes = hole(left_end.end, at: [[0, -slot, -0.75 inch], [0, -slot, -ends + 0.55 inch]], d: 0.28 inch, depth: sheet)
+  right_holes = hole(right_end.end, at: [[0, -slot, -0.75 inch], [0, -slot, -ends + 0.55 inch]], d: 0.28 inch, depth: sheet)
+
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame left_bolts = axis(left_holes, at: left_end.end)
+  frame right_bolts = axis(right_holes, at: right_end.end)
+}

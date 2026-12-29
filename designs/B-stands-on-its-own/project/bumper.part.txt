@@ -1,0 +1,16 @@
+partdown 3
+part "Wall bumper" {
+  material "PETG"
+  color "#d9dcdd"
+  made by print(walls: 3, infill: 20)
+  or made by print, material "TPU"
+
+  // why: the post leans on the wall through this, so nothing is screwed in to carry weight. Stick a felt pad on its face
+  param thick = 0.7 inch in 0.4..1.5 inch "Thickness"
+  sketch plan on xy { pad = rect(1 inch, 2 inch, corner: 0.2 inch) }
+  pad = extrude(plan, thick)
+  // Two prongs grip the post's back slot
+  sketch key_plan on pad.bottom { key = rect(0.24 inch, 1.6 inch) }
+  key = extrude(key_plan, 0.08 inch)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

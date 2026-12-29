@@ -1,0 +1,153 @@
+{
+ "title": "Plan bays",
+ "about": "Price any mix of shelves, desks and bays",
+ "show": "model",
+ "format": "4.161",
+ "suggested": true,
+ "headline": "About ${total:0}",
+ "note": "Store prices seen in December 2026, before tax. The 2x3 and supplies are guesses.",
+ "look": [
+  -0.35,
+  -1,
+  0.2
+ ],
+ "let": {
+  "rail_cost": "bays * 2 * 14.98",
+  "small_n": "2 * (shelves + desks)",
+  "big_n": "2 * deep",
+  "bracket_cost": "small_n * 5.98 + big_n * 6.09",
+  "strips_wide": "shelves * 12.25 + deep * 16 + desks * 23.625",
+  "halves": "max(ceil(strips_wide / 48.125 - 0.001), ceil((shelves + deep + desks) / 3 - 0.001))",
+  "sheets": "ceil(halves / 2)",
+  "wood_cost": "sheets * 50 + ceil((shelves + deep) / 2) * 4.98 + ceil(desks / 2) * 4",
+  "leg_cost": "desks * 15",
+  "ends": "shelves + if(deep > 0, 1, 0)",
+  "end_cost": "ends * 5",
+  "supplies": "50",
+  "total": "rail_cost + bracket_cost + wood_cost + leg_cost + end_cost + supplies",
+  "wide": "bays * 4",
+  "feet": "(shelves + deep) * 4"
+ },
+ "rows": [
+  {
+   "name": "Bays",
+   "slider": "bays",
+   "range": [
+    1,
+    4
+   ],
+   "start": 2,
+   "step": 1,
+   "shownAs": "count"
+  },
+  {
+   "name": "Shallow shelves",
+   "slider": "shelves",
+   "range": [
+    0,
+    12
+   ],
+   "start": 2,
+   "step": 1,
+   "shownAs": "count"
+  },
+  {
+   "name": "Deep shelves",
+   "slider": "deep",
+   "range": [
+    0,
+    12
+   ],
+   "start": 3,
+   "step": 1,
+   "shownAs": "count"
+  },
+  {
+   "name": "Desks",
+   "slider": "desks",
+   "range": [
+    0,
+    3
+   ],
+   "start": 1,
+   "step": 1,
+   "shownAs": "count"
+  },
+  {
+   "name": "Rails",
+   "value": "{bays * 2} for ${rail_cost:0}",
+   "parts": [
+    "rail_1.rail",
+    "rail_2.rail",
+    "rail_3.rail",
+    "rail_4.rail"
+   ],
+   "color": "blue",
+   "note": "Two per bay, on studs 32 in apart. Each new bay is two more rails."
+  },
+  {
+   "name": "Brackets",
+   "value": "{small_n + big_n} for ${bracket_cost:0}",
+   "parts": [
+    "desk.left_bracket",
+    "desk.right_bracket",
+    "left_shelf.left_bracket",
+    "left_shelf.right_bracket",
+    "right_shelf.left_bracket",
+    "right_shelf.right_bracket",
+    "left_top.left_bracket",
+    "left_top.right_bracket",
+    "records.left_bracket",
+    "records.right_bracket",
+    "tv_shelf.left_bracket",
+    "tv_shelf.right_bracket"
+   ],
+   "color": "orange",
+   "note": "The maker lists 175 lb a pair for the 11 1/2 in size, and 225 lb for the 14 1/2 in."
+  },
+  {
+   "name": "Wood",
+   "value": "{sheets} sheet for ${wood_cost:0}",
+   "parts": [
+    "desk.board",
+    "left_shelf.board",
+    "right_shelf.board",
+    "left_top.board",
+    "records.board",
+    "tv_shelf.board"
+   ],
+   "color": "yellow",
+   "note": "One plywood sheet makes a desk, two shallow and three deep shelves. Includes the front strips."
+  },
+  {
+   "name": "Desk legs",
+   "value": "${leg_cost:0}",
+   "parts": [
+    "desk.left_leg",
+    "desk.right_leg"
+   ],
+   "note": "Two per desk."
+  },
+  {
+   "name": "Bookends",
+   "value": "{ends} pairs, ${end_cost:0}",
+   "parts": [
+    "bookend"
+   ],
+   "note": "A pair for each shallow shelf, and one for records."
+  },
+  {
+   "name": "Supplies",
+   "value": "${supplies:0}",
+   "note": "Screws, glue, ties, sandpaper, paint, clear coat and a TV strap. A guess, so check what you already own."
+  },
+  {
+   "name": "Wall needed",
+   "value": "{wide} ft wide"
+  },
+  {
+   "name": "Shelf length",
+   "value": "{feet} ft, desks not counted"
+  }
+ ]
+}

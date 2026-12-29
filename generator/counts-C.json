@@ -1,0 +1,222 @@
+{
+ "by_part": {
+  "bar": 12,
+  "bolt": 40,
+  "corner_bracket": 12,
+  "desk_top": 2,
+  "end_cap": 16,
+  "foot": 7,
+  "leg": 5,
+  "mending_plate": 2,
+  "panel_shelf": 6,
+  "post": 6,
+  "short_post": 1,
+  "slim_shelf": 4,
+  "slot_cover": 32,
+  "small_bracket": 3,
+  "spacer": 13,
+  "tie_screw": 13,
+  "tray": 6,
+  "tv_mount": 1
+ },
+ "detail": [
+  [
+   "bar",
+   "desk",
+   10.3,
+   3
+  ],
+  [
+   "bar",
+   "wall",
+   10.3,
+   9
+  ],
+  [
+   "bolt",
+   "shelfbolt",
+   null,
+   40
+  ],
+  [
+   "corner_bracket",
+   "desk",
+   null,
+   3
+  ],
+  [
+   "corner_bracket",
+   "wall",
+   null,
+   9
+  ],
+  [
+   "desk_top",
+   "desk",
+   74,
+   1
+  ],
+  [
+   "desk_top",
+   "jut",
+   50,
+   1
+  ],
+  [
+   "end_cap",
+   "wall",
+   null,
+   16
+  ],
+  [
+   "foot",
+   "wall",
+   null,
+   7
+  ],
+  [
+   "leg",
+   "desk",
+   null,
+   1
+  ],
+  [
+   "leg",
+   "jut",
+   null,
+   4
+  ],
+  [
+   "mending_plate",
+   "jut",
+   null,
+   2
+  ],
+  [
+   "panel_shelf",
+   "wall",
+   null,
+   6
+  ],
+  [
+   "post",
+   "wall",
+   62,
+   3
+  ],
+  [
+   "post",
+   "wall",
+   81.5,
+   3
+  ],
+  [
+   "short_post",
+   "wall",
+   24.5,
+   1
+  ],
+  [
+   "slim_shelf",
+   "wall",
+   null,
+   4
+  ],
+  [
+   "slot_cover",
+   "wall",
+   14.6,
+   1
+  ],
+  [
+   "slot_cover",
+   "wall",
+   15.600000000000001,
+   3
+  ],
+  [
+   "slot_cover",
+   "wall",
+   24,
+   3
+  ],
+  [
+   "slot_cover",
+   "wall",
+   24.5,
+   3
+  ],
+  [
+   "slot_cover",
+   "wall",
+   3.5999999999999943,
+   3
+  ],
+  [
+   "slot_cover",
+   "wall",
+   30.6,
+   3
+  ],
+  [
+   "slot_cover",
+   "wall",
+   4.600000000000001,
+   3
+  ],
+  [
+   "slot_cover",
+   "wall",
+   6.099999999999994,
+   3
+  ],
+  [
+   "slot_cover",
+   "wall",
+   7.600000000000001,
+   6
+  ],
+  [
+   "slot_cover",
+   "wall",
+   8.100000000000001,
+   3
+  ],
+  [
+   "slot_cover",
+   "wall",
+   9.100000000000001,
+   1
+  ],
+  [
+   "small_bracket",
+   "desk",
+   null,
+   3
+  ],
+  [
+   "spacer",
+   "wall",
+   null,
+   13
+  ],
+  [
+   "tie_screw",
+   "wall",
+   null,
+   13
+  ],
+  [
+   "tray",
+   "wall",
+   null,
+   6
+  ],
+  [
+   "tv_mount",
+   "tv",
+   null,
+   1
+  ]
+ ]
+}

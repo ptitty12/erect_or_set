@@ -1,0 +1,52 @@
+partdown 3
+assembly "Modular wall shelving" {
+  // The main wall is the back wall, and the windows are on the left. Everything is measured from that corner.
+  // why: the column in the corner sticks out about this far along the main wall. Measure yours
+  param column = 16.6 inch in 0..36 inch "Corner column"
+  // why: slide the whole run along until tall uprights 2 and 3 land on two studs. They carry the most
+  param slide = 1 inch in 0.5..16.5 inch "First upright from the column"
+  param bay = 31.5 inch in 23..36 inch "Bay width"
+  param screen = 49 inch in 44..60 inch "Middle of the TV"
+
+  use tall = assembly("tall_bays.asm", bay: bay)
+  frame tall_at = place(origin: [column + slide, 0, 0], z: [0, 0, 1])
+  joint tall_fix = fixed(tall_at, tall.first, same_way: true)
+  use low = assembly("low_bays.asm", bay: bay)
+  frame low_at = place(origin: [column + slide + 3 * bay, 0, 0], z: [0, 0, 1])
+  joint low_fix = fixed(low_at, low.first, same_way: true)
+  use desk = assembly("corner_desk.asm", start: column + 0.6 inch, rail: column + slide)
+  frame desk_at = place(origin: [0, 0, 0], z: [0, 0, 1])
+  joint desk_fix = fixed(desk_at, desk.corner, same_way: true)
+  // The TV hangs over the middle of the first two low bays, clear of the alarm above
+  use tv_mount = part("tv_mount.part")
+  frame tv_mount_at = place(origin: [column + slide + 4 * bay, 0, screen], z: [0, 0, 1])
+  joint tv_mount_fix = fixed(tv_mount_at, tv_mount.middle, same_way: true)
+  // Bookends go wherever a row of books ends, since these shelves have open ends
+  use bookend_1 = part("bookend.part")
+  frame bookend_1_at = place(origin: [column + slide + 66 inch, -7.4 inch, tall.foot + (tall.row_1 - 0.5) * 1.25 inch + 0.535 inch], z: [0, 0, 1])
+  joint bookend_1_fix = fixed(bookend_1_at, bookend_1.seat, same_way: true)
+  use bookend_2 = part("bookend.part")
+  frame bookend_2_at = place(origin: [column + slide + 88.6 inch, -7.4 inch, tall.foot + (tall.row_1 - 0.5) * 1.25 inch + 0.535 inch], z: [0, 0, 1], x: [-1, 0, 0])
+  joint bookend_2_fix = fixed(bookend_2_at, bookend_2.seat, same_way: true)
+  use bookend_3 = part("bookend.part")
+  frame bookend_3_at = place(origin: [column + slide + 33.6 inch, -7.4 inch, tall.foot + (tall.row_2 - 0.5) * 1.25 inch + 0.535 inch], z: [0, 0, 1], x: [-1, 0, 0])
+  joint bookend_3_fix = fixed(bookend_3_at, bookend_3.seat, same_way: true)
+  use bookend_4 = part("bookend.part")
+  frame bookend_4_at = place(origin: [column + slide + 41 inch, -7.4 inch, tall.foot + (tall.row_3 - 0.5) * 1.25 inch + 0.535 inch], z: [0, 0, 1])
+  joint bookend_4_fix = fixed(bookend_4_at, bookend_4.seat, same_way: true)
+  use bookend_5 = part("bookend.part")
+  frame bookend_5_at = place(origin: [column + slide + 85.7 inch, -7.4 inch, tall.foot + (tall.row_3 - 0.5) * 1.25 inch + 0.535 inch], z: [0, 0, 1], x: [-1, 0, 0])
+  joint bookend_5_fix = fixed(bookend_5_at, bookend_5.seat, same_way: true)
+  use bookend_6 = part("bookend.part")
+  frame bookend_6_at = place(origin: [column + slide + 96 inch, -7.4 inch, low.foot + (low.row_1 - 0.5) * 1.25 inch + 0.535 inch], z: [0, 0, 1])
+  joint bookend_6_fix = fixed(bookend_6_at, bookend_6.seat, same_way: true)
+  use bookend_7 = part("bookend.part")
+  frame bookend_7_at = place(origin: [column + slide + 118.5 inch, -7.4 inch, low.foot + (low.row_1 - 0.5) * 1.25 inch + 0.535 inch], z: [0, 0, 1], x: [-1, 0, 0])
+  joint bookend_7_fix = fixed(bookend_7_at, bookend_7.seat, same_way: true)
+  use bookend_8 = part("bookend.part")
+  frame bookend_8_at = place(origin: [column + slide + 159.2 inch, -7.4 inch, low.foot + (low.row_1 - 0.5) * 1.25 inch + 0.535 inch], z: [0, 0, 1])
+  joint bookend_8_fix = fixed(bookend_8_at, bookend_8.seat, same_way: true)
+  use bookend_9 = part("bookend.part")
+  frame bookend_9_at = place(origin: [column + slide + 174.2 inch, -7.4 inch, low.foot + (low.row_1 - 0.5) * 1.25 inch + 0.535 inch], z: [0, 0, 1], x: [-1, 0, 0])
+  joint bookend_9_fix = fixed(bookend_9_at, bookend_9.seat, same_way: true)
+}

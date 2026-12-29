@@ -1,0 +1,27 @@
+partdown 3
+part "TV wall mount" {
+  material "1018 steel"
+  color "#4a4d50"
+  bought
+  designation "Fixed TV wall mount for 16 in studs, with a wall plate up to 30 in wide, rated for twice your TV's weight"
+  mass 5 lb
+  // rough: a typical low-profile mount, not one maker's drawing
+  param wide = 26.5 inch in 18..34 inch "Wall plate width"
+  param tall = 15 inch in 6..18 inch "Wall plate height"
+  param arm = 17 inch in 9..24 inch "Arm height"
+  param studs = 16 inch in 12..24 inch "Between studs"
+  // why: the plate sits between two rails and reaches two studs, so the TV hangs to one side of it
+  param off = 6 inch in -7..7 inch "TV's middle from the plate's middle"
+  let lag_mid = off - 6.1 inch
+  let bar = 2 inch
+
+  sketch plate_plan on xz {
+    outline = repeat(rect(wide, bar), at: [[0, -tall / 2 + bar / 2], [0, tall / 2 - bar / 2]]) + repeat(rect(1.5 inch, tall), at: [[-wide / 2 + 0.75 inch, 0], [wide / 2 - 0.75 inch, 0]])
+  }
+  plate = extrude(plate_plan, 0.1 inch)
+  // The arms bolt to the TV and hook over the plate
+  sketch arm_plan on xz(0.1 inch) { arms = repeat(rect(1.2 inch, arm), at: [[off - 5.9 inch, 0], [off + 5.9 inch, 0]]) }
+  arms = extrude(arm_plan, 0.9 inch)
+  lags = hole(plate.front.near([0, -0.1 inch, tall / 2 - bar / 2]), at: [[lag_mid - studs / 2, tall / 2 - bar / 2], [lag_mid + studs / 2, tall / 2 - bar / 2], [lag_mid - studs / 2, -tall / 2 + bar / 2], [lag_mid + studs / 2, -tall / 2 + bar / 2]], d: 0.33 inch, depth: 0.1 inch)
+  frame middle = place(origin: [off, 0, 0], z: [0, 0, 1])
+}

@@ -1,0 +1,41 @@
+partdown 3
+part "Side panel shelf" {
+  material "5052 aluminum" (density: 0.097 lb/in3, modulus: 10200000 psi, yield: 28000 psi, ultimate: 33000 psi)
+  color "#d6d9db"
+  made by laser then bend
+
+  // why: leaves a hair of room between two posts 32 in apart
+  param width = 30.88 inch in 14..40 inch "Width"
+  param depth = 12 inch in 6..16 inch "Depth"
+  // why: tall enough to hold a row of books in, and it spreads the bolts apart
+  param ends = 6 inch in 2.5..9 inch "Height of the ends"
+  // why: thinner metal bent too far and was weak at the front corners in the load test
+  param sheet = 0.09 inch in 0.06..0.13 inch "Metal thickness"
+  // why: without these folds the shelf would sag. They do most of the work
+  param lip = 1 inch in 0.6..1.5 inch "Front and back folds"
+  // Room behind the shelf for cables
+  let gap = 0.12 inch
+
+  // Four folds in one flat sheet, with small notches where they meet, so a shop can cut and bend it as drawn
+  // rough: the inside radius of the bends. The shop may use its own
+  let bend = 0.09 inch
+  let notch = 0.18 inch
+  sketch deck_plan on xy(-sheet) { deck = rect(width, depth - gap, center: [0, -(depth + gap) / 2]) }
+  deck = extrude(deck_plan, sheet)
+  // why: these corners can be at head height over the desk, so they're rounded
+  front = flange(deck.front, lip, angle: -90 deg, radius: bend, flush: true, inset: notch, corner: 0.5 inch)
+  back = flange(deck.back, lip, angle: -90 deg, radius: bend, flush: true, inset: notch)
+  left_end = flange(deck.left, ends + sheet, angle: 90 deg, radius: bend, flush: true, inset: notch, wider: notch)
+  right_end = flange(deck.right, ends + sheet, angle: 90 deg, radius: bend, flush: true, inset: notch, wider: notch)
+  // why: some of these front corners sit near eye level, so they're well rounded
+  let r = 1.25 inch
+  sketch corner_plan on yz { corner = rect(2 * r, 2 * r, center: [-depth, ends]) - circle(r: r, center: [-depth + r, ends - r]) - rect(4 * r, 2 * r, center: [-depth + 2 * r, ends - 2 * r]) - rect(2 * r, 4 * r, center: [-depth + 2 * r, ends]) }
+  corners = cut(corner_plan)
+  // These line up with the slot in the side of each post, half an inch off the wall
+  left_holes = hole(left_end.end, at: [[0, -0.5 inch, 1 inch], [0, -0.5 inch, ends - 1 inch]], d: 0.28 inch, depth: sheet)
+  right_holes = hole(right_end.end, at: [[0, -0.5 inch, 1 inch], [0, -0.5 inch, ends - 1 inch]], d: 0.28 inch, depth: sheet)
+
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame left_bolts = axis(left_holes, at: left_end.end)
+  frame right_bolts = axis(right_holes, at: right_end.end)
+}

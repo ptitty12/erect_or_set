@@ -1,0 +1,21 @@
+partdown 3
+assembly "Desk unit" {
+  use board = part("desk.part")
+  use left_bracket = part("bracket.part", reach: 11.5 inch)
+  use right_bracket = part("bracket.part", reach: 11.5 inch)
+  use screws = part("shelf_screw.part", copies: 4)
+  use left_tie = part("lock_tie.part")
+  use right_tie = part("lock_tie.part")
+  use left_leg = part("leg.part")
+  use right_leg = part("leg.part")
+
+  joint left_hold = fixed(board.left_rail, left_bracket.mount, same_way: true)
+  joint right_hold = fixed(board.right_rail, right_bracket.mount, same_way: true)
+  joint screwed = fixed(board.screw_spots, screws.seat)
+  joint left_lock = fixed(board.left_rail, left_tie.mount, same_way: true)
+  joint right_lock = fixed(board.right_rail, right_tie.mount, same_way: true)
+  joint left_stand = fixed(board.left_leg, left_leg.top, same_way: true)
+  joint right_stand = fixed(board.right_leg, right_leg.top, same_way: true)
+
+  fit threads = threaded(screws, board, pitch: 0.07 inch)
+}

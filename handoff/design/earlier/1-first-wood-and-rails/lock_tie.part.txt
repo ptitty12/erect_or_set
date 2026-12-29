@@ -1,0 +1,27 @@
+partdown 3
+part "Lock tie" {
+  material "PA12"
+  color "#fafaf5"
+  bought
+  designation "11 in cable tie, 50 lb, white"
+  // why: it stops a push from below lifting a bracket's hooks out of the rail
+  let top_z = 0.5 inch
+  // why: low in its slot, so it clears a wall screw behind the same slot
+  let low = -2.2 inch
+  let half = 0.2875 inch
+
+  // Over the bracket, close to the rail
+  sketch loop on xz(0.05 inch) {
+    strap = stroke([[-half - 0.03 inch, low], [-half - 0.03 inch, top_z + 0.03 inch], [half + 0.03 inch, top_z + 0.03 inch], [half + 0.03 inch, low]], width: 0.05 inch)
+  }
+  strap = extrude(loop, 0.13 inch)
+  // Through two slots, and round behind the rail's face
+  sketch back on xy(low - 0.025 inch) {
+    strap = stroke([[-0.29 inch, -0.18 inch], [-0.29 inch, 0.12 inch], [0.29 inch, 0.12 inch], [0.29 inch, -0.18 inch]], width: 0.05 inch)
+  }
+  behind = extrude(back, 0.13 inch)
+  // The tie's lock
+  sketch lock_plan on xz(0.05 inch) { lock = rect(0.12 inch, 0.2 inch, center: [half + 0.1 inch, -1 inch]) }
+  lock = extrude(lock_plan, 0.18 inch)
+  frame mount = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

@@ -1,0 +1,139 @@
+{
+ "title": "What it costs",
+ "about": "Price the wall and desk, landed, and build it in stages",
+ "show": "model",
+ "format": "4.161",
+ "suggested": true,
+ "headline": "About ${total:0}",
+ "note": "Kit prices are the seller's listed ones, seen December 29, 2026. Freight is a guess until they quote. Duty is 37.5% of the kit, the rate for metal furniture from China. Desk and fixings are US prices, before sales tax.",
+ "look": [
+  0.5,
+  -1,
+  0.5
+ ],
+ "let": {
+  "deeprow": "2 * 33 + 28",
+  "slimrow": "slim * (2 * 23 + 19)",
+  "lowrow": "2 * 38 + 30",
+  "over": "deeprows * deeprow + slimrow",
+  "under": "lowrows * lowrow + 38",
+  "hang": "8 * 17 + 4 * 13",
+  "kit": "over + under + hang",
+  "duty": "0.375 * kit",
+  "desk_cost": "2 * 79.99 + elbow * 29.99 + (10 + 4 * elbow) * 7.5 + 16",
+  "fix": "7 * 14.5 + 15",
+  "extras": "30",
+  "total": "kit + duty + freight + desk_cost + fix + extras"
+ },
+ "rows": [
+  {
+   "name": "Freight in dollars, once they quote",
+   "slider": "freight",
+   "range": [
+    100,
+    900
+   ],
+   "start": 300,
+   "step": 25,
+   "shownAs": "count"
+  },
+  {
+   "name": "Deep rows over the desk",
+   "slider": "deeprows",
+   "range": [
+    1,
+    2
+   ],
+   "start": 2,
+   "step": 1,
+   "shownAs": "count"
+  },
+  {
+   "name": "Slim row above those (1 is yes)",
+   "slider": "slim",
+   "range": [
+    0,
+    1
+   ],
+   "start": 1,
+   "step": 1,
+   "shownAs": "count"
+  },
+  {
+   "name": "Rows under the TV",
+   "slider": "lowrows",
+   "range": [
+    1,
+    2
+   ],
+   "start": 2,
+   "step": 1,
+   "shownAs": "count"
+  },
+  {
+   "name": "Desk elbow (1 is yes)",
+   "slider": "elbow",
+   "range": [
+    0,
+    1
+   ],
+   "start": 1,
+   "step": 1,
+   "shownAs": "count"
+  },
+  {
+   "name": "Shelves over the desk",
+   "value": "${over:0}",
+   "parts": [
+    "tall"
+   ],
+   "color": "blue",
+   "note": "$33 and $28 each at 30 cm deep, $23 and $19 at 16 cm."
+  },
+  {
+   "name": "Low shelves",
+   "value": "${under:0}",
+   "parts": [
+    "low"
+   ],
+   "color": "green",
+   "note": "$38 and $30 each, 36 cm deep to take records."
+  },
+  {
+   "name": "Rails and pins",
+   "value": "${hang:0}",
+   "note": "Eight rails at $17. The pins are $13 a pack, and four packs is a guess."
+  },
+  {
+   "name": "Import duty",
+   "value": "${duty:0}",
+   "note": "Customs could class it as steel shelving, at 50%. Ask for a price with duty paid."
+  },
+  {
+   "name": "Freight",
+   "value": "${freight:0}"
+  },
+  {
+   "name": "Corner desk",
+   "value": "${desk_cost:0}",
+   "parts": [
+    "desk"
+   ],
+   "color": "orange",
+   "note": "White tops and steel legs, IKEA prices."
+  },
+  {
+   "name": "Wall fixings",
+   "value": "${fix:0}",
+   "note": "Seven packs of ten snap toggles with bolts, at about $14, plus a box of screws."
+  },
+  {
+   "name": "TV mount",
+   "value": "${extras:0}",
+   "parts": [
+    "tv_mount"
+   ],
+   "color": "purple"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+partdown 3
+part "Leveling foot" {
+  material "zinc-plated steel" (density: 7850 kg/m3)
+  color "#55595d"
+  bought
+  designation "Leveling foot, 1/4-20 stud, about 1 1/2 in wide"
+  // rough: a typical foot, not the maker's drawing. Measure its pad before you set the posts' distance from the wall
+  param tall = 1 inch in 0.5..2 inch "Height"
+  param pad = 1.5 inch in 0.8..2 inch "Pad diameter"
+  param stud = 0.7 inch in 0.2..1 inch "Stud above the nut"
+  sketch half on xz { half = polygon([[0, 0], [pad / 2, 0], [pad / 2, 0.2 inch], [0.3 inch, 0.45 inch], [0.3 inch, tall], [0.095 inch, tall], [0.095 inch, tall + stud], [0, tall + stud]]) }
+  foot = revolve(half, axis: y)
+  frame head = place(origin: [0, 0, tall], z: [0, 0, 1])
+}

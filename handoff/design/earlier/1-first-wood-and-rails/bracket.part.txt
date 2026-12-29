@@ -1,0 +1,43 @@
+partdown 3
+part "Shelf bracket" {
+  material "1018 steel"
+  color "#f1f1ec"
+  bought
+  designation "Twin-track shelf bracket for wood shelves, {reach:inch} in, white"
+
+  param reach = 11.5 inch in 6.5..18.5 inch "Reach"
+  param sheet = 0.075 inch in 0.05..0.12 inch "Steel thickness"
+  param root = 2 inch in 1.5..4 inch "Height at the rail"
+  param tip = 0.6 inch in 0.4..1.5 inch "Height at the tip"
+  let half = 0.25 inch + sheet / 2
+  let top_z = 0.5 inch
+  let rear_screw = 3 inch
+  let front_screw = reach - 2.5 inch
+
+  // The arm is deepest at the rail, where the load is highest
+  // rough: the outline and steel thickness are typical, not the maker's drawing
+  sketch side_view on yz(-half) {
+    outline = polygon([[0, top_z], [0, top_z - root], [-0.8 inch, top_z - root], [-reach, top_z - tip], [-reach, top_z]], corner: [0, 0, 1.5 inch, 0.25 inch, 0])
+  }
+  arm = extrude(side_view, 2 * half)
+
+  // Folded from one sheet, so it's open underneath
+  sketch inside_plan on yz(half - sheet) {
+    outline = rect(reach + 2 inch, root + 1 inch, center: [-reach / 2, top_z - sheet - (root + 1 inch) / 2])
+  }
+  fold = cut(inside_plan, depth: 2 * (half - sheet))
+
+  // Hooks go in through two slots of the rail, then drop to lock
+  // why: each hook is 1/8 in shorter than its slot, or it couldn't go in
+  sketch hook_view on yz(-half) {
+    upper = rect(0.2 inch, 0.3 inch, center: [0.1 inch, -0.15 inch]) + rect(0.12 inch, 0.48 inch, center: [0.14 inch, -0.24 inch])
+    outline = upper + move(upper, by: [0, -1 inch])
+  }
+  left_hooks = extrude(hook_view, sheet)
+  right_hooks = mirror(left_hooks, across: yz)
+
+  // Screws come up through here into the shelf
+  screw_holes = hole(arm.top, at: [[0, -rear_screw], [0, -front_screw]], d: 0.18 inch, depth: 2 * sheet)
+
+  frame mount = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

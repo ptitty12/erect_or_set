@@ -1,0 +1,101 @@
+{
+ "title": "What it costs",
+ "about": "Price the wall and desk, and build it in stages",
+ "show": "model",
+ "format": "4.161",
+ "suggested": true,
+ "headline": "About ${total:0}",
+ "note": "Mostly IKEA US and store prices seen in late 2026, before tax and delivery. Bookends, small hardware and the TV mount are guesses.",
+ "look": [
+  0.5,
+  -1,
+  0.5
+ ],
+ "let": {
+  "shelf": "14",
+  "bracket": "3",
+  "long": "12",
+  "short": "8",
+  "tall_cost": "tallrows * (3 * shelf + 4 * bracket) + 4 * long",
+  "low_cost": "lowrows * (3 * shelf + 4 * bracket) + 3 * short + (shelf + 2 * bracket)",
+  "desk_cost": "2 * 79.99 + elbow * 29.99 + (8 + 4 * elbow) * 7.5 + 3 * bracket + 16",
+  "fix": "24.1 * 3 + 12",
+  "extras": "9 * 2 + 25",
+  "total": "tall_cost + low_cost + desk_cost + fix + extras"
+ },
+ "rows": [
+  {
+   "name": "Rows over the desk",
+   "slider": "tallrows",
+   "range": [
+    1,
+    4
+   ],
+   "start": 4,
+   "step": 1,
+   "shownAs": "count"
+  },
+  {
+   "name": "Rows under the TV",
+   "slider": "lowrows",
+   "range": [
+    1,
+    2
+   ],
+   "start": 2,
+   "step": 1,
+   "shownAs": "count"
+  },
+  {
+   "name": "Desk elbow (1 is yes)",
+   "slider": "elbow",
+   "range": [
+    0,
+    1
+   ],
+   "start": 1,
+   "step": 1,
+   "shownAs": "count"
+  },
+  {
+   "name": "Shelves over the desk",
+   "value": "${tall_cost:0}",
+   "parts": [
+    "tall"
+   ],
+   "color": "blue",
+   "note": "Four uprights, then $54 a row of three steel shelves. Start with two rows and add more later."
+  },
+  {
+   "name": "Low shelves",
+   "value": "${low_cost:0}",
+   "parts": [
+    "low"
+   ],
+   "color": "green",
+   "note": "Three short uprights and seven steel shelves, under the TV and past it."
+  },
+  {
+   "name": "Corner desk",
+   "value": "${desk_cost:0}",
+   "parts": [
+    "desk"
+   ],
+   "color": "orange",
+   "note": "White tops, steel legs, and three brackets on the shelf uprights."
+  },
+  {
+   "name": "Wall fixings",
+   "value": "${fix:0}",
+   "note": "Screws for the studs, and three packs of snap toggles for where there's no stud."
+  },
+  {
+   "name": "TV mount and bookends",
+   "value": "${extras:0}",
+   "parts": [
+    "tv_mount"
+   ],
+   "color": "purple"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "title": "What it costs",
+ "about": "Price this version of the wall and desk, with or without the jut",
+ "show": "model",
+ "format": "4.162",
+ "headline": "About ${total:0}",
+ "note": "Prices seen December 29, 2026, before sales tax. The made shelves are a shop's online prices for these files, not a formal quote. Other freight is not included. Rows marked estimate are guesses.",
+ "look": [
+  0.5,
+  -1,
+  0.5
+ ],
+ "let": {
+  "base": "175.02",
+  "pots": "174.74",
+  "show": "157.48",
+  "steel": "173.36",
+  "posts": "210.94",
+  "tip": "24.45",
+  "frames": "188.27 + jut * 80.16",
+  "tv": "76.72",
+  "total": "base + pots + show + steel + posts + tip + frames + tv"
+ },
+ "rows": [
+  {
+   "name": "Desk jut (1 is yes)",
+   "slider": "jut",
+   "range": [
+    0,
+    1
+   ],
+   "start": 1,
+   "step": 1,
+   "shownAs": "count"
+  },
+  {
+   "name": "Base shelves",
+   "value": "${base:0}",
+   "parts": [
+    "panel_shelf"
+   ],
+   "color": "blue",
+   "note": "2 at $86.27 each: SendCutSend's price for this shelf's file on December 29, 2026, at two pieces, in 0.090 in 5052, cut, deburred and bent four times. Shipping was free. One alone is $124.40 and ten are $75.34 each. Four bolts and nuts at $0.31."
+  },
+  {
+   "name": "Pot shelves",
+   "value": "${pots:0}",
+   "parts": [
+    "pot_shelf"
+   ],
+   "color": "green",
+   "note": "2 at $86.13 each: SendCutSend's price for this shelf's file on December 29, 2026, at two pieces, in 0.090 in 5052, cut, deburred and bent four times. Shipping was free. Ten are $76.23 each. The 5.5 in hole is a guess for 6 in pots. Four bolts and nuts at $0.31."
+  },
+  {
+   "name": "Display shelves",
+   "value": "${show:0}",
+   "parts": [
+    "display_shelf"
+   ],
+   "color": "yellow",
+   "note": "2 at $77.50 each: SendCutSend's price for this shelf's file on December 29, 2026, at two pieces, in 0.090 in 5052, cut, deburred and bent four times. Shipping was free. Ten are $65.55 each. Its sizes are guesses. Four bolts and nuts at $0.31."
+  },
+  {
+   "name": "Bought shelves and arms",
+   "value": "${steel:0}",
+   "parts": [
+    "steel_shelf"
+   ],
+   "color": "orange",
+   "note": "6 Tri-Boro S1236 steel flange shelves, 36 x 12 in, at $15.00 each, read December 29, 2026, with four bolts at $0.31. 8 arms of TNUTZ EX-1010, 12 in, at $0.26 an inch plus $0.50 a cut, each with a $2.95 hidden anchor and a $2.92 corner bracket. About $29 a shelf in place. No freight."
+  },
+  {
+   "name": "Posts and floor bars",
+   "value": "${posts:0}",
+   "parts": [
+    "post",
+    "foot"
+   ],
+   "color": "purple",
+   "note": "TNUTZ EX-1010: 3 at 77.25 in, 2 at 53.25 in, 1 at 25.25 in, and 6 floor bars of 14.25 in, at $0.26 an inch plus $0.50 a cut. Two flat plates JP-010-G at $4.20 to a post, and 12 leveling feet at $1.75 with a slot nut."
+  },
+  {
+   "name": "Desk and plywood",
+   "value": "${frames:0}",
+   "parts": [
+    "desk_top"
+   ],
+   "color": "gray",
+   "note": "One 4x8 sheet of 3/4 in sanded plywood at $70.55 for both tops, with about $2 of store cuts, an estimate. Bar: 1 at 65 in, 2 at 39 in, 2 at 25.5 in, 2 at 25.5 in, 3 at 24.725 in, 1 at 22 in. 7 flat plates, 10 corner brackets, 9 brackets to hold the tops, 4 feet."
+  },
+  {
+   "name": "TV crossbar and mount",
+   "value": "${tv:0}",
+   "parts": [
+    "tv_mount"
+   ],
+   "note": "A $35 mount on a 75 in crossbar bolted across three posts with 7 corner brackets."
+  },
+  {
+   "name": "Tethers, pads (estimate)",
+   "value": "${tip:0}",
+   "parts": [
+    "tether",
+    "bumper",
+    "end_cap"
+   ],
+   "color": "red",
+   "note": "3 anti-tip tethers to studs, about $2.50 each: they are meant to stop the wall tipping if someone pulls or climbs on it. 6 padded bumpers, about $6. Filament for printed parts, about $5. All estimates. 17 end caps at $0.35."
+  }
+ ]
+}

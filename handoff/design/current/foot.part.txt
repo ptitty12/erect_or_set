@@ -1,0 +1,11 @@
+partdown 3
+part "Leveling foot" {
+  material "zinc-plated steel" (density: 7850 kg/m3)
+  color "#55595d"
+  bought
+  designation "Leveling foot, 1/4-20 stud, about 1 1/2 in wide"
+  param tall = 1 inch in 0.6..2 inch "Height"
+  sketch half on xz { half = polygon([[0, 0], [0.75 inch, 0], [0.75 inch, 0.2 inch], [0.3 inch, 0.45 inch], [0.3 inch, tall], [0.095 inch, tall], [0.095 inch, tall + 0.7 inch], [0, tall + 0.7 inch]]) }
+  foot = revolve(half, axis: y)
+  frame head = place(origin: [0, 0, tall], z: [0, 0, 1])
+}

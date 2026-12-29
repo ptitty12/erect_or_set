@@ -1,0 +1,36 @@
+partdown 3
+part "Wall rail" {
+  material "1018 steel"
+  color "#f1f1ec"
+  bought
+  designation "Twin-track shelf upright, {length:inch} in, white"
+
+  param length = 70 inch in 25..80 inch "Length"
+  param width = 1 inch in 0.8..1.5 inch "Width"
+  param depth = 0.75 inch in 0.5..1 inch "Stands off the wall"
+  param sheet = 0.06 inch in 0.04..0.1 inch "Steel thickness"
+  param pitch = 1 inch in 0.5..2 inch "Slot spacing"
+  let slots = floor(length / pitch)
+
+  // The channel's open side faces the wall
+  sketch profile on xy {
+    body = rect(width, depth, center: [0, -depth / 2])
+    hollow = rect(width - 2 * sheet, depth, center: [0, sheet - depth / 2])
+    outline = body - hollow
+  }
+  channel = extrude(profile, length)
+
+  // Brackets hook into these at any height
+  // rough: slot size and hole places are typical, not the maker's drawing
+  sketch slot_plan on xz(depth) {
+    slot_pair = repeat(rect(0.14 inch, 0.6 inch), at: [[-0.25 inch, 0], [0.25 inch, 0]])
+    outline = repeat(slot_pair, at: row(from: [0, pitch / 2], to: [0, (slots - 0.5) * pitch], count: slots))
+  }
+  hook_slots = cut(slot_plan, depth: sheet * 2)
+
+  // Screws go through here into the stud
+  wall_holes = hole(channel.front.near([0, -depth, 1.5 inch]), at: row(from: [0, 2.5 inch], to: [0, length - 2.5 inch], count: 6), d: 0.2 inch, depth: sheet * 2)
+
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame screw_spots = axis(wall_holes, at: channel.front.near([0, -depth, 1.5 inch]))
+}

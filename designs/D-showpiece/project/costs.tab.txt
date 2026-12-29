@@ -1,0 +1,122 @@
+{
+ "title": "What it costs",
+ "about": "Price this version of the wall and desk, with or without the jut",
+ "show": "model",
+ "format": "4.161",
+ "headline": "About ${total:0}",
+ "note": "Prices seen December 29, 2026, before sales tax and freight. Rows marked estimate are guesses, not quotes.",
+ "look": [
+  0.5,
+  -1,
+  0.5
+ ],
+ "let": {
+  "posts": "3 * (over_desk.tall / 1 inch * 0.48 + 3) + 3 * (media.tall / 1 inch * 0.48 + 3) + (media.short / 1 inch * 0.48 + 3)",
+  "shelves": "sides * 81 + slim * 60",
+  "shelf_bolts": "(sides + slim) * 4 * 1.03",
+  "tops": "204.00 + jut * 125.00",
+  "frames": "239.44 + jut * 128.99",
+  "rest": "39.00",
+  "tv": "35.00",
+  "total": "posts + shelves + shelf_bolts + tops + frames + rest + tv"
+ },
+ "rows": [
+  {
+   "name": "Desk jut (1 is yes)",
+   "slider": "jut",
+   "range": [
+    0,
+    1
+   ],
+   "start": 1,
+   "step": 1,
+   "shownAs": "count"
+  },
+  {
+   "name": "Side panel shelves",
+   "slider": "sides",
+   "range": [
+    0,
+    8
+   ],
+   "start": 8,
+   "step": 1,
+   "shownAs": "count"
+  },
+  {
+   "name": "Slim shelves",
+   "slider": "slim",
+   "range": [
+    0,
+    8
+   ],
+   "start": 8,
+   "step": 1,
+   "shownAs": "count"
+  },
+  {
+   "name": "Metal shelves",
+   "value": "${shelves:0}",
+   "parts": [
+    "panel_shelf",
+    "slim_shelf"
+   ],
+   "color": "blue",
+   "note": "Bare 5052 aluminum, folded. About $81 each with tapered side panels and $60 slim, at eight or more. The tapered panel is a new shape, so ask for a fresh quote."
+  },
+  {
+   "name": "Wall posts",
+   "value": "${posts:0}",
+   "parts": [
+    "post"
+   ],
+   "color": "green",
+   "note": "80/20 1003, smooth front, $0.48 an inch plus $3 a cut. Three at 78 in, three at 58.5 in, one at 20 in."
+  },
+  {
+   "name": "Desk tops (part estimate)",
+   "value": "${tops:0}",
+   "parts": [
+    "desk_top"
+   ],
+   "color": "orange",
+   "note": "Birch butcher block, used at the sizes sold: 6 ft at $204, and 4 ft for the jut at about $125, which is an estimate."
+  },
+  {
+   "name": "Desk frame (part estimate)",
+   "value": "${frames:0}",
+   "parts": [
+    "bar",
+    "corner_plate",
+    "small_bracket",
+    "desk_arm",
+    "foot"
+   ],
+   "color": "purple",
+   "note": "80/20 1010 bar at $0.45 an inch plus $3 a cut (4 at 26.5 in, 2 at 26.5 in, 2 at 20 in, 1 at 20 in), 8 corner plates 4151 at $11.34, 8 brackets 4119 at $5.25, 6 feet 2193 at $1.69, 46 bolts 3321 at $0.87. The 3 folded desk arms are an estimate at $20 each."
+  },
+  {
+   "name": "Shelf bolts and nuts",
+   "value": "${shelf_bolts:0}",
+   "note": "Four to a shelf, 80/20 3386 at $1.03 with its slot nut."
+  },
+  {
+   "name": "Wall screws (estimate)",
+   "value": "${rest:0}",
+   "parts": [
+    "wall_screw",
+    "screw_cap"
+   ],
+   "note": "36 structural screws into studs, about $30. Filament for the printed caps, about $5. Wood screws for the tops, about $4. All three are estimates."
+  },
+  {
+   "name": "TV mount",
+   "value": "${tv:0}",
+   "parts": [
+    "tv_mount"
+   ],
+   "color": "gray",
+   "note": "A full-motion wall mount, on its own two studs."
+  }
+ ]
+}

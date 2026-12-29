@@ -1,0 +1,26 @@
+partdown 3
+part "Wall rail" {
+  material "6061 aluminum"
+  color "#b4b9bd"
+  bought
+  designation "Silver aluminum wall rail, 114 cm (44 7/8 in), from the 606-style kit"
+
+  // rough: a plain channel at the listed length, not the seller's drawing. Measure the real one
+  param length = 44.88 inch in 15..80 inch "Length"
+  param width = 0.79 inch in 0.6..1.2 inch "Width"
+  param deep = 0.71 inch in 0.5..1.2 inch "Depth"
+  param wall = 0.08 inch in 0.05..0.15 inch "Metal thickness"
+  param pitch = 1 inch in 0.5..2 inch "Pin hole spacing"
+  // why: eight fixings share the load. The seller doesn't say how many holes there are, so check
+  param screws: count = 8 in 3..16 "Screw holes"
+  let holes = floor(length / pitch)
+
+  sketch section on xy {
+    outline = polygon([[-width / 2, 0], [width / 2, 0], [width / 2, -deep], [width / 2 - wall, -deep], [width / 2 - wall, -wall], [-width / 2 + wall, -wall], [-width / 2 + wall, -deep], [-width / 2, -deep]])
+  }
+  rail = extrude(section, length)
+  // Shelf pins slide sideways through these
+  pin_holes = hole(rail.right, at: row(from: [-0.42 inch, 0.5 * pitch], to: [-0.42 inch, (holes - 0.5) * pitch], count: holes), d: 0.25 inch)
+  screw_holes = hole(rail.back, at: row(from: [0, 1.5 inch], to: [0, length - 1.5 inch], count: screws), d: 0.27 inch)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

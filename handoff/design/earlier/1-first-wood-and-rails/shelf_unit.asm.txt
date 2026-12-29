@@ -1,0 +1,21 @@
+partdown 3
+assembly "Shelf unit" {
+  use board = part("shelf.part")
+  use left_bracket = part("bracket.part", reach: 11.5 inch)
+  use right_bracket = part("bracket.part", reach: 11.5 inch)
+  use screws = part("shelf_screw.part", copies: 4)
+  use left_tie = part("lock_tie.part")
+  use right_tie = part("lock_tie.part")
+  use near_bookend = part("bookend.part")
+  use far_bookend = part("bookend.part")
+
+  joint left_hold = fixed(board.left_rail, left_bracket.mount, same_way: true)
+  joint right_hold = fixed(board.right_rail, right_bracket.mount, same_way: true)
+  joint screwed = fixed(board.screw_spots, screws.seat)
+  joint left_lock = fixed(board.left_rail, left_tie.mount, same_way: true)
+  joint right_lock = fixed(board.right_rail, right_tie.mount, same_way: true)
+  joint left_end = fixed(board.left_stop, near_bookend.seat, same_way: true)
+  joint right_end = fixed(board.right_stop, far_bookend.seat, same_way: true)
+
+  fit threads = threaded(screws, board, pitch: 0.07 inch)
+}

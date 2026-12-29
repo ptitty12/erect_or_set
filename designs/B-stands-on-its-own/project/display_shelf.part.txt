@@ -1,0 +1,44 @@
+partdown 3
+part "Display shelf" {
+  material "5052 aluminum" (density: 0.097 lb/in3, modulus: 10200000 psi, yield: 28000 psi, ultimate: 33000 psi)
+  color "#d6d9db"
+  made by laser then bend
+  or made by shear then bend
+
+  // why: leaves a hair of room between two posts 32 in apart
+  param width = 30.88 inch in 14..40 inch "Width"
+  // rough: the next four sizes are guesses for records and books shown face out. Try them with a cardboard mock-up before you order
+  param tall = 9 inch in 5..12 inch "Back panel"
+  param lean = 15 deg in 5..30 deg "Lean"
+  param ledge = 3 inch in 1.5..5 inch "Ledge"
+  param lip = 0.75 inch in 0.4..1.5 inch "Front lip"
+  // why: a 12 in record leaning this far back needs about 3.2 in behind its foot, or its top would touch the wall
+  param foot = 3.75 inch in 3..6 inch "Foot of the panel from the wall"
+  param sheet = 0.09 inch in 0.04..0.13 inch "Metal thickness"
+  // why: the bolt holes must meet the slot in the side of the post, and this is how far that slot is from the wall
+  param slot = 1.2 inch in 0.4..2 inch "Bolt holes from the wall"
+  // rough: the inside radius of the bends. The shop may use its own
+  let bend = 0.09 inch
+  // Room behind the side panels for cables
+  let gap = 0.2 inch
+  sketch ledge_plan on xy(-sheet) { base = rect(width, ledge, center: [0, -foot - ledge / 2]) }
+  base = extrude(ledge_plan, sheet)
+  // why: the lip is meant to stop a record sliding off. Its corners can be at head height over the desk, so they are rounded. Have the shop break its top edge
+  front = flange(base.front, lip, angle: 90 deg, radius: bend, flush: true, corner: 0.3 inch)
+  // why: the panel leans back so a record or a book rests on it face out. A hand reaches past its top corners, so they are rounded
+  back = flange(base.back, tall, angle: 90 deg - lean, radius: bend, flush: true, corner: 0.5 inch)
+  // why: a side panel folds back from each end of the leaning panel, out of sight, and carries the two bolts into the post
+  // why: each side panel stops short of the rounded corner above it and of the bend below it
+  left_end = flange(back.side(left), foot, angle: -90 deg, radius: bend, flush: true, inset: 0.6 inch)
+  right_end = flange(back.side(right), foot, angle: -90 deg, radius: bend, flush: true, inset: 0.6 inch)
+  // The side panels stop short of the wall, and level with the underside of the ledge
+  sketch trim_plan on yz { away = polygon([[-gap, -3 inch], [3 inch, -3 inch], [3 inch, 15 inch], [-gap, 15 inch]]) + polygon([[-foot + 0.45 inch, -sheet], [3 inch, -sheet], [3 inch, -5 inch], [-foot + 0.45 inch, -5 inch]]) }
+  trim = cut(trim_plan)
+  // why: both bolts are low, where there is room behind the panel for a hand and a short hex key from below
+  left_holes = hole(left_end.end, at: [[0, -slot, 1.25 inch], [0, -slot, 4.5 inch]], d: 0.28 inch, depth: sheet)
+  right_holes = hole(right_end.end, at: [[0, -slot, 1.25 inch], [0, -slot, 4.5 inch]], d: 0.28 inch, depth: sheet)
+
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame left_bolts = axis(left_holes, at: left_end.end)
+  frame right_bolts = axis(right_holes, at: right_end.end)
+}

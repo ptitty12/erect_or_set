@@ -1,0 +1,129 @@
+{
+ "title": "What it costs",
+ "about": "Price this version of the wall and desk, with or without the jut",
+ "show": "model",
+ "format": "4.162",
+ "headline": "About ${total:0}",
+ "note": "Prices seen December 29, 2026, before sales tax and freight. Rows marked estimate are guesses, not quotes.",
+ "look": [
+  0.5,
+  -1,
+  0.5
+ ],
+ "let": {
+  "posts": "139.30",
+  "folded": "sides * 55 + slim * 42 + (sides + slim) * 4 * 0.31",
+  "trays": "316.87",
+  "ties": "26.90",
+  "tops": "204.00 + jut * 125.00",
+  "frames": "42.77 + jut * 33.00",
+  "tv": "35.00",
+  "total": "posts + folded + trays + ties + tops + frames + tv"
+ },
+ "rows": [
+  {
+   "name": "Desk jut (1 is yes)",
+   "slider": "jut",
+   "range": [
+    0,
+    1
+   ],
+   "start": 1,
+   "step": 1,
+   "shownAs": "count"
+  },
+  {
+   "name": "Side panel shelves",
+   "slider": "sides",
+   "range": [
+    0,
+    6
+   ],
+   "start": 6,
+   "step": 1,
+   "shownAs": "count"
+  },
+  {
+   "name": "Slim shelves",
+   "slider": "slim",
+   "range": [
+    0,
+    4
+   ],
+   "start": 4,
+   "step": 1,
+   "shownAs": "count"
+  },
+  {
+   "name": "Folded shelves (estimate)",
+   "value": "${folded:0}",
+   "parts": [
+    "panel_shelf",
+    "slim_shelf"
+   ],
+   "color": "blue",
+   "note": "0.048 in galvanized steel, folded, bolted straight to the posts. About $55 with tapered side panels and $42 slim. Both are estimates, not quotes. Four bolts and nuts each at $0.31."
+  },
+  {
+   "name": "Flush trays (estimate)",
+   "value": "${trays:0}",
+   "parts": [
+    "tray",
+    "bar",
+    "corner_bracket"
+   ],
+   "color": "yellow",
+   "note": "6 folded galvanized trays at about $38, an estimate. They sit on 9 arms of TNUTZ EX-1010, 10.3 in, each with a hidden anchor at $1.95 plus a $1 counterbore and a corner bracket at $2.30."
+  },
+  {
+   "name": "Floor posts and feet",
+   "value": "${posts:0}",
+   "parts": [
+    "post",
+    "short_post",
+    "foot"
+   ],
+   "color": "green",
+   "note": "TNUTZ EX-1010 at $0.26 an inch plus $0.50 a cut: 3 at 81.5 in, 3 at 62 in, 1 at 24.5 in. Seven leveling feet LF-010-A at $1.75, each with an M6 end tap at $0.75."
+  },
+  {
+   "name": "Desk tops (part estimate)",
+   "value": "${tops:0}",
+   "parts": [
+    "desk_top"
+   ],
+   "color": "orange",
+   "note": "Birch butcher block, used at the sizes sold: 6 ft at $204, and 4 ft for the jut at about $125, which is an estimate."
+  },
+  {
+   "name": "Desk legs and arms",
+   "value": "${frames:0}",
+   "parts": [
+    "leg",
+    "mending_plate",
+    "small_bracket"
+   ],
+   "color": "purple",
+   "note": "5 IKEA ADILS legs at $7.50. Three bar arms off the posts with an anchor and a bracket each. 2 joining plates across the seam at about $1.50, an estimate."
+  },
+  {
+   "name": "Ties and covers (estimate)",
+   "value": "${ties:0}",
+   "parts": [
+    "tie_screw",
+    "spacer",
+    "slot_cover"
+   ],
+   "note": "13 small screws into studs at about $0.50 and about $5 of filament for the spacers, both estimates. 7 slot cover strips of 78 in at $1.40 cover the 421 in of open front slot. 16 end caps at $0.35."
+  },
+  {
+   "name": "TV mount",
+   "value": "${tv:0}",
+   "parts": [
+    "tv_mount"
+   ],
+   "color": "gray",
+   "note": "A full-motion wall mount, on its own two studs."
+  }
+ ]
+}

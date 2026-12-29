@@ -1,0 +1,19 @@
+partdown 3
+part "Desk brace" {
+  material "1018 steel"
+  color "#c9ccd0"
+  bought
+  designation "Heavy steel corner brace, 3 in, about 1 1/2 in wide and 3/16 in thick"
+  param leg = 3 inch in 2..4 inch "Leg"
+  param wide = 1.5 inch in 0.5..2 inch "Width"
+  let sheet = 0.1875 inch
+
+  // why: fixes the back of the desk to a stud, so the whole desk can't rock or slide
+  sketch flat_plan on xy { flat = rect(wide, leg, center: [0, -leg / 2]) }
+  flat = extrude(flat_plan, sheet, down: true)
+  sketch wall_plan on xz { drop = rect(wide, leg, center: [0, -leg / 2]) }
+  drop = extrude(wall_plan, sheet)
+  flat_holes = hole(flat.top.near([0, -1.7 inch, 0]), at: [[0, -1.7 inch], [0, -2.5 inch]], d: 0.2 inch)
+  wall_holes = hole(drop.front, at: [[0, -1.2 inch], [0, -2.4 inch]], d: 0.22 inch)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

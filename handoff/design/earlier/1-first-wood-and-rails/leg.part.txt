@@ -1,0 +1,25 @@
+partdown 3
+part "Desk leg" {
+  material "1018 steel"
+  color "#f1f1ec"
+  bought
+  designation "Steel table leg with mounting plate, adjustable foot and screws, 27 1/2 in, white"
+  mass 1.9 lb
+
+  param height = 27.75 inch in 26..30 inch "Height with the foot turned out"
+  param d = 1.625 inch in 1..3 inch "Tube diameter"
+  let made_height = 27.5 inch
+
+  // Plate that screws up into the desk top
+  sketch plate_plan on xy(-0.1 inch) { disc = circle(d: 4 inch) }
+  plate = extrude(plate_plan, 0.1 inch)
+  sketch tube_plan on plate.bottom { tube = circle(d: d) }
+  tube = extrude(tube_plan, made_height - 0.6 inch)
+  // Turns out to meet an uneven floor
+  sketch foot_plan on tube.end { foot = circle(d: d - 0.2 inch) }
+  foot = extrude(foot_plan, height - made_height + 0.5 inch)
+  plate_holes = hole(plate.bottom.near([1.5 inch, 0, -0.1 inch]), at: ring(center: [0, 0], d: 3 inch, count: 5), d: 0.2 inch)
+
+  frame top = place(origin: [0, 0, 0], z: [0, 0, 1])
+  color foot "#3b3b3b"
+}

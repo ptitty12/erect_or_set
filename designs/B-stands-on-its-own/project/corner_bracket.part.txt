@@ -1,0 +1,17 @@
+partdown 3
+part "Corner bracket" {
+  material "6063 aluminum" (density: 0.0975 lb/in3, modulus: 10000000 psi, yield: 25000 psi, ultimate: 30000 psi)
+  color "#bfc4c8"
+  bought
+  designation "10 series inside corner bracket, two holes, 1 in (TNUTZ CB-010-B or equal), with two 1/4-20 x 1/2 in bolts and slide-in nuts"
+  let t = 0.188 inch
+  // why: sits in the corner under an arm, or where two bars cross, and stops the joint turning
+  sketch side on yz(-0.5 inch) { side = polygon([[0, 0], [1 inch, 0], [1 inch, t], [t, t], [t, 1 inch], [0, 1 inch]]) }
+  bracket = extrude(side, 1 inch)
+  // rough: the two button-head bolts are drawn on. Each goes into a slide-in nut in a bar's slot
+  sketch head_a_plan on xy(t) { head = circle(d: 0.44 inch, center: [0, 0.6 inch]) }
+  head_a = extrude(head_a_plan, 0.12 inch)
+  sketch head_b_plan on xz(-t) { head = circle(d: 0.44 inch, center: [0, 0.6 inch]) }
+  head_b = extrude(head_b_plan, 0.12 inch, down: true)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

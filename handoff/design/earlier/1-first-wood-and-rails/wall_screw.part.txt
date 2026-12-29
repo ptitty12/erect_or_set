@@ -1,0 +1,19 @@
+partdown 3
+part "Wall screw" {
+  material "1018 steel"
+  color "#c9ccd0"
+  bought
+  designation "Pan head wood screw, #10 × 2 1/2 in"
+  // why: 3/4 in of rail and 1/2 in of drywall leave 1 1/4 in in the stud, which is
+  // the depth where cables in a stud are normally kept clear
+  param length = 2.5 inch in 2..3 inch "Length"
+  param d = 0.19 inch in 0.15..0.25 inch "Diameter"
+
+  sketch head_plan on xy { head = circle(d: 0.36 inch) }
+  head = extrude(head_plan, 0.12 inch)
+  crown = fillet(edges(head.end, head.sides), 0.06 inch)
+  sketch shank_plan on xy { shank = circle(d: d) }
+  shank = extrude(shank_plan, length, down: true)
+  point = chamfer(edges(shank.end, shank.sides), 0.08 inch)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

@@ -1,0 +1,17 @@
+partdown 3
+part "Desk top" {
+  // A workbench top that will get dinged: plain plywood, cut by the store from one 4 x 8 ft sheet
+  material "Sanded plywood" (density: 34 lb/ft3, modulus: 1200000 psi, yield: 3000 psi, ultimate: 4500 psi)
+  color "#d8b98c"
+  made by saw
+  or made by cnc_router
+
+  param length = 70.75 inch in 36..98 inch "Length"
+  param depth = 25 inch in 20..30 inch "Depth"
+  param thick = 0.75 inch in 0.5..2 inch "Thickness"
+
+  // rough: ask the store to ease the corners, or sand them
+  sketch plan on xy { outline = rect(length, depth, corner: 0.25 inch) }
+  board = extrude(plan, thick)
+  frame under = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

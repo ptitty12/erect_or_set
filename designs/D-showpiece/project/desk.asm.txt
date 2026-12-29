@@ -1,0 +1,92 @@
+partdown 3
+assembly "Desk" {
+  // Two birch tops make one desk: along the main wall, and a jut into the room from its far end
+  param high = 27.5 inch in 24..34 inch "Underside height"
+  // Just past the corner column
+  param start = 17.2 inch in 0.5..40 inch "Start from the window wall"
+  // The first post, measured from the window wall, and the spacing between posts
+  param first = 22 inch in 1..60 inch "First post"
+  param bay = 32 inch in 16..36 inch "Post to post"
+  // why: the true sizes of the 6 ft and 4 ft butcher blocks, so nothing needs cutting
+  param long = 74 inch in 48..98 inch "Length along the wall"
+  param jut = 50 inch in 36..74 inch "Jut length"
+  param deep = 25 inch in 20..30 inch "Desk depth"
+  // why: the posts stand out 1 in from the wall, and cables drop down behind
+  let back = 1.2 inch
+  let seam = back + deep + 0.05 inch
+  let far = start + long
+  use main_top = part("desk_top.part", length: long, depth: deep)
+  frame main_top_at = place(origin: [start + long / 2, -back - deep / 2, high], z: [0, 0, 1])
+  joint main_top_fix = fixed(main_top_at, main_top.under, same_way: true)
+  use jut_top = part("desk_top.part", length: jut, depth: deep)
+  frame jut_top_at = place(origin: [far - deep / 2, -seam - 0.05 inch - jut / 2, high], z: [0, 0, 1], x: [0, 1, 0])
+  joint jut_top_fix = fixed(jut_top_at, jut_top.under, same_way: true)
+  // why: there is no top under the windows any more, so the main top's free end gets its own frame, turned so its legs stay out of the way of your knees
+  use left_end = assembly("leg_frame.asm", high: high)
+  frame left_end_at = place(origin: [start + 1.5 inch, -back - deep / 2, 0], z: [0, 0, 1], x: [0, 1, 0])
+  joint left_end_fix = fixed(left_end_at, left_end.floor, same_way: true)
+  // why: this frame sits right under the joint, so it carries both tops there
+  use near = assembly("leg_frame.asm", high: high)
+  frame near_at = place(origin: [far - deep / 2, -seam, 0], z: [0, 0, 1])
+  joint near_fix = fixed(near_at, near.floor, same_way: true)
+  use far_end = assembly("end_frame.asm", high: high)
+  frame far_end_at = place(origin: [far - deep / 2, -seam - jut + 8 inch, 0], z: [0, 0, 1])
+  joint far_end_fix = fixed(far_end_at, far_end.floor, same_way: true)
+  use tie_1 = part("small_bracket.part")
+  frame tie_1_at = place(origin: [start + 2 inch, -back - deep / 2 - 6 inch, high], z: [0, 0, 1], x: [0, -1, 0])
+  joint tie_1_fix = fixed(tie_1_at, tie_1.seat, same_way: true)
+  use tie_1_bolt = part("bolt.part", grip: 0.276 inch, washer: 0.01 inch, long: 0.5 inch)
+  joint tie_1_bolt_fix = fixed(tie_1.bolt, tie_1_bolt.seat, same_way: true)
+  use tie_2 = part("small_bracket.part")
+  frame tie_2_at = place(origin: [start + 2 inch, -back - deep / 2 + 6 inch, high], z: [0, 0, 1], x: [0, -1, 0])
+  joint tie_2_fix = fixed(tie_2_at, tie_2.seat, same_way: true)
+  use tie_2_bolt = part("bolt.part", grip: 0.276 inch, washer: 0.01 inch, long: 0.5 inch)
+  joint tie_2_bolt_fix = fixed(tie_2.bolt, tie_2_bolt.seat, same_way: true)
+  use tie_3 = part("small_bracket.part")
+  frame tie_3_at = place(origin: [far - deep / 2 - 6 inch, -seam + 0.5 inch, high], z: [0, 0, 1], x: [1, 0, 0])
+  joint tie_3_fix = fixed(tie_3_at, tie_3.seat, same_way: true)
+  use tie_3_bolt = part("bolt.part", grip: 0.276 inch, washer: 0.01 inch, long: 0.5 inch)
+  joint tie_3_bolt_fix = fixed(tie_3.bolt, tie_3_bolt.seat, same_way: true)
+  use tie_4 = part("small_bracket.part")
+  frame tie_4_at = place(origin: [far - deep / 2 + 6 inch, -seam + 0.5 inch, high], z: [0, 0, 1], x: [1, 0, 0])
+  joint tie_4_fix = fixed(tie_4_at, tie_4.seat, same_way: true)
+  use tie_4_bolt = part("bolt.part", grip: 0.276 inch, washer: 0.01 inch, long: 0.5 inch)
+  joint tie_4_bolt_fix = fixed(tie_4.bolt, tie_4_bolt.seat, same_way: true)
+  use tie_5 = part("small_bracket.part")
+  frame tie_5_at = place(origin: [far - deep / 2 - 6 inch, -seam - 0.5 inch, high], z: [0, 0, 1], x: [-1, 0, 0])
+  joint tie_5_fix = fixed(tie_5_at, tie_5.seat, same_way: true)
+  use tie_5_bolt = part("bolt.part", grip: 0.276 inch, washer: 0.01 inch, long: 0.5 inch)
+  joint tie_5_bolt_fix = fixed(tie_5.bolt, tie_5_bolt.seat, same_way: true)
+  use tie_6 = part("small_bracket.part")
+  frame tie_6_at = place(origin: [far - deep / 2 + 6 inch, -seam - 0.5 inch, high], z: [0, 0, 1], x: [-1, 0, 0])
+  joint tie_6_fix = fixed(tie_6_at, tie_6.seat, same_way: true)
+  use tie_6_bolt = part("bolt.part", grip: 0.276 inch, washer: 0.01 inch, long: 0.5 inch)
+  joint tie_6_bolt_fix = fixed(tie_6.bolt, tie_6_bolt.seat, same_way: true)
+  use tie_7 = part("small_bracket.part")
+  frame tie_7_at = place(origin: [far - deep / 2 - 6 inch, -seam - jut + 8 inch + 0.5 inch, high], z: [0, 0, 1], x: [1, 0, 0])
+  joint tie_7_fix = fixed(tie_7_at, tie_7.seat, same_way: true)
+  use tie_7_bolt = part("bolt.part", grip: 0.276 inch, washer: 0.01 inch, long: 0.5 inch)
+  joint tie_7_bolt_fix = fixed(tie_7.bolt, tie_7_bolt.seat, same_way: true)
+  use tie_8 = part("small_bracket.part")
+  frame tie_8_at = place(origin: [far - deep / 2 + 6 inch, -seam - jut + 8 inch + 0.5 inch, high], z: [0, 0, 1], x: [1, 0, 0])
+  joint tie_8_fix = fixed(tie_8_at, tie_8.seat, same_way: true)
+  use tie_8_bolt = part("bolt.part", grip: 0.276 inch, washer: 0.01 inch, long: 0.5 inch)
+  joint tie_8_bolt_fix = fixed(tie_8.bolt, tie_8_bolt.seat, same_way: true)
+  // The back of the main top rests on arms bolted to the wall posts. That also ties the whole desk to the wall
+  use arm_1 = part("desk_arm.part")
+  frame arm_1_at = place(origin: [first + 0.505 inch, 0, high], z: [0, 0, 1])
+  joint arm_1_fix = fixed(arm_1_at, arm_1.seat, same_way: true)
+  use arm_1_bolts = part("bolt.part", grip: 0.276 inch, washer: 0.01 inch, long: 0.5 inch, copies: 2)
+  joint arm_1_bolts_fix = fixed(arm_1.bolts, arm_1_bolts.seat, same_way: true)
+  use arm_2 = part("desk_arm.part")
+  frame arm_2_at = place(origin: [first + bay + 0.505 inch, 0, high], z: [0, 0, 1])
+  joint arm_2_fix = fixed(arm_2_at, arm_2.seat, same_way: true)
+  use arm_2_bolts = part("bolt.part", grip: 0.276 inch, washer: 0.01 inch, long: 0.5 inch, copies: 2)
+  joint arm_2_bolts_fix = fixed(arm_2.bolts, arm_2_bolts.seat, same_way: true)
+  use arm_3 = part("desk_arm.part", mirror: yz)
+  frame arm_3_at = place(origin: [first + 2 * bay - 0.505 inch, 0, high], z: [0, 0, 1])
+  joint arm_3_fix = fixed(arm_3_at, arm_3.seat, same_way: true)
+  use arm_3_bolts = part("bolt.part", grip: 0.276 inch, washer: 0.01 inch, long: 0.5 inch, copies: 2)
+  joint arm_3_bolts_fix = fixed(arm_3.bolts, arm_3_bolts.seat, same_way: true)
+  frame corner = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

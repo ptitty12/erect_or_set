@@ -1,0 +1,17 @@
+partdown 3
+part "Desk top" {
+  // The one surface that isn't steel: a thin white board with a hollow core
+  material "White hollow-core board" (density: 17.6 lb/ft3, modulus: 250000 psi, yield: 900 psi, ultimate: 1800 psi)
+  color "#fafaf7"
+  bought
+  designation "White desk top, {length:inch} x {depth:inch} in (IKEA LAGKAPTEN or similar)"
+
+  param length = 78.75 inch in 39..79 inch "Length"
+  param depth = 23.625 inch in 20..30 inch "Depth"
+  param thick = 1.375 inch in 0.7..2 inch "Thickness"
+
+  sketch plan on xy { outline = rect(length, depth, corner: 0.15 inch) }
+  board = extrude(plan, thick)
+  frame under = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame over = place(origin: [0, 0, thick], z: [0, 0, 1])
+}

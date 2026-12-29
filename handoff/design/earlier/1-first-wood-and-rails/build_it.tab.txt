@@ -1,0 +1,769 @@
+{
+ "title": "Build it",
+ "about": "One plywood sheet, a drill and a weekend",
+ "show": "build",
+ "format": "4.161",
+ "inputs": [
+  "main.bay = 48 in",
+  "main.spread = 32 in",
+  "shelf.length = 47.875 in",
+  "deep_shelf.length = 47.875 in",
+  "desk.board.length = 47.875 in",
+  "rail.length = 70 in"
+ ],
+ "flexible": [
+  "left_top.left_tie",
+  "left_top.right_tie",
+  "left_shelf.left_tie",
+  "left_shelf.right_tie",
+  "records.left_tie",
+  "records.right_tie",
+  "tv_shelf.left_tie",
+  "tv_shelf.right_tie",
+  "right_shelf.left_tie",
+  "right_shelf.right_tie",
+  "desk.left_tie",
+  "desk.right_tie"
+ ],
+ "tools": [
+  "Safety glasses",
+  "Stepladder",
+  "Drill/driver",
+  "1/8 in drill bit",
+  "Countersink bit",
+  "#2 Phillips bit",
+  "Stud finder that also finds live wires",
+  "2 ft level",
+  "Tape measure",
+  "Masking tape",
+  "Sanding block",
+  "Paint brush"
+ ],
+ "before": [
+  {
+   "title": "Find the studs before buying",
+   "note": "You need four wood studs: two pairs 32 in apart, with 16 in between the pairs.\nMark both edges of each stud and its center, then prove it with a thin nail.\nIf the spacing isn't 16 in, or the studs are metal, stop: these screws and boards won't suit.\nThen scan for live wires and pipes. Keep off any line straight above, below or beside an outlet, switch or water pipe. Check that your lease allows holes.",
+   "do": {
+    "tool": "stud_finder",
+    "on": "wall"
+   }
+  }
+ ],
+ "buy": [
+  {
+   "name": "Sanded pine plywood, 23/32 in, 4 x 8 ft",
+   "size": [
+    "96 in",
+    "48 in",
+    "0.703 in"
+   ],
+   "color": "#e6c894",
+   "holdable": [
+    "12 in",
+    "12 in"
+   ],
+   "turn": false,
+   "note": "Pick a flat one with a clean face. Ask the store to make every cut.",
+   "pieces": [
+    {
+     "name": "Half A: 3 deep shelves, each {deep_shelf.depth as length} wide",
+     "size": [
+      "{shelf.length}",
+      "48 in"
+     ],
+     "count": 1
+    },
+    {
+     "name": "Half B: desk {desk.board.depth as length}, 2 shelves {shelf.depth as length}",
+     "size": [
+      "{shelf.length}",
+      "48 in"
+     ],
+     "count": 1
+    }
+   ],
+   "step": {
+    "mark": false,
+    "title": "Have the store cut the sheet",
+    "note": "One cut across the middle makes two halves, {shelf.length as length} long.\nHalf A: rip three pieces, {deep_shelf.depth as length} wide.\nHalf B: rip one at {desk.board.depth as length}, then two at {shelf.depth as length}.\nMost stores won't cut under 12 in, so nothing here is. A depth that's 1/8 in off is fine.",
+    "do": {
+     "tool": "none",
+     "does": "saw"
+    }
+   }
+  },
+  {
+   "name": "1x2 whitewood board, 8 ft",
+   "size": [
+    "96 in",
+    "1.5 in",
+    "0.75 in"
+   ],
+   "color": "#ead3a6",
+   "holdable": [
+    "12 in",
+    0
+   ],
+   "pieces": [
+    {
+     "name": "Shelf front strip",
+     "size": [
+      "{shelf.length}",
+      "1.5 in"
+     ],
+     "count": 4
+    }
+   ],
+   "step": {
+    "mark": false,
+    "title": "Have the 1x2 boards cut in half",
+    "note": "Match them to the real length of your shelves.",
+    "do": {
+     "tool": "none",
+     "does": "saw"
+    }
+   }
+  },
+  {
+   "name": "2x3 stud, 8 ft",
+   "size": [
+    "96 in",
+    "2.5 in",
+    "1.5 in"
+   ],
+   "color": "#ead3a6",
+   "holdable": [
+    "12 in",
+    0
+   ],
+   "pieces": [
+    {
+     "name": "Desk and TV shelf front strip",
+     "size": [
+      "{desk.board.length}",
+      "2.5 in"
+     ],
+     "count": 2
+    }
+   ],
+   "step": {
+    "mark": false,
+    "title": "Have the 2x3 cut in half",
+    "note": "Sight along it first and pick a straight one with few knots.",
+    "do": {
+     "tool": "none",
+     "does": "saw"
+    }
+   }
+  },
+  {
+   "name": "One brand for rails and brackets",
+   "note": "Buy both from the same twin-track line, such as Rubbermaid Twin Track. Follow the load on the pack if it is lower than the limits here"
+  },
+  {
+   "name": "Pan head wood screws, #10 x 5/8 in",
+   "count": 10,
+   "note": "For the desk legs"
+  },
+  {
+   "name": "Wood screws, #8 x 1 5/8 in",
+   "count": 20,
+   "note": "For the 1x2 front strips"
+  },
+  {
+   "name": "Deck screws, #8 x 2 1/2 in",
+   "count": 10,
+   "note": "For the 2x3 front strips"
+  },
+  {
+   "name": "Wood glue, 8 oz"
+  },
+  {
+   "name": "Sandpaper, 120 and 220 grit"
+  },
+  {
+   "name": "Paint sample, any color",
+   "note": "For the fronts and ends"
+  },
+  {
+   "name": "Water-based polyurethane, 1 quart"
+  },
+  {
+   "name": "TV anti-tip strap",
+   "note": "One that screws to a stud"
+  }
+ ],
+ "making": [
+  {
+   "parts": [
+    "shelf.part"
+   ],
+   "inputs": [
+    "method = Saw"
+   ],
+   "blank": [
+    "{shelf.length}",
+    "{shelf.depth}",
+    "{shelf.thick}",
+    "#e6c894"
+   ],
+   "flush": [
+    "+z",
+    "+y"
+   ],
+   "steps": [
+    {
+     "title": "Glue and screw on the front strip",
+     "note": "Work face down on a flat floor, so the tops end up level.\nStand the 1x2 against the front edge. Drill five 1/8 in holes through it into the plywood edge, spread evenly, and countersink them.\nSpread glue, drive 1 5/8 in screws, and wipe off what squeezes out. Leave it overnight.",
+     "do": [
+      {
+       "tool": "glue",
+       "does": "add",
+       "on": "nosing"
+      }
+     ]
+    },
+    {
+     "title": "Sand it",
+     "note": "120 grit, then 220. Round every edge a little, so nothing splinters.",
+     "do": {
+      "tool": "sanding_block",
+      "on": "board.top + board.left + board.right + nosing.end"
+     }
+    },
+    {
+     "title": "Paint the front and ends",
+     "note": "Two thin coats on the front strip and the raw plywood ends. Any color works, and it hides the store's rough cuts.",
+     "do": {
+      "tool": "brush",
+      "on": "nosing.end + nosing.bottom + board.left + board.right"
+     }
+    },
+    {
+     "title": "Clear coat the rest",
+     "note": "Two coats of water-based polyurethane, top and bottom, with a light sanding between. Open a window.",
+     "do": {
+      "tool": "brush",
+      "on": "board.top + board.bottom",
+      "color": "#e6c894"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "deep_shelf.part"
+   ],
+   "inputs": [
+    "method = Saw"
+   ],
+   "blank": [
+    "{deep_shelf.length}",
+    "{deep_shelf.depth}",
+    "{deep_shelf.thick}",
+    "#e6c894"
+   ],
+   "flush": [
+    "+z",
+    "+y"
+   ],
+   "steps": [
+    {
+     "title": "Glue and screw on the front strip",
+     "note": "Work face down on a flat floor, so the tops end up level.\nTwo of these get a 1x2 strip, and the TV shelf gets the 2x3. Drill five 1/8 in holes through the strip into the plywood edge, and countersink them.\nSpread glue, then drive 1 5/8 in screws in the 1x2, or 2 1/2 in screws in the 2x3. Leave it overnight.",
+     "do": [
+      {
+       "tool": "glue",
+       "does": "add",
+       "on": "nosing"
+      }
+     ]
+    },
+    {
+     "title": "Sand it",
+     "note": "120 grit, then 220. Round every edge a little, so nothing splinters.",
+     "do": {
+      "tool": "sanding_block",
+      "on": "board.top + board.left + board.right + nosing.end"
+     }
+    },
+    {
+     "title": "Paint the front and ends",
+     "note": "Two thin coats on the front strip and the raw plywood ends. Any color works, and it hides the store's rough cuts.",
+     "do": {
+      "tool": "brush",
+      "on": "nosing.end + nosing.bottom + board.left + board.right"
+     }
+    },
+    {
+     "title": "Clear coat the rest",
+     "note": "Two coats of water-based polyurethane, top and bottom, with a light sanding between. Open a window.",
+     "do": {
+      "tool": "brush",
+      "on": "board.top + board.bottom",
+      "color": "#e6c894"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "desk.part"
+   ],
+   "inputs": [
+    "method = Saw"
+   ],
+   "blank": [
+    "{desk.board.length}",
+    "{desk.board.depth}",
+    "{desk.board.thick}",
+    "#e6c894"
+   ],
+   "flush": [
+    "+z",
+    "+y"
+   ],
+   "steps": [
+    {
+     "title": "Glue and screw on the front strip",
+     "note": "Work face down on a flat floor, so the tops end up level.\nStand the 2x3 against the front edge. Drill five 1/8 in holes through it into the plywood edge, spread evenly, and countersink them.\nSpread glue, drive 2 1/2 in screws, and wipe off what squeezes out. Leave it overnight.",
+     "do": [
+      {
+       "tool": "glue",
+       "does": "add",
+       "on": "nosing"
+      }
+     ]
+    },
+    {
+     "title": "Sand it",
+     "note": "120 grit, then 220. Round every edge a little, so nothing splinters.",
+     "do": {
+      "tool": "sanding_block",
+      "on": "board.top + board.left + board.right + nosing.end"
+     }
+    },
+    {
+     "title": "Paint the front and ends",
+     "note": "Two thin coats on the front strip and the raw plywood ends. Any color works, and it hides the store's rough cuts.",
+     "do": {
+      "tool": "brush",
+      "on": "nosing.end + nosing.bottom + board.left + board.right"
+     }
+    },
+    {
+     "title": "Clear coat the rest",
+     "note": "Two coats of water-based polyurethane, top and bottom, with a light sanding between. Open a window.",
+     "do": {
+      "tool": "brush",
+      "on": "board.top + board.bottom",
+      "color": "#e6c894"
+     }
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Screw up the first rail",
+   "note": "Its foot goes {main.foot as length} above the floor, on a stud's center line.\nDrill 1/8 in start holes, no deeper than 1 3/4 in from the drywall face. Drive the top screw most of the way, let the rail hang straight, check it with the level, then drive all six.\nEvery screw should bite hard. If one spins, it missed the stud: move the rail.",
+   "moves": [
+    {
+     "on": "rail_1.rail",
+     "wall": "+y"
+    },
+    {
+     "add": "rail_1.screws",
+     "on": "rail_1.rail",
+     "from": "-y",
+     "by": "screw",
+     "with": "cordless"
+    }
+   ]
+  },
+  {
+   "title": "Add its partner, 32 in away",
+   "note": "Stand a straight board across the two rails, in the same slot, with the level on it. Get this level now and every shelf will be level.\nCheck the spacing at top and bottom.",
+   "moves": [
+    {
+     "add": "rail_2.rail",
+     "on": "rail_1.rail",
+     "from": "-y"
+    },
+    {
+     "add": "rail_2.screws",
+     "on": "rail_2.rail",
+     "from": "-y",
+     "by": "screw",
+     "with": "cordless"
+    }
+   ]
+  },
+  {
+   "title": "Screw up the third rail",
+   "note": "This one is {main.bay - main.spread as length} from the second, one stud over. Level it off the others the same way.",
+   "moves": [
+    {
+     "add": "rail_3.rail",
+     "on": "rail_1.rail",
+     "from": "-y"
+    },
+    {
+     "add": "rail_3.screws",
+     "on": "rail_3.rail",
+     "from": "-y",
+     "by": "screw",
+     "with": "cordless"
+    }
+   ]
+  },
+  {
+   "title": "Screw up the last rail",
+   "note": "32 in from the third. All four feet should be level.",
+   "moves": [
+    {
+     "add": "rail_4.rail",
+     "on": "rail_1.rail",
+     "from": "-y"
+    },
+    {
+     "add": "rail_4.screws",
+     "on": "rail_4.rail",
+     "from": "-y",
+     "by": "screw",
+     "with": "cordless"
+    }
+   ]
+  },
+  {
+   "title": "Hang the top shelf",
+   "note": "Wear safety glasses to drill overhead, and stand on a stepladder while the floor below is still clear.\nCount slots up from the bottom. Hook the top tooth of both brackets in slot {main.left_top_slot} and pull down until they drop and lock.\nLay the top shelf on them, centered, with a {shelf.gap as length} gap to the rails.\nDrill 1/8 in start holes up through the brackets, with tape on the bit at 1/2 in. Then drive the 5/8 in screws.",
+   "moves": [
+    {
+     "add": "left_top.left_bracket",
+     "on": "rail_1.rail",
+     "from": "-y"
+    },
+    {
+     "add": "left_top.right_bracket",
+     "on": "rail_2.rail",
+     "from": "-y"
+    },
+    {
+     "add": "left_top.board",
+     "on": "left_top.left_bracket",
+     "from": "-y"
+    },
+    {
+     "tool": "drill",
+     "on": "left_top.screws"
+    },
+    {
+     "add": "left_top.screws",
+     "on": "left_top.board",
+     "from": "-z",
+     "by": "screw",
+     "with": "cordless"
+    }
+   ]
+  },
+  {
+   "title": "Hang the left shelf",
+   "note": "Count slots up from the bottom. Hook the top tooth of both brackets in slot {main.left_shelf_slot} and pull down until they drop and lock.\nLay the left shelf on them, centered, with a {shelf.gap as length} gap to the rails.\nDrill 1/8 in start holes up through the brackets, with tape on the bit at 1/2 in. Then drive the 5/8 in screws.",
+   "moves": [
+    {
+     "add": "left_shelf.left_bracket",
+     "on": "rail_1.rail",
+     "from": "-y"
+    },
+    {
+     "add": "left_shelf.right_bracket",
+     "on": "rail_2.rail",
+     "from": "-y"
+    },
+    {
+     "add": "left_shelf.board",
+     "on": "left_shelf.left_bracket",
+     "from": "-y"
+    },
+    {
+     "tool": "drill",
+     "on": "left_shelf.screws"
+    },
+    {
+     "add": "left_shelf.screws",
+     "on": "left_shelf.board",
+     "from": "-z",
+     "by": "screw",
+     "with": "cordless"
+    }
+   ]
+  },
+  {
+   "title": "Hang the record shelf",
+   "note": "Count slots up from the bottom. Hook the top tooth of both brackets in slot {main.record_slot} and pull down until they drop and lock.\nLay the record shelf on them, centered, with a {shelf.gap as length} gap to the rails.\nDrill 1/8 in start holes up through the brackets, with tape on the bit at 1/2 in. Then drive the 5/8 in screws.",
+   "moves": [
+    {
+     "add": "records.left_bracket",
+     "on": "rail_3.rail",
+     "from": "-y"
+    },
+    {
+     "add": "records.right_bracket",
+     "on": "rail_4.rail",
+     "from": "-y"
+    },
+    {
+     "add": "records.board",
+     "on": "records.left_bracket",
+     "from": "-y"
+    },
+    {
+     "tool": "drill",
+     "on": "records.screws"
+    },
+    {
+     "add": "records.screws",
+     "on": "records.board",
+     "from": "-z",
+     "by": "screw",
+     "with": "cordless"
+    }
+   ]
+  },
+  {
+   "title": "Hang the TV shelf",
+   "note": "Count slots up from the bottom. Hook the top tooth of both brackets in slot {main.tv_slot} and pull down until they drop and lock.\nLay the TV shelf on them, centered, with a {shelf.gap as length} gap to the rails.\nDrill 1/8 in start holes up through the brackets, with tape on the bit at 1/2 in. Then drive the 5/8 in screws.",
+   "moves": [
+    {
+     "add": "tv_shelf.left_bracket",
+     "on": "rail_3.rail",
+     "from": "-y"
+    },
+    {
+     "add": "tv_shelf.right_bracket",
+     "on": "rail_4.rail",
+     "from": "-y"
+    },
+    {
+     "add": "tv_shelf.board",
+     "on": "tv_shelf.left_bracket",
+     "from": "-y"
+    },
+    {
+     "tool": "drill",
+     "on": "tv_shelf.screws"
+    },
+    {
+     "add": "tv_shelf.screws",
+     "on": "tv_shelf.board",
+     "from": "-z",
+     "by": "screw",
+     "with": "cordless"
+    }
+   ]
+  },
+  {
+   "title": "Hang the right shelf",
+   "note": "Count slots up from the bottom. Hook the top tooth of both brackets in slot {main.right_shelf_slot} and pull down until they drop and lock.\nLay the right shelf on them, centered, with a {shelf.gap as length} gap to the rails.\nDrill 1/8 in start holes up through the brackets, with tape on the bit at 1/2 in. Then drive the 5/8 in screws.",
+   "moves": [
+    {
+     "add": "right_shelf.left_bracket",
+     "on": "rail_3.rail",
+     "from": "-y"
+    },
+    {
+     "add": "right_shelf.right_bracket",
+     "on": "rail_4.rail",
+     "from": "-y"
+    },
+    {
+     "add": "right_shelf.board",
+     "on": "right_shelf.left_bracket",
+     "from": "-y"
+    },
+    {
+     "tool": "drill",
+     "on": "right_shelf.screws"
+    },
+    {
+     "add": "right_shelf.screws",
+     "on": "right_shelf.board",
+     "from": "-z",
+     "by": "screw",
+     "with": "cordless"
+    }
+   ]
+  },
+  {
+   "title": "Put the legs on the desk",
+   "note": "Lay the desk face down on a towel. Set each leg {desk.board.length / 2 - desk.board.leg_x as length} in from the end, with its plate just behind the front strip.\nDrive #10 x 5/8 in screws, not the ones in the pack if they're longer than 5/8 in: the top is only {desk.board.thick as length} thick.",
+   "moves": [
+    {
+     "on": "desk.board",
+     "up": "-z"
+    },
+    {
+     "add": [
+      "desk.left_leg",
+      "desk.right_leg"
+     ],
+     "on": "desk.board",
+     "from": "-z",
+     "by": "screw",
+     "with": "cordless"
+    }
+   ]
+  },
+  {
+   "title": "Hang the desk",
+   "note": "Hook both brackets in slot {main.desk_slot}. Get a second person to lift the desk on.\nDrill 1/8 in start holes up through the brackets, with tape on the bit at 1/2 in, and drive the 5/8 in screws.\nTurn the feet out until the desk is level and both legs carry weight.",
+   "moves": [
+    {
+     "on": "rail_1.rail",
+     "wall": "+y"
+    },
+    {
+     "add": "desk.left_bracket",
+     "on": "rail_1.rail",
+     "from": "-y"
+    },
+    {
+     "add": "desk.right_bracket",
+     "on": "rail_2.rail",
+     "from": "-y"
+    },
+    {
+     "add": "desk.board",
+     "on": "desk.left_bracket",
+     "from": "-y"
+    },
+    {
+     "tool": "drill",
+     "on": "desk.screws"
+    },
+    {
+     "add": "desk.screws",
+     "on": "desk.board",
+     "from": "-z",
+     "by": "screw",
+     "with": "cordless"
+    }
+   ]
+  },
+  {
+   "title": "Lock every bracket with a tie",
+   "note": "Thread an 11 in cable tie through the two slots just below each bracket, over the bracket behind the board, and pull it tight.\nThis is meant to stop a push from below unhooking a shelf. Don't skip it. To move a shelf later, snip two ties and fit new ones.",
+   "moves": [
+    {
+     "add": "left_top.left_tie",
+     "on": "left_top.left_bracket",
+     "from": "-y"
+    },
+    {
+     "add": "left_top.right_tie",
+     "on": "left_top.right_bracket",
+     "from": "-y"
+    },
+    {
+     "add": "left_shelf.left_tie",
+     "on": "left_shelf.left_bracket",
+     "from": "-y"
+    },
+    {
+     "add": "left_shelf.right_tie",
+     "on": "left_shelf.right_bracket",
+     "from": "-y"
+    },
+    {
+     "add": "records.left_tie",
+     "on": "records.left_bracket",
+     "from": "-y"
+    },
+    {
+     "add": "records.right_tie",
+     "on": "records.right_bracket",
+     "from": "-y"
+    },
+    {
+     "add": "tv_shelf.left_tie",
+     "on": "tv_shelf.left_bracket",
+     "from": "-y"
+    },
+    {
+     "add": "tv_shelf.right_tie",
+     "on": "tv_shelf.right_bracket",
+     "from": "-y"
+    },
+    {
+     "add": "right_shelf.left_tie",
+     "on": "right_shelf.left_bracket",
+     "from": "-y"
+    },
+    {
+     "add": "right_shelf.right_tie",
+     "on": "right_shelf.right_bracket",
+     "from": "-y"
+    },
+    {
+     "add": "desk.left_tie",
+     "on": "desk.left_bracket",
+     "from": "-y"
+    },
+    {
+     "add": "desk.right_tie",
+     "on": "desk.right_bracket",
+     "from": "-y"
+    }
+   ]
+  },
+  {
+   "title": "Set the bookends",
+   "note": "The foot goes under the first books or records, so their weight holds it.",
+   "moves": [
+    {
+     "add": "left_record_end",
+     "on": "records.board",
+     "from": "-y"
+    },
+    {
+     "add": "right_record_end",
+     "on": "records.board",
+     "from": "-y"
+    },
+    {
+     "add": "left_shelf.near_bookend",
+     "on": "left_shelf.board",
+     "from": "-y"
+    },
+    {
+     "add": "left_shelf.far_bookend",
+     "on": "left_shelf.board",
+     "from": "-y"
+    },
+    {
+     "add": "right_shelf.near_bookend",
+     "on": "right_shelf.board",
+     "from": "-y"
+    },
+    {
+     "add": "right_shelf.far_bookend",
+     "on": "right_shelf.board",
+     "from": "-y"
+    }
+   ]
+  },
+  {
+   "title": "Load it, low shelves first",
+   "note": "Put the heaviest things lowest. Keep a shallow shelf under 120 lb and a deep one under 150 lb.\nStrap the TV to a stud before you walk away from it.\nNothing here is a seat or a step. That goes for the TV shelf, which is low enough to tempt people, and for the desk, whose legs are only rated for 110 lb each.\nKeep plants you water away from above the TV.\nAfter a week, check that every screw is still tight.",
+   "show": [
+    "records.board",
+    "tv_shelf.board"
+   ],
+   "do": {
+    "tool": "hand",
+    "on": "tv_shelf.board.top"
+   }
+  }
+ ]
+}

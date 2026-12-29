@@ -1,0 +1,17 @@
+partdown 3
+part "Corner plate" {
+  material "6063 aluminum" (density: 0.0975 lb/in3, modulus: 10000000 psi, yield: 25000 psi, ultimate: 30000 psi)
+  color "#bfc4c8"
+  bought
+  designation "10 series flat 90 degree plate, four holes, about 3 x 3 in"
+  // rough: a typical plate, not the maker's drawing
+  param arm = 3 inch in 2..5 inch "Arm"
+  let t = 0.188 inch
+  sketch plan on xy { plan = polygon([[0, 0], [arm, 0], [arm, -1 inch], [1 inch, -1 inch], [1 inch, -arm], [0, -arm]], corner: 0.08 inch) }
+  plate = extrude(plan, t)
+  leg_holes = hole(plate.top, at: [[0.5 inch, -1.45 inch], [0.5 inch, -arm + 0.5 inch]], d: 0.28 inch)
+  rail_holes = hole(plate.top, at: [[1.45 inch, -0.5 inch], [arm - 0.5 inch, -0.5 inch]], d: 0.28 inch)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame leg_bolts = axis(leg_holes, at: plate.top)
+  frame rail_bolts = axis(rail_holes, at: plate.top, x: [0, 1, 0])
+}

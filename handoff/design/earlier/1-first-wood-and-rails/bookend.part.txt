@@ -1,0 +1,16 @@
+partdown 3
+part "Bookend" {
+  material "1018 steel"
+  color "#9ea3a6"
+  bought
+  designation "Steel bookend, about 8 in tall"
+  param tall = 8 inch in 5..10 inch "Height"
+  param wide = 5.5 inch in 4..8 inch "Width"
+
+  // The books' own weight holds this foot down
+  sketch foot_plan on xy { foot = rect(4.5 inch, wide, center: [2.25 inch, 0]) }
+  foot = extrude(foot_plan, 0.04 inch)
+  sketch wall_plan on yz { wall = rect(wide, tall, center: [0, tall / 2], corner: [0, 0, 1 inch, 1 inch]) }
+  wall = extrude(wall_plan, 0.04 inch)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

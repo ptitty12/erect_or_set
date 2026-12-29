@@ -1,0 +1,19 @@
+partdown 3
+part "Shelf pin" {
+  material "6061 aluminum"
+  color "#9da2a6"
+  bought
+  designation "Notched aluminum shelf pin, from the 606-style kit"
+  // rough: the seller lists notched pins, but not their size
+  param long = 1.15 inch in 0.9..1.6 inch "Length"
+  param d = 0.24 inch in 0.15..0.3 inch "Diameter"
+  param neck = 0.18 inch in 0.1..0.22 inch "Across the notch"
+  // why: the notches drop over the rail's sides, so the shelf's weight keeps the pin from sliding out
+  param at_side = 0.355 inch in 0.25..0.5 inch "Notch from the middle"
+  let cut = 0.12 inch
+  sketch half on xy {
+    outline = polygon([[-long / 2, 0], [-long / 2, d / 2], [-at_side - cut / 2, d / 2], [-at_side - cut / 2, neck / 2], [-at_side + cut / 2, neck / 2], [-at_side + cut / 2, d / 2], [at_side - cut / 2, d / 2], [at_side - cut / 2, neck / 2], [at_side + cut / 2, neck / 2], [at_side + cut / 2, d / 2], [long / 2, d / 2], [long / 2, 0]])
+  }
+  pin = revolve(half, axis: x)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

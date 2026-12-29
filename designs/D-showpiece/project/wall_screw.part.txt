@@ -1,0 +1,12 @@
+partdown 3
+part "Wall screw" {
+  material "zinc-plated steel" (density: 7850 kg/m3, modulus: 29000000 psi, yield: 90000 psi, ultimate: 110000 psi)
+  color "#9fa5aa"
+  bought
+  designation "1/4 in structural wood screw, 2 7/8 in long, wide flat head"
+  // why: 1 in of post and 1/2 in of wallboard leave about 1 3/8 in in the stud. Longer ones could reach pipes or wires
+  param long = 2.875 inch in 2.5..3.5 inch "Length"
+  sketch half on xz { half = polygon([[0, -long], [0.1 inch, -long + 0.25 inch], [0.115 inch, 0], [0.28 inch, 0], [0.24 inch, 0.09 inch], [0, 0.09 inch]]) }
+  screw = revolve(half, axis: y)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

@@ -1,0 +1,100 @@
+{
+ "title": "What it costs",
+ "about": "Price this version of the wall and desk, with or without the jut",
+ "show": "model",
+ "format": "4.161",
+ "headline": "About ${total:0}",
+ "note": "Prices seen December 29, 2026, before sales tax and freight. Rows marked estimate are guesses, not quotes.",
+ "look": [
+  0.5,
+  -1,
+  0.5
+ ],
+ "let": {
+  "posts": "139.30",
+  "arms": "203.06",
+  "boards": "151.10",
+  "holds": "34.35",
+  "ties": "11.50",
+  "frames": "119.38 + jut * 58.08",
+  "tv": "35.00",
+  "total": "posts + arms + boards + holds + ties + frames + tv"
+ },
+ "rows": [
+  {
+   "name": "Desk jut (1 is yes)",
+   "slider": "jut",
+   "range": [
+    0,
+    1
+   ],
+   "start": 1,
+   "step": 1,
+   "shownAs": "count"
+  },
+  {
+   "name": "Plywood (part estimate)",
+   "value": "${boards:0}",
+   "parts": [
+    "board",
+    "desk_top"
+   ],
+   "color": "orange",
+   "note": "Two 4x8 sheets of 3/4 in sanded plywood at $70.55. One gives both desk tops and four shelf boards, the other gives twelve boards, with the boards 11.3 in deep. About 20 store cuts, the first few free, so about $10, an estimate."
+  },
+  {
+   "name": "Shelf arms",
+   "value": "${arms:0}",
+   "parts": [
+    "bar",
+    "corner_bracket"
+   ],
+   "color": "blue",
+   "note": "22 arms of TNUTZ EX-1010, 11 in, at $0.26 an inch plus $0.50 a cut. Each has a hidden anchor fastener at $1.95 with a $1 counterbore, and a corner bracket CB-010-B at $2.30 with two bolts and nuts at $0.31."
+  },
+  {
+   "name": "Floor posts and feet",
+   "value": "${posts:0}",
+   "parts": [
+    "post",
+    "short_post",
+    "foot"
+   ],
+   "color": "green",
+   "note": "TNUTZ EX-1010: 3 at 81.5 in, 3 at 62 in, 1 at 24.5 in. Seven leveling feet LF-010-A at $1.75, each with an M6 end tap at $0.75."
+  },
+  {
+   "name": "Desk frame",
+   "value": "${frames:0}",
+   "color": "purple",
+   "note": "Bar: 4 at 26.5 in, 2 at 26.5 in, 2 at 20 in, 1 at 20 in, 3 at 11 in. 8 flat plates JP-010-G at $4.20 with four bolts each, 11 brackets CB-010-B to hold the tops, 6 feet, and three arms off the posts with an anchor and a bracket each."
+  },
+  {
+   "name": "Board bolts (estimate)",
+   "value": "${holds:0}",
+   "parts": [
+    "seam_bolt",
+    "end_cap"
+   ],
+   "note": "44 longer bolts with wide washers and slot nuts to hold the boards down, about $0.55 each, an estimate. 29 end caps at $0.35, or print them."
+  },
+  {
+   "name": "Wall ties (estimate)",
+   "value": "${ties:0}",
+   "parts": [
+    "tie_screw",
+    "spacer"
+   ],
+   "note": "13 small screws into studs at about $0.50, and about $5 of filament for the printed spacers. Both are estimates."
+  },
+  {
+   "name": "TV mount",
+   "value": "${tv:0}",
+   "parts": [
+    "tv_mount"
+   ],
+   "color": "gray",
+   "note": "A full-motion wall mount, on its own two studs."
+  }
+ ]
+}

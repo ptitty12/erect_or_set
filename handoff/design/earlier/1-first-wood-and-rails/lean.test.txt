@@ -1,0 +1,74 @@
+{
+ "title": "Lean on a corner",
+ "format": "5.161",
+ "target": 2,
+ "body": "left_shelf.board",
+ "inputs": [
+  "left_shelf.board.length",
+  "left_shelf.board.spread",
+  "left_shelf.board.nose",
+  "left_shelf.left_bracket.reach"
+ ],
+ "partMaterial": "Pine plywood",
+ "madeFor": {
+  "loads": "source=dc617gh2166136261;axis=z;parts=bb4rp,24,2 bx947,3,0 e4c2i,12,2 fchqb,1,0 h6hsw,6,2 ow00m,2,0 ppz7i,12,2 ryxuy,1,0 t3b50,4,0 vsy5f,24,4;bb4rp:contact=-608,608,-411,401.8,-401.8,411 -333.4,-6.3,-6.3,-6.3,-6.3,-6.3 -7.5,30.6,-4.6,-4.6,4.6,4.6;e4c2i:contact=-608,608,-413.7,399.1,-399.1,413.7 -333.4,-6.3,-292.1,-292.1,-6.3,-6.3 -7.5,30.6,-7.5,-7.5,12.7,12.7;h6hsw:contact=-608,608,-595.3,481,-481,595.3 -333.4,-6.3,-230.2,-230.2,-90.5,-90.5 -7.5,30.6,30.6,30.6,30.6,30.6;ppz7i:contact=-608,608,-415.1,397.7,-395,417.8 -333.4,-6.3,-6.3,-6.3,-6.3,-6.3 -7.5,30.6,-7.5,-7.5,14.1,14.1;vsy5f:contact=-608,608,-410.3,-410.3,402.5,402.5,-402.5,-402.5,410.3,410.3 -333.4,-6.3,-232.5,-232.5,-80.1,-80.1,-224.7,-224.7,-72.3,-72.3 -7.5,30.6,8.3,8.3,8.3,8.3,26.7,26.7,26.7,26.7;e4c2i:material=1018 steel;left_shelf.board.length @ left_shelf.board.length:mm1:1216.025 @ left_shelf.board.length=1216.025;left_shelf.board.spread @ left_shelf.board.spread:mm1:812.8 @ left_shelf.board.spread=812.8;left_shelf.board.nose @ left_shelf.board.nose:mm1:38.1 @ left_shelf.board.nose=38.1;left_shelf.left_bracket.reach @ left_shelf.left_bracket.reach:mm1:292.1 @ left_shelf.left_bracket.reach=292.1;e4c2i:layout=204000,829.5,609.6,-162.6,-258.2,1216,327,38.1;#=1qpsxl0",
+  "touches": "0=1;0:e4c2i=1;1=1;1:e4c2i=1;2=0;3=0",
+  "strength": "formed=glue;settings=1o5yncp;layers=;figures=898342779;yield=17.2369",
+  "answer": "source=dc617gh2166136261;axis=z;solid=2870379918;strength=2186699092;up=[0,0,1];asked=1642331139;seconds=3",
+  "edges": "v9r0nv=x -413.77~-399.03 -608.81~608.81 middle min0:-407.8 max0:-405,y -292.1~-6.35 -314.33~-6.35 middle min0:-77.6 max1:-227.2|pilots hole [0,0,1] from [-407.8,-77.6,12.7] to [-405,-74.8,25.4] 0t7z-bkrc-314-t3my-fpcx-@6dmy|pilots hole [0,0,1] from [-407.8,-230,12.7] to [-405,-227.2,25.4] 0t7z-lbb2-314-nn3o-m0vf-@99ep;1vrw14z=x 399.03~413.77 -608.81~608.81 middle min0:405 max0:407.8,y -292.1~-6.35 -314.33~-6.35 middle min0:-77.6 max1:-227.2|pilots hole [0,0,1] from [405,-77.6,12.7] to [407.8,-74.8,25.4] 0t7z-seke-314-m0vf-nn3o-@s1xo|pilots hole [0,0,1] from [405,-230,12.7] to [407.8,-227.2,25.4] 0t7z-em1k-314-fpcx-t3my-@awb7;1htnf0c=x 566.42~566.42 -608.81~608.81 near max:608.81 min:-608.81,y -289.56~-289.56 -333.38~-6.35 near min:-333.38 max:-6.35,z 30.56~30.56 30.56~30.56 near min:30.56 min:30.56"
+ },
+ "partBox": [
+  [-608.01,-333.38,-7.54],
+  [608.01,-6.35,30.56]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "allowances": [
+  {
+   "name": "glued front strip",
+   "strength": 0.8,
+   "stiffness": 0.9
+  }
+ ],
+ "clamps": [
+  {
+   "name": "Left bracket",
+   "faces": [
+    "board flat [0,0,-1] from [-608.01,-314.33,12.7] to [608.01,-6.35,12.7] 0t7z-lpm3-100-@hj85"
+   ],
+   "rests": true,
+   "between": {
+    "x": ["-413.77 mm","-399.03 mm"],
+    "y": ["-292.1 mm","-6.35 mm"]
+   }
+  },
+  {
+   "name": "Right bracket",
+   "faces": [
+    "board flat [0,0,-1] from [-608.01,-314.33,12.7] to [608.01,-6.35,12.7] 0t7z-lpm3-100-@hj85"
+   ],
+   "rests": true,
+   "between": {
+    "x": ["399.03 mm","413.77 mm"],
+    "y": ["-292.1 mm","-6.35 mm"]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Books",
+   "faces": [
+    "nosing flat [0,0,1] from [-608.01,-333.38,30.56] to [608.01,-6.35,30.56] 0t7z-lpm3-100-@cn9o"
+   ],
+   "force": [0,0,"-533.786594 N"]
+  },
+  {
+   "name": "Hand",
+   "faces": [
+    "nosing flat [0,0,1] from [-608.01,-333.38,30.56] to [608.01,-6.35,30.56] 0t7z-lpm3-100-@cn9o"
+   ],
+   "spot": ["565.62 mm","-289.56 mm","30.56 mm"],
+   "force": [0,0,"-266.893297 N"]
+  }
+ ]
+}

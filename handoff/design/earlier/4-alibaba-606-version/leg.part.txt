@@ -1,0 +1,18 @@
+partdown 3
+part "Desk leg" {
+  material "1018 steel"
+  color "#f3f3ef"
+  bought
+  designation "White steel table leg, 27 3/8 in (IKEA ADILS or similar)"
+  mass 2 lb
+
+  // rough: a typical leg, not the maker's drawing
+  param tall = 27.375 inch in 23..36 inch "Height"
+  sketch half on xz {
+    outline = polygon([[0, 0], [0.55 inch, 0], [0.55 inch, 0.6 inch], [0.8 inch, tall - 0.12 inch], [2 inch, tall - 0.12 inch], [2 inch, tall], [0, tall]])
+  }
+  leg = revolve(half, axis: y)
+  // The adjustable foot screws in here
+  foot_hole = hole(leg.bottom, at: [[0, 0]], d: 0.3 inch, depth: 0.8 inch)
+  frame head = place(origin: [0, 0, tall], z: [0, 0, 1])
+}

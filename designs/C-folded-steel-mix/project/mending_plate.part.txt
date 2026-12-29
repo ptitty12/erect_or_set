@@ -1,0 +1,15 @@
+partdown 3
+part "Joining plate" {
+  material "6063 aluminum" (density: 0.0975 lb/in3, modulus: 10000000 psi, yield: 25000 psi, ultimate: 30000 psi)
+  color "#bfc4c8"
+  bought
+  designation "10 series straight plate, two holes, 1 x 2 in (TNUTZ JP-010-A or equal), with two #10 x 1 in wood screws"
+  // why: ties the jut to the main top from underneath, so the two tops move as one
+  // rough: a typical plate, not the maker's drawing. Its two wood screws are drawn on
+  let t = 0.188 inch
+  sketch plan on xy(-t) { plate = rect(1 inch, 2 inch, corner: 0.1 inch) }
+  plate = extrude(plan, t)
+  sketch head_plan on xy(-t) { heads = circle(d: 0.36 inch, center: [0, -0.5 inch]) + circle(d: 0.36 inch, center: [0, 0.5 inch]) }
+  heads = extrude(head_plan, 0.1 inch, down: true)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

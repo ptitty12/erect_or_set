@@ -1,0 +1,15 @@
+partdown 3
+part "Small bracket" {
+  material "6063 aluminum" (density: 0.0975 lb/in3, modulus: 10000000 psi, yield: 25000 psi, ultimate: 30000 psi)
+  color "#bfc4c8"
+  bought
+  designation "10 series inside corner bracket, two holes, 1 in (80/20 4119 or equal)"
+  let t = 0.188 inch
+  // why: holds the desk top down on its frame, and ties two tops to one rail
+  sketch side on yz(-0.5 inch) { side = polygon([[0, 0], [1 inch, 0], [1 inch, -t], [t, -t], [t, -1 inch], [0, -1 inch]]) }
+  bracket = extrude(side, 1 inch)
+  bolt_hole = hole(bracket.back.near([0, t, -0.56 inch]), at: [[0, 0.188 inch, -0.5 inch]], d: 0.28 inch)
+  screw_hole = hole(bracket.top, at: [[0, 0.6 inch]], d: 0.2 inch)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame bolt = place(origin: [0, t, -0.5 inch], z: [0, 1, 0], x: [0, 0, 1])
+}

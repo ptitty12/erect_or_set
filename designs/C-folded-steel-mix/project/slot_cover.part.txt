@@ -1,0 +1,13 @@
+partdown 3
+part "Slot cover" {
+  material "PVC" (density: 1400 kg/m3)
+  color "#2b2d2f"
+  bought
+  designation "10 series slot cover, black, cut from 78 in pieces with scissors"
+  // why: fills the open front slot, so the post shows one clean line and dust stays out
+  // rough: a plain strip that sits in the slot's mouth, not the maker's drawing
+  param length = 20 inch in 0.5..96 inch "Length"
+  sketch plan on xy { strip = rect(0.24 inch, 0.07 inch, center: [0, 0.04 inch]) }
+  strip = extrude(plan, length)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

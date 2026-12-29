@@ -1,0 +1,15 @@
+partdown 3
+part "Screw-on leg" {
+  material "Painted steel" (density: 0.284 lb/in3, modulus: 29000000 psi, yield: 30000 psi, ultimate: 45000 psi)
+  color "#f3f3f0"
+  bought
+  designation "IKEA ADILS leg, white, 27 1/2 in, with its five screws"
+  mass 2 lb
+  // rough: a plain tube and plate from the listed size, not IKEA's drawing. Its foot screws out about 1 in to level the desk
+  param tall = 27.5 inch in 26..29 inch "Height"
+  sketch plate_plan on xy(tall - 0.12 inch) { plate = circle(d: 4 inch) }
+  plate = extrude(plate_plan, 0.12 inch)
+  sketch tube_plan on xy { tube = circle(d: 1.6 inch) }
+  tube = extrude(tube_plan, tall - 0.1 inch)
+  frame top = place(origin: [0, 0, tall], z: [0, 0, 1])
+}
