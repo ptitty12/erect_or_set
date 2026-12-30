@@ -73,12 +73,13 @@ class Hero:
         if not s:
             return False
         bits = []
-        for ref, dx, dy, dz in s["bits"]:
+        for ref, dx, dy, dz, *more in s["bits"]:
+            col = more[0] if more and more[0] else None
             if ref.startswith("drawer:") and slug != "drawer":      # a drawer is shut here, and slides when it is pointed at
                 self.objs.append(f"d:{slug}|{key}#{len(self.objs)}")
                 self.put("part:" + ref, ref, x + dx / I, y - 8.577, z + dz / I, STEEL, "s", len(self.objs) - 1)
                 continue
-            i, at = self.put("part:" + ref, ref, x + dx / I, y + dy / I, z + dz / I, "#cfe3df" if ref.startswith("glass_") else STEEL, "w" if ref.startswith("wood_") else "s")
+            i, at = self.put("part:" + ref, ref, x + dx / I, y + dy / I, z + dz / I, col or ("#cfe3df" if ref.startswith("glass_") else STEEL), "w" if ref.startswith("wood_") else "t" if col else "s")
             bits.append([i, *at])
         self.sys.append([slug, key, bits])
         return True

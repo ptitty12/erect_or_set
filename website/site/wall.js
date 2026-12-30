@@ -15,7 +15,15 @@ const app=(A,v)=>[0,3,6].map(r=>A[r]*v[0]+A[r+1]*v[1]+A[r+2]*v[2])
 const ry=a=>{const c=Math.cos(a),s=Math.sin(a);return[c,0,s,0,1,0,-s,0,c]},FLIP=[-1,0,0,0,-1,0,0,0,1]
 const heroFile=fetch('data/hero.json').catch(()=>null);
 const raw=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)).buffer
-let data;const load=()=>data??=fetch('data/shapes.json').then(r=>r.json())
+/* Shapes come in several files: the wall's own first, the rest when something needs them (want). All walls on the page share them.
+   A joined shape ({join}) is the pieces of one part that never move, drawn as one: [shape, x, y, z, color] each */
+const SHAPES={},PACKS=new Map
+const pack=n=>{let p=PACKS.get(n);if(!p)PACKS.set(n,p=fetch(`data/shapes-${n}.json`).then(r=>{if(!r.ok)throw Error(`shapes-${n} ${r.status}`);return r.json()}).then(D=>{Object.assign(SHAPES,D.shapes);for(const[m,a,at]of D.crops??[])SHAPES[m+'~']={...crop(SHAPES[m],a,at),col:SHAPES[m].col}}).catch(e=>{PACKS.delete(n);throw e}));return p}   // crops: long bars and strips, one end
+const load=()=>pack('wall').then(()=>({shapes:SHAPES}))
+const has=n=>{const o=SHAPES[n];return!!o&&(!o.join||o.join.every(b=>SHAPES[b[0]]))}
+const rgb=c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16)/255)
+function joined(o){const v=[],tri=[],e=[],c=[];let den=0,n=0,R=0;for(const[m,x,y,z,col]of o.join){const u=unpack(SHAPES[m]),at=v.length/3,p=[x,y,z],k=o.one?[1,1,1]:col?rgb(col):colorOf('');for(let i=0;i<u.v.length;i++)v.push(u.v[i]+p[i%3]);for(let i=0;i<u.v.length;i+=3)c.push(...k);for(const i of u.tri)tri.push(i+at);for(let i=0;i<u.e.length;i++){const j=i%14;e.push(j<6?u.e[i]+p[j%3]:u.e[i])}den+=u.den*u.e.length;n+=u.e.length}
+  const M=e.length/14,E=new Float32Array(M*14),ord=Array.from({length:M},(_,i)=>i).sort((a,b)=>e[b*14+13]-e[a*14+13]);ord.forEach((i,k)=>{for(let j=0;j<14;j++)E[k*14+j]=e[i*14+j]});for(let i=0;i<v.length;i+=3)R=Math.max(R,Math.hypot(v[i],v[i+1],v[i+2]));return{v:Float32Array.from(v),tri:new Uint32Array(tri),e:E,R,den:n?den/n:.02,c:Uint8Array.from(c,x=>x*255)}}
 
 /* triangles with their normals, and every edge that could ever be a line, with the normals of the faces beside it */
 const points=o=>{const q=new Uint16Array(raw(o.p));return Float32Array.from(q,(x,i)=>o.lo[i%3]+x/65535*(o.hi[i%3]-o.lo[i%3]))}
@@ -76,7 +84,7 @@ const HOT=hex(0xf6b79c),CLAY=[hex(0xdfddd8),hex(0x8d8a86)]   // what the pointer
 window.Wall=async function(canvas,opt={}){
   const gl=canvas.getContext('webgl2',{alpha:true,antialias:true,premultipliedAlpha:true,preserveDrawingBuffer:!!opt.keep});if(!gl)throw Error('no webgl2')
   let ready=false;canvas.addEventListener('webglcontextlost',e=>{if(!ready)e.preventDefault()})   // a browser that has just started may drop its first drawings: ask for this one back
-  const D=await load();if(gl.isContextLost())await new Promise(ok=>canvas.addEventListener('webglcontextrestored',ok,{once:true}));for(const[n,a,at]of D.crops??[])if(D.shapes[n])D.shapes[n+'~']??={...crop(D.shapes[n],a,at),col:D.shapes[n].col}   // long bars and strips: one end
+  const D=await load();if(gl.isContextLost())await new Promise(ok=>canvas.addEventListener('webglcontextrestored',ok,{once:true}));
   const paint_=it=>{const c=it.col??D.shapes[it.m]?.col;return typeof c=='string'?hex(parseInt(c.slice(1),16)):c}
   /* what a part grows along when it comes and goes: a bar its length, a small thing every way */
   const long_=n=>{const o=D.shapes[n],d=o?[0,1,2].map(a=>o.hi[a]-o.lo[a]):[1,1,1],a=d.indexOf(Math.max(...d)),t=[...d].sort((p,q)=>q-p);return s=>t[0]>1.6*t[1]?[0,1,2].map(i=>i==a?s:1):[s,s,s]}
@@ -141,11 +149,11 @@ window.Wall=async function(canvas,opt={}){
   const SMALL=innerWidth<=820,ZN=opt.map??(SMALL?1280:2048),zt=gl.createTexture(),zf=gl.createFramebuffer();gl.bindTexture(gl.TEXTURE_2D,zt);gl.texImage2D(gl.TEXTURE_2D,0,gl.DEPTH_COMPONENT24,ZN,ZN,0,gl.DEPTH_COMPONENT,gl.UNSIGNED_INT,null)
   for(const[p,v]of[[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_COMPARE_MODE,gl.COMPARE_REF_TO_TEXTURE],[gl.TEXTURE_COMPARE_FUNC,gl.LEQUAL]])gl.texParameteri(gl.TEXTURE_2D,p,v)
   gl.bindFramebuffer(gl.FRAMEBUFFER,zf);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.TEXTURE_2D,zt,0);gl.drawBuffers([gl.NONE]);gl.readBuffer(gl.NONE);gl.bindFramebuffer(gl.FRAMEBUFFER,null)
-  const G={};function mesh(n){if(G[n])return G[n];const o=unpack(D.shapes[n]),m={R:o.R,den:o.den,nt:o.tri.length,ne:o.e.length/14,f:Float32Array.from({length:o.e.length/14},(_,i)=>o.e[i*14+13]),a:gl.createVertexArray(),b:gl.createVertexArray()};const buf=(t,d)=>{gl.bindBuffer(t,gl.createBuffer());gl.bufferData(t,d,gl.STATIC_DRAW)}
-    gl.bindVertexArray(m.a);buf(gl.ARRAY_BUFFER,o.v);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,3,gl.FLOAT,false,0,0);buf(gl.ELEMENT_ARRAY_BUFFER,o.tri)
+  const G={};function mesh(n){if(G[n])return G[n];const J=D.shapes[n].join,o=J?joined(D.shapes[n]):unpack(D.shapes[n]),m={big:J?1:0,R:o.R,den:o.den,nt:o.tri.length,ne:o.e.length/14,f:Float32Array.from({length:o.e.length/14},(_,i)=>o.e[i*14+13]),a:gl.createVertexArray(),b:gl.createVertexArray()};const buf=(t,d)=>{gl.bindBuffer(t,gl.createBuffer());gl.bufferData(t,d,gl.STATIC_DRAW)}
+    gl.bindVertexArray(m.a);buf(gl.ARRAY_BUFFER,o.v);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,3,gl.FLOAT,false,0,0);if(o.c){buf(gl.ARRAY_BUFFER,o.c);gl.enableVertexAttribArray(1);gl.vertexAttribPointer(1,3,gl.UNSIGNED_BYTE,true,0,0)}buf(gl.ELEMENT_ARRAY_BUFFER,o.tri)
     gl.bindVertexArray(m.b);buf(gl.ARRAY_BUFFER,o.e);[3,3,3,3,1,1].reduce((q,s,i)=>{gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,s,gl.FLOAT,false,56,q);gl.vertexAttribDivisor(i,1);return q+s*4},0);  
     gl.bindVertexArray(null);return G[n]=m}
-  const WOOD=/^(hero_w.*|wood_.*)$/,idle=Object.keys(D.shapes)
+  const WOOD=/^(hero_w.*|wood_.*)$/,idle=[]
 
   /* the whole wall, from hero.json: about 3,000 pieces, melted into a few meshes for each bay so it can be drawn in one go. Kinds: s steel, w wood, t things, d dark things, i dark ink on a flat picture, c its colors, u uprights, o their slots */
   async function hero(){const q=await(await heroFile).json(),col=q.cols.map(c=>hex(parseInt(c.slice(1),16))),src=q.shapes.map(o=>{const s=typeof o=='string'?D.shapes[o]:o,u=unpack(s);u.c=s;return u}),bays=q.bays,B=new Map,items=[]
@@ -193,10 +201,10 @@ window.Wall=async function(canvas,opt={}){
       const A=[Vx[0]/ex,Vy[0]/ey,-Vs[0]/ez,Vx[1]/ex,Vy[1]/ey,-Vs[1]/ez,Vx[2]/ex,Vy[2]/ey,-Vs[2]/ez]
       // the middle of that view is folded into every position, so one matrix is enough
       const inv=[0,1,2].map(i=>cx*Vx[i]+cy*Vy[i]),sh=r=>[r[0]-inv[0],r[1]-inv[1],r[2]-inv[2]]
-      const L=[],Z=[];for(const i of items){const s=i.size??1;if(s<=.01||i.hide||i.only&&!(LOOKS[cam.look??Kit.look]??LOOKS.fine)(k)[i.only])continue;const g=i.g,m=mesh(i.m),sc=i.sc??1;let p=i.p,R=i.R;if(g){if(g.q){R=R?mul(g.q,R):g.q;p=app(g.q,p)}p=[p[0]+g.o[0],p[1]+g.o[1],p[2]+g.o[2]]}if(i.y)p=[p[0],p[1]-i.y,p[2]]
+      const L=[],Z=[],Y0_=(LOOKS[cam.look??Kit.look]??LOOKS.fine)(k);for(const i of items){const s=i.size??1;if(s<=.01||i.hide||!G[i.m]&&!has(i.m)||i.only&&!(LOOKS[cam.look??Kit.look]??LOOKS.fine)(k)[i.only])continue;const g=i.g,m=mesh(i.m),sc=i.sc??1;let p=i.p,R=i.R;if(g){if(g.q){R=R?mul(g.q,R):g.q;p=app(g.q,p)}p=[p[0]+g.o[0],p[1]+g.o[1],p[2]+g.o[2]]}if(i.y)p=[p[0],p[1]-i.y,p[2]]
         const t=app(V,p).map((v,j)=>(v-o[j])*k),r=m.R*k*sc,on=Math.abs(t[0])-r<W/2&&Math.abs(t[1])-r<H/2,ts=sh(t),lit=Math.abs(ts[0]*Vx[0]+ts[1]*Vx[1]+ts[2]*Vx[2])-r<ex&&Math.abs(ts[0]*Vy[0]+ts[1]*Vy[1]+ts[2]*Vy[2])-r<ey;if(!on&&!lit||r<2&&!(s<1))continue
         let M=R?mul(V,R):V.slice(),v=[M[6],M[7],M[8]];if(s<1){const f=i.f?i.f.map(q=>q?s:1):long_(i.m)(s);M=M.map((x,j)=>x*f[j%3]);v=v.map((x,j)=>x/f[j])}
-        const q=k*sc,e=[m,[M[0]*q,M[3]*q,M[6]*q,M[1]*q,M[4]*q,M[7]*q,M[2]*q,M[5]*q,M[8]*q],t,v,i.dark,ts,i];if(on)L.push(e);if(lit&&!i.pale)Z.push(e)}
+        const q=k*sc,e=[m,[M[0]*q,M[3]*q,M[6]*q,M[1]*q,M[4]*q,M[7]*q,M[2]*q,M[5]*q,M[8]*q],t,v,i.dark,ts,i];if(on)L.push(e);if(lit&&!i.pale&&!i.clear)Z.push(e)}if(!Y0_.glass&&!Y0_.real)L.sort((a,b)=>(a[6].clear?1:0)-(b[6].clear?1:0))   // see-through pieces last, over what is behind them
       gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.disable(gl.CULL_FACE);gl.clearDepth(1);gl.depthMask(true)
       gl.bindFramebuffer(gl.FRAMEBUFFER,zf);gl.viewport(0,0,ZN,ZN);gl.clear(gl.DEPTH_BUFFER_BIT);gl.useProgram(cast.p);gl.uniformMatrix3fv(cast.u.uA,false,A);gl.enable(gl.POLYGON_OFFSET_FILL);gl.polygonOffset(1.5,2)
       for(const[m,M,t,v,q,ts]of Z){gl.uniformMatrix3fv(cast.u.uM,false,M);gl.uniform3fv(cast.u.uT,ts);{const b=m.box&&k<.5;gl.bindVertexArray(b?m.box:m.a);gl.drawElements(gl.TRIANGLES,b?36:m.nt,m.big?gl.UNSIGNED_INT:gl.UNSIGNED_SHORT,0)}}gl.disable(gl.POLYGON_OFFSET_FILL);gl.bindFramebuffer(gl.FRAMEBUFFER,null)
@@ -218,14 +226,16 @@ window.Wall=async function(canvas,opt={}){
       gl.uniform1f(back.u.uK,opt.clear?(cam.shade??.3):0);gl.bindVertexArray(null);gl.drawArrays(gl.TRIANGLES,0,3);gl.depthMask(true)
       for(const[P,q]of[[fill,0],[line,1],...(Y.rim?[[line,2]]:[])]){if(q&&Y.bare)continue;all(P);if(Y.glass)gl.disable(gl.DEPTH_TEST);if(q)gl.uniform1f(P.u.uX,Y.glass?1:0);if(!q)gl.uniform1f(P.u.uN,(Y.tint??0)*dl);if(q)gl.uniform2f(P.u.uG,q==2?Y.rim:0,(q==2?Y.gap:1)*k);gl.uniform2f(P.u.uS,2/W,2/H);if(q){gl.uniform4f(P.u.uW,Y.w,Y.w,1,1/d);gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false)}else{if(Y.glass){gl.enable(gl.BLEND);gl.blendFunc(gl.CONSTANT_ALPHA,gl.ONE_MINUS_CONSTANT_ALPHA)}gl.uniform3fv(P.u.uSun,Vs);gl.uniform1f(P.u.uB,Math.max(1.6*k,2.2*ex/ZN*2))}
         for(const[m,M,t,v,dark,,it]of L){if(q&&it.k=='l'&&night>.2)continue;const grid=it.part!==undefined;let w=Y.w,rim=Y.rim,gap=Y.gap*k;if(grid&&q){const r=m.R*M_px(M);w=clamp(.55*Math.sqrt(r/60),.5,.8);rim=clamp(1.2*Math.sqrt(r/60),1.1,2.6);gap=r*.1}   // a piece on its own is drawn for its own size, so small ones don't fill in
-          if(q){gl.uniform2f(P.u.uG,q==2?rim:0,q==2?gap:k);gl.uniform4f(P.u.uW,w,w,1,1/d)}const wood=Kit.wood&&WOOD.test(it.m),ink=Kit.hot?.has(it)&&!q?HOT:wood?Kit.wood:Y.color?(it.m.startsWith('hero_')?(it.k=='o'?[.6,.62,.65]:it.k=='f'?[.15,.14,.135]:[1,1,1]):(paint_(it)??colorOf(it.m,dark))):Y.bare?(dark?CLAY[1]:CLAY[0]):null;if(Y.glass&&!q){const a=ink?.55:grid?.5:Y.glass;gl.blendColor(a,a,a,a)}gl.uniform3fv(P.u.uK,ink??[1,1,1]);gl.uniformMatrix3fv(P.u.uM,false,M);gl.uniform3fv(P.u.uT,t);if(!q){gl.uniform1f(P.u.uGs,it.k=='l'?night:it.lamp??0);gl.uniform1f(P.u.uUp,grid?(Y.bare?1.12:1)+.3*night:1)}gl.uniform1f(P.u.uC0,!Y.mix||wood||ink==HOT?-1:dark?dark>1&&!q?.75:1:0);gl.uniform1f(P.u.uC,ink?2+(luma(ink)<.34?1:0):dark&&!Y.glass?dark>1&&!q?.75:1:0);if(q){const px=M_px(M);const thick=m.den*w/px;gl.uniform1f(P.u.uD_,clamp(.3/thick,dark?0:.3,1)*(dark&&thick>.55?.35:1));gl.uniform3f(P.u.uF,px,3,9);gl.uniform3fv(P.u.uV,v);gl.bindVertexArray(m.b);{let a=0,b=m.ne;const f=(Y.glass?m.box?26:6:SMALL?4.5:3)/px;while(a<b){const c=a+b>>1;m.f[c]>f?a=c+1:b=c}if(a)gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,4,a)}}else{const b=m.box&&k<.3&&!grid;gl.bindVertexArray(b?m.box:m.a);gl.drawElements(gl.TRIANGLES,b?36:m.nt,m.big?gl.UNSIGNED_INT:gl.UNSIGNED_SHORT,0)}}}
+          if(q){gl.uniform2f(P.u.uG,q==2?rim:0,q==2?gap:k);gl.uniform4f(P.u.uW,w,w,1,1/d)}const wood=Kit.wood&&WOOD.test(it.m),ink=Kit.hot?.has(it)&&!q?HOT:wood?Kit.wood:Y.color?(it.m.startsWith('hero_')?(it.k=='o'?[.6,.62,.65]:it.k=='f'?[.15,.14,.135]:[1,1,1]):(paint_(it)??colorOf(it.m,dark))):Y.bare?(dark?CLAY[1]:CLAY[0]):null;if(Y.glass&&!q){const a=ink?.55:grid?.5:Y.glass;gl.blendColor(a,a,a,a)}if(!q&&it.clear&&!Y.glass){gl.enable(gl.BLEND);gl.blendFunc(gl.CONSTANT_ALPHA,gl.ONE_MINUS_CONSTANT_ALPHA);gl.blendColor(.3,.3,.3,.3);gl.depthMask(false)}gl.uniform3fv(P.u.uK,ink??[1,1,1]);gl.uniformMatrix3fv(P.u.uM,false,M);gl.uniform3fv(P.u.uT,t);if(!q){gl.uniform1f(P.u.uGs,it.k=='l'?night:it.lamp??0);gl.uniform1f(P.u.uUp,grid?(Y.bare?1.12:1)+.3*night:1)}gl.uniform1f(P.u.uC0,!Y.mix||wood||ink==HOT?-1:dark?dark>1&&!q?.75:1:0);gl.uniform1f(P.u.uC,ink?2+(luma(ink)<.34?1:0):dark&&!Y.glass?dark>1&&!q?.75:1:0);if(q){const px=M_px(M);const thick=m.den*w/px;gl.uniform1f(P.u.uD_,clamp(.3/thick,dark?0:.3,1)*(dark&&thick>.55?.35:1));gl.uniform3f(P.u.uF,px,3,9);gl.uniform3fv(P.u.uV,v);gl.bindVertexArray(m.b);{let a=0,b=m.ne;const f=(Y.glass?m.box?26:6:SMALL?4.5:3)/px;while(a<b){const c=a+b>>1;m.f[c]>f?a=c+1:b=c}if(a)gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,4,a)}}else{const b=m.box&&k<.3&&!grid;gl.bindVertexArray(b?m.box:m.a);gl.drawElements(gl.TRIANGLES,b?36:m.nt,m.big?gl.UNSIGNED_INT:gl.UNSIGNED_SHORT,0)}}}
       gl.bindVertexArray(null);if(cam.veil){all(veil);gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.disable(gl.DEPTH_TEST);gl.uniform4f(veil.u.uP,...cam.veil.map(v=>v*d));gl.drawArrays(gl.TRIANGLES,0,3)}gl.disable(gl.BLEND);gl.depthMask(true)},
-    warm(){const n=idle.pop();if(n)mesh(n);return!!n}}
+    warm(){for(let n;n=idle.pop();)if(!G[n]&&has(n)){mesh(n);return true}return false},
+    /* what to make ready in quiet moments */
+    queue(L){idle.splice(0,1e9,...L)},has}
   ready=true;return api}
 
 /* ---------- putting walls together ---------- */
 /* in Parts the paper is flat and a little darker than the parts, so each one stands off it in every look. flat: 0 on the wall, 1 in Parts */
 const paperAt=(L,flat)=>1-flat*(luma(L)<FLIPS?.26:.17)
-const Kit={paperAt,daylight,RISE,SET,SPREAD,FLIPS,tone,luma,mul,P,ISO,view,app,ry,ease,lerp,clamp}
+const Kit={shapes:SHAPES,pack,paperAt,daylight,RISE,SET,SPREAD,FLIPS,tone,luma,mul,P,ISO,view,app,ry,ease,lerp,clamp}
 window.Kit=Kit;Kit.look='outline'
 }

@@ -6,16 +6,18 @@ const HASH0=location.hash;
 const $=i=>document.getElementById(i),K=Kit,{lerp,clamp,ease}=K,calm=matchMedia('(prefers-reduced-motion:reduce)').matches,TAU=2*Math.PI
 /* Three views share one sun. wall: every layout down one long page, drawn live. parts: the same walls taken to pieces, one of each. room: the renders. */
 /* one of each, from data/parts.json: how it is drawn, name, line, kind, and all the rest of it */
-const FITS=['','bolt-on','hook-strip','rail'];let KINDS=['All'],PARTS=[],fit=0;const chosen=new Map
+const FITS=['','bolt-on','one-post','hook-strip','rail','as-is'];let KINDS=['All'],PARTS=[],fit=0,from=0;const chosen=new Map
 /* the size a part is shown in: the one picked for it, the chosen bay, or 32 in */
 const keyOf=p=>chosen.get(p.slug)||(!p.lengths&&bay&&Object.keys(p.sizes).find(k=>bayOf(k)==bay))||(['one','32','48','24','37','16'].find(k=>p.sizes[k])??Object.keys(p.sizes)[0]),sizeOf=n=>PARTS[n][4].sizes[keyOf(PARTS[n][4])]
-const fits=(p,f)=>!f||p.fit==f||p.also_fits?.includes(f)||p.fit=='adapter'&&(f=='rail'?p.slug=='rail':f=='hook-strip'?/^(hook-strip|bay-bridge)/.test(p.slug):false)
-const shown=i=>{const p=PARTS[i][4];return(!kind||PARTS[i][3]==kind)&&fits(p,FITS[fit])&&(!bay||p.lengths||Object.keys(p.sizes).some(k=>!bayOf(k)||bayOf(k)==bay))}
-function stock(j){KINDS=['All',...j.groups.map(g=>g[1])];PARTS=j.parts.map(p=>[()=>sizeOf(partNo(p.slug)).bits.map(([m,x,y,z])=>({m,at:[x,y,z]})),p.name,p.line,1+j.groups.findIndex(g=>g[0]==p.group),p]);ORDER=PARTS.map((_,i)=>i)
-  $('kinds').innerHTML=KINDS.map((k,i)=>`<label><input type="radio" name="kind" value="${i}"${i?'':' checked'}><span>${k}</span></label>`).join('')}
+const fits=(p,f)=>!f||p.fit==f||f=='one-post'&&/ one post/.test(p.line)||p.also_fits?.includes(f)||p.fit=='adapter'&&(f=='rail'?p.slug=='rail':f=='hook-strip'?/^(hook-strip|bay-bridge)/.test(p.slug):false)
+const shown=i=>{const p=PARTS[i][4];return(!from||!!p.original==(from==2))&&(!kind||PARTS[i][3]==kind)&&fits(p,FITS[fit])&&(!bay||p.lengths||Object.keys(p.sizes).some(k=>!bayOf(k)||bayOf(k)==bay))}
+function stock(j){KINDS=['All',...j.groups.map(g=>g[1])];PARTS=j.parts.map(p=>[()=>pieces(p,keyOf(p)),p.name,p.line,1+j.groups.findIndex(g=>g[0]==p.group),p]);ORDER=PARTS.map((_,i)=>i)
+  $('from').innerHTML=['All','From Groma','New designs'].map((k,i)=>`<label><input type="radio" name="from" value="${i}"${i?'':' checked'}><span>${k}</span></label>`).join('');$('from').hidden=!j.parts.some(p=>p.original);kinds_()}
+/* the kinds come after the two sets, and only the kinds in the set that is picked: all of them at once would be a wall of words */
+function kinds_(){const solo=$('from').hidden,on=KINDS.map((_,i)=>!i||PARTS.some(p=>p[3]==i&&(solo||!!p[4].original==(from==2))));$('kinds').hidden=!solo&&!from;$('kinds').innerHTML=KINDS.map((k,i)=>on[i]?`<label><input type="radio" name="kind" value="${i}"${i==kind?' checked':''}><span>${i||solo?k:'Every kind'}</span></label>`:'').join('')}
 /* Horizon Time, by Paragon Day: how long until the sun next sets or rises. Here it rises at 6:24 and sets at 19:18. */
 const{RISE,SET}=K,wrap=h=>((h%24)+24)%24,clock=(h,by=1)=>{h=wrap(h);const day=h>=RISE&&h<SET,m=Math.ceil(((day?SET:RISE)-h+24)%24*60/by-.5/by)*by;return`−${Math.floor(m/60)}:${String(m%60).padStart(2,'0')} ${day?'tilset':'tilrise'}`}
-const bits=n=>PARTS[n][0](),END=m=>S.D.shapes[m+'~']?m+'~':m   // a long bar is shown by one end
+const bits=n=>PARTS[n][0](),END=m=>box_(m+'~')?m+'~':m   // a long bar is shown by one end
 const V=K.view(...K.ISO),U=[Math.SQRT1_2,-1/Math.sqrt(6),2/Math.sqrt(6)],spot=(u,v)=>{const x=u/U[0];return[x,(v-x*U[1])/U[2]]}   // a place on the wall that lands u right and v up on screen
 const stage=$('top'),cv=$('live'),phone=()=>innerWidth<=820
 /* On a phone the big wall is a picture that scrolls with the page, so it stays under the finger: shot is a copy of the drawing, lying over the canvas (back) and under the words (stage). At the very top the live drawing shows instead */
@@ -65,20 +67,22 @@ function build(){I=[];HL=HERO.length?Math.round(split?H:H*HS):0;stops.wall=[[0,-
   Q=[];lay();for(const q of Q){q.to=q.at;q.sz=q.big;q.on=q.n>=0?1:0}stretch()}
 /* the pieces that pass the filter, each in its own cell. Pieces keep where they were (to) and get where they go (at), so a new filter slides them over */
 function lay(){ORDER=PARTS.map((_,i)=>i).filter(shown);stops.parts=[];ys.parts=[];build.big=[];const old=new Map(Q.map(q=>[q.id,q])),next=[]
-  const dims=i=>{const D=bits(i).map(e=>{const m=END(e.m),off=e.at,d=S.D.shapes[m];return{m,off,lo:d.lo.map((v,a)=>v+off[a]),hi:d.hi.map((v,a)=>v+off[a])}});return{D,lo:[0,1,2].map(a=>Math.min(...D.map(d=>d.lo[a]))),hi:[0,1,2].map(a=>Math.max(...D.map(d=>d.hi[a])))}},all=build.all=new Map(ORDER.map(i=>[i,dims(i)])),len=i=>{const d=all.get(i);return Math.max(...d.hi.map((v,a)=>v-d.lo[a]))}
+  const dims=i=>{const D=bits(i).map(e=>{const m=END(e.m),off=e.at,d=box_(m);return{...e,m,off,lo:d.lo.map((v,a)=>v+off[a]),hi:d.hi.map((v,a)=>v+off[a])}});return{D,lo:[0,1,2].map(a=>Math.min(...D.map(d=>d.lo[a]))),hi:[0,1,2].map(a=>Math.max(...D.map(d=>d.hi[a])))}},all=build.all=new Map(ORDER.map(i=>[i,dims(i)])),len=i=>{const d=all.get(i);return Math.max(...d.hi.map((v,a)=>v-d.lo[a]))}
   if(sort==1)ORDER.sort((a,b)=>PARTS[a][1].localeCompare(PARTS[b][1]));if(sort==2)ORDER.sort((a,b)=>len(b)-len(a))
   const ph=phone(),p=free(-1),h=H-p.t-p.b,k=build.k,n=ORDER.length,cols=ph?(n<5?2:3):Math.min(W>1300?7:W>1050?6:5,Math.max(4,Math.ceil(Math.sqrt(n*2)))),rows=Math.ceil(n/cols),cw=W/cols,lab=ph?38:30,ch=ph?clamp(h/rows,146,cw*1.25):clamp(h/rows,cw*.86,cw*1.15),ph_=rows*ch,pad=Math.max(0,(h-ph_)/2)
-  $('tags').innerHTML=ORDER.map(i=>`<span>${PARTS[i][1]}</span>`).join('')
+  $('tags').innerHTML=ORDER.map(i=>`<span>${PARTS[i][1]}${PARTS[i][4].original&&from!=2?' <i>New</i>':''}</span>`).join('')
   ORDER.forEach((i,n_)=>{const{D,lo,hi}=all.get(i),c=lo.map((v,a)=>(v+hi[a])/2),ext=[1e9,-1e9,1e9,-1e9]
     for(let q=0;q<8;q++){const r=K.app(V,[0,1,2].map(a=>(q>>a&1?hi:lo)[a]-c[a]));ext[0]=Math.min(ext[0],r[0]);ext[1]=Math.max(ext[1],r[0]);ext[2]=Math.min(ext[2],r[1]);ext[3]=Math.max(ext[3],r[1])}
     const w=ext[1]-ext[0],h_=ext[3]-ext[2],R=Math.hypot(...hi.map((v,a)=>v-c[a])),fit=Math.min(cw*.74/w,(ch-lab)*.78/h_)/k,sc=fit*(D[0].m.endsWith('~')?1:clamp((R/300)**.22,.5,1))
     const row=Math.floor(n_/cols),inRow=row==rows-1?n-cols*(rows-1):cols,u=(n_%cols-(inRow-1)/2)*cw/k,y=pad+(row+.5)*ch,v=(h/2-y+lab/2-off.parts)/k,deep=Math.max((hi[1]-lo[1])/2*sc,8),yy=-(deep+30),[X,Z]=spot(u,v)   // stands off the wall, moved so it still lands in its cell
     const to=[X,yy,Z],back_=K.app(V,to),want=K.app(V,[X,-100,Z]);to[0]+=(want[0]-back_[0])/U[0];to[2]+=(K.app(V,to)[1]-want[1])/U[2]
     stops.parts.push(to);ys.parts.push(y);build.big.push([w*sc,h_*sc])
-    D.forEach((d,j)=>{const id=i+'.'+j,o=old.get(id),src=o?.src??I.find(q=>q.m==d.m)??I.find(q=>q.m==D[0].m)??null,g=src?.g,from=o?o.from:src?(g?src.p.map((v,a)=>v+g.o[a]):src.p.slice()):to.slice();next.push({id,m:d.m,off:d.off,part:i,n:n_,R:null,sc:o?o.sc:src?1:sc,hide:true,p:from.slice(),from,to:o?.on?o.to:to,at:to,c,sz:o?.on?o.sz:sc,big:sc,size:1,src,on:o?.on??0,out:Math.max(0,R*sc-deep)*1.5})})
+    D.forEach((d,j)=>{const id=i+'.'+j,o=old.get(id),src=o?.src??I.find(q=>q.m==d.m)??I.find(q=>q.m==D[0].m)??null,g=src?.g,from=o?o.from:src?(g?src.p.map((v,a)=>v+g.o[a]):src.p.slice()):to.slice();next.push({id,m:d.m,col:d.col,clear:d.clear,dark:d.dark,mv:d.mv,off:d.off,part:i,n:n_,R:null,sc:o?o.sc:src?1:sc,hide:true,p:from.slice(),from,to:o?.on?o.to:to,at:to,c,sz:o?.on?o.sz:sc,big:sc,size:1,src,on:o?.on??0,out:Math.max(0,R*sc-deep)*1.5})})
     const e=$('tags').children[n_],r=K.app(V,to.map((v,a)=>v-[0,-100,-20][a])).map(v=>v*k);e.style.left=W/2+r[0]+'px';e.style.top=p0(-1)+r[1]-off.parts+(ch-lab)/2+(ph?7:0)+'px';e.style.width=cw-4+'px'})
   for(const o of Q)if(!next.some(q=>q.id==o.id)&&o.on>0){o.n=-1;o.at=o.to;o.big=o.sz;next.push(o)}
-  Q=next;long.parts=Math.max(0,ph_+(ph?20:0)-h)}
+  Q=next;fetch_();long.parts=Math.max(0,ph_+(ph?20:0)-h)}
+/* the drawings of what is on the page, fetched when first needed. The places are known before, so nothing jumps when they come */
+function fetch_(){const L=ORDER.map(i=>sizeOf(i)),go_=()=>{S.queue(Q.map(q=>q.m));dirty=true;wake()};want(L).then(go_,e=>{console.error(e);go_();setTimeout(fetch_,4000)})}
 /* a new filter, order or width */
 function sift(){chosen.clear();if(!S||mode!='parts')return;hold();if(here>=0){here=-1;go0=null;stage.classList.remove('near')}hover=null;lay();stretch();scrollTo({top:topOf('parts'),behavior:'instant'});s0=gone();go0={a:cam,t:performance.now(),d:calm?1:700,n:-1,s:spin3.slice()};for(const q of Q){q.a=q.to;q.as=q.sz;q.ao=q.on}sifting=performance.now();TAKEN.clear();points();words();marks();measure();rolled();wake()}
 /* every piece slides from where it is to where lay() has just put it */
@@ -97,15 +101,26 @@ function view(m,by){if(m==mode||!S||(m=='room'&&!room))return;point(null);shelf_
   go0=split&&!by&&wide<0?null:{a:cam,t:performance.now(),d:calm?1:wide<0?900:1500,n:-1,s:spin3.slice()};if(!go0)cam=home();words();marks();if(m=='room')setTimeout(()=>{if(mode=='room'){room.open(true);room.roll(gone())}},calm?0:300);points();s0=gone();rolled();since=performance.now();wake()}
 const VS=V[7]<0?1:-1   // straight toward the eye: closer, but in the same place on the screen
 /* the pieces on their way out (x from 0 to 1), and the piece being looked at, turned by hand */
-function scatter(){const late=.32/Math.max(1,ORDER.length);for(const q of Q){const x=ease(clamp((ex-late*Math.max(0,q.n))/(1-.32))),s=lerp(q.src?1:.01,q.sz,x),me=mode=='parts'&&q.n==here,yaw=me?spin3[0]:0,tip=me?spin3[1]:0,c=Math.cos(yaw),n=Math.sin(yaw),ct=Math.cos(tip),st=Math.sin(tip)
-    q.hide=ex<=0;q.sc=s;q.R=yaw||tip?[c,-n,0,n*ct,c*ct,-st,n*st,c*st,ct]:null;const o=q.c.map((v,a)=>(v-q.off[a]*x)*s),r=q.R?K.app(q.R,o):o,out=Math.sin(Math.PI*x)*-420
+function scatter(){const late=.32/Math.max(1,ORDER.length);for(const q of Q){const x=ease(clamp((ex-late*Math.max(0,q.n))/(1-.32))),s=lerp(q.src?1:.01,q.sz,x),me=mode=='parts'&&q.n==here,go_=me&&q.mv&&play?moved_(q,play.u):null,off=go_?.o??q.off,yaw=me?spin3[0]:0,tip=me?spin3[1]:0,c=Math.cos(yaw),n=Math.sin(yaw),ct=Math.cos(tip),st=Math.sin(tip)
+    q.hide=ex<=0;q.sc=s;q.R=yaw||tip?[c,-n,0,n*ct,c*ct,-st,n*st,c*st,ct]:null;const o=q.c.map((v,a)=>(v-off[a]*x)*s),r=q.R?K.app(q.R,o):o,out=Math.sin(Math.PI*x)*-420;if(go_)q.R=q.R?K.mul(q.R,go_.A):go_.A
     q.p=[0,1,2].map(a=>lerp(q.from[a],q.to[a]-r[a],x)+(a==1?out:0)+(me?V[6+a]*VS*q.out*near1:0));const alone=mode=='parts'&&here>=0&&q.n!=here;q.size=clamp(alone?1-near1:1)*q.on}
 }
 let near1=0,TAKEN=new Set
+/* ---------- parts that move. u goes from 0 to 1 through their travel. A piece may have several moves, done in order: a cradle turns level, then goes round with its wheel */
+const turn_=([x,y,z],w)=>{const c=Math.cos(w),s=Math.sin(w),t=1-c;return[t*x*x+c,t*x*y-s*z,t*x*z+s*y,t*x*y+s*z,t*y*y+c,t*y*z-s*x,t*x*z-s*y,t*y*z+s*x,t*z*z+c]}
+function moved_(q,u){let A=null,o=q.off;for(const m of q.mv){if(m.s){o=o.map((v,a)=>v+m.s[a]*u);continue}const R=turn_(m.a,(m.f+(m.t-m.f)*u)*Math.PI/180);o=K.app(R,o.map((v,a)=>v-m.o[a])).map((v,a)=>v+m.o[a]);A=A?K.mul(R,A):R}return{A:A??[1,0,0,0,1,0,0,0,1],o}}
+let play=null;const setU=u=>{play.u=u;const i=$('mv');if(i)i.value=u}
+function movesOf(p,k){const L=pieces(p,k).flatMap(q=>q.mv??[]);if(!L.length)return null;const T=L.filter(m=>!m.s),loop=T.length==L.length&&T.every(m=>Math.abs(m.t-m.f)%360<.01&&m.t!=m.f),big=Math.max(0,...T.map(m=>Math.abs(m.t-m.f)));const m=T.find(m=>m.f&&m.t!=m.f);return{id:p.slug+'/'+k,loop,u:loop||!m?0:clamp(-m.f/(m.t-m.f)),dur:loop?clamp(big/60,5,24):clamp(big/70,1.8,9),ph:0,on:false,end:null}}
+const phase=u=>{let a=0,b=1;for(let i=0;i<20;i++){const m=(a+b)/2;ease(m)<u?a=m:b=m}return a},face_=()=>{const b=$('mvb');if(b){b.textContent=play?.on?'Pause':calm?'Move it':'Play';b.setAttribute('aria-pressed',!!play?.on)}}
+function start(end){play.ph=play.loop?play.u:phase(play.u);play.end=end?play.ph+end:null;play.on=true;face_();dirty=true;wake()}
+const tick=dt=>{play.ph+=dt/play.dur;if(play.end!=null&&play.ph>=play.end){play.ph=play.end;play.on=false;face_()}const x=play.ph%2;setU(play.loop?play.ph%1:x<1?ease(x):ease(2-x))}
+/* the button and the slider. Someone who asked for less movement gets one step from end to end, and never a start by itself */
+function mover(p,k){const id=p.slug+'/'+k;if(play?.id!=id){play=movesOf(p,k);if(play&&!calm){const mine=play;setTimeout(()=>{if(play==mine&&!play.touched&&here>=0)start(play.loop?1:2)},1500)}}if(!play)return[]
+  const w=document.createElement('span'),b=button('',()=>{play.touched=1;if(calm){setU(play.u>.5?0:1);dirty=true;wake()}else if(play.on){play.on=false;face_()}else start()}),i=document.createElement('input');w.id='move';b.id='mvb';b.setAttribute('aria-label','Move the part');Object.assign(i,{id:'mv',type:'range',min:0,max:1,step:.005,value:play.u,ariaLabel:'How far it has moved'});i.oninput=()=>{play.touched=1;play.on=false;play.u=+i.value;face_();hold();dirty=true;wake()};w.append(b,i);queueMicrotask(face_);return[w]}
 
 /* ---------- words, and the sun's place in the day ---------- */
 function marks(){for(const e of document.querySelectorAll('#points input'))e.checked=+e.value==here;[...$('tags').children].forEach((e,i)=>e.classList.toggle('on',i==hover))}
-function words(){const n=here>=0?here:hover,L=list();$('name').textContent=big&&n==null?'Open-source shelving for T-slot posts.':n==null?({parts:'Parts',room:'Gallery'})[mode]:L[n][0];$('line').textContent=big&&n==null?'Groma\'s parts, changed to fit 1 in aluminum bar. Not built or load tested yet.':n==null?(L.length?'Click one to see it closer.':S?'No part here fits all of that. Try another bay or fit.':''):L[n][1]+(here<0?'':(bits(ORDER[n]).some(e=>END(e.m)!=e.m)?' One end shown.':'')+' Not built or load tested.');const k=mode+here+'/'+(here<0?'':keyOf(PARTS[ORDER[here]][4]));if(acts.k!=k){acts.k=k;acts()}}
+function words(){const n=here>=0?here:hover,L=list();$('name').textContent=big&&n==null?'Open-source shelving for T-slot posts.':n==null?({parts:'Parts',room:'Gallery'})[mode]:L[n][0];$('line').textContent=big&&n==null?PARTS.some(p=>p[4].original)?'Groma\'s parts changed to fit 1 in aluminum bar, and new ones of our own. Not built or load tested yet.':'Groma\'s parts, changed to fit 1 in aluminum bar. Not built or load tested yet.':n==null?(L.length?'Click one to see it closer.':S?'No part here fits all of that. Try another bay or fit.':''):L[n][1]+(here<0?'':(bits(ORDER[n]).some(e=>END(e.m)!=e.m)?' One end shown.':'')+' Not built or load tested.');const k=mode+here+'/'+(here<0?'':keyOf(PARTS[ORDER[here]][4]));if(acts.k!=k){acts.k=k;acts()}}
 /* the hours pass in half hours, or the minutes race by and read as a seconds countdown. By hand it is to the minute */
 function sun(h,exact){hour=wrap(h);const m=clock(hour,exact||grab=='sun'?1:30);if(m!=sun.m){sun.m=m;$('time').textContent=m;$('hour').value=hour;$('hour').setAttribute('aria-valuetext',m)}room?.hour(hour);$('hh').setAttribute('transform',`rotate(${hour*30%360} 8 8)`);$('mm').setAttribute('transform',`rotate(${hour*360%360} 8 8)`)}
 /* words and buttons sit on the paper, so they turn from black to pale when the paper under them does */
@@ -132,11 +147,12 @@ function frame(T){
   if(go0&&go0.n<0&&(split?up():up()>HL*LAST)){go0=null;spin3=[0,0];cam=home();moved=true}
   if(go0){const x=(T-go0.t)/go0.d,g=goal(go0.n);cam=fly(go0.a,g,clamp(x));const q1=ease(clamp(x/.6));if(go0.n<0)spin3=go0.s.map(v=>v*(1-q1));else if(mode=='parts')spin3=[lerp(go0.s[0],0,q1),lerp(go0.s[1],0,q1)];if(x>=1){const n=go0.n;go0=null;cam=g;}moved=true}
   else if(mode=='parts'&&here>=0&&!grab&&!calm&&ex==1){if(tour||!turned){spin3[0]+=dt*.16;moved=true}}
+  if(play&&here<0)play=null;if(play?.on){tick(dt);moved=true}
   anim=anim.filter(a=>{const x=(T-a.t)/a.d;if(x<0)return true;a.f(clamp(x));moved=true;return x<1})
   if(stir(dt,T))moved=true
   if(moved||dirty)scatter();if(Math.abs(hour-nk)>.004){const quiet=phone()&&!moved&&!dirty&&!grab;if(!quiet||T-drawn>60){nk=hour;moved=true}}if(T-painted>140&&Math.abs(hour-pk)>.02){pk=hour;paint()}stage.classList.toggle('laid',(mode=='parts'||lifted())&&ex==1&&here<0&&!go0&&!sifting)
   if(moved||dirty){dirty=false;drawn=T;cam.veil=null;cam.floor=HL&&up()&&!lifted()?ZH:undefined;cam.under=TOP_;cam.flat=flat_();S.draw([...(up()&&(split?top_():1-up()/HL<(1-LAST)*(TURN+.06))?HERO:[]),...(ex>0?Q:[]),...glow],cam,hour)}else S.warm()
-  if(seen&&!covered&&(drift||tour||sifting||go0||anim.length||intro<3.2||grab||dirty||moved))requestAnimationFrame(frame);else running=false}   // out of sight or under the builder it rests
+  if(seen&&!covered&&(drift||tour||play?.on||sifting||go0||anim.length||intro<3.2||grab||dirty||moved))requestAnimationFrame(frame);else running=false}   // out of sight or under the builder it rests
 let turned=false
 function shoot(){if(!split||!HL||!W)return;const c=heroCam(0);c.floor=ZH;c.under=TOP_;S.draw([...HERO,...glow],c,hour);if(shot.width!=cv.width||shot.height!=cv.height){shot.width=cv.width;shot.height=cv.height}shot.getContext('2d').drawImage(cv,0,0);shot.hidden=false;shot.h=hour;shot.t=performance.now();shot.foot=H/2-((0-c.c[2]+ZH)*Math.cos(c.pitch)+(0-c.c[1])*Math.sin(c.pitch))*c.k;dirty=true}
 const live_=()=>{if(split&&!shot.hidden){shot.hidden=true;dirty=true;wake()}}
@@ -171,6 +187,7 @@ async function shelf_(on){$('paints').classList.toggle('open',on);$('mat').setAt
 $('mat').onclick=()=>shelf_(!$('paints').classList.contains('open'))
 $('find').oninput=chips;$('paints').onclick=e=>{if(e.target.id=='done')shelf_(false)};addEventListener('keydown',e=>{if(e.key=='Escape')shelf_(false)});cv.addEventListener('pointerdown',()=>{shelf_(false);$('needs').classList.remove('open')})
 $('kinds').addEventListener('click',e=>{if(e.target.name=='kind'&&here>=0&&+e.target.value==kind)go(-1,1)});$('kinds').onchange=e=>{kind=+e.target.value;e.target.closest('label').scrollIntoView({inline:'center',block:'nearest'});sift()}
+$('from').onchange=e=>{from=+e.target.value;kind=0;kinds_();sift()}
 const SORTS=['By type','By name','By size'];$('sort').onclick=()=>{sort=(sort+1)%3;$('sort').textContent=SORTS[sort];sift()};$('bay').onchange=e=>{bay=+e.target.value;sift()};$('fit').onchange=e=>{fit=+e.target.value;sift()}
 wood(...MATS[0],true)
 /* ---------- how it's drawn: a word beside the filters in Parts, and the cup of pencils on the big wall ---------- */
@@ -222,9 +239,9 @@ function stir(dt,T){let on=false;const t=calm?0:1
   return on}
 /* where a part was opened from, to go back to: the wall, or the list as it was */
 let came=null;
-function back_(){if(here<0)return;const c=came;came=null;if(!c)return go(-1,1);chosen.clear();bay=c.bay;kind=c.kind;fit=c.fit;for(const e of document.querySelectorAll('#fit input'))e.checked=+e.value==fit;for(const e of document.querySelectorAll('#bay input'))e.checked=+e.value==bay;for(const e of document.querySelectorAll('#kinds input'))e.checked=+e.value==kind;const n=here;go(-1,1);lay();stretch();slide();scrollTo({top:c.y,behavior:calm?'instant':'smooth'})}
+function back_(){if(here<0)return;const c=came;came=null;if(!c)return go(-1,1);chosen.clear();bay=c.bay;kind=c.kind;fit=c.fit;from=c.from;kinds_();for(const e of document.querySelectorAll('#from input'))e.checked=+e.value==from;for(const e of document.querySelectorAll('#fit input'))e.checked=+e.value==fit;for(const e of document.querySelectorAll('#bay input'))e.checked=+e.value==bay;const n=here;go(-1,1);lay();stretch();slide();scrollTo({top:c.y,behavior:calm?'instant':'smooth'})}
 $('out').onclick=back_;$('all').onclick=e=>{e.preventDefault();view('parts',1);scrollTo({top:topOf('parts'),behavior:calm?'instant':'smooth'})};addEventListener('keydown',e=>{if(e.key=='Escape'&&here>=0&&!$('paints').classList.contains('open')&&!document.documentElement.classList.contains('b-open'))back_()})
-function toPart(n,w){if(n<0||!S)return;const c_={y:scrollY,bay,kind,fit},p=PARTS[n][4];point(null);kind=fit=bay=0;for(const f of['bay','kinds','fit'])for(const e of document.querySelectorAll('#'+f+' input'))e.checked=e.value=='0'
+function toPart(n,w){if(n<0||!S)return;const c_={y:scrollY,bay,kind,fit,from},p=PARTS[n][4];point(null);from=kind=fit=bay=0;kinds_();for(const f of['bay','from','fit'])for(const e of document.querySelectorAll('#'+f+' input'))e.checked=e.value=='0'
   view('parts',1);sift();if(p.sizes[w]){chosen.set(p.slug,String(w));lay();stretch();measure();slide()}const at=ORDER.indexOf(n);rollTo(at);s0=gone();go(at,1);came=c_;acts()}
 /* another size of the part being looked at */
 function resize_(p,key){chosen.set(p.slug,key);hold();lay();stretch();measure();slide();TAKEN.clear();go0={a:cam,t:performance.now(),d:calm?1:700,n:here,s:spin3.slice()};words();wake()}
@@ -236,11 +253,11 @@ function needs(){const box=$('needs'),n=here>=0&&mode=='parts'?ORDER[here]:-1;if
 const out_=()=>{$('out').lastChild.textContent=came?'Back':'All parts'}
 function acts(){if(here<0)came=null;out_();needs();const box=$('act'),h=location.hash;if(!S||here<0){if(h.startsWith('#part/'))history.replaceState(null,'',location.pathname+location.search);return box.replaceChildren()}
   const n=ORDER[here],p=PARTS[n][4],k=keyOf(p);history.replaceState(null,'','#part/'+p.slug+'/'+k)
-  box.replaceChildren(...(phone()?[button('Details and cost',()=>$('needs').classList.toggle('open'))]:[]),Object.assign(document.createElement('a'),{textContent:'Download STEP',href:'models/'+p.sizes[k].zip,download:p.sizes[k].zip}),button('Copy prompt',b=>copy(prompt_(n),b)))}
+  box.replaceChildren(...mover(p,k),...(phone()?[button('Details and cost',()=>$('needs').classList.toggle('open'))]:[]),Object.assign(document.createElement('a'),{textContent:'Download STEP',href:'models/'+p.sizes[k].zip,download:p.sizes[k].zip}),button('Copy prompt',b=>copy(prompt_(n),b)))}
 const flash=(b,t)=>{const was=b.dataset.t??=b.textContent;b.textContent=t;clearTimeout(b.t);b.t=setTimeout(()=>b.textContent=was,2200)}
 async function copy(t,b){hold();try{await navigator.clipboard.writeText(t)}catch{const a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;opacity:0';document.body.append(a);a.select();const ok=document.execCommand('copy');a.remove();if(!ok)return flash(b,'Copy failed')}flash(b,'Copied')}
 function prompt_(n){const p=PARTS[n][4],k=keyOf(p),s=p.sizes[k]
-  return`I'm working with a part from Erect or Set, an open-source set of steel shelving parts for 1 in, 10 series T-slot aluminum posts. It is based on Groma. Help me change it, or design a new part that fits the same posts.
+  return`I'm working with a part from Erect or Set, an open-source set of parts for 1 in, 10 series T-slot aluminum posts. ${p.original?'It is an original design, in a set based on Groma':'It is based on Groma'}. Help me change it, or design a new part that fits the same posts.
 
 Part: ${p.name}, ${sizeName(p,k)}. ${p.line}
 Size: ${s.size?s.size.join(' x ')+' in, width x depth x height':'in the file'}.
@@ -267,7 +284,7 @@ First ask me what I want to change and which shop or machine I'll use. Then give
 new IntersectionObserver(e=>{seen=e[0].isIntersecting;wake()}).observe(stage);new ResizeObserver(size).observe(stage)
 {const c=K.tone(FIRST[1],FIRST[0]).slice(0,3).map(v=>Math.round(v*255));document.documentElement.style.setProperty('--wait',`rgb(${c})`);}   /* the page waits in the color it opens in; index.html holds the same color for the first moment */
 points();words();sun(hour);W=stage.clientWidth;H=stage.clientHeight;paint()
-Promise.all([Wall(cv),PARTS_]).then(async([s,j])=>{for(const p of j.parts)p.lengths=p.slug.startsWith('hook-strip');stock(j);$('mat').hidden=!Object.keys(s.D.shapes).some(n=>n.startsWith('wood_'));try{const h=await s.hero();HERO=h.items;hero_(h);}catch(e){console.error(e)}S=window.S_=s;big=HERO.length&&scrollY-run.offsetTop<(split?innerHeight:H*HS)*(1-SOON)?1:0;stage.classList.toggle('big',!!big);W=0;if(calm)intro=5;else if(big)intro=1.8;dispatchEvent(new Event('wall-ready'));requestAnimationFrame(()=>requestAnimationFrame(()=>{stage.classList.add('on');setTimeout(()=>document.documentElement.classList.remove('wait'),600)}));size();wake();const r=()=>{const m=/^#part\/([^/]+)(?:\/(.+))?$/.exec(location.hash);if(m)toPart(partNo(m[1]),m[2])};addEventListener('hashchange',r);/* a link opened directly: acts() clears part links while loading, and sections move once the page has its height */setTimeout(()=>{const h=HASH0;if(h.startsWith('#part/')){history.replaceState(null,'',h);r()}else if(h=='#parts'){view('parts',1);scrollTo({top:topOf('parts'),behavior:'instant'})}else if(/^#[a-z]+$/.test(h)&&h!='#design')document.getElementById(h.slice(1))?.scrollIntoView({behavior:'instant'})},350)}).catch(e=>{console.error(e);stage.classList.add('flat');document.documentElement.classList.remove('wait');style(1,true);sun(9.5);paint()})
+Promise.all([Wall(cv),PARTS_]).then(async([s,j])=>{for(const p of j.parts)p.lengths=p.slug.startsWith('hook-strip');stock(j);$('mat').hidden=!Object.keys(j.boxes).some(n=>n.startsWith('wood_'));try{const h=await s.hero();HERO=h.items;hero_(h);}catch(e){console.error(e)}S=window.S_=s;big=HERO.length&&scrollY-run.offsetTop<(split?innerHeight:H*HS)*(1-SOON)?1:0;stage.classList.toggle('big',!!big);W=0;if(calm)intro=5;else if(big)intro=1.8;dispatchEvent(new Event('wall-ready'));requestAnimationFrame(()=>requestAnimationFrame(()=>{stage.classList.add('on');setTimeout(()=>document.documentElement.classList.remove('wait'),600)}));size();wake();const r=()=>{const m=/^#part\/([^/]+)(?:\/(.+))?$/.exec(location.hash);if(m)toPart(partNo(m[1]),m[2])};addEventListener('hashchange',r);/* a link opened directly: acts() clears part links while loading, and sections move once the page has its height */setTimeout(()=>{const h=HASH0;if(h.startsWith('#part/')){history.replaceState(null,'',h);r()}else if(h=='#parts'){view('parts',1);scrollTo({top:topOf('parts'),behavior:'instant'})}else if(/^#[a-z]+$/.test(h)&&h!='#design')document.getElementById(h.slice(1))?.scrollIntoView({behavior:'instant'})},350)}).catch(e=>{console.error(e);stage.classList.add('flat');document.documentElement.classList.remove('wait');style(1,true);sun(9.5);paint()})
 window.site_={hour:()=>hour,away(on){covered=on||document.documentElement.classList.contains('b-open');seen=stage.getBoundingClientRect().bottom>0;dirty=true;wake()},go,part:(slug,key)=>toPart(partNo(slug),key),all:()=>[THINGS,SYS,BOOKS],book:()=>at_thing?.items,zh:()=>ZH,top_:()=>topOf('parts'),parts:()=>topOf('parts'),find,point,cam:()=>cam,thing:()=>at_thing?.key??at_thing?.name,sun(h){hold();sun(h);wake()},view,at:()=>[mode,here,+hour.toFixed(2),hover,+ex.toFixed(2)],calm(){tour=false;clearTimeout(hold.t);intro=5;rest_=1;if(up()&&!go0)cam=home();for(const i of HERO)i.size=1;for(const i of I){i.grow=1;i.y=0}dirty=true;wake()},still:()=>!running}
 
 }

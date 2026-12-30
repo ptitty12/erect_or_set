@@ -1,0 +1,173 @@
+{
+ "slug": "zoetrope",
+ "name": "Zoetrope",
+ "group": "kinetic",
+ "tag": "Flick it and the dolphin jumps.",
+ "line": "A spinning drum that brings twelve small dolphins to life as one long leap when you look through the slots.",
+ "groma": null,
+ "original": true,
+ "fit": "one-post",
+ "also_fits": [],
+ "material": "Printed PETG and 5052 aluminum, 1/8 in",
+ "process": "3D printed, one laser cut and bent arm",
+ "changes": [
+  "New design, not from Groma.",
+  "Twelve printed figures, each a twelfth of a leap further on. Lift the ring out and a paper strip fits the same drum."
+ ],
+ "warning": "Turning pictures flicker. That can trouble people with light-sensitive epilepsy.",
+ "notes": "Bolts to the front slot of one post with two bolts. Set it a little below eye height and look down through the near slots at the far side. One turn a second gives twelve pictures a second. Flick the ribbed ring at the base. Print the drum black. Paint the dolphins a pale color for more contrast. Paper strips are 24.4 by 1.9 in with twelve pictures 2.03 in wide, taped into a loop. Put a lamp above it. The drum is 9 in across, so leave room beside the post. Grams are at 80 to 90 percent of solid, because the walls are thin.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/zoetrope/zoetrope-drum.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#1d2226",
+     "grams": 348.8,
+     "print_in": [
+      8.55,
+      8.55,
+      4.3
+     ],
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -4.75,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     }
+    },
+    {
+     "path": "parts/zoetrope/zoetrope-sea-band.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#4fc3d9",
+     "grams": 58.3,
+     "print_in": [
+      8.2,
+      8.2,
+      1.62
+     ],
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -4.75,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     }
+    },
+    {
+     "path": "parts/zoetrope/zoetrope-stage.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#4fc3d9",
+     "grams": 60.3,
+     "print_in": [
+      7.44,
+      7.44,
+      1.63
+     ],
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -4.75,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     }
+    },
+    {
+     "path": "parts/zoetrope/zoetrope-arm.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "color": "#e4572e",
+     "weight_lb": 0.17,
+     "blank_in": [
+      1.9,
+      9.7
+     ],
+     "bends": 1,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/zoetrope/zoetrope-axle-stand-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#c8ccd0"
+    }
+   ],
+   "size_in": [
+    8.55,
+    9.02,
+    8.7
+   ],
+   "front_from_wall_in": 10.72,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 2
+    },
+    {
+     "id": "bolt-1/4-20x1-1/2-part-thread",
+     "qty": 1,
+     "bought_as": "1/4-20 x 1-1/2 in hex bolt with a plain shank, with lock nut and washers"
+    },
+    {
+     "id": "bearing-r4-2rs",
+     "qty": 2,
+     "bought_as": "Small ball bearing R4-2RS, 1/4 in bore, 5/8 in outside, 0.196 in wide"
+    }
+   ],
+   "check": {
+    "bolt_overlap_in3": 0.0,
+    "poses": 4,
+    "pairs_tested": 25,
+    "worst_overlap_in3": 0.0,
+    "frames": 12,
+    "slots": 12,
+    "slot_width_mm": 3.5,
+    "turns_a_second_for_12_frames": 1,
+    "figure_top_in": 1.79,
+    "slot_bottom_in": 2.25,
+    "strip_size_in": [
+     24.38,
+     1.9
+    ],
+    "far_figures_seen_over_near_ones": true,
+    "blur_in": 0.28,
+    "drum_to_post_gap_in": 0.46,
+    "valid": true,
+    "prints_fit_250_mm": true,
+    "ok": true,
+    "failed": []
+   }
+  }
+ }
+}

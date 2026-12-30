@@ -142,6 +142,56 @@
   "seen": "2026-12-29",
   "confidence": "estimate"
  },
+ "plywood": {
+  "per_ft2": {
+   "0.5": 5.0,
+   "0.75": 6.25
+  },
+  "waste": 1.35,
+  "work_each": 12,
+  "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+  "seen": "2026-12-29",
+  "confidence": "estimate",
+  "link": "https://www.rockler.com/american-birch-plywood"
+ },
+ "acrylic": {
+  "per_ft2": {
+   "0.125": 4.44,
+   "0.22": 11.0
+  },
+  "waste": 1.3,
+  "work_each": 12,
+  "source": "Home Depot, clear 24 x 48 in sheet: $35.48 at 1/8 in, $87.98 at 0.220 in. The $12 a piece for laser cutting is a guess",
+  "seen": "2026-12-29",
+  "confidence": "estimate",
+  "link": "https://www.homedepot.com/p/OPTIX-24-in-x-48-in-x-220-in-Acrylic-Sheet-MC-20/202038051"
+ },
+ "print": {
+  "per_kg": {
+   "petg": 22.99,
+   "pla": 22.99
+  },
+  "waste": 1.1,
+  "high_factor": 1.4,
+  "source": "Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste",
+  "seen": "2026-12-29",
+  "confidence": "listed",
+  "link": "https://www.bestbuy.com/site/6610628.p",
+  "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+ },
+ "bar": {
+  "hardware_id": "bar-1010-per-in",
+  "note": "T-slot bar in a part's own files uses the same price and cut charge as the hardware line."
+ },
+ "thin_rod": {
+  "up_to_in": 0.4,
+  "per_in": 0.137,
+  "waste": 1.1,
+  "source": "Home Depot, 1/4 in x 36 in plain steel rod, $4.93, cut at home",
+  "seen": "2026-12-29",
+  "confidence": "listed",
+  "link": "https://www.homedepot.com/p/1-4-in-x-36-in-Plain-Steel-Round-Rod-802427/204273973"
+ },
  "hardware": {
   "bolt-1/4-20x3/8+nut": {
    "price": 0.31,
@@ -695,7 +745,10 @@
    "confidence": "estimate"
   }
  },
- "aliases": {"led-bar-24-in": "led-bar-2700k-24in", "led-bar-18-in": "led-bar-2700k-18in", "led-bar-12-in": "led-bar-2700k-12in", 
+ "aliases": {
+  "led-bar-24-in": "led-bar-2700k-24in",
+  "led-bar-18-in": "led-bar-2700k-18in",
+  "led-bar-12-in": "led-bar-2700k-12in",
   "led-bar-32-in": "led-bar-32",
   "led-supply-plug-in": "led-supply-wac",
   "led-power-cord-11ft": "led-power-cord",

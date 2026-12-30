@@ -1,0 +1,556 @@
+{
+ "slug": "cat-porthole",
+ "name": "Cat porthole",
+ "group": "plants-pets",
+ "line": "A submarine-shaped tunnel for one cat, with two round doorways, a window and a periscope that turns.",
+ "tag": "Dive, dive, nap.",
+ "groma": null,
+ "original": true,
+ "fit": "bolt-on",
+ "also_fits": [],
+ "material": "Plywood, 1/2 in, printed rings and tower, acrylic window",
+ "process": "CNC or laser cut, glued and screwed, 3D printed",
+ "changes": [
+  "New part, our own design."
+ ],
+ "warning": "Fit the anti-tip tethers to studs before a cat uses this. Worked out for one 15 lb cat, and not tested with any animal. Landing on it presses the wall down behind the front feet. But a cat that hauls itself up by its claws pulls outward: we took 22 lb at 48 in above the floor, a tipping moment of about 1,080 in-lb. An empty wall may not resist that by its own weight, so the tethers must (about 14 lb of pull on a 79 in frame, 20 lb on a 55 in one). Keep it 48 in or lower. Never use it without tethers. ",
+ "notes": "Nobody has built or load tested this part. Both doorways are 7-1/2 in across and always open, so there are two ways out. The bubble holes are air holes under 0.3 in, too small for a toe. The sleeve on each ring covers the cut edge of the plywood. Measure your cat: one that is broad across the chest needs a bigger doorway. The front comes off with eight screws, for cleaning and to reach the four post bolts. Put a 1/16 in washer between each end and the post and one under each bolt head. Cap nuts go inside, so nothing sharp points in. The periscope is held from below by a screw and a wide washer, so it cannot be knocked off. Expect the cat to use the roof too. Print fill 40 to 50 percent. Print the rings front face down.",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/cat-porthole/cat-porthole-end-32-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#2f4858",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       -30.38,
+       0,
+       0
+      ]
+     ],
+     "weight_lb": 1.77,
+     "blank_in": [
+      11.8,
+      12.6
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-porthole/cat-porthole-floor-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#d9b98a",
+     "weight_lb": 4.19,
+     "blank_in": [
+      30.9,
+      11.3
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-porthole/cat-porthole-roof-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#2f4858",
+     "weight_lb": 4.18,
+     "blank_in": [
+      30.9,
+      11.3
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-porthole/cat-porthole-back-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#2f4858",
+     "weight_lb": 4.61,
+     "blank_in": [
+      29.9,
+      12.6
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-porthole/cat-porthole-front-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#3f7f8c",
+     "weight_lb": 3.32,
+     "blank_in": [
+      30.9,
+      12.6
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-porthole/cat-porthole-porthole-ring-32-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#d1a03f",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       -19.88,
+       0,
+       0
+      ]
+     ],
+     "print_in": [
+      9.5,
+      9.5,
+      0.72
+     ],
+     "grams": 69
+    },
+    {
+     "path": "parts/cat-porthole/cat-porthole-window-ring-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#d1a03f",
+     "print_in": [
+      6.1,
+      6.1,
+      0.24
+     ],
+     "grams": 30
+    },
+    {
+     "path": "parts/cat-porthole/cat-porthole-window-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "acrylic-0.125",
+     "color": "#cfe8ee",
+     "weight_lb": 0.15,
+     "blank_in": [
+      6.0,
+      6.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-porthole/cat-porthole-tower-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#3f7f8c",
+     "print_in": [
+      6.6,
+      3.52,
+      2.6
+     ],
+     "grams": 97
+    },
+    {
+     "path": "parts/cat-porthole/cat-porthole-periscope-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#d1a03f",
+     "print_in": [
+      1.95,
+      4.48,
+      0.86
+     ],
+     "grams": 25,
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -6.0,
+       15.2
+      ],
+      "from": -90,
+      "to": 90
+     }
+    }
+   ],
+   "size_in": [
+    30.88,
+    12.67,
+    19.26
+   ],
+   "front_from_wall_in": 13.02,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x7/8+nut",
+     "qty": 4,
+     "bought_as": "1/4-20 x 7/8 in button head bolt with 10 series T-nut"
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 8
+    },
+    {
+     "id": "insert-m4-wood",
+     "qty": 8
+    },
+    {
+     "id": "screw-m4x16-button",
+     "qty": 8
+    },
+    {
+     "id": "screw-m4x20-button",
+     "qty": 20,
+     "bought_as": "M4 x 20 mm button head screws, for the rings"
+    },
+    {
+     "id": "nut-m4-cap",
+     "qty": 20
+    },
+    {
+     "id": "screw-m4x20-pan",
+     "qty": 3
+    },
+    {
+     "id": "washer-m4-wide",
+     "qty": 1,
+     "bought_as": "M4 penny washer, 20 mm across"
+    },
+    {
+     "id": "screw-wood-8x1-1/4",
+     "qty": 24,
+     "bought_as": "No. 8 x 1-1/4 in flat head wood screws"
+    },
+    {
+     "id": "carpet-strip",
+     "qty": 1,
+     "bought_as": "Low-pile carpet or fleece mat, cut to the floor"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "pieces": 12,
+    "post_overlap_in3": 0,
+    "piece_overlap_in3": 0.0,
+    "bolts": 4,
+    "bolt_overlap_in3": 0.0,
+    "periscope_turn_positions": 4,
+    "periscope_turn_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "doorway_in": 7.5,
+    "inside_height_in": 11.6,
+    "inside_depth_in": 11.3,
+    "ways_out": 2,
+    "largest_small_hole_in": 0.28,
+    "tipping": {
+     "cat_lb": 15.0,
+     "front_edge_from_wall_in": 13.02,
+     "landing_load_lb": 45.0,
+     "landing_moment_holding_the_wall_back_inlb": 42,
+     "claw_pull_lb": 22.5,
+     "perch_height_in": 48,
+     "claw_moment_tipping_inlb": 1080,
+     "tether_pull_79_in_frame_lb": 13.7,
+     "tether_pull_55_in_frame_lb": 19.6,
+     "wall_weight_that_would_balance_it_without_tethers_lb": 99
+    },
+    "ok": true,
+    "failed": [],
+    "front_inside_front_feet": true
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/cat-porthole/cat-porthole-end-37-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#2f4858",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       -35.38,
+       0,
+       0
+      ]
+     ],
+     "weight_lb": 1.77,
+     "blank_in": [
+      11.8,
+      12.6
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-porthole/cat-porthole-floor-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#d9b98a",
+     "weight_lb": 4.88,
+     "blank_in": [
+      35.9,
+      11.3
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-porthole/cat-porthole-roof-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#2f4858",
+     "weight_lb": 4.87,
+     "blank_in": [
+      35.9,
+      11.3
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-porthole/cat-porthole-back-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#2f4858",
+     "weight_lb": 5.38,
+     "blank_in": [
+      34.9,
+      12.6
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-porthole/cat-porthole-front-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#3f7f8c",
+     "weight_lb": 4.09,
+     "blank_in": [
+      35.9,
+      12.6
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-porthole/cat-porthole-porthole-ring-37-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#d1a03f",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       -24.88,
+       0,
+       0
+      ]
+     ],
+     "print_in": [
+      9.5,
+      9.5,
+      0.72
+     ],
+     "grams": 69
+    },
+    {
+     "path": "parts/cat-porthole/cat-porthole-window-ring-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#d1a03f",
+     "print_in": [
+      6.1,
+      6.1,
+      0.24
+     ],
+     "grams": 30
+    },
+    {
+     "path": "parts/cat-porthole/cat-porthole-window-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "acrylic-0.125",
+     "color": "#cfe8ee",
+     "weight_lb": 0.15,
+     "blank_in": [
+      6.0,
+      6.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-porthole/cat-porthole-tower-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#3f7f8c",
+     "print_in": [
+      6.6,
+      3.52,
+      2.6
+     ],
+     "grams": 97
+    },
+    {
+     "path": "parts/cat-porthole/cat-porthole-periscope-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#d1a03f",
+     "print_in": [
+      1.95,
+      4.48,
+      0.86
+     ],
+     "grams": 25,
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -6.0,
+       15.2
+      ],
+      "from": -90,
+      "to": 90
+     }
+    }
+   ],
+   "size_in": [
+    35.88,
+    12.67,
+    19.26
+   ],
+   "front_from_wall_in": 13.02,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x7/8+nut",
+     "qty": 4,
+     "bought_as": "1/4-20 x 7/8 in button head bolt with 10 series T-nut"
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 8
+    },
+    {
+     "id": "insert-m4-wood",
+     "qty": 8
+    },
+    {
+     "id": "screw-m4x16-button",
+     "qty": 8
+    },
+    {
+     "id": "screw-m4x20-button",
+     "qty": 20,
+     "bought_as": "M4 x 20 mm button head screws, for the rings"
+    },
+    {
+     "id": "nut-m4-cap",
+     "qty": 20
+    },
+    {
+     "id": "screw-m4x20-pan",
+     "qty": 3
+    },
+    {
+     "id": "washer-m4-wide",
+     "qty": 1,
+     "bought_as": "M4 penny washer, 20 mm across"
+    },
+    {
+     "id": "screw-wood-8x1-1/4",
+     "qty": 24,
+     "bought_as": "No. 8 x 1-1/4 in flat head wood screws"
+    },
+    {
+     "id": "carpet-strip",
+     "qty": 1,
+     "bought_as": "Low-pile carpet or fleece mat, cut to the floor"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "pieces": 12,
+    "post_overlap_in3": 0,
+    "piece_overlap_in3": 0.0,
+    "bolts": 4,
+    "bolt_overlap_in3": 0.0,
+    "periscope_turn_positions": 4,
+    "periscope_turn_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "doorway_in": 7.5,
+    "inside_height_in": 11.6,
+    "inside_depth_in": 11.3,
+    "ways_out": 2,
+    "largest_small_hole_in": 0.28,
+    "tipping": {
+     "cat_lb": 15.0,
+     "front_edge_from_wall_in": 13.02,
+     "landing_load_lb": 45.0,
+     "landing_moment_holding_the_wall_back_inlb": 42,
+     "claw_pull_lb": 22.5,
+     "perch_height_in": 48,
+     "claw_moment_tipping_inlb": 1080,
+     "tether_pull_79_in_frame_lb": 13.7,
+     "tether_pull_55_in_frame_lb": 19.6,
+     "wall_weight_that_would_balance_it_without_tethers_lb": 99
+    },
+    "ok": true,
+    "failed": [],
+    "front_inside_front_feet": true
+   }
+  }
+ }
+}

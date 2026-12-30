@@ -1,0 +1,530 @@
+{
+ "slug": "solder-station",
+ "name": "Solder station",
+ "group": "workshop",
+ "line": "An all-metal soldering tray with a fume fan, a solder spool holder and a tool rack.",
+ "tag": "The dragon breathes the smoke in, for once.",
+ "groma": null,
+ "original": true,
+ "fit": "bolt-on",
+ "also_fits": [],
+ "material": "5052 aluminum, 0.090 in",
+ "process": "laser cut, bent",
+ "changes": [
+  "New part. Our own design."
+ ],
+ "warning": "A soldering iron burns skin and starts fires. Use a heavy metal iron stand, keep plastic and paper off the tray, and switch the iron off when you leave. The fan moves smoke away from your face; it does not replace an open window.",
+ "notes": "Nobody has built or load tested this part. There is no printed plastic anywhere in this part, because of the heat. The back is cut as a pair of wings and the fan sits behind the dragon's face. Air goes in through the mouth and round the edges, through a square of carbon foam, and out behind. Set the fan to blow toward the wall. The wire guard goes on the wall side of the fan. The fan has 105 mm hole spacing, as on most square 120 mm fans; round-frame ones differ. It runs from a bought 12 V plug-in supply. The spool holder takes spools up to 62 mm across and 60 mm wide. The iron, its stand and the mat are bought. Measure your stand against the clear deck. The iron must not touch the fan lead. The sag figure is worked out by formula for 15 lb spread along the shelf. It is not a rating. Put a 1/16 in washer on each post bolt, between the end panel and the post, to fill the 0.06 in gap. ",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/solder-station/solder-station-tray-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#c9ced6",
+     "blank_in": [
+      36.0,
+      14.97
+     ],
+     "bends": 4,
+     "weight_lb": 3.64,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/solder-station/solder-station-dragon.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#3f9d5a",
+     "blank_in": [
+      6.7,
+      5.7
+     ],
+     "bends": 0,
+     "weight_lb": 0.17,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/solder-station/solder-station-spool-tail-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#3f9d5a",
+     "blank_in": [
+      9.2,
+      2.6
+     ],
+     "bends": 2,
+     "weight_lb": 0.14,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/solder-station/solder-station-tool-bridge-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#8f98a3",
+     "blank_in": [
+      9.65,
+      1.81
+     ],
+     "bends": 4,
+     "weight_lb": 0.15,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/solder-station/solder-station-fan-stand-in-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#33383f"
+    },
+    {
+     "path": "parts/solder-station/solder-station-solder-spool-stand-in-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#d9dde2"
+    }
+   ],
+   "size_in": [
+    30.88,
+    9.74,
+    6.06
+   ],
+   "front_from_wall_in": 10.54,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "fan-120mm-12v",
+     "qty": 1,
+     "bought_as": "120 x 120 x 25 mm 12 V DC fan with 105 mm hole spacing"
+    },
+    {
+     "id": "supply-12v-1a-plug-in",
+     "qty": 1,
+     "bought_as": "12 V 1 A plug-in DC supply with a lead to suit the fan"
+    },
+    {
+     "id": "carbon-foam-120",
+     "qty": 1,
+     "bought_as": "activated carbon foam sheet, 10 mm thick, cut to 100 x 100 mm"
+    },
+    {
+     "id": "fan-guard-120-metal",
+     "qty": 1,
+     "bought_as": "120 mm metal wire fan guard"
+    },
+    {
+     "id": "screw-m4x55",
+     "qty": 4,
+     "bought_as": "M4 x 55 mm machine screw with lock nut"
+    },
+    {
+     "id": "spacer-m4x15",
+     "qty": 4,
+     "bought_as": "M4 x 15 mm metal standoff sleeve"
+    },
+    {
+     "id": "screw-m4x8+nut",
+     "qty": 4,
+     "bought_as": "M4 x 8 mm button head screw with nut"
+    },
+    {
+     "id": "screw-1/4-20x3+nut",
+     "qty": 1,
+     "bought_as": "1/4-20 x 3 in bolt with lock nut, the spool axle"
+    },
+    {
+     "id": "mat-silicone-heat",
+     "qty": 1,
+     "bought_as": "silicone soldering mat"
+    },
+    {
+     "id": "iron-stand-metal",
+     "qty": 1,
+     "bought_as": "heavy metal soldering iron stand with brass wool"
+    }
+   ],
+   "check": {
+    "width": 30.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 37.64,
+    "piece_overlap_in3": 0.0,
+    "biggest_step_mb": 0.19,
+    "printed_plastic_pieces": 0,
+    "fan_hole_spacing_mm": 105,
+    "fan_to_wall_mm": 20.83,
+    "air_inlet_vs_fan_area": 1.11,
+    "air_inlet_big_enough": true,
+    "clear_deck_mm": [
+     529,
+     200
+    ],
+    "room_for_iron_stand": true,
+    "spool_max_mm": [
+     62,
+     60
+    ],
+    "sag_in_worked_out_at_15_lb": 0.003,
+    "ok": true
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/solder-station/solder-station-tray-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#c9ced6",
+     "blank_in": [
+      41.0,
+      14.97
+     ],
+     "bends": 4,
+     "weight_lb": 4.19,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/solder-station/solder-station-dragon.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#3f9d5a",
+     "blank_in": [
+      6.7,
+      5.7
+     ],
+     "bends": 0,
+     "weight_lb": 0.17,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/solder-station/solder-station-spool-tail-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#3f9d5a",
+     "blank_in": [
+      9.2,
+      2.6
+     ],
+     "bends": 2,
+     "weight_lb": 0.14,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/solder-station/solder-station-tool-bridge-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#8f98a3",
+     "blank_in": [
+      9.65,
+      1.81
+     ],
+     "bends": 4,
+     "weight_lb": 0.15,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/solder-station/solder-station-fan-stand-in-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#33383f"
+    },
+    {
+     "path": "parts/solder-station/solder-station-solder-spool-stand-in-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#d9dde2"
+    }
+   ],
+   "size_in": [
+    35.88,
+    9.74,
+    6.06
+   ],
+   "front_from_wall_in": 10.54,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "fan-120mm-12v",
+     "qty": 1,
+     "bought_as": "120 x 120 x 25 mm 12 V DC fan with 105 mm hole spacing"
+    },
+    {
+     "id": "supply-12v-1a-plug-in",
+     "qty": 1,
+     "bought_as": "12 V 1 A plug-in DC supply with a lead to suit the fan"
+    },
+    {
+     "id": "carbon-foam-120",
+     "qty": 1,
+     "bought_as": "activated carbon foam sheet, 10 mm thick, cut to 100 x 100 mm"
+    },
+    {
+     "id": "fan-guard-120-metal",
+     "qty": 1,
+     "bought_as": "120 mm metal wire fan guard"
+    },
+    {
+     "id": "screw-m4x55",
+     "qty": 4,
+     "bought_as": "M4 x 55 mm machine screw with lock nut"
+    },
+    {
+     "id": "spacer-m4x15",
+     "qty": 4,
+     "bought_as": "M4 x 15 mm metal standoff sleeve"
+    },
+    {
+     "id": "screw-m4x8+nut",
+     "qty": 4,
+     "bought_as": "M4 x 8 mm button head screw with nut"
+    },
+    {
+     "id": "screw-1/4-20x3+nut",
+     "qty": 1,
+     "bought_as": "1/4-20 x 3 in bolt with lock nut, the spool axle"
+    },
+    {
+     "id": "mat-silicone-heat",
+     "qty": 1,
+     "bought_as": "silicone soldering mat"
+    },
+    {
+     "id": "iron-stand-metal",
+     "qty": 1,
+     "bought_as": "heavy metal soldering iron stand with brass wool"
+    }
+   ],
+   "check": {
+    "width": 35.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 43.29,
+    "piece_overlap_in3": 0.0,
+    "biggest_step_mb": 0.19,
+    "printed_plastic_pieces": 0,
+    "fan_hole_spacing_mm": 105,
+    "fan_to_wall_mm": 20.83,
+    "air_inlet_vs_fan_area": 1.11,
+    "air_inlet_big_enough": true,
+    "clear_deck_mm": [
+     656,
+     200
+    ],
+    "room_for_iron_stand": true,
+    "spool_max_mm": [
+     62,
+     60
+    ],
+    "sag_in_worked_out_at_15_lb": 0.005,
+    "ok": true
+   }
+  },
+  "24": {
+   "files": [
+    {
+     "path": "parts/solder-station/solder-station-tray-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#c9ced6",
+     "blank_in": [
+      28.0,
+      14.97
+     ],
+     "bends": 4,
+     "weight_lb": 2.77,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/solder-station/solder-station-dragon.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#3f9d5a",
+     "blank_in": [
+      6.7,
+      5.7
+     ],
+     "bends": 0,
+     "weight_lb": 0.17,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/solder-station/solder-station-spool-tail-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#3f9d5a",
+     "blank_in": [
+      9.2,
+      2.6
+     ],
+     "bends": 2,
+     "weight_lb": 0.14,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/solder-station/solder-station-tool-bridge-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#8f98a3",
+     "blank_in": [
+      8.7,
+      1.81
+     ],
+     "bends": 4,
+     "weight_lb": 0.13,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/solder-station/solder-station-fan-stand-in-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#33383f"
+    },
+    {
+     "path": "parts/solder-station/solder-station-solder-spool-stand-in-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#d9dde2"
+    }
+   ],
+   "size_in": [
+    22.88,
+    9.74,
+    6.06
+   ],
+   "front_from_wall_in": 10.54,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "fan-120mm-12v",
+     "qty": 1,
+     "bought_as": "120 x 120 x 25 mm 12 V DC fan with 105 mm hole spacing"
+    },
+    {
+     "id": "supply-12v-1a-plug-in",
+     "qty": 1,
+     "bought_as": "12 V 1 A plug-in DC supply with a lead to suit the fan"
+    },
+    {
+     "id": "carbon-foam-120",
+     "qty": 1,
+     "bought_as": "activated carbon foam sheet, 10 mm thick, cut to 100 x 100 mm"
+    },
+    {
+     "id": "fan-guard-120-metal",
+     "qty": 1,
+     "bought_as": "120 mm metal wire fan guard"
+    },
+    {
+     "id": "screw-m4x55",
+     "qty": 4,
+     "bought_as": "M4 x 55 mm machine screw with lock nut"
+    },
+    {
+     "id": "spacer-m4x15",
+     "qty": 4,
+     "bought_as": "M4 x 15 mm metal standoff sleeve"
+    },
+    {
+     "id": "screw-m4x8+nut",
+     "qty": 4,
+     "bought_as": "M4 x 8 mm button head screw with nut"
+    },
+    {
+     "id": "screw-1/4-20x3+nut",
+     "qty": 1,
+     "bought_as": "1/4-20 x 3 in bolt with lock nut, the spool axle"
+    },
+    {
+     "id": "mat-silicone-heat",
+     "qty": 1,
+     "bought_as": "silicone soldering mat"
+    },
+    {
+     "id": "iron-stand-metal",
+     "qty": 1,
+     "bought_as": "heavy metal soldering iron stand with brass wool"
+    }
+   ],
+   "check": {
+    "width": 22.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 28.59,
+    "piece_overlap_in3": 0.0,
+    "biggest_step_mb": 0.19,
+    "printed_plastic_pieces": 0,
+    "fan_hole_spacing_mm": 105,
+    "fan_to_wall_mm": 20.83,
+    "air_inlet_vs_fan_area": 1.11,
+    "air_inlet_big_enough": true,
+    "clear_deck_mm": [
+     350,
+     200
+    ],
+    "room_for_iron_stand": true,
+    "spool_max_mm": [
+     62,
+     60
+    ],
+    "sag_in_worked_out_at_15_lb": 0.001,
+    "ok": true
+   }
+  }
+ }
+}

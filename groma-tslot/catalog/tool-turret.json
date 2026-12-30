@@ -1,0 +1,234 @@
+{
+ "slug": "tool-turret",
+ "name": "Tool turret",
+ "group": "workshop",
+ "line": "A turning castle tower on one post. It holds eight screwdrivers and sixteen hex bits.",
+ "tag": "Guards the realm against missing screwdrivers.",
+ "groma": null,
+ "original": true,
+ "fit": "one-post",
+ "also_fits": [],
+ "material": "PETG on a 0.12 in steel bracket",
+ "process": "3D printed; laser cut, 1 bend",
+ "changes": [
+  "New part. Our own design."
+ ],
+ "warning": "Drivers stand point down inside the tower. Keep the open battlements above small children's reach.",
+ "notes": "Nobody has built or load tested this part. Bolts to the front slot, two bolts 2 in apart, with the bracket leg pointing down. The tower turns on two 608 bearings. A springy finger in the base clicks into eight dimples, one for each driver. Holes take shafts up to 9 mm and handles up to 32 mm. Short drivers hang by the handle; ones longer than about 100 mm stand on the floor of the tower. The battlement walls hold 1/4 in hex bits. The flagpole is a 4 mm hex key, so it is a tool too. Print the tower door side out, floor down, no supports. Weights use 60 to 80 percent of solid.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/tool-turret/tool-turret-bracket.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.12",
+     "color": "#5b6470",
+     "blank_in": [
+      1.57,
+      7.28
+     ],
+     "bends": 1,
+     "weight_lb": 0.37,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/tool-turret/tool-turret-click-base.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#6b4f3a",
+     "grams": 33.7,
+     "print_in": [
+      4.25,
+      4.25,
+      0.29
+     ]
+    },
+    {
+     "path": "parts/tool-turret/tool-turret-tower.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#b9b2a6",
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -3.622,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     },
+     "grams": 202.4,
+     "print_in": [
+      6.61,
+      6.61,
+      4.09
+     ]
+    },
+    {
+     "path": "parts/tool-turret/tool-turret-battlement.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#a39c90",
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -3.622,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     },
+     "grams": 95.3,
+     "print_in": [
+      6.61,
+      6.61,
+      0.79
+     ]
+    },
+    {
+     "path": "parts/tool-turret/tool-turret-flag.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#d23b3b",
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -3.622,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     },
+     "grams": 2.8,
+     "print_in": [
+      1.97,
+      0.94,
+      0.31
+     ]
+    },
+    {
+     "path": "parts/tool-turret/tool-turret-flagpole-hex-key.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#30343a",
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -3.622,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     }
+    }
+   ],
+   "size_in": [
+    6.61,
+    6.93,
+    10.87
+   ],
+   "front_from_wall_in": 8.63,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 2
+    },
+    {
+     "id": "screw-m8x45-hex",
+     "qty": 1,
+     "bought_as": "M8 x 45 mm hex bolt"
+    },
+    {
+     "id": "nut-m8-locking",
+     "qty": 1,
+     "bought_as": "M8 nylon insert lock nut"
+    },
+    {
+     "id": "washer-m8",
+     "qty": 1,
+     "bought_as": "M8 flat washer"
+    },
+    {
+     "id": "bearing-608",
+     "qty": 2,
+     "bought_as": "608 ball bearing, 8 x 22 x 7 mm"
+    },
+    {
+     "id": "spacer-8x12x10",
+     "qty": 1,
+     "bought_as": "steel spacer sleeve, 8 mm bore, 12 mm outside, 10 mm long"
+    },
+    {
+     "id": "screw-m4x12-flat-head",
+     "qty": 2,
+     "bought_as": "M4 x 12 mm button head screw with nut"
+    },
+    {
+     "id": "screw-m3x12-plastic",
+     "qty": 4,
+     "bought_as": "M3 x 12 mm self-tapping screw for plastic"
+    },
+    {
+     "id": "hex-key-4mm-straight",
+     "qty": 1,
+     "bought_as": "4 mm straight hex rod or long hex key, the flagpole"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "biggest_step_mb": 0.28,
+    "bolt_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "turn_overlap_mm3": {
+     "0": 0.0,
+     "45": 0.0,
+     "100": 0.0,
+     "157.5": 0.0,
+     "270": 0.0
+    },
+    "turns_freely": true,
+    "click_seated_overlap_mm3": 0.0,
+    "click_seats": true,
+    "click_rides_up_between": true,
+    "finger_bend_mm": 1.2,
+    "finger_strain_percent": 0.54,
+    "drivers": 8,
+    "driver_shaft_max_mm": 9,
+    "handle_max_mm": 32,
+    "driver_overlap_mm3": 0.0,
+    "drivers_fit": true,
+    "bits": 16,
+    "ok": true
+   }
+  }
+ }
+}

@@ -35,18 +35,19 @@ def pack(solid, crease=0.88, tol=0.12, ang=0.36, col=None):
     return o
 
 
-def from_step(path, cache):
+def from_step(path, cache, small=False):
     """The shape in a STEP file. Kept in `cache` by the file's own content, so a second run is quick."""
     path, cache = Path(path), Path(cache)
-    key = hashlib.sha256(VERSION.encode() + path.read_bytes()).hexdigest()[:24]
+    key = hashlib.sha256((VERSION + ("s" if small else "")).encode() + path.read_bytes()).hexdigest()[:24]
     f = cache / (key + ".json")
     if f.exists():
         return json.loads(f.read_text())
     solids = cq.importers.importStep(str(path)).solids().vals()
     o = None
-    for tol, ang in ((0.12, 0.36), (0.3, 0.45), (0.8, 0.5)):     # coarser until it is a sensible size
+    # coarser until it is a sensible size. small: one piece of many in a part, so it gets less
+    for tol, ang in ((0.2, 0.42), (0.4, 0.6), (0.8, 0.8), (1.5, 1.1)) if small else ((0.12, 0.36), (0.3, 0.45), (0.8, 0.5)):
         o = pack(cq.Compound.makeCompound(solids), tol=tol, ang=ang)
-        if len(o["i"]) < 90000:
+        if len(o["i"]) < (14000 if small else 90000):
             break
     cache.mkdir(parents=True, exist_ok=True)
     f.write_text(json.dumps(o, separators=(",", ":")))

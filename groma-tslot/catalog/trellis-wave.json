@@ -1,0 +1,896 @@
+{
+ "slug": "trellis-wave",
+ "name": "Trellis wave",
+ "group": "plants-pets",
+ "line": "A climbing-plant grid whose ribs roll across the bay like a wave.",
+ "tag": "Surf\u2019s up, says the ivy.",
+ "groma": null,
+ "original": true,
+ "fit": "bolt-on",
+ "also_fits": [],
+ "material": "Exterior plywood, 1/2 in, and printed clips",
+ "process": "CNC or laser cut, slotted together, glued and oiled",
+ "changes": [
+  "New part, our own design."
+ ],
+ "warning": "Not for climbing, by cats or people. Stand each pot in a saucer or tray that holds more than you pour, and keep water off anything electric.",
+ "notes": "Nobody has built or load tested this part. Four rib shapes repeat across the bay, each a quarter wave on from the last. Ribs and slats slot half way into each other, like an egg box, so there is little to measure. The cut-outs are drawn for 0.500 in plywood with 0.012 in of slack. Measure your sheet: 1/2 in plywood is often thinner. Gaps between ribs are under 2 in, narrower than an adult cat's head, with smooth straight sides so a paw comes back out. Kittens are smaller: keep them off it. Thread twine through the holes behind the wave for the first climb. The ladybirds clip over a rib and hold a stem loosely in the open loop. Put a 1/16 in washer between each end and the post and one under each bolt head. Reach the bolts from the front, between the first two ribs, with a short L key, before the plants go in. The pot stands on a shelf below. Oil or varnish every edge.",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/trellis-wave/trellis-wave-rib-a-32-in.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#d9b98a",
+     "at": [
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       9.3477,
+       0,
+       0
+      ],
+      [
+       18.6954,
+       0,
+       0
+      ]
+     ],
+     "weight_lb": 0.89,
+     "blank_in": [
+      3.9,
+      28.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/trellis-wave/trellis-wave-rib-b-32-in.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#d9b98a",
+     "at": [
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       9.3477,
+       0,
+       0
+      ],
+      [
+       18.6954,
+       0,
+       0
+      ]
+     ],
+     "weight_lb": 0.89,
+     "blank_in": [
+      3.9,
+      28.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/trellis-wave/trellis-wave-rib-c-32-in.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#d9b98a",
+     "at": [
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       9.3477,
+       0,
+       0
+      ],
+      [
+       18.6954,
+       0,
+       0
+      ]
+     ],
+     "weight_lb": 0.89,
+     "blank_in": [
+      3.9,
+      28.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/trellis-wave/trellis-wave-rib-d-32-in.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#d9b98a",
+     "at": [
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       9.3477,
+       0,
+       0
+      ],
+      [
+       18.6954,
+       0,
+       0
+      ]
+     ],
+     "weight_lb": 0.89,
+     "blank_in": [
+      3.9,
+      28.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/trellis-wave/trellis-wave-end-left-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#d9b98a",
+     "weight_lb": 1.2,
+     "blank_in": [
+      4.8,
+      28.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/trellis-wave/trellis-wave-end-right-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#d9b98a",
+     "weight_lb": 1.2,
+     "blank_in": [
+      4.8,
+      28.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/trellis-wave/trellis-wave-slat-a-32-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#b98d5c",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       14.0
+      ]
+     ],
+     "weight_lb": 0.85,
+     "blank_in": [
+      30.9,
+      3.9
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/trellis-wave/trellis-wave-slat-b-32-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#b98d5c",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       14.0
+      ]
+     ],
+     "weight_lb": 0.82,
+     "blank_in": [
+      30.9,
+      3.9
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/trellis-wave/trellis-wave-ladybird-clip-32-in.step",
+     "qty": 4,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#d1402f",
+     "at": [
+      [
+       0.0,
+       0,
+       0.0
+      ],
+      [
+       4.6738,
+       0,
+       7.0
+      ],
+      [
+       14.0215,
+       0,
+       7.0
+      ],
+      [
+       18.6954,
+       0,
+       14.0
+      ]
+     ],
+     "print_in": [
+      1.28,
+      1.04,
+      0.6
+     ],
+     "grams": 4
+    }
+   ],
+   "size_in": [
+    30.88,
+    5.24,
+    28.0
+   ],
+   "front_from_wall_in": 6.04,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x7/8+nut",
+     "qty": 6,
+     "bought_as": "1/4-20 x 7/8 in button head bolt with 10 series T-nut"
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 12
+    },
+    {
+     "id": "wood-glue",
+     "qty": 1,
+     "bought_as": "Waterproof wood glue"
+    },
+    {
+     "id": "jute-twine",
+     "qty": 1,
+     "bought_as": "Garden twine, for the first climb"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "pieces": 22,
+    "post_overlap_in3": 0,
+    "piece_overlap_in3": 0.0,
+    "bolts": 6,
+    "bolt_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "ribs": 14,
+    "gap_between_ribs_in": 1.84,
+    "gap_between_slats_in": 6.5,
+    "gap_under_2_in": true,
+    "wave_depth_in": 2.4,
+    "wave_length_in": 14.0,
+    "joint_play_in": 0.006,
+    "ok": true,
+    "failed": [],
+    "front_inside_front_feet": true
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/trellis-wave/trellis-wave-rib-a-37-in.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#d9b98a",
+     "at": [
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       9.4347,
+       0,
+       0
+      ],
+      [
+       18.8693,
+       0,
+       0
+      ]
+     ],
+     "weight_lb": 0.89,
+     "blank_in": [
+      3.9,
+      28.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/trellis-wave/trellis-wave-rib-b-37-in.step",
+     "qty": 4,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#d9b98a",
+     "at": [
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       9.4347,
+       0,
+       0
+      ],
+      [
+       18.8693,
+       0,
+       0
+      ],
+      [
+       28.304,
+       0,
+       0
+      ]
+     ],
+     "weight_lb": 0.89,
+     "blank_in": [
+      3.9,
+      28.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/trellis-wave/trellis-wave-rib-c-37-in.step",
+     "qty": 4,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#d9b98a",
+     "at": [
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       9.4347,
+       0,
+       0
+      ],
+      [
+       18.8693,
+       0,
+       0
+      ],
+      [
+       28.304,
+       0,
+       0
+      ]
+     ],
+     "weight_lb": 0.89,
+     "blank_in": [
+      3.9,
+      28.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/trellis-wave/trellis-wave-rib-d-37-in.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#d9b98a",
+     "at": [
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       9.4347,
+       0,
+       0
+      ],
+      [
+       18.8693,
+       0,
+       0
+      ]
+     ],
+     "weight_lb": 0.89,
+     "blank_in": [
+      3.9,
+      28.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/trellis-wave/trellis-wave-end-left-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#d9b98a",
+     "weight_lb": 1.2,
+     "blank_in": [
+      4.8,
+      28.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/trellis-wave/trellis-wave-end-right-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#d9b98a",
+     "weight_lb": 1.2,
+     "blank_in": [
+      4.8,
+      28.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/trellis-wave/trellis-wave-slat-a-37-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#b98d5c",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       14.0
+      ]
+     ],
+     "weight_lb": 0.96,
+     "blank_in": [
+      35.9,
+      3.9
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/trellis-wave/trellis-wave-slat-b-37-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#b98d5c",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       14.0
+      ]
+     ],
+     "weight_lb": 0.99,
+     "blank_in": [
+      35.9,
+      3.9
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/trellis-wave/trellis-wave-ladybird-clip-37-in.step",
+     "qty": 5,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#d1402f",
+     "at": [
+      [
+       0.0,
+       0,
+       0.0
+      ],
+      [
+       4.7173,
+       0,
+       7.0
+      ],
+      [
+       14.152,
+       0,
+       7.0
+      ],
+      [
+       18.8693,
+       0,
+       14.0
+      ],
+      [
+       23.5867,
+       0,
+       7.0
+      ]
+     ],
+     "print_in": [
+      1.28,
+      1.04,
+      0.6
+     ],
+     "grams": 4
+    }
+   ],
+   "size_in": [
+    35.88,
+    5.24,
+    28.0
+   ],
+   "front_from_wall_in": 6.04,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x7/8+nut",
+     "qty": 6,
+     "bought_as": "1/4-20 x 7/8 in button head bolt with 10 series T-nut"
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 12
+    },
+    {
+     "id": "wood-glue",
+     "qty": 1,
+     "bought_as": "Waterproof wood glue"
+    },
+    {
+     "id": "jute-twine",
+     "qty": 1,
+     "bought_as": "Garden twine, for the first climb"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "pieces": 25,
+    "post_overlap_in3": 0,
+    "piece_overlap_in3": 0.0,
+    "bolts": 6,
+    "bolt_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "ribs": 16,
+    "gap_between_ribs_in": 1.86,
+    "gap_between_slats_in": 6.5,
+    "gap_under_2_in": true,
+    "wave_depth_in": 2.4,
+    "wave_length_in": 14.0,
+    "joint_play_in": 0.006,
+    "ok": true,
+    "failed": [],
+    "front_inside_front_feet": true
+   }
+  },
+  "24": {
+   "files": [
+    {
+     "path": "parts/trellis-wave/trellis-wave-rib-a-24-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#d9b98a",
+     "at": [
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       9.9467,
+       0,
+       0
+      ]
+     ],
+     "weight_lb": 0.89,
+     "blank_in": [
+      3.9,
+      28.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/trellis-wave/trellis-wave-rib-b-24-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#d9b98a",
+     "at": [
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       9.9467,
+       0,
+       0
+      ]
+     ],
+     "weight_lb": 0.89,
+     "blank_in": [
+      3.9,
+      28.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/trellis-wave/trellis-wave-rib-c-24-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#d9b98a",
+     "at": [
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       9.9467,
+       0,
+       0
+      ]
+     ],
+     "weight_lb": 0.89,
+     "blank_in": [
+      3.9,
+      28.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/trellis-wave/trellis-wave-rib-d-24-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#d9b98a",
+     "at": [
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       9.9467,
+       0,
+       0
+      ]
+     ],
+     "weight_lb": 0.89,
+     "blank_in": [
+      3.9,
+      28.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/trellis-wave/trellis-wave-end-left-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#d9b98a",
+     "weight_lb": 1.2,
+     "blank_in": [
+      4.8,
+      28.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/trellis-wave/trellis-wave-end-right-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#d9b98a",
+     "weight_lb": 1.2,
+     "blank_in": [
+      4.8,
+      28.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/trellis-wave/trellis-wave-slat-a-24-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#b98d5c",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       14.0
+      ]
+     ],
+     "weight_lb": 0.65,
+     "blank_in": [
+      22.9,
+      3.9
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/trellis-wave/trellis-wave-slat-b-24-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#b98d5c",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       14.0
+      ]
+     ],
+     "weight_lb": 0.61,
+     "blank_in": [
+      22.9,
+      3.9
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/trellis-wave/trellis-wave-ladybird-clip-24-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#d1402f",
+     "at": [
+      [
+       0.0,
+       0,
+       0.0
+      ],
+      [
+       4.9733,
+       0,
+       7.0
+      ]
+     ],
+     "print_in": [
+      1.28,
+      1.04,
+      0.6
+     ],
+     "grams": 4
+    }
+   ],
+   "size_in": [
+    22.88,
+    5.24,
+    28.0
+   ],
+   "front_from_wall_in": 6.04,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x7/8+nut",
+     "qty": 6,
+     "bought_as": "1/4-20 x 7/8 in button head bolt with 10 series T-nut"
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 12
+    },
+    {
+     "id": "wood-glue",
+     "qty": 1,
+     "bought_as": "Waterproof wood glue"
+    },
+    {
+     "id": "jute-twine",
+     "qty": 1,
+     "bought_as": "Garden twine, for the first climb"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "pieces": 16,
+    "post_overlap_in3": 0,
+    "piece_overlap_in3": 0.0,
+    "bolts": 6,
+    "bolt_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "ribs": 10,
+    "gap_between_ribs_in": 1.99,
+    "gap_between_slats_in": 6.5,
+    "gap_under_2_in": true,
+    "wave_depth_in": 2.4,
+    "wave_length_in": 14.0,
+    "joint_play_in": 0.006,
+    "ok": true,
+    "failed": [],
+    "front_inside_front_feet": true
+   }
+  }
+ }
+}

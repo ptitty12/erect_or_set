@@ -6,23 +6,37 @@
 Needs cadquery. Safe to run again at any time: parts or costs that are not there yet are left out and listed at the end.
 --strict ends with an error if anything was left out.
 """
-import argparse, json, re, sys, zipfile
+import argparse, gzip, json, re, sys, zipfile
 from multiprocessing import Pool
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import meshes, scene                                            # noqa: E402
-from assembly import assemble                                   # noqa: E402
+from assembly import assemble, lay_out                                  # noqa: E402
 
-ORDER = ["shelves", "corners", "storage", "desk", "screens", "lights", "rail", "bars", "adapters"]
-LABEL = {"shelves": "Shelves", "corners": "Corners", "storage": "Storage", "desk": "Desk", "screens": "Screens", "lights": "Lights", "rail": "Rail", "bars": "Bars", "adapters": "Adapters"}
+ORDER = ["shelves", "corners", "storage", "desk", "screens", "lights", "rail", "bars", "adapters", "play", "music", "plants-pets", "kinetic", "kitchen", "workshop", "hideaway", "entry"]
+LABEL = {"shelves": "Shelves", "corners": "Corners", "storage": "Storage", "desk": "Desk", "screens": "Screens", "lights": "Lights", "rail": "Rail", "bars": "Bars", "adapters": "Adapters",
+         "play": "Play", "music": "Music", "plants-pets": "Plants and pets", "kinetic": "Kinetic", "kitchen": "Kitchen", "workshop": "Workshop", "hideaway": "Hideaway", "entry": "Entry"}
+PACKS = ["wall", "parts", "new", "design", "37", "32", "24", "16", "more"]
 KEYS = ["37", "32", "24", "16", "one"]
 HARDWARE = {
     "bolt-1/4-20x3/8+nut": "1/4-20 x 3/8 in button head bolt, with a T-nut", "bolt-1/4-20x1/2+nut": "1/4-20 x 1/2 in button head bolt, with a T-nut",
     "bolt-1/4-20x5/8+nut": "1/4-20 x 5/8 in button head bolt, with a T-nut", "bolt-1/4-20x3/4+nut": "1/4-20 x 3/4 in button head bolt, with a T-nut",
     "corner-bracket-10s": "10 series corner bracket, with its bolts and nuts", "bar-1010-per-in": "1 x 1 in T-slot bar, by the inch",
 }
+NOTICE_NEW = """Erect or Set: parts for 1 in, 10 series T-slot posts
+https://github.com/ptitty12/erect_or_set
+
+{name}, {size}
+{files}
+
+An original design. Copyright 2026 the Erect or Set contributors.
+Licensed under CERN-OHL-S v2 (see LICENSE). You may make, change and sell it. If you pass on a changed
+design, or things made from it, share its files under the same license.
+
+No warranty. Nothing here has been built or load tested, and no weight rating is given.
+"""
 NOTICE = """Erect or Set: Groma parts changed to fit 1 in, 10 series T-slot posts
 https://github.com/ptitty12/erect_or_set
 
@@ -53,7 +67,7 @@ def hw_text(i):
 
 def _mesh(a):
     try:
-        return a[0], meshes.from_step(a[1], a[2]), None
+        return a[0], meshes.from_step(*a[1:]), None
     except Exception as e:                                      # one bad file must not stop the rest
         return a[0], None, f"{a[1]}: {e}"
 
@@ -95,7 +109,11 @@ def main():
             continue
         try:
             c = json.loads(p.read_text("utf-8"))
-            c["sizes"], c["slug"], c["name"]
+            c["slug"], c["name"], c["line"], c["group"], c["fit"]
+            if not isinstance(c["sizes"], dict) or not all(isinstance(s, dict) and all(isinstance(f, dict) and f.get("path") for f in s.get("files") or []) for s in c["sizes"].values()):
+                raise ValueError("sizes not complete")
+            for s in c["sizes"].values():
+                s["files"] = s.get("files") or []
             cat.append(c)
         except Exception as e:                                  # someone may be half way through writing it
             left.append(f"catalog/{p.name}: {e!r}")
@@ -119,7 +137,7 @@ def main():
                 if not p.is_file():
                     left.append(f"{c['slug']}: no file {f['path']}")
                 elif p.suffix.lower() in (".step", ".stp"):
-                    jobs[f["path"]] = (f["path"], str(p), str(cache))
+                    jobs[f["path"]] = (f["path"], str(p), str(cache), bool(c.get("original")))
     shapes, wood, failed = {}, {}, set()
     for c in cat:
         for s in c["sizes"].values():
@@ -130,7 +148,7 @@ def main():
     with Pool(3) as pool:
         for path, o, err in pool.imap_unordered(_mesh, jobs.values()):
             if err:
-                left.append(err)
+                left.append(err.replace(str(a.parts), "").strip("/\\"))
                 failed.add(path)
             else:
                 if name(path).startswith("glass_"):
@@ -153,16 +171,19 @@ def main():
         for key in [k for k in KEYS if k in c["sizes"]] + [k for k in c["sizes"] if k not in KEYS]:
             s = c["sizes"][key]
             files = [f for f in s.get("files", []) if f["path"] in jobs and f["path"] not in failed]
-            bits = assemble(c["slug"], key, [(name(f["path"]), f.get("qty", 1), f["path"]) for f in files], shapes)
+            if c.get("original") or any("at" in f or "moves" in f for f in files):
+                bits = [[m, x, y, z, None] + ([col, mv] if mv else [col] if col else []) for m, x, y, z, col, mv in lay_out([(name(f["path"]), f) for f in files], shapes, left)]
+            else:
+                bits = assemble(c["slug"], key, [(name(f["path"]), f.get("qty", 1), f["path"]) for f in files], shapes)
             for b in bits:                                  # turn a shape once, here, so the page need not
                 if b[4]:
                     n = b[0] + "!" + "".join("n" if v < 0 else str(int(v)) for v in b[4])
                     shapes[n], b[0] = scene.turned(shapes[b[0]], b[4]), n
-                b.pop()
+                b.pop(4)                                    # [shape, x, y, z, color, moves], the last two only if there are any
             if not bits:
                 left.append(f"{c['slug']} {key}: nothing to draw")
                 continue
-            crops += crop(bits, shapes)
+            crops += [] if c.get("original") else crop(bits, shapes)
             z = f"erect-or-set-{c['slug']}" + ("" if key == "one" else f"-{key}-in" if key.isdigit() else f"-{key}") + ".zip"
             with zipfile.ZipFile(models / z, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as q:
                 def put(n, data):                               # a fixed date, so the same parts give the same zip
@@ -172,7 +193,7 @@ def main():
                 for f in files:
                     put(Path(f["path"]).name, where(f).read_bytes())
                 put("LICENSE.txt", licence)
-                put("NOTICE.txt", NOTICE.format(name=c["name"], size="one size" if key == "one" else f"{key} in long" if c["slug"].startswith("hook-strip") else f"for {key} in bays" if key.isdigit() else key.replace("-", " "),
+                put("NOTICE.txt", (NOTICE_NEW if c.get("original") else NOTICE).format(name=c["name"], size="one size" if key == "one" else f"{key} in long" if c["slug"].startswith("hook-strip") else f"for {key} in bays" if key.isdigit() else key.replace("-", " "),
                     files="\n".join(f"- {Path(f['path']).name}: make {f.get('qty', 1)}" + (" (Groma's file, not changed)" if f.get("source") == "groma" else "") for f in files),
                     changes="\n".join("- " + x for x in c.get("changes") or ["Nothing."])))
             zips.add(z)
@@ -180,27 +201,57 @@ def main():
             if costs and not k:
                 left.append(f"{c['slug']} {key}: no cost")
             ok = (s.get("check") or {}).get("ok")
-            w = [f.get("weight_lb") for f in s.get("files", [])]
+            w = [f.get("weight_lb") or (f["grams"] / 453.6 if isinstance(f.get("grams"), (int, float)) else None) for f in s["files"]]
             sizes[key] = {"bits": bits, "size": s.get("size_in"), "front": s.get("front_from_wall_in"), "zip": z, "kb": round((models / z).stat().st_size / 1024),
-                "files": [[Path(f["path"]).name, f.get("qty", 1), f.get("source", "ours"), f.get("material"), f.get("blank_in"), f.get("bends")] for f in files],
+                "files": [[Path(f["path"]).name, f.get("qty", 1), f.get("source", "ours"), f.get("material"), f.get("blank_in"), f.get("bends"), *([{k: f[k] for k in ("grams", "print_in", "length_in", "color") if f.get(k)}] if any(f.get(k) for k in ("grams", "print_in", "length_in", "color")) else [])] for f in files],
                 "rails": (s.get("check") or {}).get("rail_bays"),
                 "lb": round(sum(x * f.get("qty", 1) for x, f in zip(w, s["files"])), 1) if w and all(isinstance(x, (int, float)) for x in w) else None,
-                "hw": [[h.get("qty", 1), h["id"]] for h in s.get("hardware") or []], "ok": ok, "cost": k}
+                "hw": [[h.get("qty", 1), h["id"]] for h in s.get("hardware") or [] if h.get("id")], "ok": ok, "cost": k}
         if sizes:
-            parts.append({**{k: c.get(k) for k in ("slug", "name", "group", "line", "groma", "fit", "also_fits", "material", "process", "changes", "warning", "notes")}, "sizes": sizes})
+            parts.append({**{k: c.get(k) for k in ("slug", "name", "group", "line", "groma", "fit", "also_fits", "material", "process", "changes", "warning", "notes", "original", "tag") if c.get(k) is not None}, "sizes": sizes})
     for z in models.glob("*.zip"):
         if z.name not in zips:
             z.unlink()
 
     dump = lambda f, o: (a.out / "data" / f).write_text(json.dumps(o, separators=(",", ":"), ensure_ascii=False), "utf-8")
     hero = scene.build(parts, shapes)
+    fits = scene.fits(shapes, meshes.from_step(a.groma / "parts/two-way-shelf/two-way-shelf-32-in.step", cache))
+    fits["shapes"].update({b[0]: shapes[b[0]] for v in fits["views"].values() for b in v["items"] if b[0] in shapes})
+    # Shapes go out in several files. The wall's own come first, then what each part is first shown as, then the other sizes.
+    pack_of = {}
+    for s in hero["shapes"]:
+        if isinstance(s, str):
+            pack_of.setdefault(s, "wall")
+    first = lambda p: next((k for k in ("one", "32", "48", "24", "37", "16") if k in p["sizes"]), next(iter(p["sizes"])))      # as keyOf in site.js
+    for p in parts:
+        for b in p["sizes"][first(p)]["bits"]:
+            pack_of.setdefault(b[0], "new" if p.get("original") else "parts")
+    for p in parts:
+        for k, s in p["sizes"].items():
+            for b in s["bits"]:
+                pack_of.setdefault(b[0], k if k in PACKS else "more")
+    for n in shapes:
+        if n.startswith("aux:"):
+            pack_of.setdefault(n, "design")
+    packs = {q: [n for n, p in pack_of.items() if p == q] for q in PACKS}
+    said = {h["id"]: h["bought_as"] for c in cat for s in c["sizes"].values() for h in s.get("hardware") or [] if h.get("id") and h.get("bought_as")}
     ids = sorted({h[1] for p in parts for s in p["sizes"].values() for h in s["hw"]})
     groups = [g for g in ORDER if any(p["group"] == g for p in parts)]
     groups += sorted({p["group"] for p in parts} - set(groups))
-    dump("parts.json", {"asof": costs.get("asof"), "about": costs.get("about"), "fit": costs.get("fit"), "groups": [[g, LABEL.get(g, str(g).capitalize())] for g in groups], "not_needed": spare, "hardware": {i: hw_text(i) for i in ids}, "parts": parts})
-    dump("shapes.json", {"shapes": shapes, "crops": crops})
-    dump("fits.json", scene.fits(shapes, meshes.from_step(a.groma / "parts/two-way-shelf/two-way-shelf-32-in.step", cache)))
+    dump("parts.json", {"asof": costs.get("asof"), "about": costs.get("about"), "fit": costs.get("fit"), "groups": [[g, LABEL.get(g, str(g).capitalize())] for g in groups], "not_needed": spare, "hardware": {i: said.get(i) or hw_text(i) for i in ids}, "packs": [n for n in PACKS if packs[n]],
+        # how big each shape is and which file it is in, so the page can lay everything out before the shapes are there
+        "boxes": {n: [round(v, 1) for v in shapes[n]["lo"] + shapes[n]["hi"]] + [[q for q in PACKS if packs[q]].index(p)] for n, p in pack_of.items()}, "crops": crops, "parts": parts})
+    for n in PACKS:
+        f = a.out / "data" / f"shapes-{n}.json"
+        if packs[n]:
+            dump(f.name, {"shapes": {k: shapes[k] for k in packs[n]}, "crops": [c for c in crops if c[0] in packs[n]]})
+        elif f.exists():
+            f.unlink()
+    (a.out / "data/shapes.json").unlink(missing_ok=True)
+    dump("fits.json", fits)
     dump("hero.json", hero)
+    kb = lambda n: len(gzip.compress((a.out / "data" / n).read_bytes(), 6)) / 1024
+    print("Data, gzipped KB:", ", ".join(f"{p.name} {kb(p.name):.0f}" for p in sorted((a.out / "data").glob("*.json"))))
     print(f"{len(parts)} parts, {len(zips)} zips, {len(shapes)} shapes, {sum(1 for p in parts for s in p['sizes'].values() if s['cost'])} costs")
     if left:
         print(f"Left out ({len(left)}):", *left, sep="\n  ")

@@ -1,0 +1,434 @@
+{
+ "slug": "cat-perch",
+ "name": "Cat perch",
+ "group": "plants-pets",
+ "line": "A padded perch and a lower step for one cat, with a scratch mat on the riser between them.",
+ "tag": "First class, with a boarding step.",
+ "groma": null,
+ "original": true,
+ "fit": "bolt-on",
+ "also_fits": [],
+ "material": "Plywood, 3/4 in and 1/2 in",
+ "process": "CNC or laser cut, tenons glued and screwed, oiled",
+ "changes": [
+  "New part, our own design."
+ ],
+ "warning": "Fit the anti-tip tethers to studs before a cat uses this. Worked out for one 15 lb cat, and not tested with any animal. Landing on it presses the wall down behind the front feet. But a cat that hauls itself up by its claws pulls outward: we took 22 lb at 48 in above the floor, a tipping moment of about 1,080 in-lb. An empty wall may not resist that by its own weight, so the tethers must (about 14 lb of pull on a 79 in frame, 20 lb on a 55 in one). Keep it 48 in or lower. Never use it without tethers. ",
+ "notes": "Nobody has built or load tested this part. Both end boards are the same board: a dozing cat in profile, set 9 in lower for the step. The paw-toe lips stop the pad sliding. The front edge is inside the front feet, so weight on it cannot tip the wall by itself. There are no closed holes for a head or paw. Bolt heads sit in front of the back board, so all four can be reached with the pad off. Put one 1/16 in washer between each end board and the post and one under each bolt head. Round over every edge, glue the mat down flat with no loose strands, and cut it back when it frays. Leave 14 in of clear air above the perch. Check the bolts monthly.",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/cat-perch/cat-perch-cheek-32-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "plywood-0.75",
+     "color": "#d9b98a",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       -30.13,
+       0,
+       -9.0
+      ]
+     ],
+     "weight_lb": 1.54,
+     "blank_in": [
+      12.7,
+      10.4
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-perch/cat-perch-riser-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.75",
+     "color": "#d9b98a",
+     "weight_lb": 2.39,
+     "blank_in": [
+      12.2,
+      11.8
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-perch/cat-perch-perch-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.75",
+     "color": "#d9b98a",
+     "weight_lb": 3.95,
+     "blank_in": [
+      18.7,
+      11.8
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-perch/cat-perch-step-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.75",
+     "color": "#d9b98a",
+     "weight_lb": 2.5,
+     "blank_in": [
+      12.1,
+      11.8
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-perch/cat-perch-back-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#2f4858",
+     "weight_lb": 3.87,
+     "blank_in": [
+      29.4,
+      18.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-perch/cat-perch-perch-lip-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#2f4858",
+     "weight_lb": 0.4,
+     "blank_in": [
+      18.0,
+      2.4
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-perch/cat-perch-step-lip-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#2f4858",
+     "weight_lb": 0.24,
+     "blank_in": [
+      11.4,
+      2.4
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-perch/cat-perch-pad-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#c8643c"
+    },
+    {
+     "path": "parts/cat-perch/cat-perch-scratch-mat-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#b79a6b"
+    }
+   ],
+   "size_in": [
+    30.88,
+    12.8,
+    20.3
+   ],
+   "front_from_wall_in": 13.15,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1-1/8+nut",
+     "qty": 4,
+     "bought_as": "1/4-20 x 1-1/8 in button head bolt with 10 series T-nut"
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 8
+    },
+    {
+     "id": "screw-wood-8x1-1/2",
+     "qty": 26,
+     "bought_as": "No. 8 x 1-1/2 in flat head wood screws"
+    },
+    {
+     "id": "cat-pad",
+     "qty": 1,
+     "bought_as": "Foam pad 1-1/4 in thick with a washable cover, cut to the perch"
+    },
+    {
+     "id": "hook-and-loop-tape",
+     "qty": 3,
+     "bought_as": "Adhesive hook-and-loop tape, 1 in wide, per foot"
+    },
+    {
+     "id": "sisal-mat",
+     "qty": 1,
+     "bought_as": "Woven sisal mat, about 1/4 in thick, cut to 10 x 8-1/4 in"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "pieces": 10,
+    "post_overlap_in3": 0,
+    "piece_overlap_in3": 0.0,
+    "bolts": 4,
+    "bolt_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "perch_in": [
+     17.9,
+     11.8
+    ],
+    "step_up_in": 9.0,
+    "step_in": [
+     10.8,
+     11.8
+    ],
+    "closed_holes_a_paw_could_enter": 0,
+    "tipping": {
+     "cat_lb": 15.0,
+     "front_edge_from_wall_in": 13.15,
+     "landing_load_lb": 45.0,
+     "landing_moment_holding_the_wall_back_inlb": 36,
+     "claw_pull_lb": 22.5,
+     "perch_height_in": 48,
+     "claw_moment_tipping_inlb": 1080,
+     "tether_pull_79_in_frame_lb": 13.7,
+     "tether_pull_55_in_frame_lb": 19.6,
+     "wall_weight_that_would_balance_it_without_tethers_lb": 99
+    },
+    "tips_when_landing": null,
+    "ok": true,
+    "failed": [],
+    "front_inside_front_feet": true
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/cat-perch/cat-perch-cheek-37-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "plywood-0.75",
+     "color": "#d9b98a",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       -35.13,
+       0,
+       -9.0
+      ]
+     ],
+     "weight_lb": 1.54,
+     "blank_in": [
+      12.7,
+      10.4
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-perch/cat-perch-riser-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.75",
+     "color": "#d9b98a",
+     "weight_lb": 2.39,
+     "blank_in": [
+      12.2,
+      11.8
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-perch/cat-perch-perch-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.75",
+     "color": "#d9b98a",
+     "weight_lb": 4.62,
+     "blank_in": [
+      21.8,
+      11.8
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-perch/cat-perch-step-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.75",
+     "color": "#d9b98a",
+     "weight_lb": 2.92,
+     "blank_in": [
+      14.1,
+      11.8
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-perch/cat-perch-back-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#2f4858",
+     "weight_lb": 4.4,
+     "blank_in": [
+      34.4,
+      18.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-perch/cat-perch-perch-lip-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#2f4858",
+     "weight_lb": 0.47,
+     "blank_in": [
+      21.1,
+      2.4
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-perch/cat-perch-step-lip-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#2f4858",
+     "weight_lb": 0.29,
+     "blank_in": [
+      13.3,
+      2.4
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/cat-perch/cat-perch-pad-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#c8643c"
+    },
+    {
+     "path": "parts/cat-perch/cat-perch-scratch-mat-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#b79a6b"
+    }
+   ],
+   "size_in": [
+    35.88,
+    12.8,
+    20.3
+   ],
+   "front_from_wall_in": 13.15,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1-1/8+nut",
+     "qty": 4,
+     "bought_as": "1/4-20 x 1-1/8 in button head bolt with 10 series T-nut"
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 8
+    },
+    {
+     "id": "screw-wood-8x1-1/2",
+     "qty": 26,
+     "bought_as": "No. 8 x 1-1/2 in flat head wood screws"
+    },
+    {
+     "id": "cat-pad",
+     "qty": 1,
+     "bought_as": "Foam pad 1-1/4 in thick with a washable cover, cut to the perch"
+    },
+    {
+     "id": "hook-and-loop-tape",
+     "qty": 3,
+     "bought_as": "Adhesive hook-and-loop tape, 1 in wide, per foot"
+    },
+    {
+     "id": "sisal-mat",
+     "qty": 1,
+     "bought_as": "Woven sisal mat, about 1/4 in thick, cut to 10 x 8-1/4 in"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "pieces": 10,
+    "post_overlap_in3": 0,
+    "piece_overlap_in3": 0.0,
+    "bolts": 4,
+    "bolt_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "perch_in": [
+     21.0,
+     11.8
+    ],
+    "step_up_in": 9.0,
+    "step_in": [
+     12.7,
+     11.8
+    ],
+    "closed_holes_a_paw_could_enter": 0,
+    "tipping": {
+     "cat_lb": 15.0,
+     "front_edge_from_wall_in": 13.15,
+     "landing_load_lb": 45.0,
+     "landing_moment_holding_the_wall_back_inlb": 36,
+     "claw_pull_lb": 22.5,
+     "perch_height_in": 48,
+     "claw_moment_tipping_inlb": 1080,
+     "tether_pull_79_in_frame_lb": 13.7,
+     "tether_pull_55_in_frame_lb": 19.6,
+     "wall_weight_that_would_balance_it_without_tethers_lb": 99
+    },
+    "tips_when_landing": null,
+    "ok": true,
+    "failed": [],
+    "front_inside_front_feet": true
+   }
+  }
+ }
+}

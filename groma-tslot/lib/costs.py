@@ -118,6 +118,9 @@ class Pricer:
             self.say(where, "a file has no path")
         if material == "bought":
             return None
+        new = self.newer(f, where, material, base)
+        if new is not False:
+            return new
         m = re.match(r"(steel|al5052|galv|wood-[a-z]+|rod-[a-z]+|glass|[a-z0-9]+)[a-z-]*?-?(\d*\.?\d+)$", material)
         kind, t = (m[1], float(m[2])) if m else (material or "steel", None)
         if not m:
@@ -193,6 +196,48 @@ class Pricer:
         return dict(out, at=mine, confidence="estimate", weak=not tested, miss=.15 if tested else .35,
                     source=("Model from SendCutSend prices." if metal == "al5052" else "Model from OSH Cut and SendCutSend prices.") + why)
 
+    def newer(self, f, where, material, base):
+        """Bar, thin rod, plywood, acrylic and prints. False if the material is none of these, None if it can't be priced."""
+        blank = f.get("blank_in")
+        blank = [number(v) for v in blank] if isinstance(blank, (list, tuple)) else []
+        plain = lambda each, g, source, miss=.35: dict(at=lambda n: each, source=source, confidence=g["confidence"], miss=miss, finish=lambda n: 0)
+        long = number(f.get("length_in")) or max([v for v in blank if v] or [0])
+        if material.startswith("bar-"):
+            g = self.p["hardware"][self.p["bar"]["hardware_id"]]
+            if not long:
+                self.say(where, f"{base}: no length_in, left out")
+                return None
+            top = (g["high"] * long + g["high_fee"]) / (g["price"] * long + g["fee"]) - 1
+            return dict(plain(g["price"] * long + g["fee"], g, f"{long:g} in of 1 x 1 in T-slot bar, one cut. {g['source'][0].upper() + g['source'][1:]}", .1), over=top)
+        if material.startswith("rod") and (number(float(material.rsplit("-", 1)[1])) if re.search(r"-\d*\.?\d+$", material) else 9) <= self.p["thin_rod"]["up_to_in"]:
+            g = self.p["thin_rod"]
+            if not long:
+                self.say(where, f"{base}: rod length unknown, left out")
+                return None
+            return plain(g["per_in"] * g["waste"] * long, g, f"{long:g} in of rod. {g['source']}", .2)
+        if material.startswith("print"):
+            g, grams = self.p["print"], number(f.get("grams"))
+            kind = material.rsplit("-", 1)[-1]
+            if kind not in g["per_kg"]:
+                self.say(where, f"{base}: no filament price for '{material}', PETG's was used")
+            if not grams:
+                self.say(where, f"{base}: printed, but no grams, left out")
+                return None
+            return dict(plain(grams / 1000 * g["per_kg"].get(kind, g["per_kg"]["petg"]) * g["waste"], g, f"{grams:g} g of filament. {g['source']}. {g['note']}", .3), over=g["high_factor"] - 1, grams=grams)
+        for name in ("plywood", "acrylic"):
+            if material.startswith(name):
+                g = self.p[name]
+                if len(blank) < 2 or not all(blank[:2]):
+                    self.say(where, f"{base}: blank size unknown, left out")
+                    return None
+                t = material[len(name) + 1:]
+                table = {float(k): v for k, v in g["per_ft2"].items()}
+                near = min(table, key=lambda k: abs(k - (float(t) if re.fullmatch(r"\d*\.?\d+", t) else .5)))
+                if str(near) != t and f"{near:g}" != t:
+                    self.say(where, f"{base}: no price for '{material}', the {near:g} in one was used")
+                return plain(g["work_each"] + table[near] * g["waste"] * blank[0] * blank[1] / 144, g, g["source"], .4)
+        return False
+
     # ---- bought things
     def item(self, key, size, where):
         key = self.p["aliases"].get(key, key)
@@ -218,7 +263,7 @@ class Pricer:
                 continue
             made, hardware, bought = dict.fromkeys(QTY, 0.0), 0.0, 0.0
             low = high = 0.0
-            lines, conf, weak, missing, have, fin = [], [], False, 0, set(), {}
+            lines, conf, weak, missing, have, fin, grams = [], [], False, 0, set(), {}, 0
             files = s.get("files")
             if not isinstance(files, list) or not files:
                 files = []
@@ -246,7 +291,8 @@ class Pricer:
                     fin.setdefault(r["finish_name"], []).append(n * coat)
                 slow = r.get("slow_usd") or (one * self.p["sheet"]["slow_service_factor"]["value"] if r.get("slow") and "steel" in mat else one)
                 low += n * (min(slow, one) * (1 - r["miss"]) + coat * .6)
-                high += n * (one * (1 + r["miss"]) + coat * 2)
+                high += n * (one * (1 + r.get("over", r["miss"])) + coat * 2)
+                grams += n * r.get("grams", 0)
                 conf.append(r["confidence"])
                 weak |= r.get("weak", False)
             for name, v in fin.items():
@@ -309,6 +355,8 @@ class Pricer:
                        confidence="estimate" if missing else min(big, key=lambda c: CATS.get(c, 0)), lines=lines)
             if weak:
                 res["weak"] = True
+            if grams:
+                res["printed"] = dict(grams=round(grams, 1), note=self.p["print"]["note"])
             if missing:
                 res["missing"] = missing
             out[size] = res

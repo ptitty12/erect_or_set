@@ -357,6 +357,629 @@
     ]
    }
   },
+  "cable-river": {
+   "one": {
+    "made": {
+     "1": 3.07,
+     "2": 3.07,
+     "10": 3.07
+    },
+    "hardware": 0.0,
+    "bought": 0.0,
+    "each": {
+     "1": 3.07,
+     "2": 3.07,
+     "10": 3.07
+    },
+    "low": 2.15,
+    "high": 4.3,
+    "confidence": "listed",
+    "lines": [
+     {
+      "what": "cable-river-lock-test",
+      "qty": 1,
+      "each": 0.06,
+      "source": "2.3 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "cable-river-turn-lock",
+      "qty": 9,
+      "each": 0.02,
+      "source": "0.6 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "cable-river-reach",
+      "qty": 2,
+      "each": 0.73,
+      "source": "29 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "cable-river-branch",
+      "qty": 1,
+      "each": 0.95,
+      "source": "37.5 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "cable-river-waterfall",
+      "qty": 1,
+      "each": 0.35,
+      "source": "13.7 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "cable-river-fish-gate",
+      "qty": 5,
+      "each": 0.02,
+      "source": "0.9 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     }
+    ],
+    "printed": {
+     "grams": 121.4,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    }
+   }
+  },
+  "cat-perch": {
+   "32": {
+    "made": {
+     "1": 169.32,
+     "2": 169.32,
+     "10": 169.32
+    },
+    "hardware": 0.64,
+    "bought": 0.0,
+    "each": {
+     "1": 169.96,
+     "2": 169.96,
+     "10": 169.96
+    },
+    "low": 102.01,
+    "high": 237.92,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "cat-perch-cheek-32-in",
+      "qty": 2,
+      "each": 19.74,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-perch-riser-32-in",
+      "qty": 1,
+      "each": 20.44,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-perch-perch-32-in",
+      "qty": 1,
+      "each": 24.93,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-perch-step-32-in",
+      "qty": 1,
+      "each": 20.37,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-perch-back-32-in",
+      "qty": 1,
+      "each": 36.81,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-perch-perch-lip-32-in",
+      "qty": 1,
+      "each": 14.03,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-perch-step-lip-32-in",
+      "qty": 1,
+      "each": 13.28,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1-1/8+nut",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 8,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-wood-8x1-1/2",
+      "qty": 26,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-pad",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "hook-and-loop-tape",
+      "qty": 3,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "sisal-mat",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     }
+    ],
+    "missing": 5
+   },
+   "37": {
+    "made": {
+     "1": 177.63,
+     "2": 177.63,
+     "10": 177.63
+    },
+    "hardware": 0.64,
+    "bought": 0.0,
+    "each": {
+     "1": 178.27,
+     "2": 178.27,
+     "10": 178.27
+    },
+    "low": 106.99,
+    "high": 249.55,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "cat-perch-cheek-37-in",
+      "qty": 2,
+      "each": 19.74,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-perch-riser-37-in",
+      "qty": 1,
+      "each": 20.44,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-perch-perch-37-in",
+      "qty": 1,
+      "each": 27.07,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-perch-step-37-in",
+      "qty": 1,
+      "each": 21.75,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-perch-back-37-in",
+      "qty": 1,
+      "each": 41.02,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-perch-perch-lip-37-in",
+      "qty": 1,
+      "each": 14.37,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-perch-step-lip-37-in",
+      "qty": 1,
+      "each": 13.5,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1-1/8+nut",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 8,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-wood-8x1-1/2",
+      "qty": 26,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-pad",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "hook-and-loop-tape",
+      "qty": 3,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "sisal-mat",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     }
+    ],
+    "missing": 5
+   }
+  },
+  "cat-porthole": {
+   "32": {
+    "made": {
+     "1": 175.36,
+     "2": 175.36,
+     "10": 175.36
+    },
+    "hardware": 0.64,
+    "bought": 14.2,
+    "each": {
+     "1": 190.2,
+     "2": 190.2,
+     "10": 190.2
+    },
+    "low": 115.6,
+    "high": 265.54,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "cat-porthole-end-32-in",
+      "qty": 2,
+      "each": 18.97,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-porthole-floor-32-in",
+      "qty": 1,
+      "each": 28.37,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-porthole-roof-32-in",
+      "qty": 1,
+      "each": 28.37,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-porthole-back-32-in",
+      "qty": 1,
+      "each": 29.66,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-porthole-front-32-in",
+      "qty": 1,
+      "each": 30.25,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-porthole-porthole-ring-32-in",
+      "qty": 2,
+      "each": 1.74,
+      "source": "69 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "cat-porthole-window-ring-32-in",
+      "qty": 1,
+      "each": 0.76,
+      "source": "30 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "cat-porthole-window-32-in",
+      "qty": 1,
+      "each": 13.44,
+      "source": "Home Depot, clear 24 x 48 in sheet: $35.48 at 1/8 in, $87.98 at 0.220 in. The $12 a piece for laser cutting is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-porthole-tower-32-in",
+      "qty": 1,
+      "each": 2.45,
+      "source": "97 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "cat-porthole-periscope-32-in",
+      "qty": 1,
+      "each": 0.63,
+      "source": "25 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x7/8+nut",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 8,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "insert-m4-wood",
+      "qty": 8,
+      "each": 0.9,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://www.mcmaster.com/95807A500/"
+     },
+     {
+      "what": "screw-m4x16-button",
+      "qty": 8,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x20-button",
+      "qty": 20,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "nut-m4-cap",
+      "qty": 20,
+      "each": 0.35,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x20-pan",
+      "qty": 3,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-m4-wide",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-wood-8x1-1/4",
+      "qty": 24,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "carpet-strip",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     }
+    ],
+    "printed": {
+     "grams": 290,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    },
+    "missing": 7
+   },
+   "37": {
+    "made": {
+     "1": 186.56,
+     "2": 186.56,
+     "10": 186.56
+    },
+    "hardware": 0.64,
+    "bought": 14.2,
+    "each": {
+     "1": 201.4,
+     "2": 201.4,
+     "10": 201.4
+    },
+    "low": 122.32,
+    "high": 281.22,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "cat-porthole-end-37-in",
+      "qty": 2,
+      "each": 18.97,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-porthole-floor-37-in",
+      "qty": 1,
+      "each": 31.02,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-porthole-roof-37-in",
+      "qty": 1,
+      "each": 31.02,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-porthole-back-37-in",
+      "qty": 1,
+      "each": 32.61,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-porthole-front-37-in",
+      "qty": 1,
+      "each": 33.2,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-porthole-porthole-ring-37-in",
+      "qty": 2,
+      "each": 1.74,
+      "source": "69 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "cat-porthole-window-ring-37-in",
+      "qty": 1,
+      "each": 0.76,
+      "source": "30 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "cat-porthole-window-37-in",
+      "qty": 1,
+      "each": 13.44,
+      "source": "Home Depot, clear 24 x 48 in sheet: $35.48 at 1/8 in, $87.98 at 0.220 in. The $12 a piece for laser cutting is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cat-porthole-tower-37-in",
+      "qty": 1,
+      "each": 2.45,
+      "source": "97 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "cat-porthole-periscope-37-in",
+      "qty": 1,
+      "each": 0.63,
+      "source": "25 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x7/8+nut",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 8,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "insert-m4-wood",
+      "qty": 8,
+      "each": 0.9,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://www.mcmaster.com/95807A500/"
+     },
+     {
+      "what": "screw-m4x16-button",
+      "qty": 8,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x20-button",
+      "qty": 20,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "nut-m4-cap",
+      "qty": 20,
+      "each": 0.35,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x20-pan",
+      "qty": 3,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-m4-wide",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-wood-8x1-1/4",
+      "qty": 24,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "carpet-strip",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     }
+    ],
+    "printed": {
+     "grams": 290,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    },
+    "missing": 7
+   }
+  },
   "coat-hook": {
    "one": {
     "made": {
@@ -1950,6 +2573,419 @@
       "link": "https://bulbrite.com/products/776897"
      }
     ]
+   }
+  },
+  "grow-canopy": {
+   "32": {
+    "made": {
+     "1": 245.23,
+     "2": 193.61,
+     "10": 167.87
+    },
+    "hardware": 1.28,
+    "bought": 99.75,
+    "each": {
+     "1": 346.26,
+     "2": 294.64,
+     "10": 268.9
+    },
+    "low": 270.41,
+    "high": 484.3,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "grow-canopy-hood-32-in",
+      "qty": 1,
+      "each": 130.64,
+      "source": "Model from SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "grow-canopy-glow-strip-32-in",
+      "qty": 1,
+      "each": 14.67,
+      "source": "Home Depot, clear 24 x 48 in sheet: $35.48 at 1/8 in, $87.98 at 0.220 in. The $12 a piece for laser cutting is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "grow-canopy-sprout-stop-right-32-in",
+      "qty": 1,
+      "each": 0.25,
+      "source": "10 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "grow-canopy-sprout-stop-left-32-in",
+      "qty": 1,
+      "each": 0.25,
+      "source": "10 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "Powder coat",
+      "qty": 1,
+      "each": 99.41,
+      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/8+nut",
+      "qty": 2,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-nylon-1/4",
+      "qty": 6,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "knob-1/4-20-stud",
+      "qty": 2,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "nut-10-series-1/4-20",
+      "qty": 2,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x5/8+nut",
+      "qty": 2,
+      "each": 0.33,
+      "source": "the 1/2 in price plus 2 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "led-grow-bar-24v-26-in",
+      "qty": 2,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "led-supply-plug-in",
+      "qty": 1,
+      "each": 98.95,
+      "source": "lightingdesign.com, WAC EN-2460-P-AR-S",
+      "confidence": "listed",
+      "link": "https://lightingdesign.com/products/w-a-c-lighting-en-2460-p-ar-s"
+     },
+     {
+      "what": "screw-m4x8-button",
+      "qty": 4,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m3x8-button",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "nut-m3-lock",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cable-clip",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     }
+    ],
+    "printed": {
+     "grams": 20,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    },
+    "missing": 7
+   },
+   "37": {
+    "made": {
+     "1": 269.04,
+     "2": 212.71,
+     "10": 184.82
+    },
+    "hardware": 1.28,
+    "bought": 99.75,
+    "each": {
+     "1": 370.07,
+     "2": 313.74,
+     "10": 285.85
+    },
+    "low": 287.56,
+    "high": 521.92,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "grow-canopy-hood-37-in",
+      "qty": 1,
+      "each": 142.09,
+      "source": "Model from SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "grow-canopy-glow-strip-37-in",
+      "qty": 1,
+      "each": 15.11,
+      "source": "Home Depot, clear 24 x 48 in sheet: $35.48 at 1/8 in, $87.98 at 0.220 in. The $12 a piece for laser cutting is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "grow-canopy-sprout-stop-right-37-in",
+      "qty": 1,
+      "each": 0.25,
+      "source": "10 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "grow-canopy-sprout-stop-left-37-in",
+      "qty": 1,
+      "each": 0.25,
+      "source": "10 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "Powder coat",
+      "qty": 1,
+      "each": 111.33,
+      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/8+nut",
+      "qty": 2,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-nylon-1/4",
+      "qty": 6,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "knob-1/4-20-stud",
+      "qty": 2,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "nut-10-series-1/4-20",
+      "qty": 2,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x5/8+nut",
+      "qty": 2,
+      "each": 0.33,
+      "source": "the 1/2 in price plus 2 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "led-grow-bar-24v-26-in",
+      "qty": 2,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "led-supply-plug-in",
+      "qty": 1,
+      "each": 98.95,
+      "source": "lightingdesign.com, WAC EN-2460-P-AR-S",
+      "confidence": "listed",
+      "link": "https://lightingdesign.com/products/w-a-c-lighting-en-2460-p-ar-s"
+     },
+     {
+      "what": "screw-m4x8-button",
+      "qty": 4,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m3x8-button",
+      "qty": 8,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "nut-m3-lock",
+      "qty": 8,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cable-clip",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     }
+    ],
+    "printed": {
+     "grams": 20,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    },
+    "missing": 7
+   },
+   "24": {
+    "made": {
+     "1": 207.14,
+     "2": 163.06,
+     "10": 140.74
+    },
+    "hardware": 1.28,
+    "bought": 99.75,
+    "each": {
+     "1": 308.17,
+     "2": 264.09,
+     "10": 241.77
+    },
+    "low": 242.98,
+    "high": 424.1,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "grow-canopy-hood-24-in",
+      "qty": 1,
+      "each": 112.33,
+      "source": "Model from SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "grow-canopy-glow-strip-24-in",
+      "qty": 1,
+      "each": 13.97,
+      "source": "Home Depot, clear 24 x 48 in sheet: $35.48 at 1/8 in, $87.98 at 0.220 in. The $12 a piece for laser cutting is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "grow-canopy-sprout-stop-right-24-in",
+      "qty": 1,
+      "each": 0.25,
+      "source": "10 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "grow-canopy-sprout-stop-left-24-in",
+      "qty": 1,
+      "each": 0.25,
+      "source": "10 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "Powder coat",
+      "qty": 1,
+      "each": 80.34,
+      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/8+nut",
+      "qty": 2,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-nylon-1/4",
+      "qty": 6,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "knob-1/4-20-stud",
+      "qty": 2,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "nut-10-series-1/4-20",
+      "qty": 2,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x5/8+nut",
+      "qty": 2,
+      "each": 0.33,
+      "source": "the 1/2 in price plus 2 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "led-grow-bar-24v-20-in",
+      "qty": 2,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "led-supply-plug-in",
+      "qty": 1,
+      "each": 98.95,
+      "source": "lightingdesign.com, WAC EN-2460-P-AR-S",
+      "confidence": "listed",
+      "link": "https://lightingdesign.com/products/w-a-c-lighting-en-2460-p-ar-s"
+     },
+     {
+      "what": "screw-m4x8-button",
+      "qty": 4,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m3x8-button",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "nut-m3-lock",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cable-clip",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     }
+    ],
+    "printed": {
+     "grams": 20,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    },
+    "missing": 7
    }
   },
   "hook-strip-single": {
@@ -3565,6 +4601,365 @@
     ]
    }
   },
+  "murphy-table": {
+   "32": {
+    "made": {
+     "1": 141.71,
+     "2": 109.56,
+     "10": 88.12
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 143.27,
+     "2": 111.12,
+     "10": 89.68
+    },
+    "low": 92.47,
+    "high": 196.19,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "murphy-table-side-plate-right-32-in",
+      "qty": 1,
+      "each": 20.13,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "murphy-table-side-plate-left-32-in",
+      "qty": 1,
+      "each": 20.13,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "murphy-table-leaf-32-in",
+      "qty": 1,
+      "each": 33.38,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "murphy-table-bracket-right-32-in",
+      "qty": 1,
+      "each": 20.13,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "murphy-table-bracket-left-32-in",
+      "qty": 1,
+      "each": 20.13,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "murphy-table-strut-32-in",
+      "qty": 2,
+      "each": 11.55,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "murphy-table-release-bar-32-in",
+      "qty": 1,
+      "each": 4.7,
+      "source": "31.2 in of rod. Home Depot, 1/4 in x 36 in plain steel rod, $4.93, cut at home",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "shoulder-screw-1/4x1/2",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "spacer-1/4x3/16",
+      "qty": 2,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-nylon-1/4",
+      "qty": 6,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "e-clip-1/4",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-wood-8x5/8",
+      "qty": 6,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     }
+    ],
+    "weak": true,
+    "missing": 5
+   },
+   "37": {
+    "made": {
+     "1": 145.98,
+     "2": 113.83,
+     "10": 92.39
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 147.54,
+     "2": 115.39,
+     "10": 93.95
+    },
+    "low": 95.19,
+    "high": 202.01,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "murphy-table-side-plate-right-37-in",
+      "qty": 1,
+      "each": 20.13,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "murphy-table-side-plate-left-37-in",
+      "qty": 1,
+      "each": 20.13,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "murphy-table-leaf-37-in",
+      "qty": 1,
+      "each": 36.89,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "murphy-table-bracket-right-37-in",
+      "qty": 1,
+      "each": 20.13,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "murphy-table-bracket-left-37-in",
+      "qty": 1,
+      "each": 20.13,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "murphy-table-strut-37-in",
+      "qty": 2,
+      "each": 11.55,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "murphy-table-release-bar-37-in",
+      "qty": 1,
+      "each": 5.46,
+      "source": "36.2 in of rod. Home Depot, 1/4 in x 36 in plain steel rod, $4.93, cut at home",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "shoulder-screw-1/4x1/2",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "spacer-1/4x3/16",
+      "qty": 2,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-nylon-1/4",
+      "qty": 6,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "e-clip-1/4",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-wood-8x5/8",
+      "qty": 6,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     }
+    ],
+    "weak": true,
+    "missing": 5
+   },
+   "24": {
+    "made": {
+     "1": 134.88,
+     "2": 102.73,
+     "10": 81.29
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 136.44,
+     "2": 104.29,
+     "10": 82.85
+    },
+    "low": 88.13,
+    "high": 186.87,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "murphy-table-side-plate-right-24-in",
+      "qty": 1,
+      "each": 20.13,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "murphy-table-side-plate-left-24-in",
+      "qty": 1,
+      "each": 20.13,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "murphy-table-leaf-24-in",
+      "qty": 1,
+      "each": 27.75,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "murphy-table-bracket-right-24-in",
+      "qty": 1,
+      "each": 20.13,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "murphy-table-bracket-left-24-in",
+      "qty": 1,
+      "each": 20.13,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "murphy-table-strut-24-in",
+      "qty": 2,
+      "each": 11.55,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "murphy-table-release-bar-24-in",
+      "qty": 1,
+      "each": 3.5,
+      "source": "23.2 in of rod. Home Depot, 1/4 in x 36 in plain steel rod, $4.93, cut at home",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "shoulder-screw-1/4x1/2",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "spacer-1/4x3/16",
+      "qty": 2,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-nylon-1/4",
+      "qty": 6,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "e-clip-1/4",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-wood-8x5/8",
+      "qty": 6,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     }
+    ],
+    "weak": true,
+    "missing": 5
+   }
+  },
   "picture-hook": {
    "one": {
     "made": {
@@ -4784,6 +6179,308 @@
     ]
    }
   },
+  "secret-books": {
+   "32": {
+    "made": {
+     "1": 178.0,
+     "2": 168.2,
+     "10": 163.99
+    },
+    "hardware": 0.32,
+    "bought": 0.0,
+    "each": {
+     "1": 178.32,
+     "2": 168.52,
+     "10": 164.31
+    },
+    "low": 118.23,
+    "high": 240.32,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "secret-books-side-32-in",
+      "qty": 2,
+      "each": 17.42,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "secret-books-deck-32-in",
+      "qty": 1,
+      "each": 26.58,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "secret-books-back-32-in",
+      "qty": 1,
+      "each": 26.16,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "secret-books-divider-32-in",
+      "qty": 1,
+      "each": 15.16,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "secret-books-lid-32-in",
+      "qty": 1,
+      "each": 16.96,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "secret-books-rod-32-in",
+      "qty": 2,
+      "each": 4.7,
+      "source": "31.18 in of rod. Home Depot, 1/4 in x 36 in plain steel rod, $4.93, cut at home",
+      "confidence": "listed"
+     },
+     {
+      "what": "secret-books-carrier-32-in",
+      "qty": 1,
+      "each": 29.7,
+      "source": "Model from SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "secret-books-books-left-32-in",
+      "qty": 1,
+      "each": 7.86,
+      "source": "311 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "secret-books-books-right-32-in",
+      "qty": 1,
+      "each": 7.74,
+      "source": "306 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "secret-books-trigger-book-32-in",
+      "qty": 1,
+      "each": 2.4,
+      "source": "95 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "secret-books-latch-32-in",
+      "qty": 1,
+      "each": 0.2,
+      "source": "8 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "secret-books-slide-block-32-in",
+      "qty": 4,
+      "each": 0.25,
+      "source": "10 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x7/8+nut",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "push-cap-1/4",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m3x8",
+      "qty": 16,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "pin-1/8x1-3/4",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-wood-6x1-1/4",
+      "qty": 22,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     }
+    ],
+    "printed": {
+     "grams": 760,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    },
+    "missing": 5
+   },
+   "37": {
+    "made": {
+     "1": 184.31,
+     "2": 174.51,
+     "10": 170.3
+    },
+    "hardware": 0.32,
+    "bought": 0.0,
+    "each": {
+     "1": 184.63,
+     "2": 174.83,
+     "10": 170.62
+    },
+    "low": 122.32,
+    "high": 248.86,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "secret-books-side-37-in",
+      "qty": 2,
+      "each": 17.42,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "secret-books-deck-37-in",
+      "qty": 1,
+      "each": 29.01,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "secret-books-back-37-in",
+      "qty": 1,
+      "each": 28.52,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "secret-books-divider-37-in",
+      "qty": 1,
+      "each": 15.16,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "secret-books-lid-37-in",
+      "qty": 1,
+      "each": 16.96,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "secret-books-rod-37-in",
+      "qty": 2,
+      "each": 5.45,
+      "source": "36.18 in of rod. Home Depot, 1/4 in x 36 in plain steel rod, $4.93, cut at home",
+      "confidence": "listed"
+     },
+     {
+      "what": "secret-books-carrier-37-in",
+      "qty": 1,
+      "each": 29.7,
+      "source": "Model from SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "secret-books-books-left-37-in",
+      "qty": 1,
+      "each": 7.86,
+      "source": "311 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "secret-books-books-right-37-in",
+      "qty": 1,
+      "each": 7.74,
+      "source": "306 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "secret-books-trigger-book-37-in",
+      "qty": 1,
+      "each": 2.4,
+      "source": "95 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "secret-books-latch-37-in",
+      "qty": 1,
+      "each": 0.2,
+      "source": "8 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "secret-books-slide-block-37-in",
+      "qty": 4,
+      "each": 0.25,
+      "source": "10 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x7/8+nut",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "push-cap-1/4",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m3x8",
+      "qty": 16,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "pin-1/8x1-3/4",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-wood-6x1-1/4",
+      "qty": 22,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     }
+    ],
+    "printed": {
+     "grams": 760,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    },
+    "missing": 5
+   }
+  },
   "shelf-with-a-rail": {
    "32": {
     "made": {
@@ -5092,6 +6789,268 @@
       "confidence": "estimate"
      }
     ]
+   }
+  },
+  "sliding-screen": {
+   "32": {
+    "made": {
+     "1": 158.6,
+     "2": 127.24,
+     "10": 117.24
+    },
+    "hardware": 2.8,
+    "bought": 0.0,
+    "each": {
+     "1": 161.4,
+     "2": 130.04,
+     "10": 120.04
+    },
+    "low": 108.3,
+    "high": 234.23,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "sliding-screen-sun-side-plate-32-in",
+      "qty": 1,
+      "each": 50.6,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "sliding-screen-moon-side-plate-32-in",
+      "qty": 1,
+      "each": 50.6,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "sliding-screen-bar-32-in",
+      "qty": 2,
+      "each": 8.46,
+      "source": "30.63 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "sliding-screen-panel-32-in",
+      "qty": 1,
+      "each": 34.86,
+      "source": "Home Depot, clear 24 x 48 in sheet: $35.48 at 1/8 in, $87.98 at 0.220 in. The $12 a piece for laser cutting is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "sliding-screen-wheel-32-in",
+      "qty": 1,
+      "each": 3.41,
+      "source": "135 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "sliding-screen-sun-32-in",
+      "qty": 1,
+      "each": 0.23,
+      "source": "9 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "sliding-screen-moon-32-in",
+      "qty": 1,
+      "each": 0.1,
+      "source": "4 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "sliding-screen-rack-32-in",
+      "qty": 2,
+      "each": 0.94,
+      "source": "37 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 8,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/4",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "tap-bar-end-1/4-20",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "shoulder-screw-1/4x5/8",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-nylon-1/4",
+      "qty": 2,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "uhmw-strip-1/4x1/8-per-ft",
+      "qty": 3,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     }
+    ],
+    "weak": true,
+    "printed": {
+     "grams": 222,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    },
+    "missing": 5
+   },
+   "37": {
+    "made": {
+     "1": 168.3,
+     "2": 136.94,
+     "10": 126.94
+    },
+    "hardware": 2.8,
+    "bought": 0.0,
+    "each": {
+     "1": 171.1,
+     "2": 139.74,
+     "10": 129.74
+    },
+    "low": 114.9,
+    "high": 248.67,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "sliding-screen-sun-side-plate-37-in",
+      "qty": 1,
+      "each": 50.6,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "sliding-screen-moon-side-plate-37-in",
+      "qty": 1,
+      "each": 50.6,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "sliding-screen-bar-37-in",
+      "qty": 2,
+      "each": 9.76,
+      "source": "35.63 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "sliding-screen-panel-37-in",
+      "qty": 1,
+      "each": 41.96,
+      "source": "Home Depot, clear 24 x 48 in sheet: $35.48 at 1/8 in, $87.98 at 0.220 in. The $12 a piece for laser cutting is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "sliding-screen-wheel-37-in",
+      "qty": 1,
+      "each": 3.41,
+      "source": "135 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "sliding-screen-sun-37-in",
+      "qty": 1,
+      "each": 0.23,
+      "source": "9 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "sliding-screen-moon-37-in",
+      "qty": 1,
+      "each": 0.1,
+      "source": "4 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "sliding-screen-rack-37-in",
+      "qty": 2,
+      "each": 0.94,
+      "source": "37 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 8,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/4",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "tap-bar-end-1/4-20",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "shoulder-screw-1/4x5/8",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-nylon-1/4",
+      "qty": 2,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "uhmw-strip-1/4x1/8-per-ft",
+      "qty": 3,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     }
+    ],
+    "weak": true,
+    "printed": {
+     "grams": 222,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    },
+    "missing": 5
    }
   },
   "slim-shelf": {
@@ -5507,6 +7466,628 @@
       "confidence": "estimate"
      }
     ]
+   }
+  },
+  "solder-station": {
+   "32": {
+    "made": {
+     "1": 200.77,
+     "2": 136.05,
+     "10": 107.5
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 202.33,
+     "2": 137.61,
+     "10": 109.06
+    },
+    "low": 171.98,
+    "high": 235.44,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "solder-station-tray-32-in",
+      "qty": 1,
+      "each": 117.98,
+      "source": "Model from SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "solder-station-dragon",
+      "qty": 1,
+      "each": 17.74,
+      "source": "Model from SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "solder-station-spool-tail-32-in",
+      "qty": 1,
+      "each": 27.2,
+      "source": "Model from SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "solder-station-tool-bridge-32-in",
+      "qty": 1,
+      "each": 37.85,
+      "source": "Model from SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/8+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "fan-120mm-12v",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "supply-12v-1a-plug-in",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "carbon-foam-120",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "fan-guard-120-metal",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x55",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "spacer-m4x15",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x8+nut",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-1/4-20x3+nut",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "mat-silicone-heat",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "iron-stand-metal",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     }
+    ],
+    "missing": 10
+   },
+   "37": {
+    "made": {
+     "1": 212.27,
+     "2": 144.32,
+     "10": 115.33
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 213.83,
+     "2": 145.88,
+     "10": 116.89
+    },
+    "low": 181.76,
+    "high": 248.67,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "solder-station-tray-37-in",
+      "qty": 1,
+      "each": 129.48,
+      "source": "Model from SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "solder-station-dragon",
+      "qty": 1,
+      "each": 17.74,
+      "source": "Model from SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "solder-station-spool-tail-37-in",
+      "qty": 1,
+      "each": 27.2,
+      "source": "Model from SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "solder-station-tool-bridge-37-in",
+      "qty": 1,
+      "each": 37.85,
+      "source": "Model from SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/8+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "fan-120mm-12v",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "supply-12v-1a-plug-in",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "carbon-foam-120",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "fan-guard-120-metal",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x55",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "spacer-m4x15",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x8+nut",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-1/4-20x3+nut",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "mat-silicone-heat",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "iron-stand-metal",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     }
+    ],
+    "missing": 10
+   },
+   "24": {
+    "made": {
+     "1": 182.11,
+     "2": 122.64,
+     "10": 94.79
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 183.67,
+     "2": 124.2,
+     "10": 96.35
+    },
+    "low": 156.11,
+    "high": 213.97,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "solder-station-tray-24-in",
+      "qty": 1,
+      "each": 99.58,
+      "source": "Model from SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "solder-station-dragon",
+      "qty": 1,
+      "each": 17.74,
+      "source": "Model from SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "solder-station-spool-tail-24-in",
+      "qty": 1,
+      "each": 27.2,
+      "source": "Model from SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "solder-station-tool-bridge-24-in",
+      "qty": 1,
+      "each": 37.59,
+      "source": "Model from SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/8+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "fan-120mm-12v",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "supply-12v-1a-plug-in",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "carbon-foam-120",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "fan-guard-120-metal",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x55",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "spacer-m4x15",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x8+nut",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-1/4-20x3+nut",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "mat-silicone-heat",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "iron-stand-metal",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     }
+    ],
+    "missing": 10
+   }
+  },
+  "speaker-float": {
+   "24": {
+    "made": {
+     "1": 105.17,
+     "2": 78.7,
+     "10": 66.04
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 106.73,
+     "2": 80.26,
+     "10": 67.6
+    },
+    "low": 68.48,
+    "high": 147.14,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "speaker-float-end-right-24-in",
+      "qty": 1,
+      "each": 40.17,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "speaker-float-end-left-24-in",
+      "qty": 1,
+      "each": 40.17,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "speaker-float-carpet-24-in",
+      "qty": 1,
+      "each": 24.43,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "speaker-float-tassel-24-in",
+      "qty": 8,
+      "each": 0.05,
+      "source": "2 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "o-ring-as568-338-epdm",
+      "qty": 8,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     }
+    ],
+    "weak": true,
+    "printed": {
+     "grams": 16.0,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    },
+    "missing": 2
+   },
+   "32": {
+    "made": {
+     "1": 109.67,
+     "2": 83.2,
+     "10": 70.54
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 111.23,
+     "2": 84.76,
+     "10": 72.1
+    },
+    "low": 71.18,
+    "high": 153.44,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "speaker-float-end-right-32-in",
+      "qty": 1,
+      "each": 40.17,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "speaker-float-end-left-32-in",
+      "qty": 1,
+      "each": 40.17,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "speaker-float-carpet-32-in",
+      "qty": 1,
+      "each": 28.93,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "speaker-float-tassel-32-in",
+      "qty": 8,
+      "each": 0.05,
+      "source": "2 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "o-ring-as568-338-epdm",
+      "qty": 8,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     }
+    ],
+    "weak": true,
+    "printed": {
+     "grams": 16.0,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    },
+    "missing": 2
+   },
+   "37": {
+    "made": {
+     "1": 112.48,
+     "2": 86.02,
+     "10": 73.36
+    },
+    "hardware": 1.56,
+    "bought": 0.0,
+    "each": {
+     "1": 114.04,
+     "2": 87.58,
+     "10": 74.92
+    },
+    "low": 72.87,
+    "high": 157.37,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "speaker-float-end-right-37-in",
+      "qty": 1,
+      "each": 40.17,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "speaker-float-end-left-37-in",
+      "qty": 1,
+      "each": 40.17,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "speaker-float-carpet-37-in",
+      "qty": 1,
+      "each": 31.74,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "speaker-float-tassel-37-in",
+      "qty": 8,
+      "each": 0.05,
+      "source": "2 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "o-ring-as568-338-epdm",
+      "qty": 8,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     }
+    ],
+    "weak": true,
+    "printed": {
+     "grams": 16.0,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    },
+    "missing": 2
    }
   },
   "step-shelf": {
@@ -6135,6 +8716,478 @@
       "confidence": "estimate"
      }
     ]
+   }
+  },
+  "tool-turret": {
+   "one": {
+    "made": {
+     "1": 33.28,
+     "2": 23.74,
+     "10": 15.39
+    },
+    "hardware": 0.62,
+    "bought": 0.0,
+    "each": {
+     "1": 33.9,
+     "2": 24.36,
+     "10": 16.01
+    },
+    "low": 18.58,
+    "high": 47.42,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "tool-turret-bracket",
+      "qty": 1,
+      "each": 24.83,
+      "source": "Model from OSH Cut and SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "tool-turret-click-base",
+      "qty": 1,
+      "each": 0.85,
+      "source": "33.7 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "tool-turret-tower",
+      "qty": 1,
+      "each": 5.12,
+      "source": "202.4 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "tool-turret-battlement",
+      "qty": 1,
+      "each": 2.41,
+      "source": "95.3 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "tool-turret-flag",
+      "qty": 1,
+      "each": 0.07,
+      "source": "2.8 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x3/8+nut",
+      "qty": 2,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "confidence": "listed"
+     },
+     {
+      "what": "screw-m8x45-hex",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "nut-m8-locking",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-m8",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bearing-608",
+      "qty": 2,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "spacer-8x12x10",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m4x12-flat-head",
+      "qty": 2,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-m3x12-plastic",
+      "qty": 4,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "hex-key-4mm-straight",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     }
+    ],
+    "weak": true,
+    "printed": {
+     "grams": 334.2,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    },
+    "missing": 8
+   }
+  },
+  "trellis-wave": {
+   "32": {
+    "made": {
+     "1": 313.03,
+     "2": 313.03,
+     "10": 313.03
+    },
+    "hardware": 0.96,
+    "bought": 0.0,
+    "each": {
+     "1": 313.99,
+     "2": 313.99,
+     "10": 313.99
+    },
+    "low": 188.48,
+    "high": 439.53,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "trellis-wave-rib-a-32-in",
+      "qty": 3,
+      "each": 17.12,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "trellis-wave-rib-b-32-in",
+      "qty": 3,
+      "each": 17.12,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "trellis-wave-rib-c-32-in",
+      "qty": 3,
+      "each": 17.12,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "trellis-wave-rib-d-32-in",
+      "qty": 3,
+      "each": 17.12,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "trellis-wave-end-left-32-in",
+      "qty": 1,
+      "each": 18.3,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "trellis-wave-end-right-32-in",
+      "qty": 1,
+      "each": 18.3,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "trellis-wave-slat-a-32-in",
+      "qty": 2,
+      "each": 17.65,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "trellis-wave-slat-b-32-in",
+      "qty": 2,
+      "each": 17.65,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "trellis-wave-ladybird-clip-32-in",
+      "qty": 4,
+      "each": 0.1,
+      "source": "4 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x7/8+nut",
+      "qty": 6,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 12,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "wood-glue",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "jute-twine",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     }
+    ],
+    "printed": {
+     "grams": 16,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    },
+    "missing": 3
+   },
+   "37": {
+    "made": {
+     "1": 351.02,
+     "2": 351.02,
+     "10": 351.02
+    },
+    "hardware": 0.96,
+    "bought": 0.0,
+    "each": {
+     "1": 351.98,
+     "2": 351.98,
+     "10": 351.98
+    },
+    "low": 211.29,
+    "high": 492.72,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "trellis-wave-rib-a-37-in",
+      "qty": 3,
+      "each": 17.12,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "trellis-wave-rib-b-37-in",
+      "qty": 4,
+      "each": 17.12,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "trellis-wave-rib-c-37-in",
+      "qty": 4,
+      "each": 17.12,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "trellis-wave-rib-d-37-in",
+      "qty": 3,
+      "each": 17.12,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "trellis-wave-end-left-37-in",
+      "qty": 1,
+      "each": 18.3,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "trellis-wave-end-right-37-in",
+      "qty": 1,
+      "each": 18.3,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "trellis-wave-slat-a-37-in",
+      "qty": 2,
+      "each": 18.56,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "trellis-wave-slat-b-37-in",
+      "qty": 2,
+      "each": 18.56,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "trellis-wave-ladybird-clip-37-in",
+      "qty": 5,
+      "each": 0.1,
+      "source": "4 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x7/8+nut",
+      "qty": 6,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 12,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "wood-glue",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "jute-twine",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     }
+    ],
+    "printed": {
+     "grams": 20,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    },
+    "missing": 3
+   },
+   "24": {
+    "made": {
+     "1": 238.5,
+     "2": 238.5,
+     "10": 238.5
+    },
+    "hardware": 0.96,
+    "bought": 0.0,
+    "each": {
+     "1": 239.46,
+     "2": 239.46,
+     "10": 239.46
+    },
+    "low": 143.74,
+    "high": 335.19,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "trellis-wave-rib-a-24-in",
+      "qty": 2,
+      "each": 17.12,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "trellis-wave-rib-b-24-in",
+      "qty": 2,
+      "each": 17.12,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "trellis-wave-rib-c-24-in",
+      "qty": 2,
+      "each": 17.12,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "trellis-wave-rib-d-24-in",
+      "qty": 2,
+      "each": 17.12,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "trellis-wave-end-left-24-in",
+      "qty": 1,
+      "each": 18.3,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "trellis-wave-end-right-24-in",
+      "qty": 1,
+      "each": 18.3,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "trellis-wave-slat-a-24-in",
+      "qty": 2,
+      "each": 16.19,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "trellis-wave-slat-b-24-in",
+      "qty": 2,
+      "each": 16.19,
+      "source": "Rockler, American birch plywood 24 x 48 in: $39.99 at 1/2 in, $49.99 at 3/4 in. The $12 a piece for cutting and finish is a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "trellis-wave-ladybird-clip-24-in",
+      "qty": 2,
+      "each": 0.1,
+      "source": "4 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x7/8+nut",
+      "qty": 6,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 12,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "wood-glue",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "jute-twine",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     }
+    ],
+    "printed": {
+     "grams": 8,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    },
+    "missing": 3
    }
   },
   "turntable-shelf": {
@@ -7499,9 +10552,109 @@
      }
     ]
    }
+  },
+  "zoetrope": {
+   "one": {
+    "made": {
+     "1": 33.45,
+     "2": 25.68,
+     "10": 20.91
+    },
+    "hardware": 0.62,
+    "bought": 0.0,
+    "each": {
+     "1": 34.07,
+     "2": 26.3,
+     "10": 21.53
+    },
+    "low": 22.89,
+    "high": 47.81,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "zoetrope-drum",
+      "qty": 1,
+      "each": 8.82,
+      "source": "348.8 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "zoetrope-sea-band",
+      "qty": 1,
+      "each": 1.47,
+      "source": "58.3 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "zoetrope-stage",
+      "qty": 1,
+      "each": 1.52,
+      "source": "60.3 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "zoetrope-arm",
+      "qty": 1,
+      "each": 21.63,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/8+nut",
+      "qty": 2,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x1-1/2-part-thread",
+      "qty": 1,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bearing-r4-2rs",
+      "qty": 2,
+      "each": null,
+      "source": "No price found",
+      "confidence": "estimate"
+     }
+    ],
+    "weak": true,
+    "printed": {
+     "grams": 467.4,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    },
+    "missing": 2
+   }
   }
  },
  "problems": [
+  "cat-perch 32: no price for 'bolt-1/4-20x1-1/8+nut'",
+  "cat-perch 32: no price for 'screw-wood-8x1-1/2'",
+  "cat-perch 32: no price for 'cat-pad'",
+  "cat-perch 32: no price for 'hook-and-loop-tape'",
+  "cat-perch 32: no price for 'sisal-mat'",
+  "cat-perch 37: no price for 'bolt-1/4-20x1-1/8+nut'",
+  "cat-perch 37: no price for 'screw-wood-8x1-1/2'",
+  "cat-perch 37: no price for 'cat-pad'",
+  "cat-perch 37: no price for 'hook-and-loop-tape'",
+  "cat-perch 37: no price for 'sisal-mat'",
+  "cat-porthole 32: no price for 'bolt-1/4-20x7/8+nut'",
+  "cat-porthole 32: no price for 'screw-m4x16-button'",
+  "cat-porthole 32: no price for 'screw-m4x20-button'",
+  "cat-porthole 32: no price for 'screw-m4x20-pan'",
+  "cat-porthole 32: no price for 'washer-m4-wide'",
+  "cat-porthole 32: no price for 'screw-wood-8x1-1/4'",
+  "cat-porthole 32: no price for 'carpet-strip'",
+  "cat-porthole 37: no price for 'bolt-1/4-20x7/8+nut'",
+  "cat-porthole 37: no price for 'screw-m4x16-button'",
+  "cat-porthole 37: no price for 'screw-m4x20-button'",
+  "cat-porthole 37: no price for 'screw-m4x20-pan'",
+  "cat-porthole 37: no price for 'washer-m4-wide'",
+  "cat-porthole 37: no price for 'screw-wood-8x1-1/4'",
+  "cat-porthole 37: no price for 'carpet-strip'",
   "drawer-unit 24: 'press-nut-m4' is in Groma's list but not in the catalog's, so it is not counted",
   "drawer-unit 24-two-drawers: 'press-nut-m4' is in Groma's list but not in the catalog's, so it is not counted",
   "drawer-unit 24-three-drawers: 'press-nut-m4' is in Groma's list but not in the catalog's, so it is not counted",
@@ -7510,6 +10663,123 @@
   "drawer 24: 'slides-200mm-pair' is in Groma's list but not in the catalog's, so it is not counted",
   "drawer 32: 'slides-200mm-pair' is in Groma's list but not in the catalog's, so it is not counted",
   "drawer 37: 'slides-200mm-pair' is in Groma's list but not in the catalog's, so it is not counted",
-  "short-bar one: 'threadlocker' is in Groma's list but not in the catalog's, so it is not counted"
+  "grow-canopy 32: no price for 'washer-nylon-1/4'",
+  "grow-canopy 32: no price for 'knob-1/4-20-stud'",
+  "grow-canopy 32: no price for 'nut-10-series-1/4-20'",
+  "grow-canopy 32: no price for 'led-grow-bar-24v-26-in'",
+  "grow-canopy 32: no price for 'screw-m3x8-button'",
+  "grow-canopy 32: no price for 'nut-m3-lock'",
+  "grow-canopy 32: no price for 'cable-clip'",
+  "grow-canopy 37: no price for 'washer-nylon-1/4'",
+  "grow-canopy 37: no price for 'knob-1/4-20-stud'",
+  "grow-canopy 37: no price for 'nut-10-series-1/4-20'",
+  "grow-canopy 37: no price for 'led-grow-bar-24v-26-in'",
+  "grow-canopy 37: no price for 'screw-m3x8-button'",
+  "grow-canopy 37: no price for 'nut-m3-lock'",
+  "grow-canopy 37: no price for 'cable-clip'",
+  "grow-canopy 24: no price for 'washer-nylon-1/4'",
+  "grow-canopy 24: no price for 'knob-1/4-20-stud'",
+  "grow-canopy 24: no price for 'nut-10-series-1/4-20'",
+  "grow-canopy 24: no price for 'led-grow-bar-24v-20-in'",
+  "grow-canopy 24: no price for 'screw-m3x8-button'",
+  "grow-canopy 24: no price for 'nut-m3-lock'",
+  "grow-canopy 24: no price for 'cable-clip'",
+  "murphy-table 32: weight 0.15 lb is more than its blank can hold (0.14 lb)",
+  "murphy-table 32: weight 0.15 lb is more than its blank can hold (0.14 lb)",
+  "murphy-table 32: no price for 'shoulder-screw-1/4x1/2'",
+  "murphy-table 32: no price for 'spacer-1/4x3/16'",
+  "murphy-table 32: no price for 'washer-nylon-1/4'",
+  "murphy-table 32: no price for 'e-clip-1/4'",
+  "murphy-table 32: no price for 'screw-wood-8x5/8'",
+  "murphy-table 37: weight 0.15 lb is more than its blank can hold (0.14 lb)",
+  "murphy-table 37: weight 0.15 lb is more than its blank can hold (0.14 lb)",
+  "murphy-table 37: no price for 'shoulder-screw-1/4x1/2'",
+  "murphy-table 37: no price for 'spacer-1/4x3/16'",
+  "murphy-table 37: no price for 'washer-nylon-1/4'",
+  "murphy-table 37: no price for 'e-clip-1/4'",
+  "murphy-table 37: no price for 'screw-wood-8x5/8'",
+  "murphy-table 24: weight 0.15 lb is more than its blank can hold (0.14 lb)",
+  "murphy-table 24: weight 0.15 lb is more than its blank can hold (0.14 lb)",
+  "murphy-table 24: no price for 'shoulder-screw-1/4x1/2'",
+  "murphy-table 24: no price for 'spacer-1/4x3/16'",
+  "murphy-table 24: no price for 'washer-nylon-1/4'",
+  "murphy-table 24: no price for 'e-clip-1/4'",
+  "murphy-table 24: no price for 'screw-wood-8x5/8'",
+  "secret-books 32: no price for 'bolt-1/4-20x7/8+nut'",
+  "secret-books 32: no price for 'push-cap-1/4'",
+  "secret-books 32: no price for 'screw-m3x8'",
+  "secret-books 32: no price for 'pin-1/8x1-3/4'",
+  "secret-books 32: no price for 'screw-wood-6x1-1/4'",
+  "secret-books 37: no price for 'bolt-1/4-20x7/8+nut'",
+  "secret-books 37: no price for 'push-cap-1/4'",
+  "secret-books 37: no price for 'screw-m3x8'",
+  "secret-books 37: no price for 'pin-1/8x1-3/4'",
+  "secret-books 37: no price for 'screw-wood-6x1-1/4'",
+  "short-bar one: 'threadlocker' is in Groma's list but not in the catalog's, so it is not counted",
+  "sliding-screen 32: no price for 'bolt-1/4-20x3/4'",
+  "sliding-screen 32: no price for 'tap-bar-end-1/4-20'",
+  "sliding-screen 32: no price for 'shoulder-screw-1/4x5/8'",
+  "sliding-screen 32: no price for 'washer-nylon-1/4'",
+  "sliding-screen 32: no price for 'uhmw-strip-1/4x1/8-per-ft'",
+  "sliding-screen 37: no price for 'bolt-1/4-20x3/4'",
+  "sliding-screen 37: no price for 'tap-bar-end-1/4-20'",
+  "sliding-screen 37: no price for 'shoulder-screw-1/4x5/8'",
+  "sliding-screen 37: no price for 'washer-nylon-1/4'",
+  "sliding-screen 37: no price for 'uhmw-strip-1/4x1/8-per-ft'",
+  "solder-station 32: no price for 'fan-120mm-12v'",
+  "solder-station 32: no price for 'supply-12v-1a-plug-in'",
+  "solder-station 32: no price for 'carbon-foam-120'",
+  "solder-station 32: no price for 'fan-guard-120-metal'",
+  "solder-station 32: no price for 'screw-m4x55'",
+  "solder-station 32: no price for 'spacer-m4x15'",
+  "solder-station 32: no price for 'screw-m4x8+nut'",
+  "solder-station 32: no price for 'screw-1/4-20x3+nut'",
+  "solder-station 32: no price for 'mat-silicone-heat'",
+  "solder-station 32: no price for 'iron-stand-metal'",
+  "solder-station 37: no price for 'fan-120mm-12v'",
+  "solder-station 37: no price for 'supply-12v-1a-plug-in'",
+  "solder-station 37: no price for 'carbon-foam-120'",
+  "solder-station 37: no price for 'fan-guard-120-metal'",
+  "solder-station 37: no price for 'screw-m4x55'",
+  "solder-station 37: no price for 'spacer-m4x15'",
+  "solder-station 37: no price for 'screw-m4x8+nut'",
+  "solder-station 37: no price for 'screw-1/4-20x3+nut'",
+  "solder-station 37: no price for 'mat-silicone-heat'",
+  "solder-station 37: no price for 'iron-stand-metal'",
+  "solder-station 24: no price for 'fan-120mm-12v'",
+  "solder-station 24: no price for 'supply-12v-1a-plug-in'",
+  "solder-station 24: no price for 'carbon-foam-120'",
+  "solder-station 24: no price for 'fan-guard-120-metal'",
+  "solder-station 24: no price for 'screw-m4x55'",
+  "solder-station 24: no price for 'spacer-m4x15'",
+  "solder-station 24: no price for 'screw-m4x8+nut'",
+  "solder-station 24: no price for 'screw-1/4-20x3+nut'",
+  "solder-station 24: no price for 'mat-silicone-heat'",
+  "solder-station 24: no price for 'iron-stand-metal'",
+  "speaker-float 24: speaker-float-toggle-24-in: printed, but no grams, left out",
+  "speaker-float 24: no price for 'o-ring-as568-338-epdm'",
+  "speaker-float 32: speaker-float-toggle-32-in: printed, but no grams, left out",
+  "speaker-float 32: no price for 'o-ring-as568-338-epdm'",
+  "speaker-float 37: speaker-float-toggle-37-in: printed, but no grams, left out",
+  "speaker-float 37: no price for 'o-ring-as568-338-epdm'",
+  "tool-turret one: no price for 'screw-m8x45-hex'",
+  "tool-turret one: no price for 'nut-m8-locking'",
+  "tool-turret one: no price for 'washer-m8'",
+  "tool-turret one: no price for 'bearing-608'",
+  "tool-turret one: no price for 'spacer-8x12x10'",
+  "tool-turret one: no price for 'screw-m4x12-flat-head'",
+  "tool-turret one: no price for 'screw-m3x12-plastic'",
+  "tool-turret one: no price for 'hex-key-4mm-straight'",
+  "trellis-wave 32: no price for 'bolt-1/4-20x7/8+nut'",
+  "trellis-wave 32: no price for 'wood-glue'",
+  "trellis-wave 32: no price for 'jute-twine'",
+  "trellis-wave 37: no price for 'bolt-1/4-20x7/8+nut'",
+  "trellis-wave 37: no price for 'wood-glue'",
+  "trellis-wave 37: no price for 'jute-twine'",
+  "trellis-wave 24: no price for 'bolt-1/4-20x7/8+nut'",
+  "trellis-wave 24: no price for 'wood-glue'",
+  "trellis-wave 24: no price for 'jute-twine'",
+  "zoetrope one: no price for 'bolt-1/4-20x1-1/2-part-thread'",
+  "zoetrope one: no price for 'bearing-r4-2rs'"
  ]
 }

@@ -1,0 +1,885 @@
+{
+ "slug": "speaker-float",
+ "group": "music",
+ "groma": null,
+ "original": true,
+ "also_fits": [],
+ "changes": [],
+ "name": "Speaker float",
+ "fit": "bolt-on",
+ "line": "A flying carpet for speakers or a turntable. It hangs on rubber loops, so less shake gets through.",
+ "tag": "A whole new hertz.",
+ "material": "Birch plywood, 3/4 in, aluminum 5052, 1/8 in, rubber o-rings and printed tassels",
+ "process": "CNC cut, laser cut, bent, 3D printed",
+ "warning": "The deck moves when touched. Keep speakers and turntables off its edges, and do not use it where a child or a pet can pull on it. Check the rubber loops twice a year and change any that are cracked.",
+ "notes": "Eight o-rings go through slots in the ends and the deck. A small toggle holds each one on top and a pair of tassels holds it underneath, so no knots. Nothing hard touches the deck. If a loop breaks, the ends turn in under the deck to catch it about an inch down. Worked out for 10 to 40 lb: it should sink roughly 0.1 to 0.8 in and bounce about 3.5 to 10 times a second, which only cuts sound well above that. Rubber varies a lot, so treat those as guesses. Drawn empty. Put the load in the middle, or a speaker each side the same distance in. Things near the ends must be under 3.6 in tall, or stand clear of the last 1 3/8 in. The carpet pattern is cut 0.05 in deep. Print the toggles and tassels flat. Grams are at 40 percent fill. Put a 1/16 in washer on each bolt between the end panel and the post, to fill the 0.06 in gap. Nobody has built or load tested this part.",
+ "sizes": {
+  "24": {
+   "files": [
+    {
+     "path": "parts/speaker-float/speaker-float-end-right-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "blank_in": [
+      8.0,
+      9.75
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.83,
+     "color": "#29335c"
+    },
+    {
+     "path": "parts/speaker-float/speaker-float-end-left-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "blank_in": [
+      8.0,
+      9.75
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.83,
+     "color": "#29335c"
+    },
+    {
+     "path": "parts/speaker-float/speaker-float-carpet-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.75",
+     "blank_in": [
+      22.1,
+      9.6
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 3.84,
+     "color": "#b5523b",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -0.8
+      ]
+     }
+    },
+    {
+     "path": "parts/speaker-float/speaker-float-toggle-24-in.step",
+     "qty": 8,
+     "source": "ours",
+     "material": "print-petg",
+     "print_in": [
+      1.08,
+      0.24,
+      0.24
+     ],
+     "grams": 0.0,
+     "color": "#f3c623",
+     "at": [
+      [
+       0,
+       0.0,
+       0
+      ],
+      [
+       0,
+       2.4,
+       0
+      ],
+      [
+       0,
+       4.8,
+       0
+      ],
+      [
+       0,
+       7.2,
+       0
+      ],
+      [
+       -21.44,
+       0.0,
+       0
+      ],
+      [
+       -21.44,
+       2.4,
+       0
+      ],
+      [
+       -21.44,
+       4.8,
+       0
+      ],
+      [
+       -21.44,
+       7.2,
+       0
+      ]
+     ]
+    },
+    {
+     "path": "parts/speaker-float/speaker-float-tassel-24-in.step",
+     "qty": 8,
+     "source": "ours",
+     "material": "print-petg",
+     "print_in": [
+      1.2,
+      1.37,
+      0.24
+     ],
+     "grams": 2.0,
+     "color": "#f3c623",
+     "at": [
+      [
+       0,
+       0.0,
+       0
+      ],
+      [
+       0,
+       2.4,
+       0
+      ],
+      [
+       0,
+       4.8,
+       0
+      ],
+      [
+       0,
+       7.2,
+       0
+      ],
+      [
+       -21.44,
+       0.0,
+       0
+      ],
+      [
+       -21.44,
+       2.4,
+       0
+      ],
+      [
+       -21.44,
+       4.8,
+       0
+      ],
+      [
+       -21.44,
+       7.2,
+       0
+      ]
+     ],
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -0.8
+      ]
+     }
+    },
+    {
+     "path": "parts/speaker-float/speaker-float-loop-24-in.step",
+     "qty": 8,
+     "source": "ours",
+     "material": "bought",
+     "color": "#20201f",
+     "at": [
+      [
+       0,
+       0.0,
+       0
+      ],
+      [
+       0,
+       2.4,
+       0
+      ],
+      [
+       0,
+       4.8,
+       0
+      ],
+      [
+       0,
+       7.2,
+       0
+      ],
+      [
+       -21.44,
+       0.0,
+       0
+      ],
+      [
+       -21.44,
+       2.4,
+       0
+      ],
+      [
+       -21.44,
+       4.8,
+       0
+      ],
+      [
+       -21.44,
+       7.2,
+       0
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    22.88,
+    9.75,
+    6.4
+   ],
+   "front_from_wall_in": 10.6,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "o-ring-as568-338-epdm",
+     "qty": 8,
+     "bought_as": "EPDM o-ring, size AS568-338, 3.225 in inside, 0.210 in thick, 60 or 70 durometer"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 7e-05,
+    "positions_tested": 5,
+    "prints_fit_250_mm": true,
+    "width": 22.88,
+    "bolt_overlap_in3": 0.0,
+    "load_lb": [
+     10,
+     25,
+     40
+    ],
+    "sag_in_calculated": [
+     [
+      0.11,
+      0.19
+     ],
+     [
+      0.26,
+      0.48
+     ],
+     [
+      0.42,
+      0.76
+     ]
+    ],
+    "bounce_hz_calculated": [
+     [
+      7.2,
+      9.6
+     ],
+     [
+      4.5,
+      6.1
+     ],
+     [
+      3.6,
+      4.8
+     ]
+    ],
+    "gap_to_catch_empty_in": 1.05,
+    "height_free_at_ends_in": 3.71,
+    "loaded_front_from_wall_in": 10.6,
+    "ok": true
+   }
+  },
+  "32": {
+   "files": [
+    {
+     "path": "parts/speaker-float/speaker-float-end-right-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "blank_in": [
+      8.0,
+      9.75
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.83,
+     "color": "#29335c"
+    },
+    {
+     "path": "parts/speaker-float/speaker-float-end-left-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "blank_in": [
+      8.0,
+      9.75
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.83,
+     "color": "#29335c"
+    },
+    {
+     "path": "parts/speaker-float/speaker-float-carpet-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.75",
+     "blank_in": [
+      30.1,
+      9.6
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 5.25,
+     "color": "#b5523b",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -0.8
+      ]
+     }
+    },
+    {
+     "path": "parts/speaker-float/speaker-float-toggle-32-in.step",
+     "qty": 8,
+     "source": "ours",
+     "material": "print-petg",
+     "print_in": [
+      1.08,
+      0.24,
+      0.24
+     ],
+     "grams": 0.0,
+     "color": "#f3c623",
+     "at": [
+      [
+       0,
+       0.0,
+       0
+      ],
+      [
+       0,
+       2.4,
+       0
+      ],
+      [
+       0,
+       4.8,
+       0
+      ],
+      [
+       0,
+       7.2,
+       0
+      ],
+      [
+       -29.44,
+       0.0,
+       0
+      ],
+      [
+       -29.44,
+       2.4,
+       0
+      ],
+      [
+       -29.44,
+       4.8,
+       0
+      ],
+      [
+       -29.44,
+       7.2,
+       0
+      ]
+     ]
+    },
+    {
+     "path": "parts/speaker-float/speaker-float-tassel-32-in.step",
+     "qty": 8,
+     "source": "ours",
+     "material": "print-petg",
+     "print_in": [
+      1.2,
+      1.37,
+      0.24
+     ],
+     "grams": 2.0,
+     "color": "#f3c623",
+     "at": [
+      [
+       0,
+       0.0,
+       0
+      ],
+      [
+       0,
+       2.4,
+       0
+      ],
+      [
+       0,
+       4.8,
+       0
+      ],
+      [
+       0,
+       7.2,
+       0
+      ],
+      [
+       -29.44,
+       0.0,
+       0
+      ],
+      [
+       -29.44,
+       2.4,
+       0
+      ],
+      [
+       -29.44,
+       4.8,
+       0
+      ],
+      [
+       -29.44,
+       7.2,
+       0
+      ]
+     ],
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -0.8
+      ]
+     }
+    },
+    {
+     "path": "parts/speaker-float/speaker-float-loop-32-in.step",
+     "qty": 8,
+     "source": "ours",
+     "material": "bought",
+     "color": "#20201f",
+     "at": [
+      [
+       0,
+       0.0,
+       0
+      ],
+      [
+       0,
+       2.4,
+       0
+      ],
+      [
+       0,
+       4.8,
+       0
+      ],
+      [
+       0,
+       7.2,
+       0
+      ],
+      [
+       -29.44,
+       0.0,
+       0
+      ],
+      [
+       -29.44,
+       2.4,
+       0
+      ],
+      [
+       -29.44,
+       4.8,
+       0
+      ],
+      [
+       -29.44,
+       7.2,
+       0
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    30.88,
+    9.75,
+    6.4
+   ],
+   "front_from_wall_in": 10.6,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "o-ring-as568-338-epdm",
+     "qty": 8,
+     "bought_as": "EPDM o-ring, size AS568-338, 3.225 in inside, 0.210 in thick, 60 or 70 durometer"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 7e-05,
+    "positions_tested": 5,
+    "prints_fit_250_mm": true,
+    "width": 30.88,
+    "bolt_overlap_in3": 0.0,
+    "load_lb": [
+     10,
+     25,
+     40
+    ],
+    "sag_in_calculated": [
+     [
+      0.11,
+      0.19
+     ],
+     [
+      0.26,
+      0.48
+     ],
+     [
+      0.42,
+      0.76
+     ]
+    ],
+    "bounce_hz_calculated": [
+     [
+      7.2,
+      9.6
+     ],
+     [
+      4.5,
+      6.1
+     ],
+     [
+      3.6,
+      4.8
+     ]
+    ],
+    "gap_to_catch_empty_in": 1.05,
+    "height_free_at_ends_in": 3.71,
+    "loaded_front_from_wall_in": 10.6,
+    "ok": true
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/speaker-float/speaker-float-end-right-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "blank_in": [
+      8.0,
+      9.75
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.83,
+     "color": "#29335c"
+    },
+    {
+     "path": "parts/speaker-float/speaker-float-end-left-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "blank_in": [
+      8.0,
+      9.75
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.83,
+     "color": "#29335c"
+    },
+    {
+     "path": "parts/speaker-float/speaker-float-carpet-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.75",
+     "blank_in": [
+      35.1,
+      9.6
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 6.13,
+     "color": "#b5523b",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -0.8
+      ]
+     }
+    },
+    {
+     "path": "parts/speaker-float/speaker-float-toggle-37-in.step",
+     "qty": 8,
+     "source": "ours",
+     "material": "print-petg",
+     "print_in": [
+      1.08,
+      0.24,
+      0.24
+     ],
+     "grams": 0.0,
+     "color": "#f3c623",
+     "at": [
+      [
+       0,
+       0.0,
+       0
+      ],
+      [
+       0,
+       2.4,
+       0
+      ],
+      [
+       0,
+       4.8,
+       0
+      ],
+      [
+       0,
+       7.2,
+       0
+      ],
+      [
+       -34.44,
+       0.0,
+       0
+      ],
+      [
+       -34.44,
+       2.4,
+       0
+      ],
+      [
+       -34.44,
+       4.8,
+       0
+      ],
+      [
+       -34.44,
+       7.2,
+       0
+      ]
+     ]
+    },
+    {
+     "path": "parts/speaker-float/speaker-float-tassel-37-in.step",
+     "qty": 8,
+     "source": "ours",
+     "material": "print-petg",
+     "print_in": [
+      1.2,
+      1.37,
+      0.24
+     ],
+     "grams": 2.0,
+     "color": "#f3c623",
+     "at": [
+      [
+       0,
+       0.0,
+       0
+      ],
+      [
+       0,
+       2.4,
+       0
+      ],
+      [
+       0,
+       4.8,
+       0
+      ],
+      [
+       0,
+       7.2,
+       0
+      ],
+      [
+       -34.44,
+       0.0,
+       0
+      ],
+      [
+       -34.44,
+       2.4,
+       0
+      ],
+      [
+       -34.44,
+       4.8,
+       0
+      ],
+      [
+       -34.44,
+       7.2,
+       0
+      ]
+     ],
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -0.8
+      ]
+     }
+    },
+    {
+     "path": "parts/speaker-float/speaker-float-loop-37-in.step",
+     "qty": 8,
+     "source": "ours",
+     "material": "bought",
+     "color": "#20201f",
+     "at": [
+      [
+       0,
+       0.0,
+       0
+      ],
+      [
+       0,
+       2.4,
+       0
+      ],
+      [
+       0,
+       4.8,
+       0
+      ],
+      [
+       0,
+       7.2,
+       0
+      ],
+      [
+       -34.44,
+       0.0,
+       0
+      ],
+      [
+       -34.44,
+       2.4,
+       0
+      ],
+      [
+       -34.44,
+       4.8,
+       0
+      ],
+      [
+       -34.44,
+       7.2,
+       0
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    35.88,
+    9.75,
+    6.4
+   ],
+   "front_from_wall_in": 10.6,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "o-ring-as568-338-epdm",
+     "qty": 8,
+     "bought_as": "EPDM o-ring, size AS568-338, 3.225 in inside, 0.210 in thick, 60 or 70 durometer"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 7e-05,
+    "positions_tested": 5,
+    "prints_fit_250_mm": true,
+    "width": 35.88,
+    "bolt_overlap_in3": 0.0,
+    "load_lb": [
+     10,
+     25,
+     40
+    ],
+    "sag_in_calculated": [
+     [
+      0.11,
+      0.19
+     ],
+     [
+      0.26,
+      0.48
+     ],
+     [
+      0.42,
+      0.76
+     ]
+    ],
+    "bounce_hz_calculated": [
+     [
+      7.2,
+      9.6
+     ],
+     [
+      4.5,
+      6.1
+     ],
+     [
+      3.6,
+      4.8
+     ]
+    ],
+    "gap_to_catch_empty_in": 1.05,
+    "height_free_at_ends_in": 3.71,
+    "loaded_front_from_wall_in": 10.6,
+    "ok": true
+   }
+  }
+ }
+}

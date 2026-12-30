@@ -1,0 +1,566 @@
+{
+ "slug": "grow-canopy",
+ "name": "Grow canopy",
+ "group": "plants-pets",
+ "line": "A shop awning for plants. It holds two 24 V grow bars and rides up the posts as the plants grow.",
+ "tag": "A cafe awning for your basil.",
+ "groma": null,
+ "original": true,
+ "fit": "bolt-on",
+ "also_fits": [],
+ "material": "5052 aluminum, 0.090 in, amber acrylic, printed PETG stops",
+ "process": "laser cut, 4 bends, powder coated white; acrylic laser cut; stops 3D printed",
+ "changes": [
+  "New part, our own design."
+ ],
+ "warning": "Water and electrics meet here. Use only a bought 24 V DC bar rated IP65 or better. Keep its plug-in supply outside the hood, above the plants and away from splashes, and leave a drip loop in the cord. Turn it off before you water. Hold the hood up with one hand before you loosen a knob, or it will drop onto the stops.",
+ "notes": "Nobody has built or load tested this part. Light glows through the leaf and sun cut-outs in the amber strip. To move it, loosen both star knobs, slide it, and tighten. The upper bolts stay just snug, on nylon washers, and act as runners. The two printed sprouts are the stops: bolt them right under the hood each time you move it, so it cannot fall if a knob slips. They also show how far the plants have come. The back is open, so warm air gets out. The light bars are a stand-in: drill the four slope holes to suit the clips on the bar you buy. Keep the bar as far above the leaves as its maker says. The bay must be clear of shelves over the distance it rides. Nylon washers also fill the gap to the post.",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/grow-canopy/grow-canopy-hood-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#f1e6d0",
+     "weight_lb": 4.59,
+     "blank_in": [
+      41.7,
+      14.9
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "moves": {
+      "slide": [
+       0,
+       0,
+       10
+      ]
+     }
+    },
+    {
+     "path": "parts/grow-canopy/grow-canopy-glow-strip-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "acrylic-0.125",
+     "color": "#e9a13b",
+     "weight_lb": 0.36,
+     "blank_in": [
+      30.3,
+      2.2
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "moves": {
+      "slide": [
+       0,
+       0,
+       10
+      ]
+     }
+    },
+    {
+     "path": "parts/grow-canopy/grow-canopy-grow-bar-32-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#f7f4ff",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       3.5595,
+       1.3303
+      ]
+     ],
+     "moves": {
+      "slide": [
+       0,
+       0,
+       10
+      ]
+     }
+    },
+    {
+     "path": "parts/grow-canopy/grow-canopy-sprout-stop-right-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#7f9c7a",
+     "print_in": [
+      1.35,
+      2.98,
+      1.17
+     ],
+     "grams": 10
+    },
+    {
+     "path": "parts/grow-canopy/grow-canopy-sprout-stop-left-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#7f9c7a",
+     "print_in": [
+      1.35,
+      2.98,
+      1.17
+     ],
+     "grams": 10
+    }
+   ],
+   "size_in": [
+    32.99,
+    11.05,
+    7.17
+   ],
+   "front_from_wall_in": 11.85,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 2
+    },
+    {
+     "id": "washer-nylon-1/4",
+     "qty": 6,
+     "bought_as": "Nylon washer, 1/4 in hole, 1/16 in thick"
+    },
+    {
+     "id": "knob-1/4-20-stud",
+     "qty": 2,
+     "bought_as": "Star knob with 1/4-20 x 1/2 in stud"
+    },
+    {
+     "id": "nut-10-series-1/4-20",
+     "qty": 2,
+     "bought_as": "10 series slide-in T-nut, 1/4-20"
+    },
+    {
+     "id": "bolt-1/4-20x5/8+nut",
+     "qty": 2
+    },
+    {
+     "id": "led-grow-bar-24v-26-in",
+     "qty": 2,
+     "bought_as": "24 V DC LED grow bar about 26 in long, IP65 or better, full spectrum"
+    },
+    {
+     "id": "led-supply-plug-in",
+     "qty": 1,
+     "bought_as": "Plug-in 24 V DC supply, UL listed, sized for both bars"
+    },
+    {
+     "id": "screw-m4x8-button",
+     "qty": 4
+    },
+    {
+     "id": "screw-m3x8-button",
+     "qty": 4,
+     "bought_as": "M3 x 8 mm button head screws"
+    },
+    {
+     "id": "nut-m3-lock",
+     "qty": 4,
+     "bought_as": "M3 lock nuts"
+    },
+    {
+     "id": "cable-clip",
+     "qty": 4,
+     "bought_as": "Adhesive cable clips"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "pieces": 6,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "bolts": 6,
+    "bolt_overlap_in3": 0.0,
+    "ride_up_positions": 4,
+    "ride_up_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "ride_shown_in": 10,
+    "hood_slope_deg": 20.5,
+    "light_bar_in": 26,
+    "light_volts": 24,
+    "open_back_for_heat_in": [
+     30.7,
+     4.7
+    ],
+    "ok": true,
+    "failed": [],
+    "front_inside_front_feet": true
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/grow-canopy/grow-canopy-hood-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#f1e6d0",
+     "weight_lb": 5.21,
+     "blank_in": [
+      46.7,
+      14.9
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "moves": {
+      "slide": [
+       0,
+       0,
+       10
+      ]
+     }
+    },
+    {
+     "path": "parts/grow-canopy/grow-canopy-glow-strip-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "acrylic-0.125",
+     "color": "#e9a13b",
+     "weight_lb": 0.42,
+     "blank_in": [
+      35.3,
+      2.2
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "moves": {
+      "slide": [
+       0,
+       0,
+       10
+      ]
+     }
+    },
+    {
+     "path": "parts/grow-canopy/grow-canopy-grow-bar-37-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#f7f4ff",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       3.5595,
+       1.3303
+      ]
+     ],
+     "moves": {
+      "slide": [
+       0,
+       0,
+       10
+      ]
+     }
+    },
+    {
+     "path": "parts/grow-canopy/grow-canopy-sprout-stop-right-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#7f9c7a",
+     "print_in": [
+      1.35,
+      2.98,
+      1.17
+     ],
+     "grams": 10
+    },
+    {
+     "path": "parts/grow-canopy/grow-canopy-sprout-stop-left-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#7f9c7a",
+     "print_in": [
+      1.35,
+      2.98,
+      1.17
+     ],
+     "grams": 10
+    }
+   ],
+   "size_in": [
+    37.99,
+    11.05,
+    7.17
+   ],
+   "front_from_wall_in": 11.85,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 2
+    },
+    {
+     "id": "washer-nylon-1/4",
+     "qty": 6,
+     "bought_as": "Nylon washer, 1/4 in hole, 1/16 in thick"
+    },
+    {
+     "id": "knob-1/4-20-stud",
+     "qty": 2,
+     "bought_as": "Star knob with 1/4-20 x 1/2 in stud"
+    },
+    {
+     "id": "nut-10-series-1/4-20",
+     "qty": 2,
+     "bought_as": "10 series slide-in T-nut, 1/4-20"
+    },
+    {
+     "id": "bolt-1/4-20x5/8+nut",
+     "qty": 2
+    },
+    {
+     "id": "led-grow-bar-24v-26-in",
+     "qty": 2,
+     "bought_as": "24 V DC LED grow bar about 26 in long, IP65 or better, full spectrum"
+    },
+    {
+     "id": "led-supply-plug-in",
+     "qty": 1,
+     "bought_as": "Plug-in 24 V DC supply, UL listed, sized for both bars"
+    },
+    {
+     "id": "screw-m4x8-button",
+     "qty": 4
+    },
+    {
+     "id": "screw-m3x8-button",
+     "qty": 8,
+     "bought_as": "M3 x 8 mm button head screws"
+    },
+    {
+     "id": "nut-m3-lock",
+     "qty": 8,
+     "bought_as": "M3 lock nuts"
+    },
+    {
+     "id": "cable-clip",
+     "qty": 4,
+     "bought_as": "Adhesive cable clips"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "pieces": 6,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "bolts": 6,
+    "bolt_overlap_in3": 0.0,
+    "ride_up_positions": 4,
+    "ride_up_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "ride_shown_in": 10,
+    "hood_slope_deg": 20.5,
+    "light_bar_in": 26,
+    "light_volts": 24,
+    "open_back_for_heat_in": [
+     35.7,
+     4.7
+    ],
+    "ok": true,
+    "failed": [],
+    "front_inside_front_feet": true
+   }
+  },
+  "24": {
+   "files": [
+    {
+     "path": "parts/grow-canopy/grow-canopy-hood-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#f1e6d0",
+     "weight_lb": 3.61,
+     "blank_in": [
+      33.7,
+      14.9
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "moves": {
+      "slide": [
+       0,
+       0,
+       10
+      ]
+     }
+    },
+    {
+     "path": "parts/grow-canopy/grow-canopy-glow-strip-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "acrylic-0.125",
+     "color": "#e9a13b",
+     "weight_lb": 0.26,
+     "blank_in": [
+      22.3,
+      2.2
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "moves": {
+      "slide": [
+       0,
+       0,
+       10
+      ]
+     }
+    },
+    {
+     "path": "parts/grow-canopy/grow-canopy-grow-bar-24-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#f7f4ff",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       3.5595,
+       1.3303
+      ]
+     ],
+     "moves": {
+      "slide": [
+       0,
+       0,
+       10
+      ]
+     }
+    },
+    {
+     "path": "parts/grow-canopy/grow-canopy-sprout-stop-right-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#7f9c7a",
+     "print_in": [
+      1.35,
+      2.98,
+      1.17
+     ],
+     "grams": 10
+    },
+    {
+     "path": "parts/grow-canopy/grow-canopy-sprout-stop-left-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#7f9c7a",
+     "print_in": [
+      1.35,
+      2.98,
+      1.17
+     ],
+     "grams": 10
+    }
+   ],
+   "size_in": [
+    24.99,
+    11.05,
+    7.17
+   ],
+   "front_from_wall_in": 11.85,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 2
+    },
+    {
+     "id": "washer-nylon-1/4",
+     "qty": 6,
+     "bought_as": "Nylon washer, 1/4 in hole, 1/16 in thick"
+    },
+    {
+     "id": "knob-1/4-20-stud",
+     "qty": 2,
+     "bought_as": "Star knob with 1/4-20 x 1/2 in stud"
+    },
+    {
+     "id": "nut-10-series-1/4-20",
+     "qty": 2,
+     "bought_as": "10 series slide-in T-nut, 1/4-20"
+    },
+    {
+     "id": "bolt-1/4-20x5/8+nut",
+     "qty": 2
+    },
+    {
+     "id": "led-grow-bar-24v-20-in",
+     "qty": 2,
+     "bought_as": "24 V DC LED grow bar about 20 in long, IP65 or better, full spectrum"
+    },
+    {
+     "id": "led-supply-plug-in",
+     "qty": 1,
+     "bought_as": "Plug-in 24 V DC supply, UL listed, sized for both bars"
+    },
+    {
+     "id": "screw-m4x8-button",
+     "qty": 4
+    },
+    {
+     "id": "screw-m3x8-button",
+     "qty": 4,
+     "bought_as": "M3 x 8 mm button head screws"
+    },
+    {
+     "id": "nut-m3-lock",
+     "qty": 4,
+     "bought_as": "M3 lock nuts"
+    },
+    {
+     "id": "cable-clip",
+     "qty": 4,
+     "bought_as": "Adhesive cable clips"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "pieces": 6,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "bolts": 6,
+    "bolt_overlap_in3": 0.0,
+    "ride_up_positions": 4,
+    "ride_up_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "ride_shown_in": 10,
+    "hood_slope_deg": 20.5,
+    "light_bar_in": 20,
+    "light_volts": 24,
+    "open_back_for_heat_in": [
+     22.7,
+     4.7
+    ],
+    "ok": true,
+    "failed": [],
+    "front_inside_front_feet": true
+   }
+  }
+ }
+}
