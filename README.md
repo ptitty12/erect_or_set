@@ -32,13 +32,17 @@ Design B is the one going forward. It costs about **$1,261** with the desk jut, 
 | Tethers, pads and caps (estimate) | $24.45 |
 | **Total** | **$1,261.14** |
 
+## Next: more uprights
+
+`designs/B-stands-on-its-own/uprights/` adds full-height posts to the right of the TV and legs for a desk along the windows. No shelves or desk rails yet. The new pieces are about $178, which adds about $114 to the total above because two of them replace shorter posts. They are not in the `project/` files or that total yet.
+
 ## Decisions so far
 
 - The wall stands on its own floor bars. Anti-tip tethers are the only wall fixings.
 - T-slot aluminum is the system, bought from TNUTZ. Other makers' shelves are fine if they adapt to it, but not if they need their own rails.
 - Shelves are a mix of types, never all plywood. Being able to change them is the point.
 - Bare aluminum is fine for now. The desk uses cheap plywood because it is a work desk.
-- The white standing desk stays. The corner desk and jut are new.
+- The white standing desk stays. The corner desk and jut are new. The desk now also wraps along the windows, where the standing desk is, so that one needs a new spot.
 
 ## Being worked on, not in these files yet
 

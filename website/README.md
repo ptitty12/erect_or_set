@@ -20,6 +20,16 @@ python -I website/tools/build.py PATH_TO_GROMA_CLONE
 
 Python needs `cadquery`. The first run takes about a minute, later ones are quicker. It writes `site/data` and `site/models`, and lists anything it had to leave out. Commit both folders: the Docker build uses them as they are.
 
+## The room page
+
+`site/room/` shows the wall and desk in a model of a real living room. `room/viewer.js` is its source. To bundle it again, with `three@0.170` and `esbuild` installed:
+
+```
+esbuild room/viewer.js --bundle --minify --format=esm --outfile=site/room/room.js
+```
+
+`living-room.glb` and `living-room.step` are exported from a model of the whole home that is not in this repo. The cut list on the page is a copy of `designs/B-stands-on-its-own/uprights/cut-list.csv`.
+
 ## What changed from Groma, December 2026
 
 - New wall (`tools/scene.py`), T-slot posts, and our own plain props (`tools/props.py`).
@@ -29,4 +39,4 @@ Python needs `cadquery`. The first run takes about a minute, later ones are quic
 
 ## Other people's work
 
-Inter, by the Inter Project Authors, under the SIL Open Font License. Notices are in `site/third-party`.
+Inter, by the Inter Project Authors, under the SIL Open Font License. three.js, by its authors, under the MIT License, on the room page. Notices are in `site/third-party`.
