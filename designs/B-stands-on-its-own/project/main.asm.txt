@@ -3,7 +3,7 @@ assembly "Shelving B: stands on its own" {
   // The main wall is the back wall, and the windows are on the left. Everything is measured from that corner.
   // why: the column in the corner sticks out about this far along the main wall. Measure yours
   param column = 17.5 inch in 0..36 inch "Corner column"
-  // why: the shelves set the post spacing, so with studs 16 in apart at most three of the five tethered posts can meet one. The others need a board across two or more studs
+  // why: the shelves set the post spacing, so few posts land on a stud. The tethers bolt to rails between the posts instead, and slide to where the studs are
   param first = 22 inch in 1..60 inch "First post"
   param bay = 32 inch in 16..36 inch "Post to post"
   param screen = 49 inch in 44..60 inch "Middle of the TV"

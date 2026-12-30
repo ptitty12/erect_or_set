@@ -8,7 +8,7 @@ A free-standing shelving wall with a corner desk, built from 1 in T-slot aluminu
 
 ## Where it stands (December 29, 2026)
 
-Design B is the one going forward. It costs about **$1,605** with the desk elbow, or $1,525 without, before sales tax and most freight.
+Design B is the one going forward. It costs about **$1,688** with the desk elbow, or $1,608 without, before sales tax and most freight.
 
 | Where | Height | What | Count | Each |
 |---|---|---|---|---|
@@ -19,7 +19,8 @@ Design B is the one going forward. It costs about **$1,605** with the desk elbow
 | Around the TV | 8 and 24 in | Tri-Boro S1236 steel shelf, 36 x 12 in, bought | 6 | $15.00 |
 | Right of the TV | 57 to 77 in | Guitar cradle, headphone perch, mini hoop, padded rest | 1 of each | $113, $6, $46, $24 |
 
-- **Seven posts** now fill the main wall. All are 79 in tall but the one behind the TV.
+- **Seven posts** fill the main wall. The one behind the TV is short, and the rest stand about 79 in tall.
+- **What to order first:** [`order-list.csv`](designs/B-stands-on-its-own/order-list.csv) splits the skeleton (Now, about $1,176) from the laser-cut parts (Later, about $512).
 - **The desk** has a main top, an elbow into the room, and a short return under the first window.
 - **Made shelves:** SendCutSend's online prices at two pieces, in 0.090 in 5052 aluminum, deburred and bent, with free shipping. They are not a formal quote.
 
@@ -27,7 +28,7 @@ Every part, bar length and cost is in [`bom.csv`](designs/B-stands-on-its-own/bo
 
 ## Decisions so far
 
-- The wall stands on its own floor bars. Anti-tip tethers are the only wall fixings.
+- The wall stands on the floor. Six small screws into studs, through sliding braces, are the only wall fixings.
 - T-slot aluminum is the system, bought from TNUTZ. Other makers' shelves are fine if they adapt to it, but not if they need their own rails.
 - Shelves are a mix of types, never all plywood. Being able to change them is the point.
 - Bare aluminum is fine for now. The desk uses cheap plywood because it is a work desk.
@@ -35,11 +36,13 @@ Every part, bar length and cost is in [`bom.csv`](designs/B-stands-on-its-own/bo
 
 ## Before you build it
 
-- **Not every tether can reach a stud.** The shelves set the post spacing, so with studs 16 in apart three of the five line up at most. The others need a wood board fixed across two or more studs. Hang no TV until all five hold. Nobody has located the studs yet.
-- **The low shelves have no load limit yet.** A full row of records is about 130 lb, which may bend the middle arms.
+- **Six braces are meant to stop the wall tipping.** They slide along rails to reach a stud, with one #10 x 2 in wood screw each. Hang no TV until all six hold. Without them, a pull of 5 to 15 lb at the top moves the frame in the calculations. Nobody has located the studs yet.
+- **The TV, by calculation:** a 45 lb set uses about 12% of the published test load of its joints. Keep it under 60 lb.
+- **Bolt length matters.** A bolt that hits the bottom of the slot feels tight while the plate is loose. Add a washer if a plate moves.
+- **Low shelves:** plan on no more than 130 lb each, about a full row of records. Nobody should climb on them. That is a calculation, not a load test.
 - **Water and plugs.** Use pots with no drain holes, and lift them down to water.
 - **A post can fall sideways** until shelves or a rail join it to the next one.
-- **The last post** ends about 2 in short of the hallway, and its floor bar narrows that 43 in opening to about 31 in.
+- **The last post** ends about 2 in short of the hallway. It stands on one foot, and needs both of its braces.
 - **The padded rest** is an open stand meant for one unloaded, locked rifle. It is not a safe, and a child can climb the low shelves to reach it. Where children live or visit, use a locked cabinet. Its sizes are guesses until someone measures.
 - **The hoop** is for a foam ball. Nobody should hang on it. Its rim is about 69 in up, so a tall person can walk into it.
 
@@ -68,7 +71,7 @@ Every part, bar length and cost is in [`bom.csv`](designs/B-stands-on-its-own/bo
 | Design | Cost | Idea |
 |---|---|---|
 | A, bare bones | about $752 | Cheapest: plywood boards on T-slot |
-| **B, stands on its own** | about $1,605 | Free-standing, with mixed shelf types |
+| **B, stands on its own** | about $1,688 | Free-standing, with mixed shelf types |
 | C, folded steel mix | about $1,535 | Folded galvanized shelves |
 | D, showpiece | about $2,193 | Best looking: folded aluminum |
 

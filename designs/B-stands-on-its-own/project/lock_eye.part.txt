@@ -1,11 +1,11 @@
 partdown 3
 part "Steel eye" {
-  // why: a cable lock runs through this loop and around what the rest holds. It is meant to slow someone down, no more: a hex key takes it off
+  // why: a cable lock runs through this loop and around what the rest holds. It is meant to slow someone down, no more. Its bolts need a pin-in key, but the bar it is on does not
   // rough: a typical hardware-store pad eye, not one maker's drawing
   material "304 stainless"
   color "#b9bec3"
   bought
-  designation "Stainless pad eye, about 3 x 1 in, 1/4 in loop at least 3/4 in inside, two holes, with two 1/4-20 x 1/2 in bolts and slide-in nuts"
+  designation "Stainless pad eye, about 3 x 1 in, 1/4 in loop at least 3/4 in inside, two holes, with two pin-in (tamper-resistant) 1/4-20 x 1/2 in button head bolts and slide-in nuts"
 
   sketch plate_plan on xy { outline = rect(1 inch, 3.4 inch, corner: 0.45 inch) }
   plate = extrude(plate_plan, 0.12 inch)

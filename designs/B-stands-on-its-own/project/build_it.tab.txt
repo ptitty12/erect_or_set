@@ -10,7 +10,11 @@
   },
   {
    "title": "Mark the studs",
-   "note": "Run a stud finder along the main wall about 80 in up, and mark each stud with tape.\nFive posts tether to the wall, and the shelves set their spacing. With studs 16 in apart, three at most will line up.\nPlan a wood board across two or more studs behind each post that misses. Have someone qualified check that fixing."
+   "note": "Run a stud finder along the main wall, and tape the middle of each stud about 80 in, 72 in and 9 in up.\nYou need two studs behind the desk posts, two between the posts right of the TV, and one in the last bay.\nThe posts do not have to line up with them. The six braces slide along their rails to meet a stud, one small screw each.\nThese screws are for wood studs."
+  },
+  {
+   "title": "Order the frame now, the rest later",
+   "note": "Now: every bar, bracket, plate, gusset, anchor, foot, tether and bolt, the six steel shelves, plywood, pegboard, conduit and TV mount. Have the shop cut, counterbore and tap the bars.\nLater, from the laser shop: the two pot shelves, two display shelves, the acrylic panel, the two steel cradle pieces and the hoop's backboard.\nThe steps are in that order, and the frame is worked out to stand and carry the TV without the later parts.\nOrder one spare of each bracket, plate and gusset."
   }
  ],
  "buy": [
@@ -79,12 +83,12 @@
   {
    "name": "Hidden end fastener, 10 series, with its counterbore",
    "count": 15,
-   "note": "8 for the low shelf arms, 6 for the acrylic frame, 1 for the filament arm. Ask for the counterbore when you order the bars"
+   "note": "8 for the low shelf arms, 6 for the acrylic frame, 1 for the filament arm. Ask for the counterbores with the bars"
   },
   {
    "name": "End tapping, ordered with the bars",
-   "note": "M6 in one end of the seven 25.5 in legs. 1/4-20 in the top of five of the 77.25 in posts",
-   "count": 12
+   "note": "M6 in one end of the eight 25.5 in legs and of the 78 in post",
+   "count": 9
   },
   {
    "name": "1/4-20 x 3/8 in flanged button head bolt with slide-in nut",
@@ -145,9 +149,14 @@
    "note": "For the cradle's fingers. Some guitar finishes react with rubber and plastic"
   },
   {
-   "name": "1/4-20 x 3/4 in button head bolt with slide-in nut and washer",
+   "name": "1/4-20 x 1/2 in button head bolt with slide-in nut, for the TV mount",
    "count": 4,
-   "note": "To bolt the TV mount to the crossbar and the short bar below it"
+   "note": "Two washers under each head. Not 3/4 in: that hits the bottom of the slot"
+  },
+  {
+   "name": "1/4 in flat washer, about 1/16 in thick",
+   "count": 50,
+   "note": "24 for the steel shelves, 8 for the TV mount, 6 for the wall braces, 2 for the steel eye, 3 for the perch, 2 for the hoop, and spares"
   },
   {
    "name": "Hook-and-loop strap, 3/4 x 12 in",
@@ -158,6 +167,16 @@
    "name": "Keyed cable lock",
    "count": 1,
    "note": "For the padded rest. Not in the price tab"
+  },
+  {
+   "name": "M6 slide-in nut, 10 series (80/20 14124 or equal)",
+   "count": 14,
+   "note": "For the 12 feet under the floor bars, with 2 spare. If a foot's stud reaches the bottom of the slot before it is tight, spin a plain M6 nut up it first"
+  },
+  {
+   "name": "Rubber furniture pad, 1 1/2 in",
+   "count": 9,
+   "note": "One under each desk foot, with a spare. Not in the price tab"
   },
   {
    "name": "Spare 1/4-20 slide-in nuts",
@@ -181,6 +200,8 @@
  ],
  "tools": [
   "5/32 in hex key",
+  "Torque driver or wrench, 4 to 6 ft-lb, with a 5/32 in hex bit",
+  "Pin-in hex key for the steel eye",
   "Tape measure",
   "Square",
   "Level",
@@ -361,8 +382,8 @@
  ],
  "steps": [
   {
-   "title": "Bolt a floor bar to each post",
-   "note": "Work flat on the floor. The 53 1/4 in post goes behind the TV; the other six are all alike.\nSlide the nuts into the slots first.\nOne plate on each side, four bolts each.\nCheck each corner with a square, then tighten.",
+   "title": "Bolt a floor bar to six posts",
+   "note": "Work flat on the floor. The 53 1/4 in post goes behind the TV, and five are 77 1/4 in. Keep the 78 in one for later: it gets no floor bar.\nSlide the nuts into the slots first. One plate on each side, four bolts each.\nThe four posts that carry the low shelves also get a gusset in the front corner.\nCheck each corner with a square, then tighten.\nHere and in every step, tighten the 1/4 in bolts to 4 to 6 ft-lb. A loose bolt lets a joint slip.\nA bolt that is too long hits the bottom of the slot and feels tight while the plate is still loose. If a plate moves or there is a gap under the head, add a washer.",
    "moves": [
     {
      "add": "over_desk.foot_bar_1",
@@ -504,26 +525,30 @@
      "with": "hex_key"
     },
     {
-     "add": "media.post_4",
-     "on": "media.post_3",
-     "from": "-y"
-    },
-    {
-     "add": "media.foot_bar_4",
-     "on": "media.post_4",
-     "from": "-z"
-    },
-    {
-     "add": "media.foot_plate_4_a",
-     "on": "media.post_4",
-     "from": "+x",
+     "add": "over_desk.foot_gusset_3",
+     "on": "over_desk.post_3",
+     "from": "-y",
      "by": "screw",
      "with": "hex_key"
     },
     {
-     "add": "media.foot_plate_4_b",
-     "on": "media.post_4",
-     "from": "-x",
+     "add": "media.foot_gusset_1",
+     "on": "media.post_1",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.foot_gusset_2",
+     "on": "media.post_2",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.foot_gusset_3",
+     "on": "media.post_3",
+     "from": "-y",
      "by": "screw",
      "with": "hex_key"
     }
@@ -531,7 +556,7 @@
   },
   {
    "title": "Add the feet, bumpers and caps",
-   "note": "Two leveling feet under each floor bar, on slot nuts.\nPress a cap into the front of each bar.\nBumpers go on the wall side, near the top.\nCap the two posts that get no tether: the one between the desk bays and the short one.",
+   "note": "Two leveling feet under each floor bar, on slot nuts.\nPress a cap into the front of each bar.\nBumpers go on the wall side, near the top.\nCap the short post and the two tall ones that go right of the TV. A rail covers the other three.",
    "moves": [
     {
      "add": [
@@ -678,103 +703,75 @@
      "with": "hand"
     },
     {
-     "add": [
-      "media.foot_4_back",
-      "media.foot_4_front"
-     ],
-     "on": "media.foot_bar_4",
-     "from": "-z",
-     "by": "screw",
-     "with": "hand"
-    },
-    {
-     "add": "media.foot_bar_4_tip",
-     "on": "media.foot_bar_4",
-     "from": "-y",
-     "by": "press",
-     "with": "hand"
-    },
-    {
-     "add": "media.bumper_4",
-     "on": "media.post_4",
-     "from": "+y",
-     "by": "press",
-     "with": "hand"
-    },
-    {
-     "add": "over_desk.top_2",
-     "on": "over_desk.post_2",
-     "from": "+z",
-     "by": "press",
-     "with": "hand"
-    },
-    {
      "add": "media.top_1",
      "on": "media.post_1",
      "from": "+z",
      "by": "press",
      "with": "hand"
+    },
+    {
+     "add": "media.top_2",
+     "on": "media.post_2",
+     "from": "+z",
+     "by": "press"
+    },
+    {
+     "add": "media.top_3",
+     "on": "media.post_3",
+     "from": "+z",
+     "by": "press"
     }
    ]
   },
   {
-   "title": "Join the desk bays",
-   "note": "A post can fall sideways on its own, so have a helper hold them until the shelves are in.\nStand the first post {main.first as length} from the window wall, and the next two {main.bay as length} apart, center to center.\nBolt in the two display shelves, bottom edge about 46 in up.",
+   "title": "Join the desk posts with the top rail",
+   "note": "A post can fall sideways on its own, so have a helper hold them until the rail is on.\nStand the first post {main.first as length} from the window wall, and the next two {main.bay as length} apart, center to center.\nLay the 65 in rail across their tops and bolt the four brackets under it.",
    "moves": [
     {
-     "add": "over_desk.low_a",
+     "add": "over_desk.top_rail",
      "on": "over_desk.post_1",
-     "from": "-y"
+     "from": "+z"
     },
     {
-     "add": "over_desk.low_a_left_bolts",
-     "on": "over_desk.low_a",
+     "add": [
+      "over_desk.top_rail_1",
+      "over_desk.top_rail_2a",
+      "over_desk.top_rail_2b",
+      "over_desk.top_rail_3"
+     ],
+     "on": "over_desk.top_rail",
      "from": "-y",
      "by": "screw",
      "with": "hex_key"
     },
     {
-     "add": "over_desk.low_a_right_bolts",
-     "on": "over_desk.low_a",
-     "from": "-y",
-     "by": "screw",
-     "with": "hex_key"
+     "add": "over_desk.top_rail_left_cap",
+     "on": "over_desk.top_rail",
+     "from": "-x",
+     "by": "press"
     },
     {
-     "add": "over_desk.low_b",
-     "on": "over_desk.post_2",
-     "from": "-y"
-    },
-    {
-     "add": "over_desk.low_b_left_bolts",
-     "on": "over_desk.low_b",
-     "from": "-y",
-     "by": "screw",
-     "with": "hex_key"
-    },
-    {
-     "add": "over_desk.low_b_right_bolts",
-     "on": "over_desk.low_b",
-     "from": "-y",
-     "by": "screw",
-     "with": "hex_key"
+     "add": "over_desk.top_rail_right_cap",
+     "on": "over_desk.top_rail",
+     "from": "+x",
+     "by": "press"
     }
    ]
   },
   {
    "title": "Tether the desk posts",
-   "note": "Until these are in, the wall can tip forward if it is pulled. Hang nothing on it yet.\nA brace only works with a stud right behind the post. It cannot reach sideways.\nWhere there is none, screw a wood board across two or more studs and fix the brace to that. The board moves the brace forward, so check that its holes still meet the post.\nDrill a 1/8 in pilot hole. Stop if you meet metal: it may guard a wire or pipe, or be a steel stud, which needs a different fixing.\nBolt a brace to the post top, then drive the 2 1/2 in screw into the stud.",
+   "note": "Until these are in, the wall can tip forward if it is pulled. Hang nothing on it yet.\nSlide the two braces along the rail, each to the middle of a stud, as far apart as you can.\nPut tape on a 1/8 in bit 1 7/8 in from its tip, and drill no deeper: wires can run behind that. Wood dust is right. If you meet metal, stop: it may guard a wire or pipe, or be a steel stud, which needs a different fixing.\nDrive the 2 in screw into the stud, then bolt the brace to the rail with a washer under the head.",
    "moves": [
     {
      "add": "over_desk.tether_1",
-     "on": "over_desk.post_1",
+     "on": "over_desk.top_rail",
      "from": "+z",
      "by": "screw",
      "with": "hex_key"
     },
     {
      "add": "over_desk.tether_3",
-     "on": "over_desk.post_3",
+     "on": "over_desk.top_rail",
      "from": "+z",
      "by": "screw",
      "with": "hex_key"
@@ -782,8 +779,8 @@
    ]
   },
   {
-   "title": "Build the acrylic shelf",
-   "note": "Bolt on the two arms, a bracket under each.\nFit the back rail, slide the panel into the slots, then close it with the front rail.\nHidden anchors join rails to arms: tighten through the holes in the bar.",
+   "title": "Add the middle arms, filament rail and pegboard",
+   "note": "Three arms, with a bracket under each. Press the soft noses on now: the tips are at eye height over the desk. The left two also carry the acrylic shelf later.\nA saddle sits on the middle arm and one on the right arm. Lay the conduit in them and push in its two end caps.\nThe pegboard goes on last, three bolts with washers down each side.",
    "moves": [
     {
      "add": "over_desk.mid_1",
@@ -803,6 +800,13 @@
      "with": "hex_key"
     },
     {
+     "add": "over_desk.mid_1_nose",
+     "on": "over_desk.mid_1",
+     "from": "-y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
      "add": "over_desk.mid_2_under",
      "on": "over_desk.mid_2",
      "from": "-y",
@@ -810,36 +814,12 @@
      "with": "hex_key"
     },
     {
-     "add": "over_desk.rail_back",
-     "on": "over_desk.mid_1",
-     "from": "-y"
-    },
-    {
-     "add": "over_desk.acrylic",
-     "on": "over_desk.rail_back",
-     "from": "-y"
-    },
-    {
-     "add": "over_desk.rail_front",
-     "on": "over_desk.mid_1",
-     "from": "-y"
-    },
-    {
-     "add": [
-      "over_desk.mid_1_nose",
-      "over_desk.mid_2_nose"
-     ],
-     "on": "over_desk.mid_1",
+     "add": "over_desk.mid_2_nose",
+     "on": "over_desk.mid_2",
      "from": "-y",
      "by": "press",
      "with": "hand"
-    }
-   ]
-  },
-  {
-   "title": "Add the filament rail and pegboard",
-   "note": "Bolt the third arm on, with its bracket.\nA saddle sits on each arm. Lay the conduit in them and push in its two end caps.\nThe pegboard goes on last, three bolts with washers down each side.",
-   "moves": [
+    },
     {
      "add": "over_desk.mid_3",
      "on": "over_desk.post_3",
@@ -932,52 +912,8 @@
    ]
   },
   {
-   "title": "Hang the pot shelves",
-   "note": "Two people: one holds, one bolts.\nFour bolts to a shelf, two at each end. The top edge sits about 1 in below the post tops.\nTry an empty pot in each hole before you add soil.\nUse pots with no drain holes, and lift them down to water: screens and plugs sit below.",
-   "moves": [
-    {
-     "add": "over_desk.high_a",
-     "on": "over_desk.post_1",
-     "from": "-y"
-    },
-    {
-     "add": "over_desk.high_a_left_bolts",
-     "on": "over_desk.high_a",
-     "from": "-y",
-     "by": "screw",
-     "with": "hex_key"
-    },
-    {
-     "add": "over_desk.high_a_right_bolts",
-     "on": "over_desk.high_a",
-     "from": "-y",
-     "by": "screw",
-     "with": "hex_key"
-    },
-    {
-     "add": "over_desk.high_b",
-     "on": "over_desk.post_2",
-     "from": "-y"
-    },
-    {
-     "add": "over_desk.high_b_left_bolts",
-     "on": "over_desk.high_b",
-     "from": "-y",
-     "by": "screw",
-     "with": "hex_key"
-    },
-    {
-     "add": "over_desk.high_b_right_bolts",
-     "on": "over_desk.high_b",
-     "from": "-y",
-     "by": "screw",
-     "with": "hex_key"
-    }
-   ]
-  },
-  {
    "title": "Set the low shelves",
-   "note": "Stand the next three posts {main.wide as length} apart, center to center, with a helper.\nBolt eight arms on: tops 8 in and 24 in up, a bracket under each.\nThe steel shelves drop between the arms, four bolts each. If a bolt will not pass a shelf's hole, drill it to 9/32 in.\nNo load limit has been worked out. A full row of records is about 130 lb, which may bend the middle arms, so keep loads light until someone has checked them.\nLevel the feet as you go.",
+   "note": "Stand the next three posts {main.wide as length} apart, center to center, with a helper.\nBolt eight arms on: tops 8 in and 24 in up, a gusset under each.\nThe steel shelves drop between the arms, four bolts each, with a washer under every head. If a bolt will not pass a shelf's hole, drill it to 9/32 in.\nPlan on no more than 130 lb a shelf, about a full row of records. That is from a calculation, not a load test.\nNobody climbs or stands on them: a grown person at the end of an arm could pull it loose.\nLevel the feet as you go.",
    "moves": [
     {
      "add": "media.arm_1_0",
@@ -1164,19 +1100,44 @@
    ]
   },
   {
-   "title": "Tether the next two posts",
-   "note": "Same as before: a stud right behind the post, or a board across two or more.\nThe fire alarm is between these two posts. Keep boards and screws clear of it and its wiring, leave it uncovered, and keep dust off it while you drill.",
+   "title": "Add the guitar rail and tether it",
+   "note": "The 36 in rail goes between the two posts right of the TV, {extras.rail as length} up to its middle. Put it in now, even without the guitar: it ties the TV's side to the wall.\nSlide its two braces to two studs, then drill, screw and bolt as before.\nThe fire alarm is above this rail. Keep screws clear of it and its wiring, leave it uncovered, and keep dust off it while you drill.",
    "moves": [
     {
-     "add": "media.tether_2",
+     "add": "extras.rail_bar",
      "on": "media.post_2",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "extras.rail_left",
+      "extras.rail_right"
+     ],
+     "on": "extras.rail_bar",
+     "from": "-z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": [
+      "extras.rail_left_over",
+      "extras.rail_right_over"
+     ],
+     "on": "extras.rail_bar",
      "from": "+z",
      "by": "screw",
      "with": "hex_key"
     },
     {
-     "add": "media.tether_3",
-     "on": "media.post_3",
+     "add": "extras.rail_tether_a",
+     "on": "extras.rail_bar",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "extras.rail_tether_b",
+     "on": "extras.rail_bar",
      "from": "+z",
      "by": "screw",
      "with": "hex_key"
@@ -1185,8 +1146,32 @@
   },
   {
    "title": "Add the last post",
-   "note": "Measure the wall first: this post should end about 2 in short of the hallway.\nIts floor bar is a trip hazard by the opening, so look at it from the hall before you tighten.\nThe rail is meant to hold this post to its neighbor. It is not a pull-up bar.\nTether it to a stud or a board, as before. The rail sets where this post stands, so it cannot move to find a stud.",
+   "note": "Measure the wall first: this post should end about 2 in short of the hallway.\nIt stands on one foot, so nothing sticks out to trip on by the opening. That also means it falls on its own, so have a helper hold it.\nTwo 24 in rails join it to its neighbor, one near the top and one level with the low shelves.\nPut a brace on each rail, into the same stud. Keep the low one clear of outlets.\nThis post counts on both braces. If no stud falls between the two posts, stop and change the last bay first.\nNeither rail is a pull-up bar.",
    "moves": [
+    {
+     "add": "media.post_4",
+     "on": "media.post_3",
+     "from": "-y"
+    },
+    {
+     "add": "media.foot_4",
+     "on": "media.post_4",
+     "from": "-z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.bumper_4",
+     "on": "media.post_4",
+     "from": "+y",
+     "by": "press"
+    },
+    {
+     "add": "media.top_4",
+     "on": "media.post_4",
+     "from": "+z",
+     "by": "press"
+    },
     {
      "add": "media.tie_rail",
      "on": "media.post_3",
@@ -1213,8 +1198,40 @@
      "with": "hex_key"
     },
     {
-     "add": "media.tether_4",
-     "on": "media.post_4",
+     "add": "media.low_rail",
+     "on": "media.post_3",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "media.low_left_under",
+      "media.low_right_under"
+     ],
+     "on": "media.low_rail",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": [
+      "media.low_left_over",
+      "media.low_right_over"
+     ],
+     "on": "media.low_rail",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.tether_tie",
+     "on": "media.tie_rail",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.tether_low",
+     "on": "media.low_rail",
      "from": "+z",
      "by": "screw",
      "with": "hex_key"
@@ -1288,7 +1305,7 @@
   },
   {
    "title": "Build the desk frame",
-   "note": "Three arms run out from the posts, tops {desk.high as length} up.\nThe 65 in rail goes across their ends, with a leg near each end.\nScrew the feet into the tapped leg ends by hand.",
+   "note": "Three arms run out from the posts, tops {desk.high as length} up.\nThe 65 in rail goes across their ends, with a leg near each end and a third by the elbow, about 62 in from the window wall.\nScrew the feet into the tapped leg ends by hand, and stick a rubber pad under each so the desk slides less.\nIt is a desk, not a seat: do not sit or stand on it.",
    "moves": [
     {
      "add": "desk.arm_1",
@@ -1406,6 +1423,25 @@
     },
     {
      "add": "desk.front_right_plate",
+     "on": "desk.front_rail",
+     "from": "+y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "desk.front_mid_leg",
+     "on": "desk.front_rail",
+     "from": "-z"
+    },
+    {
+     "add": "desk.front_mid_foot",
+     "on": "desk.front_mid_leg",
+     "from": "-z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "desk.front_mid_plate",
      "on": "desk.front_rail",
      "from": "+y",
      "by": "screw",
@@ -1645,89 +1681,15 @@
    ]
   },
   {
-   "title": "Hang the guitar rail and cradle",
-   "note": "The 36 in rail goes between two posts, {extras.rail as length} up to its middle. Keep it well under the fire alarm.\nHang the short bar from its middle on two brackets, then bolt the steel bracket to its right side.\nBolt the fork to the bracket with the 3/8 in bolt, nylon washer and lock nut. The small screw limits its turn.\nClamp the printed hand over the fork and stick cork on the fingers.\nNobody has load tested it. Hang a bag of the same weight for a day before the guitar.",
+   "title": "Hang the TV mount",
+   "note": "A TV can fall on someone if its mount slips. Lift it with two people.\nWait until all six tethers hold: without them, a light pull at the top could tip the wall with a TV on it.\nWeigh the TV or read its label. Most 55 in TVs are 25 to 45 lb. Keep it under 60 lb, and check that the mount is rated for twice its weight and fits its hole pattern.\nGo round every bolt first, and pull each post gently: none should move.\nUse the four 1/2 in bolts with two washers each. Longer ones hit the bottom of the slot and leave the mount loose. The plate must be pinched hard, with no gap or movement. A thicker plate needs fewer washers.\nBolt the plate through to slot nuts in the crossbar and the short bar below, then follow the maker's steps for the TV.",
    "moves": [
     {
-     "add": "extras.rail_bar",
-     "on": "media.post_2",
-     "from": "-y"
-    },
-    {
-     "add": [
-      "extras.rail_left",
-      "extras.rail_right"
-     ],
-     "on": "extras.rail_bar",
-     "from": "-z",
-     "by": "screw",
-     "with": "hex_key"
-    },
-    {
-     "add": [
-      "extras.rail_left_over",
-      "extras.rail_right_over"
-     ],
-     "on": "extras.rail_bar",
-     "from": "+z",
-     "by": "screw",
-     "with": "hex_key"
-    },
-    {
-     "add": "extras.guitar_bar",
-     "on": "extras.rail_bar",
-     "from": "-z"
-    },
-    {
-     "add": [
-      "extras.guitar_bar_left",
-      "extras.guitar_bar_right"
-     ],
-     "on": "extras.guitar_bar",
-     "from": "-z",
-     "by": "screw",
-     "with": "hex_key"
-    },
-    {
-     "add": "extras.guitar_bar_cap",
-     "on": "extras.guitar_bar",
-     "from": "-z",
-     "by": "press",
-     "with": "hand"
-    },
-    {
-     "add": "extras.cradle_bracket",
-     "on": "extras.guitar_bar",
-     "from": "-y"
-    },
-    {
-     "add": [
-      "extras.cradle_bolt_low",
-      "extras.cradle_bolt_high"
-     ],
-     "on": "extras.cradle_bracket",
-     "from": "+x",
-     "by": "screw",
-     "with": "hex_key"
-    },
-    {
-     "add": "extras.cradle_fork",
-     "on": "extras.cradle_bracket",
+     "add": "tv_mount",
+     "on": "media.crossbar",
      "from": "-y",
      "by": "screw",
-     "with": "wrench"
-    },
-    {
-     "add": "extras.cradle_hand_top",
-     "on": "extras.cradle_fork",
-     "from": "+z"
-    },
-    {
-     "add": "extras.cradle_hand_palm",
-     "on": "extras.cradle_fork",
-     "from": "-z",
-     "by": "screw",
-     "with": "screwdriver"
+     "with": "hex_key"
     }
    ]
   },
@@ -1787,7 +1749,7 @@
       "extras.hoop_bar_right"
      ],
      "on": "extras.hoop_bar",
-     "from": "-z",
+     "from": "-y",
      "by": "screw",
      "with": "hex_key"
     },
@@ -1821,7 +1783,7 @@
   },
   {
    "title": "Fit the padded rest",
-   "note": "This is an open stand for one unloaded, locked rifle, or anything else tall. It is not a safe: a hex key takes it apart, and a child can climb the low shelves to reach it. Where children live or visit, use a locked cabinet in its place.\nWait until all five tethers hold.\nMeasure first: overall length, width and depth at the bottom, width where the hook goes, and weight. Set the tray, the hook gap and the heights to suit, then print.\nBolt the ledge bar on with a bracket over and under it. Bolt the tray down, then lay the pad over the bolts.\nSlide the hook to height, tighten its two bolts, and press the liner in.\nBolt the steel eye beside the hook. Run a cable lock through it, and close the hook with the strap.\nKeep ammunition locked up somewhere else.",
+   "note": "This is an open stand for one unloaded, locked rifle, or anything else tall. It is not a safe: a hex key takes the rest apart, and a child can climb the low shelves to reach it. Where children live or visit, use a locked cabinet in its place.\nWait until all six tethers hold.\nMeasure first: overall length, width and depth at the bottom, width where the hook goes, and weight. Set the tray, the hook gap and the heights to suit, then print.\nBolt the ledge bar on with a bracket over and under it. Bolt the tray down, then lay the pad over the bolts.\nSlide the hook to height, tighten its two bolts, and press the liner in.\nBolt the steel eye beside the hook with its two pin-in bolts and a washer under each, which an ordinary hex key does not fit. Run a cable lock through it, and close the hook with the strap.\nKeep ammunition locked up somewhere else.",
    "moves": [
     {
      "add": "extras.ledge_arm",
@@ -1898,12 +1860,43 @@
    ]
   },
   {
-   "title": "Hang the TV mount",
-   "note": "A TV can fall on someone if its mount slips. Lift it with two people.\nWait until all five tethers hold: without them, a light pull at the top could tip the wall with a TV on it.\nCheck that the mount is rated for twice your TV's weight and fits its hole pattern.\nBolt the plate through to slot nuts in the crossbar, then follow the maker's steps for the TV.",
+   "title": "Later: bolt in the display shelves",
+   "note": "Do this once the bent shelves arrive. The frame does not need them to stand.\nFour bolts to a shelf, two at each end, bottom edge about 46 in up.",
    "moves": [
     {
-     "add": "tv_mount",
-     "on": "media.crossbar",
+     "add": "over_desk.low_a",
+     "on": "over_desk.post_1",
+     "from": "-y"
+    },
+    {
+     "add": "over_desk.low_a_left_bolts",
+     "on": "over_desk.low_a",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.low_a_right_bolts",
+     "on": "over_desk.low_a",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.low_b",
+     "on": "over_desk.post_2",
+     "from": "-y"
+    },
+    {
+     "add": "over_desk.low_b_left_bolts",
+     "on": "over_desk.low_b",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.low_b_right_bolts",
+     "on": "over_desk.low_b",
      "from": "-y",
      "by": "screw",
      "with": "hex_key"
@@ -1911,8 +1904,135 @@
    ]
   },
   {
+   "title": "Later: build the acrylic shelf",
+   "note": "Slide the back rail between the two left arms, then the panel into its slot, then close it with the front rail.\nHidden anchors join the rails to the arms: tighten through the holes in the bar.\nThe panel must fill the slot: use sheet about 0.22 to 0.25 in thick, not 1/8 in.",
+   "moves": [
+    {
+     "add": "over_desk.rail_back",
+     "on": "over_desk.mid_1",
+     "from": "-y"
+    },
+    {
+     "add": "over_desk.acrylic",
+     "on": "over_desk.rail_back",
+     "from": "-y"
+    },
+    {
+     "add": "over_desk.rail_front",
+     "on": "over_desk.mid_1",
+     "from": "-y"
+    }
+   ]
+  },
+  {
+   "title": "Later: hang the pot shelves",
+   "note": "Two people: one holds, one bolts.\nFour bolts to a shelf, two at each end. The top edge sits about 1 in below the post tops.\nTry an empty pot in each hole before you add soil.\nUse pots with no drain holes, and lift them down to water: screens and plugs sit below.",
+   "moves": [
+    {
+     "add": "over_desk.high_a",
+     "on": "over_desk.post_1",
+     "from": "-y"
+    },
+    {
+     "add": "over_desk.high_a_left_bolts",
+     "on": "over_desk.high_a",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.high_a_right_bolts",
+     "on": "over_desk.high_a",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.high_b",
+     "on": "over_desk.post_2",
+     "from": "-y"
+    },
+    {
+     "add": "over_desk.high_b_left_bolts",
+     "on": "over_desk.high_b",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.high_b_right_bolts",
+     "on": "over_desk.high_b",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "Later: hang the guitar cradle",
+   "note": "Hang the short bar from the middle of the guitar rail on two brackets, then bolt the steel bracket to its right side.\nBolt the fork to the bracket with the 3/8 in bolt, nylon washer and lock nut. The small screw limits its turn.\nClamp the printed hand over the fork and stick cork on the fingers.\nNobody has load tested it. Hang a bag of the same weight for a day before the guitar.",
+   "moves": [
+    {
+     "add": "extras.guitar_bar",
+     "on": "extras.rail_bar",
+     "from": "-z"
+    },
+    {
+     "add": [
+      "extras.guitar_bar_left",
+      "extras.guitar_bar_right"
+     ],
+     "on": "extras.guitar_bar",
+     "from": "-z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "extras.guitar_bar_cap",
+     "on": "extras.guitar_bar",
+     "from": "-z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "extras.cradle_bracket",
+     "on": "extras.guitar_bar",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "extras.cradle_bolt_low",
+      "extras.cradle_bolt_high"
+     ],
+     "on": "extras.cradle_bracket",
+     "from": "+x",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "extras.cradle_fork",
+     "on": "extras.cradle_bracket",
+     "from": "-y",
+     "by": "screw",
+     "with": "wrench"
+    },
+    {
+     "add": "extras.cradle_hand_top",
+     "on": "extras.cradle_fork",
+     "from": "+z"
+    },
+    {
+     "add": "extras.cradle_hand_palm",
+     "on": "extras.cradle_fork",
+     "from": "-z",
+     "by": "screw",
+     "with": "screwdriver"
+    }
+   ]
+  },
+  {
    "title": "Check it before you load it",
-   "note": "Go round every bolt once more with the hex key.\nLevel the feet so none hangs free, and the bumpers just touch the wall.\nPull each post gently toward you. None should move.\nLoad the low shelves first, then work up. Look again after a week.",
+   "note": "Do this after the frame is up, before the TV goes on, and again at the end.\nGo round every bolt once more, to 4 to 6 ft-lb.\nLevel the feet so none hangs free, and the bumpers just touch the wall.\nPull each post gently toward you, high and low. None should move.\nLoad the low shelves first, then work up. Look again after a week.",
    "do": {
     "tool": "hex_key",
     "on": "joints"

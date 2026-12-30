@@ -3,7 +3,8 @@ part "Leveling foot" {
   material "zinc-plated steel" (density: 7850 kg/m3)
   color "#55595d"
   bought
-  designation "Leveling foot, M6 stud (TNUTZ LF-010-A or equal)"
+  // why: with records on every shelf, the back foot behind the TV would carry about 310 lb
+  designation "Leveling foot, M6 stud, rated for at least 500 lb (check the rating of a TNUTZ LF-010-A before you order it)"
   // rough: a typical foot, not the maker's drawing. Measure its pad before you set the posts' distance from the wall
   param tall = 1 inch in 0.5..2 inch "Height"
   param pad = 1.25 inch in 0.8..2 inch "Pad diameter"

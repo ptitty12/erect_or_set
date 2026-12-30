@@ -3,8 +3,8 @@
  "about": "Price the wall, the desk with its return, and the pieces that hang on it",
  "show": "model",
  "format": "4.162",
- "headline": "About ${total:0}",
- "note": "Prices seen December 29, 2026, before sales tax and most freight. The made shelves are a shop's online prices for these files, not a formal quote. Rows marked estimate are guesses. A cable lock, wood finish, sandpaper and tools are extra.",
+ "headline": "${now:0} now, ${later:0} later",
+ "note": "About ${total:0} in all. Now: the whole frame, desk, low shelves, TV mount and printed pieces. Later: what the laser shop makes. Prices seen December 29, 2026, before sales tax and most freight. Rows marked estimate are guesses. Lock, wood finish, sandpaper, rubber pads and tools are extra.",
  "look": [
   0.5,
   -1,
@@ -15,10 +15,10 @@
   "spool": "37.04",
   "pots": "174.74",
   "show": "157.48",
-  "steel": "173.36",
-  "posts": "288.61",
-  "tip": "30.45",
-  "frames": "188.27 + jut * 80.16",
+  "steel": "182.16",
+  "posts": "335.98",
+  "tip": "43.00",
+  "frames": "202.10 + jut * 80.16",
   "tv": "76.72",
   "turn": "78.89",
   "petg": "25.29 / 1 kg",
@@ -26,6 +26,8 @@
   "cans": "1.17 + petg * (perch_head.mass + perch_face.mass + perch_glasses.mass + perch_bow_tie.mass + perch_knot.mass)",
   "hoop": "19.68 + 12.02 + 9.42 + petg * (hoop_mount.mass + hoop_rim.mass)",
   "rest": "2.32 + 5.84 + 0.35 + 1.56 + 4.62 + 1.50 + petg * (rest_ledge.mass + rest_hook.mass) + 33 / 1 kg * (rest_ledge_pad.mass + rest_hook_pad.mass)",
+  "later": "pots + show + 79.94 + 72.0 + 8 + 19.68",
+  "now": "48.86 + spool + steel + posts + tip + frames + tv + turn + 29.73 + petg * (cradle_hand_top.mass + cradle_hand_palm.mass) + cans + 12.02 + 9.42 + petg * (hoop_mount.mass + hoop_rim.mass) + rest",
   "total": "acrylic + spool + pots + show + steel + posts + tip + frames + tv + turn + guitar + cans + hoop + rest"
  },
  "rows": [
@@ -65,7 +67,7 @@
     "acrylic_panel"
    ],
    "color": "blue",
-   "note": "Frame of two arms, two rails, six anchors and two brackets, $46.86. Panel $79.94: SendCutSend's price on December 29, 2026 in green 1/8 in acrylic. Their tints come only in 1/8 in; clear 0.214 in is $79.54. A 12 x 36 x 1/4 in clear sheet to cut at home was $41.95 at Home Depot. Pads $2, an estimate."
+   "note": "Frame of two arms, two rails, six anchors and two brackets, $46.86. Panel about $79.94, SendCutSend's price on December 29, 2026. Their green 1/8 in is too thin for the slot: order clear 0.214 in, $79.54, or 1/4 in. A 1/4 in clear sheet to cut at home was $41.95. Pads $2."
   },
   {
    "name": "Pegboard, rail (estimate)",
@@ -85,17 +87,17 @@
     "steel_shelf"
    ],
    "color": "orange",
-   "note": "6 Tri-Boro S1236 steel flange shelves, 36 x 12 in, at $15.00 each, read December 29, 2026, with four bolts at $0.31. 8 arms of TNUTZ EX-1010, 12 in, at $0.26 an inch plus $0.50 a cut, each with a $2.95 hidden anchor and a $2.92 corner bracket. About $29 a shelf in place. No freight."
+   "note": "6 Tri-Boro S1236 steel flange shelves, 36 x 12 in, at $15.00 each, read December 29, 2026, with four bolts at $0.31. 8 arms of TNUTZ EX-1010, 12 in, at $0.26 an inch plus $0.50 a cut, each with a $2.95 hidden anchor and a gusset: $3.40 in black plus $0.62 of bolts. No freight."
   },
   {
-   "name": "Posts, floor bars, rail",
+   "name": "Posts, floor bars, rails",
    "value": "${posts:0}",
    "parts": [
     "post",
     "foot"
    ],
    "color": "purple",
-   "note": "TNUTZ EX-1010: 6 at 77.25 in, 1 at 53.25 in, 7 floor bars of 14.25 in and a 24 in rail to the last post, at $0.26 an inch plus $0.50 a cut. Two flat plates at $4.20 to a post, 4 corner brackets, and 14 leveling feet at $1.75 with a slot nut."
+   "note": "TNUTZ EX-1010: posts 5 at 77.25, 1 at 78 and 1 at 53.25 in, 6 floor bars of 14.25 in, rails 1 at 65 and 2 at 24 in, at $0.26 an inch plus $0.50 a cut. 12 flat plates at $4.20, 12 corner brackets, 4 gussets at $4.02 with bolts, and 13 leveling feet."
   },
   {
    "name": "Desk and plywood",
@@ -104,7 +106,7 @@
     "desk_top"
    ],
    "color": "gray",
-   "note": "One 4x8 sheet of 3/4 in sanded plywood at $70.55 for all three tops, with about $2 of store cuts, an estimate. Bar: 1 at 65 in, 2 at 39 in, 2 at 25.5 in, 2 at 25.5 in, 3 at 24.725 in, 1 at 22 in. 7 flat plates, 10 corner brackets, 9 brackets to hold the tops, 4 feet."
+   "note": "One 4x8 sheet of 3/4 in sanded plywood at $70.55 for all three tops, with about $2 of store cuts, an estimate. Bar: 1 at 65 in, 2 at 39 in, 5 at 25.5 in, 3 at 24.725 in, 1 at 22 in. 8 flat plates, 10 corner brackets, 9 brackets to hold the tops, 5 feet."
   },
   {
    "name": "Desk return",
@@ -132,7 +134,7 @@
     "end_cap"
    ],
    "color": "red",
-   "note": "5 anti-tip tethers, about $2.50 each, not counting boards for posts that miss a stud: they are meant to stop the wall tipping if someone pulls or climbs on it. 7 padded bumpers, about $7. Filament for printed parts, about $5. All estimates. 17 end caps at $0.35."
+   "note": "6 anti-tip tethers in 1/8 in steel, about $4 each with a screw: they are meant to stop the wall tipping if someone pulls or climbs on it. 7 padded bumpers, about $7. Filament for printed parts, about $5. All estimates. 20 end caps at $0.35."
   },
   {
    "name": "Guitar hanger (estimate)",

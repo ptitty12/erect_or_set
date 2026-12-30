@@ -90,6 +90,17 @@ assembly "Desk" {
   use front_right_plate = part("corner_plate.part")
   frame front_right_plate_at = place(origin: [first + 2 * bay - 2 inch + 0.5 inch, -seam + 0.5 inch, high], z: [0, 1, 0], x: [-1, 0, 0])
   joint front_right_plate_fix = fixed(front_right_plate_at, front_right_plate.seat, same_way: true)
+  // why: a heavy person who sits on the front edge would bend the rail close to its limit between two legs 60 in apart. This leg is meant to take part of that, by the elbow and out of the way of your knees
+  let mid = first + 40 inch
+  use front_mid_leg = part("bar.part", length: high - 1 inch - foot)
+  frame front_mid_leg_at = place(origin: [mid, -seam, foot], z: [0, 0, 1])
+  joint front_mid_leg_fix = fixed(front_mid_leg_at, front_mid_leg.foot, same_way: true)
+  use front_mid_foot = part("foot.part")
+  frame front_mid_foot_at = place(origin: [mid, -seam, foot], z: [0, 0, 1])
+  joint front_mid_foot_fix = fixed(front_mid_foot_at, front_mid_foot.head, same_way: true)
+  use front_mid_plate = part("corner_plate.part")
+  frame front_mid_plate_at = place(origin: [mid + 0.5 inch, -seam + 0.5 inch, high], z: [0, 1, 0], x: [-1, 0, 0])
+  joint front_mid_plate_fix = fixed(front_mid_plate_at, front_mid_plate.seat, same_way: true)
   // The jut has its own two rails, an end rail and two legs
   use jut_left_rail = part("bar.part", length: jut - tuck - 1 inch)
   frame jut_left_rail_at = place(origin: [first + 2 * bay - 21 inch, -seam - 0.5 inch, high - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])

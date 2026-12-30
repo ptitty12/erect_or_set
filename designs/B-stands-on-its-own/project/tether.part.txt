@@ -3,14 +3,15 @@ part "Anti-tip tether" {
   material "zinc-plated steel" (density: 7850 kg/m3, modulus: 29000000 psi, yield: 36000 psi, ultimate: 58000 psi)
   color "#9fa5aa"
   bought
-  designation "Steel corner brace, 1 1/2 in, with a #10 x 2 1/2 in wood screw and a 1/4-20 x 1/2 in bolt"
+  designation "Steel corner brace, 1 1/2 in, 1 in wide and 1/8 in thick, with a #10 x 2 in wood screw and a 1/4-20 x 1/2 in bolt, washer and slide-in nut"
 
   // why: it carries no shelf weight. It is meant to stop the wall of shelves tipping forward if someone pulls or climbs on it
-  // rough: a typical hardware-store brace, not one maker's drawing. The post's top end is tapped 1/4-20 for its bolt
-  let t = 0.08 inch
-  sketch side on yz(-0.375 inch) { side = polygon([[0, 0], [-1.5 inch, 0], [-1.5 inch, t], [-t, t], [-t, 1.5 inch], [0, 1.5 inch]]) }
-  brace = extrude(side, 0.75 inch)
-  sketch screw_plan on xz(t) { screw = circle(d: 0.36 inch, center: [0, 1 inch]) }
+  // rough: a typical heavy corner brace, not one maker's drawing. Drill its two holes where they're drawn if yours sit elsewhere
+  // why: the screw is close to the bend, so a pull on the shelves pries on it less. The bolt goes into a slide-in nut in the top slot of a rail, so the brace slides along to a stud
+  let t = 0.125 inch
+  sketch side on yz(-0.5 inch) { side = polygon([[0, 0], [-1.5 inch, 0], [-1.5 inch, t], [-t, t], [-t, 1.5 inch], [0, 1.5 inch]]) }
+  brace = extrude(side, 1 inch)
+  sketch screw_plan on xz(t) { screw = circle(d: 0.36 inch, center: [0, 0.5 inch]) }
   screw = extrude(screw_plan, 0.1 inch)
   sketch bolt_plan on xy(t) { bolt = circle(d: 0.44 inch, center: [0, -1.2 inch]) }
   bolt = extrude(bolt_plan, 0.12 inch)

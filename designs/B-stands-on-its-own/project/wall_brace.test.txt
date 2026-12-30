@@ -1,0 +1,54 @@
+{
+ "title": "Wall brace",
+ "format": "5.162",
+ "target": 1.5,
+ "body": "extras.rail_tether_a",
+ "inputs": [
+  "extras.rail",
+  "extras.wide",
+  "extras.rail_tether_b.x - extras.rail_tether_a.x"
+ ],
+ "partMaterial": "zinc-plated steel",
+ "madeFor": {
+  "loads": "source=d1k421ex4253166682;axis=z;parts=07fvo,1,0 0w9wb,1,0 1cjv2,6,0 1zrux,1,0 3pxp8,1,0 40nrm,45,0 43x8j,1,0 4j5me,2,0 4vegw,1,0 6kvzc,1,0 9516a,1,0 am785,2,0 b7kcc,1,0 bmrga,1,0 bwbr8,5,0 c5z6p,2,0 cie9w,21,0 dqmn2,12,0 e624y,1,0 eb10h,1,0 ezkw0,23,0 fh292,7,0 hhkgg,3,0 i5t7w,1,0 iw2xq,1,0 n7kf9,1,0 oj1ow,1,0 q17mq,23,0 rd3bp,12,0 skaq5,30,0 t7pg6,1,0 ulyu3,1,0 upvmo,1,0 uzcx9,7,0 x1gv9,2,0 x6cjd,46,1 xap4w,1,0 xcl3s,1,0 y9uy7,2,0 zohnv,1,0;x6cjd:contact=-12.7,12.7,-12.7,12.7 -38.1,0,-38.1,-17.8 0,38.1,0,0;extras.rail @ extras.rail:mm1:1803.4 @ extras.rail=1803.4;extras.wide @ extras.wide:mm1:939.8 @ extras.wide=939.8;extras.rail_tether_b.x - extras.rail_tether_a.x @ extras.rail_tether_b.x:mm1:4622.8 extras.rail_tether_a.x:mm1:4216.4 @ extras.rail_tether_b.x-extras.rail_tether_a.x=406.4;x6cjd:layout=659000,1620.2,-1844.8,-450.2,-1076.3,25.4,38.1,38.1;ezkw0:layout=14800,1509.9,-757.6,-238,-966.3,25.4,38.1,38.1;40nrm:layout=29000,1755.5,-1166.7,-243.7,-558.5,25.4,38.1,38.1;bwbr8:layout=0,1945.5,-569,0,-205.7,25.4,38.1,38.1;skaq5:layout=7810,1057.7,-2165.7,-48.2,-346,25.4,38.1,38.1;3pxp8:layout=11200,0,312.9,-71.6,-106.7,25.4,38.1,38.1;bmrga:layout=9360,0,317.5,-178.4,-102.3,25.4,38.1,38.1;eb10h:layout=10000,0,317.5,-189.7,-102.8,25.4,38.1,38.1;9516a:layout=10200,0,317.5,-188.9,-138.8,25.4,38.1,38.1;1zrux:layout=19600,0,787.4,-73,-339.4,25.4,38.1,38.1;07fvo:layout=15400,0,787.4,-99.4,-342.9,25.4,38.1,38.1;zohnv:layout=2520,0,787.4,-101.2,-329.9,25.4,38.1,38.1;4vegw:layout=3490,0,787.4,-56.6,-451.9,25.4,38.1,38.1;n7kf9:layout=440,0,787.4,-71.2,-451.9,25.4,38.1,38.1;ulyu3:layout=106000,0,1104.9,-49.5,11.1,25.4,38.1,38.1;xap4w:layout=7380,0,1104.9,-69.1,-56.4,25.4,38.1,38.1;0w9wb:layout=47900,0,1104.9,-185.8,-55.4,25.4,38.1,38.1;i5t7w:layout=15600,0,-152.4,-148.6,-358.1,25.4,38.1,38.1;e624y:layout=12800,0,-152.4,-148.6,-359.4,25.4,38.1,38.1;t7pg6:layout=11600,0,-152.4,-106.7,55.9,25.4,38.1,38.1;oj1ow:layout=4490,0,-152.4,-113,25.4,25.4,38.1,38.1;43x8j:layout=2690,0,-124.1,-30.5,-127,25.4,38.1,38.1;making=pq0oe6;weighed=1qqpzuq,fswj53;#=lj6vi0",
+  "strength": "formed=Bought;settings=1o5yncp;layers=;figures=935020686;yield=248.211",
+  "answer": "source=d1k421ex4253166682;axis=z;solid=1509877218;strength=3766067928;up=[0,0,1];asked=3405344189;seconds=2"
+ },
+ "partBox": [
+  [-12.7,-38.1,0],
+  [12.7,0,38.1]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "allowances": [
+  {
+   "name": "with its screw hole",
+   "strength": 0.8
+  }
+ ],
+ "clamps": [
+  {
+   "name": "Screw",
+   "faces": [
+    "screw flat [0,-1,0] from [-4.57,-5.71,8.13] to [4.57,-5.71,17.27] 0t7z-lpm3-78-@wg2o"
+   ]
+  },
+  {
+   "name": "Wall",
+   "faces": [
+    "brace flat [0,1,0] from [-12.7,0,0] to [12.7,0,38.1] 0t7z-lpm3-100-@cpr9"
+   ],
+   "rests": true
+  }
+ ],
+ "forces": [
+  {
+   "name": "Pull from the rail",
+   "faces": [
+    "bolt flat [0,0,1] from [-5.59,-36.07,6.22] to [5.59,-24.89,6.22] 0t7z-lpm3-78-@70f1"
+   ],
+   "force": [0,"-489.304378 N",0],
+   "supports": false
+  }
+ ]
+}

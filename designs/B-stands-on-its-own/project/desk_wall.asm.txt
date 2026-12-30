@@ -18,7 +18,7 @@ assembly "Shelves over the desk" {
   let front = off + 1 inch
   // why: each post stands on a foot bar and leans on the wall through a padded bumper, so no screw carries any weight
   // why: the foot bars are 14.25 in long, the shortest that puts the middle of the front foot at or past the front of the deepest shelf
-  // why: the posts stop 1 in above the side panels of the top row. The first and last of these three have a tether strap to a stud, which is meant to stop the wall tipping
+  // why: the posts stop 1 in above the side panels of the top row. A rail across their tops holds the three together, before there are any shelves to do it. Two tethers bolt to the rail and slide along it to meet a stud. They are meant to stop the wall tipping
   use post_1 = part("post.part", length: tall)
   frame post_1_at = place(origin: [0 inch, -off - 0.5 inch, foot], z: [0, 0, 1])
   joint post_1_fix = fixed(post_1_at, post_1.foot, same_way: true)
@@ -43,9 +43,6 @@ assembly "Shelves over the desk" {
   use bumper_1 = part("bumper.part")
   frame bumper_1_at = place(origin: [0 inch, -off, foot + tall - 5 inch], z: [0, 1, 0], x: [1, 0, 0])
   joint bumper_1_fix = fixed(bumper_1_at, bumper_1.seat, same_way: true)
-  use tether_1 = part("tether.part")
-  frame tether_1_at = place(origin: [0 inch, 0, foot + tall], z: [0, 0, 1])
-  joint tether_1_fix = fixed(tether_1_at, tether_1.seat, same_way: true)
   use post_2 = part("post.part", length: tall)
   frame post_2_at = place(origin: [bay, -off - 0.5 inch, foot], z: [0, 0, 1])
   joint post_2_fix = fixed(post_2_at, post_2.foot, same_way: true)
@@ -70,9 +67,6 @@ assembly "Shelves over the desk" {
   use bumper_2 = part("bumper.part")
   frame bumper_2_at = place(origin: [bay, -off, foot + tall - 5 inch], z: [0, 1, 0], x: [1, 0, 0])
   joint bumper_2_fix = fixed(bumper_2_at, bumper_2.seat, same_way: true)
-  use top_2 = part("end_cap.part")
-  frame top_2_at = place(origin: [bay, -off - 0.5 inch, foot + tall], z: [0, 0, 1])
-  joint top_2_fix = fixed(top_2_at, top_2.seat, same_way: true)
   use post_3 = part("post.part", length: tall)
   frame post_3_at = place(origin: [2 * bay, -off - 0.5 inch, foot], z: [0, 0, 1])
   joint post_3_fix = fixed(post_3_at, post_3.foot, same_way: true)
@@ -97,9 +91,41 @@ assembly "Shelves over the desk" {
   use bumper_3 = part("bumper.part")
   frame bumper_3_at = place(origin: [2 * bay, -off, foot + tall - 5 inch], z: [0, 1, 0], x: [1, 0, 0])
   joint bumper_3_fix = fixed(bumper_3_at, bumper_3.seat, same_way: true)
+  // rough: studs are drawn every 16 in, starting behind the first post. Find yours, then slide each tether to one
+  param stud_a = 16 inch in 2..62 inch "First stud, from the first post"
+  param stud_b = 48 inch in 2..62 inch "Second stud, from the first post"
+  let rail_at = foot + tall + 0.5 inch
+  use top_rail = part("bar.part", length: 2 * bay + 1 inch)
+  frame top_rail_at = place(origin: [-0.5 inch, -off - 0.5 inch, rail_at], z: [1, 0, 0], x: [0, 1, 0])
+  joint top_rail_fix = fixed(top_rail_at, top_rail.foot, same_way: true)
+  use top_rail_1 = part("corner_bracket.part")
+  frame top_rail_1_at = place(origin: [0.5 inch, -off - 0.5 inch, foot + tall], z: [1, 0, 0], x: [0, -1, 0])
+  joint top_rail_1_fix = fixed(top_rail_1_at, top_rail_1.seat, same_way: true)
+  use top_rail_2a = part("corner_bracket.part")
+  frame top_rail_2a_at = place(origin: [bay - 0.5 inch, -off - 0.5 inch, foot + tall], z: [-1, 0, 0], x: [0, 1, 0])
+  joint top_rail_2a_fix = fixed(top_rail_2a_at, top_rail_2a.seat, same_way: true)
+  use top_rail_2b = part("corner_bracket.part")
+  frame top_rail_2b_at = place(origin: [bay + 0.5 inch, -off - 0.5 inch, foot + tall], z: [1, 0, 0], x: [0, -1, 0])
+  joint top_rail_2b_fix = fixed(top_rail_2b_at, top_rail_2b.seat, same_way: true)
+  use top_rail_3 = part("corner_bracket.part")
+  frame top_rail_3_at = place(origin: [2 * bay - 0.5 inch, -off - 0.5 inch, foot + tall], z: [-1, 0, 0], x: [0, 1, 0])
+  joint top_rail_3_fix = fixed(top_rail_3_at, top_rail_3.seat, same_way: true)
+  use top_rail_left_cap = part("end_cap.part")
+  frame top_rail_left_cap_at = place(origin: [-0.5 inch, -off - 0.5 inch, rail_at], z: [-1, 0, 0], x: [0, 1, 0])
+  joint top_rail_left_cap_fix = fixed(top_rail_left_cap_at, top_rail_left_cap.seat, same_way: true)
+  use top_rail_right_cap = part("end_cap.part")
+  frame top_rail_right_cap_at = place(origin: [2 * bay + 0.5 inch, -off - 0.5 inch, rail_at], z: [1, 0, 0], x: [0, 1, 0])
+  joint top_rail_right_cap_fix = fixed(top_rail_right_cap_at, top_rail_right_cap.seat, same_way: true)
+  use tether_1 = part("tether.part")
+  frame tether_1_at = place(origin: [stud_a, 0, foot + tall + 1 inch], z: [0, 0, 1])
+  joint tether_1_fix = fixed(tether_1_at, tether_1.seat, same_way: true)
   use tether_3 = part("tether.part")
-  frame tether_3_at = place(origin: [2 * bay, 0, foot + tall], z: [0, 0, 1])
+  frame tether_3_at = place(origin: [stud_b, 0, foot + tall + 1 inch], z: [0, 0, 1])
   joint tether_3_fix = fixed(tether_3_at, tether_3.seat, same_way: true)
+  // why: the last of these posts also carries the end of the TV's crossbar and two shelf arms, so its floor joint has a gusset
+  use foot_gusset_3 = part("corner_gusset.part")
+  frame foot_gusset_3_at = place(origin: [2 * bay, -front, foot], z: [0, 0, 1], x: [-1, 0, 0])
+  joint foot_gusset_3_fix = fixed(foot_gusset_3_at, foot_gusset_3.seat, same_way: true)
   // why: both kinds of folded shelf bolt straight to the sides of the posts with the same four bolts, so they can swap places later
   // why: the shallow display shelf has the lowest row, where a deep shelf would be at head height over the desk
   use low_a = part("display_shelf.part", width: bay - 1.12 inch, slot: off + 0.5 inch)
