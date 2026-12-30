@@ -139,6 +139,9 @@ def lay_out(files, shapes, left):
         moves = f.get("moves")
         for c in copies or [(0, 0, 0)]:
             ms = [move_of(m, c) for m in (moves if isinstance(moves, list) else [moves] if moves else [])]
+            for m, q in zip(moves if isinstance(moves, list) else [moves], ms):
+                if q and m.get("during"):
+                    q["w"] = m["during"]
             if any(m is None for m in ms):
                 left.append(f"{f['path']}: 'moves' not understood")
             out.append([name, *(round(v * IN, 2) for v in c), color_of(f), [m for m in ms if m] or None])

@@ -75,8 +75,18 @@ def typewriter_lift():                                          # here f is forw
 PARTS = {"cocktail-drop": cocktail_drop, "murphy-table": murphy_table, "typewriter-lift": typewriter_lift}
 
 
+def in_turn(slug, files):
+    """The spice wheel: the park pin comes out first, then the wheel turns. "during": which stretch of the travel a move takes."""
+    if slug == "spice-ferris":
+        for _, f in files:
+            m = f.get("moves")
+            if isinstance(m, dict):
+                m["during"] = [0, .08] if "slide" in m else [.08, 1]
+
+
 def paths(slug, files, left):
     """Replaces the "moves" of the files of these parts. files: (shape name, the file's entry)."""
+    in_turn(slug, files)
     if slug not in PARTS:
         return
     (first, hinge), way = PARTS[slug]()
