@@ -10,7 +10,7 @@ part "Pot shelf" {
   param depth = 12 inch in 6..16 inch "Depth"
   // why: the same ends as the side panel shelf, so the two can swap places on the posts
   param ends = 6 inch in 2.5..9 inch "Height of the ends"
-  // why: thinner metal bent too far and was weak at the front corners in the load test
+  // why: a guess: thinner metal would bend more and be weaker at the front corners. Nothing here is load tested
   param sheet = 0.09 inch in 0.04..0.13 inch "Metal thickness"
   // why: without these folds the shelf would sag. They do most of the work
   param lip = 1 inch in 0.6..1.5 inch "Front and back folds"

@@ -1,0 +1,18 @@
+partdown 3
+part "Spool rail" {
+  material "Galvanized steel" (density: 0.284 lb/in3, modulus: 29000000 psi, yield: 30000 psi, ultimate: 45000 psi)
+  color "#aeb4b6"
+  bought
+  designation "1/2 in EMT conduit, 0.706 in outside, cut to {length:inch} in, both ends deburred"
+
+  // why: the hub of a filament spool slips over it, and it spans the two arms of one bay
+  param length = 33 inch in 12..48 inch "Length"
+  // rough: the trade sizes of 1/2 in EMT
+  let outside = 0.706 inch
+  let inside = 0.622 inch
+  sketch ring on yz(-length / 2) { wall = circle(d: outside, center: [0, 0 inch]) - circle(d: inside, center: [0, 0 inch]) }
+  pipe = extrude(ring, length)
+  frame middle = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame left_end = place(origin: [-length / 2, 0, 0], z: [-1, 0, 0], x: [0, 1, 0])
+  frame right_end = place(origin: [length / 2, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

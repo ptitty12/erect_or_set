@@ -1,0 +1,25 @@
+partdown 3
+part "Rail saddle" {
+  material "PETG"
+  color "#d9dcdd"
+  made by print(walls: 4, infill: 40)
+  or made by print, material "PLA"
+
+  // rough: sized for 1/2 in EMT conduit, 0.706 in across. Measure yours and print one to try the fit
+  param bore = 0.74 inch in 0.5..1.5 inch "Cradle width"
+  // why: sets the middle of the rail 0.6 in above the arm
+  param lift = 0.247 inch in 0.15..0.5 inch "Floor under the rail"
+  // why: the sides rise past the middle of the rail, which is meant to stop it rolling off the arm. The top is open, so the rail lifts straight out by hand
+  param rise = 0.85 inch in 0.5..1.5 inch "Height of the sides"
+  let wall = 0.2 inch
+  let half = bore / 2 + wall
+  // why: a tongue toward the wall takes the one bolt, clear of the rail
+  let tongue = 0.85 inch
+  // why: every corner of the outline is rounded, so no sharp edge faces a hand that lifts the rail
+  sketch side on yz(-0.47 inch) { outline = round(rect(2 * half + tongue, lift, center: [tongue / 2, lift / 2]) + rect(wall, rise, center: [-half + wall / 2, rise / 2]) + rect(wall, rise, center: [half - wall / 2, rise / 2]), 0.06 inch) }
+  saddle = extrude(side, 0.94 inch)
+  sketch bolt_plan on xy { bolt_ring = circle(d: 0.28 inch, center: [0, half + tongue / 2]) }
+  bolt_hole = cut(bolt_plan)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame bolt = place(origin: [0, half + tongue / 2, lift], z: [0, 0, 1])
+}

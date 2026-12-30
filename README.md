@@ -8,33 +8,22 @@ A free-standing shelving wall with a corner desk, built from 1 in T-slot aluminu
 
 ## Where it stands (December 29, 2026)
 
-Design B is the one going forward. It costs about **$1,261** with the desk jut, or $1,181 without, before sales tax and most freight.
+Design B is the one going forward. It costs about **$1,605** with the desk elbow, or $1,525 without, before sales tax and most freight.
 
-| Where | Height | Shelf | Count | Each |
+| Where | Height | What | Count | Each |
 |---|---|---|---|---|
 | Over the desk | 72 in | Pot shelf, three 5.5 in holes | 2 | $86.13 |
-| Over the desk | 59 in | Folded shelf with side panels | 2 | $86.27 |
+| Over the desk | 59 in | Tinted acrylic shelf in a T-slot frame | 1 | $128.80 |
+| Over the desk | 59 in and below | Filament rail with a pegboard under it | 1 | $37 |
 | Over the desk | 46 in | Display shelf, 15 degree lean | 2 | $77.50 |
 | Around the TV | 8 and 24 in | Tri-Boro S1236 steel shelf, 36 x 12 in, bought | 6 | $15.00 |
+| Right of the TV | 57 to 77 in | Guitar cradle, headphone perch, mini hoop, padded rest | 1 of each | $113, $6, $46, $24 |
 
-- **Made shelves:** SendCutSend's online prices for the files in `shop-files/`, at two pieces, in 0.090 in 5052 aluminum, deburred and bent, with free shipping. They are not a formal quote.
-- **Bought shelves:** about $29 each once the arms and bolts are counted.
+- **Seven posts** now fill the main wall. All are 79 in tall but the one behind the TV.
+- **The desk** has a main top, an elbow into the room, and a short return under the first window.
+- **Made shelves:** SendCutSend's online prices at two pieces, in 0.090 in 5052 aluminum, deburred and bent, with free shipping. They are not a formal quote.
 
-| Part of the build | Cost |
-|---|---|
-| Desk, jut and plywood | $268.43 |
-| Posts and floor bars | $210.94 |
-| Folded shelves | $175.02 |
-| Pot shelves | $174.74 |
-| Bought shelves and their arms | $173.36 |
-| Display shelves | $157.48 |
-| TV crossbar and mount | $76.72 |
-| Tethers, pads and caps (estimate) | $24.45 |
-| **Total** | **$1,261.14** |
-
-## Next: more uprights
-
-`designs/B-stands-on-its-own/uprights/` adds full-height posts to the right of the TV and legs for a short desk return under the first window. No shelves or desk rails yet. The new pieces are about $159, which adds about $94 to the total above because two of them replace shorter posts. They are not in the `project/` files or that total yet.
+Every part, bar length and cost is in [`bom.csv`](designs/B-stands-on-its-own/bom.csv), and the CAD is [`design.step`](designs/B-stands-on-its-own/design.step). The website's room page shows it in 3D.
 
 ## Decisions so far
 
@@ -44,10 +33,15 @@ Design B is the one going forward. It costs about **$1,261** with the desk jut, 
 - Bare aluminum is fine for now. The desk uses cheap plywood because it is a work desk.
 - The white standing desk stays. The corner desk and jut are new. The desk also turns the corner at the left, across two thirds of the first window, and the standing desk keeps the space past that.
 
-## Being worked on, not in these files yet
+## Before you build it
 
-- A tinted acrylic shelf in a T-slot frame, a filament spool rail and a pegboard panel. These replace the two folded shelves at 59 in.
-- One or two drawers under the desk, adapted from the [Groma drawer unit](https://github.com/callil/groma/tree/main/parts/drawer-unit).
+- **Not every tether can reach a stud.** The shelves set the post spacing, so with studs 16 in apart three of the five line up at most. The others need a wood board fixed across two or more studs. Hang no TV until all five hold. Nobody has located the studs yet.
+- **The low shelves have no load limit yet.** A full row of records is about 130 lb, which may bend the middle arms.
+- **Water and plugs.** Use pots with no drain holes, and lift them down to water.
+- **A post can fall sideways** until shelves or a rail join it to the next one.
+- **The last post** ends about 2 in short of the hallway, and its floor bar narrows that 43 in opening to about 31 in.
+- **The padded rest** is an open stand meant for one unloaded, locked rifle. It is not a safe, and a child can climb the low shelves to reach it. Where children live or visit, use a locked cabinet. Its sizes are guesses until someone measures.
+- **The hoop** is for a foam ball. Nobody should hang on it. Its rim is about 69 in up, so a tall person can walk into it.
 
 ## Still a guess
 
@@ -74,19 +68,19 @@ Design B is the one going forward. It costs about **$1,261** with the desk jut, 
 | Design | Cost | Idea |
 |---|---|---|
 | A, bare bones | about $752 | Cheapest: plywood boards on T-slot |
-| **B, stands on its own** | about $1,261 | Free-standing, with mixed shelf types |
+| **B, stands on its own** | about $1,605 | Free-standing, with mixed shelf types |
 | C, folded steel mix | about $1,535 | Folded galvanized shelves |
 | D, showpiece | about $2,193 | Best looking: folded aluminum |
 
-The comparison page is older than these figures. It shows B at $1,425, before its shelves changed, and C at $1,433, which left out some bends. C's own cost file still has the lower figure.
+The comparison page is older than these figures. It shows B at $1,425, an older version, and C at $1,433, which left out some bends. C's own cost file still has the lower figure.
 
 ## Using the files
 
 - The `project/` folders are 3D Builds projects. The `.part.txt`, `.asm.txt` and `.tab.txt` files are plain text, and the `.mesh.txt` files are generated.
-- To write a design's files again, run this from `generator/`. The folder must already exist:
+- To write a design's files again, run this from `generator/`. The folder must already exist. **Do not run it on B**: its files have since been edited past what the generator writes:
 
 ```
-python -I gen.py B ../designs/B-stands-on-its-own/project all
+python -I gen.py C ../designs/C-folded-steel-mix/project all
 ```
 
 - The handoff's README lists a room photo, a project brief and a Word document that are not in this public copy.

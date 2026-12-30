@@ -1,0 +1,23 @@
+partdown 3
+part "Pegboard panel" {
+  material "Tempered hardboard" (density: 0.036 lb/in3, modulus: 600000 psi, ultimate: 4500 psi)
+  color "#8b6b4c"
+  bought
+  designation "1/4 in tempered hardboard pegboard, 1/4 in holes at 1 in pitch, 2 x 4 ft sheet, cut to {width:inch} x {tall:inch} in"
+
+  // rough: cut it so a column of holes runs 1/2 in inside each end. The two outer columns are then 32 in apart, which is the post spacing
+  param width = 33 inch in 17..48 inch "Width"
+  param tall = 13 inch in 5..24 inch "Height"
+  // rough: sold as 1/4 in, often a little under
+  param thick = 0.25 inch in 0.11..0.3 inch "Thickness"
+  // why: the bottom corners are just above the desk, where a hand or a forearm passes, so all four corners are rounded. Sand the cut edges
+  sketch front_plan on xz { outline = rect(width, tall, center: [0, tall / 2], corner: 0.5 inch) }
+  board = extrude(front_plan, thick)
+  // rough: 33 columns and 13 rows of 1/4 in holes, 1 in apart. A real sheet starts its holes wherever the store's cut left them
+  sketch grid_plan on xz { pegs = repeat(circle(d: 0.25 inch, center: [0, 0 inch]), at: grid(center: [0, tall / 2], count: [33, 13], step: [1 inch, 1 inch])) }
+  peg_holes = cut(grid_plan)
+  // why: three screws a side go through the outer columns into the front slots of the posts. Open these six holes out to 9/32 in so a 1/4-20 screw passes freely
+  sketch mount_plan on xz { six = repeat(circle(d: 0.28 inch, center: [0, 0 inch]), at: [[-16 inch, 1.5 inch], [-16 inch, 6.5 inch], [-16 inch, 11.5 inch], [16 inch, 1.5 inch], [16 inch, 6.5 inch], [16 inch, 11.5 inch]]) }
+  mount_holes = cut(mount_plan)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

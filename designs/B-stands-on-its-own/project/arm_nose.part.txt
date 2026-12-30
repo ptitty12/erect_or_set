@@ -1,0 +1,17 @@
+partdown 3
+part "Arm nose" {
+  material "TPU"
+  color "#c9cdd0"
+  made by print(walls: 3, infill: 20)
+  or made by print, material "PETG"
+
+  // why: these arm tips are at head height, so a thick soft cap stands in for the thin hard end cap. It is meant to soften a bump, not to prevent one
+  param long = 0.4 inch in 0.25..1 inch "Length"
+  sketch plan on xy { plan = rect(1 inch, 1 inch, center: [0, 0 inch], corner: 0.12 inch) }
+  nose = extrude(plan, long)
+  // why: this peg pushes into the hole in the bar's middle. Add a drop of glue
+  sketch peg_plan on nose.bottom { peg = circle(d: 0.19 inch, center: [0, 0 inch]) }
+  peg = extrude(peg_plan, 0.4 inch)
+  soft = fillet(edges(nose.top, nose.sides), 0.1 inch)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

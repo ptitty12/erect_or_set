@@ -1,0 +1,11 @@
+partdown 3
+part "Guitar cradle hand, top half" {
+  // The top half of the hand. It clamps over the steel fork
+  material "PETG"
+  color "#ffb347"
+  made by print(walls: 4, infill: 40)
+  or made by print, material "ABS"
+  body = import("guitar_cradle_hand_top.step")
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame print_bed = place(body.bottom, at: [0, 0])
+}

@@ -1,0 +1,79 @@
+Section,Item,Length (in),Qty,Cost ($),Note
+Cut list,"Post, 1 in T-slot (EX-1010)",77.25,6,,
+Cut list,"Bar, 1 in T-slot (EX-1010)",75,1,,
+Cut list,"Bar, 1 in T-slot (EX-1010)",65,1,,
+Cut list,"Post, 1 in T-slot (EX-1010)",53.25,1,,
+Cut list,"Bar, 1 in T-slot (EX-1010)",39,2,,
+Cut list,"Bar, 1 in T-slot (EX-1010)",36,1,,
+Cut list,"Bar, 1 in T-slot (EX-1010)",31,2,,
+Cut list,"Bar, 1 in T-slot (EX-1010)",25.5,7,,
+Cut list,"Bar, 1 in T-slot (EX-1010)",24.73,3,,
+Cut list,"Bar, 1 in T-slot (EX-1010)",24,1,,
+Cut list,"Bar, 1 in T-slot (EX-1010)",22,1,,
+Cut list,"Bar, 1 in T-slot (EX-1010)",21,1,,
+Cut list,"Bar, 1 in T-slot (EX-1010)",20.2,1,,
+Cut list,"Bar, 1 in T-slot (EX-1010)",14.25,7,,
+Cut list,"Bar, 1 in T-slot (EX-1010)",13.78,1,,
+Cut list,"Bar, 1 in T-slot (EX-1010)",12,8,,
+Cut list,"Bar, 1 in T-slot (EX-1010)",10.5,1,,
+Cut list,"Bar, 1 in T-slot (EX-1010)",10,3,,
+Cut list,"Bar, 1 in T-slot (EX-1010)",7,1,,
+Cut list,"Bar, 1 in T-slot (EX-1010)",5.75,1,,
+Cut list,"Bar, 1 in T-slot (EX-1010)",3,1,,
+Buy and make,"Corner bracket, 10 series, one hole a side",,45,,
+Buy and make,"Flat 90 degree plate, four holes",,24,,
+Buy and make,Small bracket for the desk tops,,12,,
+Buy and make,"Leveling foot, M6",,21,,
+Buy and make,"Anti-tip tether, with a screw into a stud",,5,,
+Buy and make,"Steel shelf, 36 x 12 in (Tri-Boro S1236)",,6,,
+Buy and make,"Fixed TV wall mount, rated for twice the TV",,1,,
+Buy and make,"Stainless pad eye, 3 x 1 in",,1,,
+Buy and make,"1/4-20 bolt with slide-in nut, for the made shelves, acrylic, cradle and rest",,30,,
+Buy and make,"Pot shelf, bent aluminum",,2,,
+Buy and make,"Display shelf, bent aluminum",,2,,
+Buy and make,"Acrylic panel, 31.5 x 8.5 in",,1,,
+Buy and make,"Pegboard, 33 x 13 in",,1,,
+Buy and make,"1/2 in conduit, 33 in",,1,,
+Buy and make,"Guitar cradle bracket, 3/16 in steel",,1,,
+Buy and make,"Guitar cradle fork, 3/16 in steel",,1,,
+Buy and make,"Hoop backboard, 1/2 in birch plywood",,1,,
+Buy and make,"Desk top, 3/4 in plywood",,2,,
+Buy and make,"Desk return, 3/4 in plywood",,1,,
+Buy and make,"Plywood sheet, 4 x 8 ft, 3/4 in, for all three desk tops",,1,,
+Buy and make,"Hidden end fastener, 10 series, with its counterbore",,15,,
+Buy and make,"End tapping, ordered with the bars",,12,,
+Buy and make,1/4-20 x 3/8 in flanged button head bolt with slide-in nut,,24,,
+Buy and make,1/4-20 x 1/2 in button head bolt with slide-in nut,,3,,
+Buy and make,1/4-20 x 1 1/4 in button head bolt with slide-in nut,,2,,
+Buy and make,1/4-20 x 1 3/4 in button head bolt with hex nut,,1,,
+Buy and make,"Compression spring, 1/2 in outside, 1 in long, 30 to 40 lb/in",,1,,
+Buy and make,M5 x 60 mm bolt with lock nut,,1,,
+Buy and make,"Mini hoop net, 12 loops",,1,,
+Buy and make,"Foam ball, 4 in",,1,,
+Buy and make,3/8-16 x 1 in hex bolt with nylon lock nut,,1,,
+Buy and make,10-32 x 5/8 in button head screw with lock nut,,1,,
+Buy and make,M3 x 16 mm self-tapping screw for plastic,,2,,
+Buy and make,"Self-stick cork sheet, 1/16 in",,1,,
+Buy and make,1/4-20 x 3/4 in button head bolt with slide-in nut and washer,,4,,
+Buy and make,"Hook-and-loop strap, 3/4 x 12 in",,1,,
+Buy and make,Keyed cable lock,,1,,
+Buy and make,Spare 1/4-20 slide-in nuts,,10,,
+Buy and make,Spray paint for metal,,1,,
+Buy and make,"Water-based wood finish, 1 qt",,1,,
+Buy and make,"Sandpaper, 120 and 220 grit",,,,
+Buy and make,"3D printed pieces: caps, bumpers, saddles and the hung pieces",,47,,
+Cost,Pot shelves,,,174.74,"2 at $86.13 each: SendCutSend's price for this shelf's file on December 29, 2026, at two pieces, in 0.090 in 5052, cut, deburred and bent four times. Shipping was free. Ten are $76.23 each. The 5.5 in hole is a guess for 6 in pots. Four bolts and nuts at $0.31."
+Cost,Display shelves,,,157.48,"2 at $77.50 each: SendCutSend's price for this shelf's file on December 29, 2026, at two pieces, in 0.090 in 5052, cut, deburred and bent four times. Shipping was free. Ten are $65.55 each. Its sizes are guesses. Four bolts and nuts at $0.31."
+Cost,Acrylic shelf,,,128.80,"Frame of two arms, two rails, six anchors and two brackets, $46.86. Panel $79.94: SendCutSend's price on December 29, 2026 in green 1/8 in acrylic. Their tints come only in 1/8 in; clear 0.214 in is $79.54. A 12 x 36 x 1/4 in clear sheet to cut at home was $41.95 at Home Depot. Pads $2, an estimate."
+Cost,"Pegboard, rail (estimate)",,,37.04,"A 33 x 13 in board from an $18 sheet of 1/4 in tempered pegboard, 33 in of a $5.99 stick of 1/2 in conduit, and $1 of filament for saddles, caps and arm noses: all three are estimates. One 10 in arm with its anchor and bracket, $8.97. Six screws with washers at $0.41, two saddle bolts at $0.31."
+Cost,Bought shelves and arms,,,173.36,"6 Tri-Boro S1236 steel flange shelves, 36 x 12 in, at $15.00 each, read December 29, 2026, with four bolts at $0.31. 8 arms of TNUTZ EX-1010, 12 in, at $0.26 an inch plus $0.50 a cut, each with a $2.95 hidden anchor and a $2.92 corner bracket. About $29 a shelf in place. No freight."
+Cost,"Posts, floor bars, rail",,,288.61,"TNUTZ EX-1010: 6 at 77.25 in, 1 at 53.25 in, 7 floor bars of 14.25 in and a 24 in rail to the last post, at $0.26 an inch plus $0.50 a cut. Two flat plates at $4.20 to a post, 4 corner brackets, and 14 leveling feet at $1.75 with a slot nut."
+Cost,Desk and plywood,,,268.43,"One 4x8 sheet of 3/4 in sanded plywood at $70.55 for all three tops, with about $2 of store cuts, an estimate. Bar: 1 at 65 in, 2 at 39 in, 2 at 25.5 in, 2 at 25.5 in, 3 at 24.725 in, 1 at 22 in. 7 flat plates, 10 corner brackets, 9 brackets to hold the tops, 4 feet."
+Cost,Desk return,,,78.89,"Its top comes out of the same plywood sheet, for about $1 more in cuts. Bar: 3 legs at 25.5 in, rails at 21, 20.2 and 13.78 in. 3 flat plates, 3 corner brackets, 3 small brackets under the top, and 3 feet with their taps."
+Cost,TV crossbar and mount,,,76.72,A $35 mount on a 75 in crossbar bolted across three posts with 7 corner brackets.
+Cost,"Tethers, pads (estimate)",,,30.45,"5 anti-tip tethers, about $2.50 each, not counting boards for posts that miss a stud: they are meant to stop the wall tipping if someone pulls or climbs on it. 7 padded bumpers, about $7. Filament for printed parts, about $5. All estimates. 17 end caps at $0.35."
+Cost,Guitar hanger (estimate),,,113.41,"Steel bracket about $32 and fork about $34, both modeled from shop prices at one piece. Bolts and cork $5.50, a can of spray paint $8, filament. Powder coat in its place adds about $22. Its rail: 36 in and 5.75 in of bar, 6 corner brackets and a cap, $29.73."
+Cost,Headphone perch,,,6.18,"Filament at $22.99 a kilogram plus a tenth for waste, and three bolts with nuts and washers. Printing at home, with no labor counted."
+Cost,Mini hoop (estimate),,,46.49,"Backboard about $20 in 1/2 in birch plywood, cut and finished. Filament. Bolts, spring, net and a foam ball about $12, mostly guesses. Its hanger: 10.5 in of bar, two corner brackets and a cap, $9.42."
+Cost,Padded rest (estimate),,,24.48,"7 in of bar with two corner brackets and a cap, $8.51. Four bolts with nuts and washers, $1.56. Steel eye about $4 plus its bolts, and a strap about $1.50, both guesses. Filament at $25 a kilogram, and about $33 for the soft pads. The cable lock is not in the price."
+Cost,"Total, before tax and most freight",,,1605.09,

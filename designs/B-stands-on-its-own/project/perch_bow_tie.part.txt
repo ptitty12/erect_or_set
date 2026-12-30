@@ -1,0 +1,11 @@
+partdown 3
+part "Headphone perch bow tie" {
+  // The cord winds behind it
+  material "PETG"
+  color "#e4572e"
+  made by print(walls: 3, infill: 40)
+  or made by print, material "PLA"
+  body = import("headphone_perch_bow_tie.step")
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame print_bed = place(body.front, at: [0, 0])
+}

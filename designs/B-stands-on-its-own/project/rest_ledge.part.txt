@@ -1,0 +1,27 @@
+partdown 3
+part "Rest ledge" {
+  // A shallow tray on a short bar. The bottom of what it holds stands in it
+  material "PETG"
+  color "#3f5a4d"
+  made by print(walls: 4, infill: 40)
+  or made by print, material "ABS"
+
+  param wide = 4.4 inch in 2.5..7 inch "Width"
+  // rough: nobody has measured what will stand here. Measure its bottom, front to back, and set this 1/2 in larger
+  param deep = 5.5 inch in 2.5..9 inch "Front to back"
+  param rim = 0.6 inch in 0.3..1.5 inch "Rim height"
+  let floor_t = 0.2 inch
+  let wall = 0.2 inch
+
+  sketch plan on xy { outline = rect(wide, deep, center: [0, -deep / 2], corner: 0.5 inch) }
+  tray = extrude(plan, floor_t + rim)
+  soft_rim = fillet(edges(tray.top, tray.sides), 0.08 inch)
+  sketch inside on xy(floor_t + rim) { pocket = rect(wide - 2 * wall, deep - 2 * wall, center: [0, -deep / 2], corner: 0.3 inch) }
+  pocket = cut(inside, depth: rim)
+  // Two bolts go down into the slot of the bar, under the pad
+  bolts = hole(pocket.floor, at: [[0, -1.2 inch], [0, -deep + 1.2 inch]], d: 0.28 inch)
+  frame bolt_seats = axis(bolts, at: pocket.floor)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame pad_seat = place(origin: [0, -deep / 2, floor_t], z: [0, 0, 1])
+  frame print_bed = place(tray.bottom, at: [0, 0])
+}

@@ -1,0 +1,12 @@
+partdown 3
+part "Hoop rim" {
+  // why: the rim tips on a spring, so a dunk is meant to bend it down instead of loading the post. Foam balls only, and nobody hangs on it
+  material "PETG"
+  color "#f0702a"
+  made by print(walls: 6, infill: 100)
+  or made by print, material "PLA"
+  body = import("mini_hoop_rim.step")
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame hinge = place(origin: [0, -1.268 inch, -2.126 inch], z: [1, 0, 0], x: [0, 1, 0])
+  frame print_bed = place(body.top, at: [0, 0])
+}

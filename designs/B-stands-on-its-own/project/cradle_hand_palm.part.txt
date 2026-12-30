@@ -1,0 +1,11 @@
+partdown 3
+part "Guitar cradle hand, palm half" {
+  // The lower half of the hand, with the thumb. Two small screws hold it to the top half
+  material "PETG"
+  color "#ffb347"
+  made by print(walls: 4, infill: 40)
+  or made by print, material "ABS"
+  body = import("guitar_cradle_hand_palm.step")
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame print_bed = place(body.top, at: [0, 0])
+}

@@ -1,0 +1,11 @@
+partdown 3
+part "Headphone perch face" {
+  // Pushes on to cover the bolts
+  material "PETG"
+  color "#ffe3b8"
+  made by print(walls: 3, infill: 40)
+  or made by print, material "PLA"
+  body = import("headphone_perch_face_awake.step")
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame print_bed = place(body.back, at: [0, 0])
+}

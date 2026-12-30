@@ -1,0 +1,10 @@
+partdown 3
+part "Hoop backboard" {
+  // 1/2 in plywood. Two bolts go through the mount and this board into the post
+  material "Birch plywood" (density: 42 lb/ft3, modulus: 1300000 psi, yield: 3500 psi, ultimate: 5000 psi)
+  color "#d9b98a"
+  made by laser
+  or made by cnc_router
+  body = import("mini_hoop_backboard.step")
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

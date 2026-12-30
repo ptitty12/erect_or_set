@@ -1,0 +1,12 @@
+partdown 3
+part "Hoop mount" {
+  // Holds the hinge bolt and the spring bolt
+  material "PETG"
+  color "#33363b"
+  made by print(walls: 4, infill: 50)
+  or made by print, material "PLA"
+  body = import("mini_hoop_mount.step")
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame hinge = place(origin: [0, -1.268 inch, -2.126 inch], z: [1, 0, 0], x: [0, 1, 0])
+  frame print_bed = place(body.back, at: [0, 0])
+}

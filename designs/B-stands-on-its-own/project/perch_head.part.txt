@@ -1,0 +1,11 @@
+partdown 3
+part "Headphone perch head" {
+  // The headband sits in the groove on top. Two bolts behind the face hold it to the post
+  material "PETG"
+  color "#4cb5ab"
+  made by print(walls: 3, infill: 40)
+  or made by print, material "PLA"
+  body = import("headphone_perch_head.step")
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame print_bed = place(body.back, at: [0, 0])
+}

@@ -1,0 +1,19 @@
+partdown 3
+part "Desk return" {
+  // The short top that turns the corner under the first window. Plain plywood, cut by the store from the same 4 x 8 ft sheet as the other two
+  material "Sanded plywood" (density: 34 lb/ft3, modulus: 1200000 psi, yield: 3000 psi, ultimate: 4500 psi)
+  color "#d8b98c"
+  made by saw
+  or made by cnc_router
+
+  param wide = 25 inch in 20..30 inch "Width"
+  param depth = 22.7 inch in 18..40 inch "Length"
+  param thick = 0.75 inch in 0.5..2 inch "Thickness"
+  // why: one corner is cut away so the return fits around the front corner of the main top
+  param notch = 16.75 inch in 10..40 inch "Front side, up to the notch"
+  param step = 16.55 inch in 5..24 inch "Back side, up to the notch"
+
+  sketch plan on xy { outline = polygon([[0, 0], [wide, 0], [wide, notch], [step, notch], [step, depth], [0, depth]], corner: 0.25 inch) }
+  board = extrude(plan, thick)
+  frame under = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

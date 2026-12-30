@@ -1,0 +1,19 @@
+partdown 3
+part "Rail end cap" {
+  material "PETG"
+  color "#d9dcdd"
+  made by print(walls: 3, infill: 30)
+  or made by print, material "TPU"
+
+  // why: covers the sharp cut end of the conduit. Its rim is wider than the saddle's cradle, which is meant to stop the rail sliding out endways
+  param rim = 0.95 inch in 0.8..1.5 inch "Rim"
+  param thick = 0.14 inch in 0.08..0.3 inch "Rim thickness"
+  // rough: shown loose in the 0.622 in bore. Print one, then size it to a push fit
+  param plug = 0.58 inch in 0.5..0.7 inch "Plug"
+  sketch rim_plan on xy { rim_disc = circle(d: rim, center: [0, 0 inch]) }
+  cap = extrude(rim_plan, thick)
+  sketch plug_plan on cap.bottom { plug_disc = circle(d: plug, center: [0, 0 inch]) }
+  stem = extrude(plug_plan, 0.5 inch)
+  soft = fillet(edges(cap.top, cap.sides), 0.06 inch)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

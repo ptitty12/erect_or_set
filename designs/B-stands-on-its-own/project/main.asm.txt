@@ -2,8 +2,8 @@ partdown 3
 assembly "Shelving B: stands on its own" {
   // The main wall is the back wall, and the windows are on the left. Everything is measured from that corner.
   // why: the column in the corner sticks out about this far along the main wall. Measure yours
-  param column = 16.6 inch in 0..36 inch "Corner column"
-  // why: slide the whole run until every post sits on the middle of a stud
+  param column = 17.5 inch in 0..36 inch "Corner column"
+  // why: the shelves set the post spacing, so with studs 16 in apart at most three of the five tethered posts can meet one. The others need a board across two or more studs
   param first = 22 inch in 1..60 inch "First post"
   param bay = 32 inch in 16..36 inch "Post to post"
   param screen = 49 inch in 44..60 inch "Middle of the TV"
@@ -13,7 +13,9 @@ assembly "Shelving B: stands on its own" {
   joint over_desk_fix = fixed(over_desk_at, over_desk.first, same_way: true)
   // why: the bays by the TV are wider, for the bought 36 in shelf
   param wide = 37 inch in 16..40 inch "Post to post by the TV"
-  use media = assembly("media_wall.asm", bay: wide, tv_bar: screen + 4 inch)
+  // why: the last post stands about 2 in short of the hallway. Measure the wall before you place it
+  param last = 25 inch in 16..37 inch "Last bay, by the hallway"
+  use media = assembly("media_wall.asm", bay: wide, last: last, tv_bar: screen + 4 inch)
   frame media_at = place(origin: [first + 2 * bay, 0, 0], z: [0, 0, 1])
   joint media_fix = fixed(media_at, media.first, same_way: true)
   use desk = assembly("desk.asm", start: column + 0.6 inch, first: first, bay: bay)
@@ -23,4 +25,8 @@ assembly "Shelving B: stands on its own" {
   use tv_mount = part("tv_mount.part")
   frame tv_mount_at = place(origin: [first + 2 * bay + wide, -2.7 inch, screen], z: [0, 0, 1])
   joint tv_mount_fix = fixed(tv_mount_at, tv_mount.middle, same_way: true)
+  // Guitar, headphones, hoop and padded rest, on the posts right of the TV
+  use extras = assembly("extras.asm", wide: wide, last: last)
+  frame extras_at = place(origin: [first + 2 * bay + 2 * wide, 0, 0], z: [0, 0, 1])
+  joint extras_fix = fixed(extras_at, extras.first, same_way: true)
 }

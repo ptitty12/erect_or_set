@@ -1,0 +1,21 @@
+partdown 3
+part "Acrylic shelf panel" {
+  material "acrylic" (density: 0.043 lb/in3, modulus: 420000 psi, ultimate: 10000 psi)
+  // rough: a placeholder tint until the sheet is picked
+  color "#7aa9b8"
+  made by laser
+  or made by cnc_router
+  or made by saw
+
+  // why: the opening between the two arms and the two rails, plus the edge that goes into each slot
+  param width = 31.5 inch in 14..40 inch "Width"
+  param depth = 8.5 inch in 4..14 inch "Depth"
+  // rough: 6 mm cast sheet. Sheet sold as 1/4 in runs from 0.22 to 0.25 in and the slot in the bar is about 0.256 in wide, so measure the sheet before you order the cut
+  param sheet = 0.236 inch in 0.11..0.25 inch "Thickness"
+  // why: the corners are cut off so they clear the fasteners that join the rails to the arms
+  param corner = 0.5 inch in 0.25..1 inch "Corner cut"
+  // why: no holes. All four edges sit about 1/4 in deep in the slots of the frame, which is what holds the panel. Have the shop flame-polish or break the edges
+  sketch plan on xy(-sheet / 2) { outline = polygon([[-width / 2 + corner, -depth / 2], [width / 2 - corner, -depth / 2], [width / 2, -depth / 2 + corner], [width / 2, depth / 2 - corner], [width / 2 - corner, depth / 2], [-width / 2 + corner, depth / 2], [-width / 2, depth / 2 - corner], [-width / 2, -depth / 2 + corner]]) }
+  panel = extrude(plan, sheet)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

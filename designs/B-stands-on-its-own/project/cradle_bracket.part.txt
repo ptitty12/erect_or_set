@@ -1,0 +1,10 @@
+partdown 3
+part "Guitar cradle bracket" {
+  // Bolts to the side slot of the short hanger bar. The hand turns on the bolt through its front
+  material "Mild steel" (density: 0.284 lb/in3, modulus: 29000000 psi, yield: 36000 psi, ultimate: 58000 psi)
+  color "#2b2d31"
+  made by laser then bend then coat
+  or made by waterjet then bend then coat
+  body = import("guitar_cradle_bracket.step")
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}
