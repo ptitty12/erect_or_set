@@ -4,35 +4,35 @@ assembly "Shelves over the desk" {
   param bay = 32 inch in 16..36 inch "Post to post"
   // why: the posts stand on the floor, just clear of the baseboard. Measure yours
   param off = 0.7 inch in 0.5..1.5 inch "Posts off the wall"
-  param tall = 77.25 inch in 48..95 inch "Post length"
+  param tall = 77 inch in 48..95 inch "Post length"
   param row_1 = 46 inch in 40..54 inch "Low row"
   // why: the tops of the three middle arms. A record on the display shelf below lifts out under them, and the pots above hang clear of a spool
-  param row_2 = 60.5 inch in 56..66 inch "Top of the middle arms"
+  param row_2 = 59.5 inch in 56..66 inch "Top of the middle arms"
   // why: the spools hang about as far from the wall as the pots above them
   param spool = 5.75 inch in 4..8 inch "Spool rail from the wall"
   // why: above the desk top, and below the side panels of the display shelf
   param peg = 31.5 inch in 30..33 inch "Bottom of the pegboard"
   // why: about as high as you can reach over the desk, so keep light things here
-  param row_3 = 72 inch in 62..80 inch "Top row"
+  param row_3 = 71.5 inch in 62..80 inch "Top row"
   let foot = 1.75 inch
   let front = off + 1 inch
   // why: each post stands on a foot bar and leans on the wall through a padded bumper, so no screw carries any weight
-  // why: the foot bars are 14.25 in long, the shortest that puts the middle of the front foot at or past the front of the deepest shelf
-  // why: the posts stop 1 in above the side panels of the top row. A rail across their tops holds the three together, before there are any shelves to do it. Two tethers bolt to the rail and slide along it to meet a stud. They are meant to stop the wall tipping
+  // why: the foot bars are 15 in long, so the middle of the front foot is just past the front of the deepest shelf
+  // why: the posts stop 1 1/4 in above the side panels of the top row. A rail across their tops holds the three together, before there are any shelves to do it. Two tethers bolt to the rail and slide along it to meet a stud. They are meant to stop the wall tipping
   use post_1 = part("post.part", length: tall)
   frame post_1_at = place(origin: [0 inch, -off - 0.5 inch, foot], z: [0, 0, 1])
   joint post_1_fix = fixed(post_1_at, post_1.foot, same_way: true)
-  use foot_bar_1 = part("bar.part", length: 14.25 inch)
+  use foot_bar_1 = part("bar.part", length: 15 inch)
   frame foot_bar_1_at = place(origin: [0 inch, -off, foot - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
   joint foot_bar_1_fix = fixed(foot_bar_1_at, foot_bar_1.foot, same_way: true)
   use foot_bar_1_tip = part("end_cap.part")
-  frame foot_bar_1_tip_at = place(origin: [0 inch, -off - 14.25 inch, foot - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
+  frame foot_bar_1_tip_at = place(origin: [0 inch, -off - 15 inch, foot - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
   joint foot_bar_1_tip_fix = fixed(foot_bar_1_tip_at, foot_bar_1_tip.seat, same_way: true)
   use foot_1_back = part("foot.part", tall: 0.75 inch, stud: 0.3 inch)
   frame foot_1_back_at = place(origin: [0 inch, -off - 1.5 inch, foot - 1 inch], z: [0, 0, 1])
   joint foot_1_back_fix = fixed(foot_1_back_at, foot_1_back.head, same_way: true)
   use foot_1_front = part("foot.part", tall: 0.75 inch, stud: 0.3 inch)
-  frame foot_1_front_at = place(origin: [0 inch, -off - 13.25 inch, foot - 1 inch], z: [0, 0, 1])
+  frame foot_1_front_at = place(origin: [0 inch, -off - 14 inch, foot - 1 inch], z: [0, 0, 1])
   joint foot_1_front_fix = fixed(foot_1_front_at, foot_1_front.head, same_way: true)
   use foot_plate_1_a = part("corner_plate.part")
   frame foot_plate_1_a_at = place(origin: [0 inch + 0.5 inch, -off, foot - 1 inch], z: [1, 0, 0], x: [0, -1, 0])
@@ -46,17 +46,17 @@ assembly "Shelves over the desk" {
   use post_2 = part("post.part", length: tall)
   frame post_2_at = place(origin: [bay, -off - 0.5 inch, foot], z: [0, 0, 1])
   joint post_2_fix = fixed(post_2_at, post_2.foot, same_way: true)
-  use foot_bar_2 = part("bar.part", length: 14.25 inch)
+  use foot_bar_2 = part("bar.part", length: 15 inch)
   frame foot_bar_2_at = place(origin: [bay, -off, foot - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
   joint foot_bar_2_fix = fixed(foot_bar_2_at, foot_bar_2.foot, same_way: true)
   use foot_bar_2_tip = part("end_cap.part")
-  frame foot_bar_2_tip_at = place(origin: [bay, -off - 14.25 inch, foot - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
+  frame foot_bar_2_tip_at = place(origin: [bay, -off - 15 inch, foot - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
   joint foot_bar_2_tip_fix = fixed(foot_bar_2_tip_at, foot_bar_2_tip.seat, same_way: true)
   use foot_2_back = part("foot.part", tall: 0.75 inch, stud: 0.3 inch)
   frame foot_2_back_at = place(origin: [bay, -off - 1.5 inch, foot - 1 inch], z: [0, 0, 1])
   joint foot_2_back_fix = fixed(foot_2_back_at, foot_2_back.head, same_way: true)
   use foot_2_front = part("foot.part", tall: 0.75 inch, stud: 0.3 inch)
-  frame foot_2_front_at = place(origin: [bay, -off - 13.25 inch, foot - 1 inch], z: [0, 0, 1])
+  frame foot_2_front_at = place(origin: [bay, -off - 14 inch, foot - 1 inch], z: [0, 0, 1])
   joint foot_2_front_fix = fixed(foot_2_front_at, foot_2_front.head, same_way: true)
   use foot_plate_2_a = part("corner_plate.part")
   frame foot_plate_2_a_at = place(origin: [bay + 0.5 inch, -off, foot - 1 inch], z: [1, 0, 0], x: [0, -1, 0])
@@ -70,17 +70,17 @@ assembly "Shelves over the desk" {
   use post_3 = part("post.part", length: tall)
   frame post_3_at = place(origin: [2 * bay, -off - 0.5 inch, foot], z: [0, 0, 1])
   joint post_3_fix = fixed(post_3_at, post_3.foot, same_way: true)
-  use foot_bar_3 = part("bar.part", length: 14.25 inch)
+  use foot_bar_3 = part("bar.part", length: 15 inch)
   frame foot_bar_3_at = place(origin: [2 * bay, -off, foot - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
   joint foot_bar_3_fix = fixed(foot_bar_3_at, foot_bar_3.foot, same_way: true)
   use foot_bar_3_tip = part("end_cap.part")
-  frame foot_bar_3_tip_at = place(origin: [2 * bay, -off - 14.25 inch, foot - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
+  frame foot_bar_3_tip_at = place(origin: [2 * bay, -off - 15 inch, foot - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
   joint foot_bar_3_tip_fix = fixed(foot_bar_3_tip_at, foot_bar_3_tip.seat, same_way: true)
   use foot_3_back = part("foot.part", tall: 0.75 inch, stud: 0.3 inch)
   frame foot_3_back_at = place(origin: [2 * bay, -off - 1.5 inch, foot - 1 inch], z: [0, 0, 1])
   joint foot_3_back_fix = fixed(foot_3_back_at, foot_3_back.head, same_way: true)
   use foot_3_front = part("foot.part", tall: 0.75 inch, stud: 0.3 inch)
-  frame foot_3_front_at = place(origin: [2 * bay, -off - 13.25 inch, foot - 1 inch], z: [0, 0, 1])
+  frame foot_3_front_at = place(origin: [2 * bay, -off - 14 inch, foot - 1 inch], z: [0, 0, 1])
   joint foot_3_front_fix = fixed(foot_3_front_at, foot_3_front.head, same_way: true)
   use foot_plate_3_a = part("corner_plate.part")
   frame foot_plate_3_a_at = place(origin: [2 * bay + 0.5 inch, -off, foot - 1 inch], z: [1, 0, 0], x: [0, -1, 0])
@@ -157,43 +157,72 @@ assembly "Shelves over the desk" {
   use high_b_right_bolts = part("bolt.part", grip: 0.238 inch, washer: 0.05 inch, copies: 2)
   joint high_b_right_bolts_fix = fixed(high_b.right_bolts, high_b_right_bolts.seat, same_way: true)
   // why: three arms at one height carry the middle row. They join the posts as the low shelf arms do, with a hidden fastener and a bracket underneath. Each tip is at head height, so it has a soft printed nose
-  use mid_1 = part("bar.part", length: 10 inch)
+  use mid_1 = part("bar.part", length: 12 inch)
   frame mid_1_at = place(origin: [0 inch, -front, row_2 - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
   joint mid_1_fix = fixed(mid_1_at, mid_1.foot, same_way: true)
   use mid_1_under = part("corner_bracket.part")
   frame mid_1_under_at = place(origin: [0 inch, -front, row_2 - 1 inch], z: [0, 0, -1], x: [1, 0, 0])
   joint mid_1_under_fix = fixed(mid_1_under_at, mid_1_under.seat, same_way: true)
   use mid_1_nose = part("arm_nose.part")
-  frame mid_1_nose_at = place(origin: [0 inch, -front - 10 inch, row_2 - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
+  frame mid_1_nose_at = place(origin: [0 inch, -front - 12 inch, row_2 - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
   joint mid_1_nose_fix = fixed(mid_1_nose_at, mid_1_nose.seat, same_way: true)
-  use mid_2 = part("bar.part", length: 10 inch)
+  use mid_2 = part("bar.part", length: 12 inch)
   frame mid_2_at = place(origin: [bay, -front, row_2 - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
   joint mid_2_fix = fixed(mid_2_at, mid_2.foot, same_way: true)
   use mid_2_under = part("corner_bracket.part")
   frame mid_2_under_at = place(origin: [bay, -front, row_2 - 1 inch], z: [0, 0, -1], x: [1, 0, 0])
   joint mid_2_under_fix = fixed(mid_2_under_at, mid_2_under.seat, same_way: true)
   use mid_2_nose = part("arm_nose.part")
-  frame mid_2_nose_at = place(origin: [bay, -front - 10 inch, row_2 - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
+  frame mid_2_nose_at = place(origin: [bay, -front - 12 inch, row_2 - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
   joint mid_2_nose_fix = fixed(mid_2_nose_at, mid_2_nose.seat, same_way: true)
-  use mid_3 = part("bar.part", length: 10 inch)
+  use mid_3 = part("bar.part", length: 12 inch)
   frame mid_3_at = place(origin: [2 * bay, -front, row_2 - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
   joint mid_3_fix = fixed(mid_3_at, mid_3.foot, same_way: true)
   use mid_3_under = part("corner_bracket.part")
   frame mid_3_under_at = place(origin: [2 * bay, -front, row_2 - 1 inch], z: [0, 0, -1], x: [1, 0, 0])
   joint mid_3_under_fix = fixed(mid_3_under_at, mid_3_under.seat, same_way: true)
   use mid_3_nose = part("arm_nose.part")
-  frame mid_3_nose_at = place(origin: [2 * bay, -front - 10 inch, row_2 - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
+  frame mid_3_nose_at = place(origin: [2 * bay, -front - 12 inch, row_2 - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
   joint mid_3_nose_fix = fixed(mid_3_nose_at, mid_3_nose.seat, same_way: true)
-  // why: a rail at the back and a rail at the front close the first bay into a frame. Their ends join the arms with hidden fasteners, which keeps the inner slots free for the panel
-  use rail_back = part("bar.part", length: bay - 1 inch)
-  frame rail_back_at = place(origin: [0.5 inch, -front - 0.5 inch, row_2 - 0.5 inch], z: [1, 0, 0], x: [0, 1, 0])
+  // why: two rails lie across the first two arms, one at the back and one flush with the tips. They run past the arms, so they can be the same 36 in bar as the guitar rail, and a bracket at each crossing holds them. Nothing here needs a hidden fastener
+  // why: they sit 1 in toward the right, clear of the corner column
+  let across = -1 inch
+  let on_top = row_2 + 0.5 inch
+  use rail_back = part("bar.part", length: 36 inch)
+  frame rail_back_at = place(origin: [across, -front - 0.5 inch, on_top], z: [1, 0, 0], x: [0, 1, 0])
   joint rail_back_fix = fixed(rail_back_at, rail_back.foot, same_way: true)
-  use rail_front = part("bar.part", length: bay - 1 inch)
-  frame rail_front_at = place(origin: [0.5 inch, -front - 9.5 inch, row_2 - 0.5 inch], z: [1, 0, 0], x: [0, 1, 0])
+  use rail_front = part("bar.part", length: 36 inch)
+  frame rail_front_at = place(origin: [across, -front - 11.5 inch, on_top], z: [1, 0, 0], x: [0, 1, 0])
   joint rail_front_fix = fixed(rail_front_at, rail_front.foot, same_way: true)
-  // why: the acrylic panel has no holes. Its four edges sit 1/4 in deep in the slots of the two arms and the two rails, so slide it in before the last rail goes on. For light things only
-  use acrylic = part("acrylic_panel.part", width: bay - 0.5 inch)
-  frame acrylic_at = place(origin: [0.5 * bay, -front - 5 inch, row_2 - 0.5 inch], z: [0, 0, 1])
+  use rail_back_1 = part("corner_bracket.part")
+  frame rail_back_1_at = place(origin: [0 inch, -front - 1 inch, row_2], z: [0, 0, 1], x: [-1, 0, 0])
+  joint rail_back_1_fix = fixed(rail_back_1_at, rail_back_1.seat, same_way: true)
+  use rail_back_2 = part("corner_bracket.part")
+  frame rail_back_2_at = place(origin: [bay, -front - 1 inch, row_2], z: [0, 0, 1], x: [-1, 0, 0])
+  joint rail_back_2_fix = fixed(rail_back_2_at, rail_back_2.seat, same_way: true)
+  use rail_front_1 = part("corner_bracket.part")
+  frame rail_front_1_at = place(origin: [0 inch, -front - 11 inch, row_2], z: [0, 0, 1], x: [1, 0, 0])
+  joint rail_front_1_fix = fixed(rail_front_1_at, rail_front_1.seat, same_way: true)
+  use rail_front_2 = part("corner_bracket.part")
+  frame rail_front_2_at = place(origin: [bay, -front - 11 inch, row_2], z: [0, 0, 1], x: [1, 0, 0])
+  joint rail_front_2_fix = fixed(rail_front_2_at, rail_front_2.seat, same_way: true)
+  use rail_back_left_cap = part("end_cap.part")
+  frame rail_back_left_cap_at = place(origin: [across, -front - 0.5 inch, on_top], z: [-1, 0, 0], x: [0, 1, 0])
+  joint rail_back_left_cap_fix = fixed(rail_back_left_cap_at, rail_back_left_cap.seat, same_way: true)
+  use rail_back_right_cap = part("end_cap.part")
+  frame rail_back_right_cap_at = place(origin: [across + 36 inch, -front - 0.5 inch, on_top], z: [1, 0, 0], x: [0, 1, 0])
+  joint rail_back_right_cap_fix = fixed(rail_back_right_cap_at, rail_back_right_cap.seat, same_way: true)
+  // why: the front rail's ends are at head height over the desk, so they have soft noses too
+  use rail_front_left_nose = part("arm_nose.part")
+  frame rail_front_left_nose_at = place(origin: [across, -front - 11.5 inch, on_top], z: [-1, 0, 0], x: [0, 1, 0])
+  joint rail_front_left_nose_fix = fixed(rail_front_left_nose_at, rail_front_left_nose.seat, same_way: true)
+  use rail_front_right_nose = part("arm_nose.part")
+  frame rail_front_right_nose_at = place(origin: [across + 36 inch, -front - 11.5 inch, on_top], z: [1, 0, 0], x: [0, 1, 0])
+  joint rail_front_right_nose_fix = fixed(rail_front_right_nose_at, rail_front_right_nose.seat, same_way: true)
+  // why: the acrylic panel has no holes. Its long edges sit 1/4 in deep in the slots of the two rails, and the brackets at its ends are meant to keep it from sliding out sideways, so it goes in before the front rail goes on. For light things only
+  // why: it sits a little left of center, clear of the cap on the filament rail
+  use acrylic = part("acrylic_panel.part", width: bay - 1.4 inch)
+  frame acrylic_at = place(origin: [0.5 * bay - 0.1 inch, -front - 6 inch, on_top], z: [0, 0, 1])
   joint acrylic_fix = fixed(acrylic_at, acrylic.seat, same_way: true)
   // why: the spool rail lies in two open saddles, one bolted to the top slot of each arm of the second bay, so it lifts out by hand to add a spool
   use saddle_1 = part("saddle.part")

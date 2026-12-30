@@ -6,21 +6,22 @@ A free-standing shelving wall with a corner desk, built from 1 in T-slot aluminu
 
 ![Design B in the room](designs/B-stands-on-its-own/room.png)
 
-## Where it stands (December 29, 2026)
+## Where it stands (December 30, 2026)
 
-Design B is the one going forward. It costs about **$1,688** with the desk elbow, or $1,608 without, before sales tax and most freight.
+Design B is the one going forward. It costs about **$1,713**, before sales tax and most freight.
 
 | Where | Height | What | Count | Each |
 |---|---|---|---|---|
-| Over the desk | 72 in | Pot shelf, three 5.5 in holes | 2 | $86.13 |
+| Over the desk | 71.5 in | Pot shelf, three 5.5 in holes | 2 | $86.13 |
 | Over the desk | 59 in | Tinted acrylic shelf in a T-slot frame | 1 | $128.80 |
 | Over the desk | 59 in and below | Filament rail with a pegboard under it | 1 | $37 |
 | Over the desk | 46 in | Display shelf, 15 degree lean | 2 | $77.50 |
 | Around the TV | 8 and 24 in | Tri-Boro S1236 steel shelf, 36 x 12 in, bought | 6 | $15.00 |
 | Right of the TV | 57 to 77 in | Guitar cradle, headphone perch, mini hoop, padded rest | 1 of each | $113, $6, $46, $24 |
 
-- **Seven posts** fill the main wall. The one behind the TV is short, and the rest stand about 79 in tall.
-- **What to order first:** [`order-list.csv`](designs/B-stands-on-its-own/order-list.csv) splits the skeleton (Now, about $1,176) from the laser-cut parts (Later, about $512).
+- **Seven posts** fill the main wall. The one behind the TV is 65 in long, and shows a few inches above the screen. The rest are 77 in.
+- **Seven bar lengths:** all 53 bars are 77, 65, 36, 26, 15, 12 or 6 in, cut square. Where a bar could run past a joint, it does, so nothing needs an odd length.
+- **What to order first:** [`order-list.csv`](designs/B-stands-on-its-own/order-list.csv) splits the skeleton (Now, about $1,193) from the laser-cut parts (Later, about $520).
 - **The desk** has a main top, an elbow into the room, and a short return under the first window.
 - **Made shelves:** SendCutSend's online prices at two pieces, in 0.090 in 5052 aluminum, deburred and bent, with free shipping. They are not a formal quote.
 
@@ -56,7 +57,9 @@ Every part, bar length and cost is in [`bom.csv`](designs/B-stands-on-its-own/bo
 
 - **Records are a tight fit** on the 46 in row. Lifting one over the lip leaves about 0.2 in under the shelf above.
 - **The TV mount must be a fixed one.** A swing-arm mount would put the TV's weight in front of the feet.
-- **The floor bars** stick out about 1.1 in past the low shelves, at toe height.
+- **The floor bars** stick out about 1.9 in past the low shelves, at toe height.
+- **The acrylic shelf rails** run about 1.5 in past their arms, near head height over the desk. The front ends have soft printed tips.
+- **The window corner of the desk** takes about 100 lb at its free corner by calculation. Do not sit or lean hard there.
 
 ## Folders
 
@@ -71,7 +74,7 @@ Every part, bar length and cost is in [`bom.csv`](designs/B-stands-on-its-own/bo
 | Design | Cost | Idea |
 |---|---|---|
 | A, bare bones | about $752 | Cheapest: plywood boards on T-slot |
-| **B, stands on its own** | about $1,688 | Free-standing, with mixed shelf types |
+| **B, stands on its own** | about $1,713 | Free-standing, with mixed shelf types |
 | C, folded steel mix | about $1,535 | Folded galvanized shelves |
 | D, showpiece | about $2,193 | Best looking: folded aluminum |
 

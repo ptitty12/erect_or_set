@@ -3,8 +3,8 @@ assembly "Hung on the open posts" {
   // A guitar cradle, a headphone perch, a mini hoop and a padded rest, on the posts right of the TV
   param off = 0.7 inch in 0.5..1.5 inch "Posts off the wall"
   param wide = 37 inch in 16..40 inch "First bay"
-  param last = 25 inch in 16..37 inch "Last bay"
-  param tie = 77 inch in 60..95 inch "Rail over the last bay"
+  param last = 27 inch in 16..37 inch "Last bay"
+  param tie = 76.25 inch in 60..95 inch "Rail over the last bay"
   let front = off + 1 inch
   frame first = place(origin: [0, 0, 0], z: [0, 0, 1])
 
@@ -36,8 +36,8 @@ assembly "Hung on the open posts" {
   use rail_tether_b = part("tether.part")
   frame rail_tether_b_at = place(origin: [stud_b, 0, rail + 0.5 inch], z: [0, 0, 1])
   joint rail_tether_b_fix = fixed(rail_tether_b_at, rail_tether_b.seat, same_way: true)
-  use guitar_bar = part("bar.part", length: 5.75 inch)
-  frame guitar_bar_at = place(origin: [wide / 2, -off - 0.5 inch, rail - 0.5 inch - 5.75 inch], z: [0, 0, 1])
+  use guitar_bar = part("bar.part", length: 6 inch)
+  frame guitar_bar_at = place(origin: [wide / 2, -off - 0.5 inch, rail - 0.5 inch - 6 inch], z: [0, 0, 1])
   joint guitar_bar_fix = fixed(guitar_bar_at, guitar_bar.foot, same_way: true)
   use guitar_bar_left = part("corner_bracket.part")
   frame guitar_bar_left_at = place(origin: [wide / 2 - 0.5 inch, -off - 0.5 inch, rail - 0.5 inch], z: [-1, 0, 0], x: [0, 1, 0])
@@ -46,7 +46,7 @@ assembly "Hung on the open posts" {
   frame guitar_bar_right_at = place(origin: [wide / 2 + 0.5 inch, -off - 0.5 inch, rail - 0.5 inch], z: [1, 0, 0], x: [0, -1, 0])
   joint guitar_bar_right_fix = fixed(guitar_bar_right_at, guitar_bar_right.seat, same_way: true)
   use guitar_bar_cap = part("end_cap.part")
-  frame guitar_bar_cap_at = place(origin: [wide / 2, -off - 0.5 inch, rail - 0.5 inch - 5.75 inch], z: [0, 0, -1])
+  frame guitar_bar_cap_at = place(origin: [wide / 2, -off - 0.5 inch, rail - 0.5 inch - 6 inch], z: [0, 0, -1])
   joint guitar_bar_cap_fix = fixed(guitar_bar_cap_at, guitar_bar_cap.seat, same_way: true)
   // rough: drawn for a small steel-string guitar up to about 37 in long and 14.5 in wide. Measure the neck at the nut: the fork's gap is 2.06 in
   let cradle_at = rail - 4.5 inch
@@ -88,11 +88,11 @@ assembly "Hung on the open posts" {
   joint perch_knot_fix = fixed(perch_knot_at, perch_knot.seat, same_way: true)
 
   // Hoop: in the middle of the last bay, on a short bar under the top rail
-  // why: this keeps the rim about 11 in short of the hallway, and well away from the TV, the guitar and the rest
+  // why: this keeps the rim about 12 in short of the hallway, and well away from the TV, the guitar and the rest
   let hoop_x = wide + last / 2
   let hoop_at = tie - 6.5 inch
-  use hoop_bar = part("bar.part", length: 10.5 inch)
-  frame hoop_bar_at = place(origin: [hoop_x, -off - 0.5 inch, tie - 0.5 inch - 10.5 inch], z: [0, 0, 1])
+  use hoop_bar = part("bar.part", length: 12 inch)
+  frame hoop_bar_at = place(origin: [hoop_x, -off - 0.5 inch, tie - 0.5 inch - 12 inch], z: [0, 0, 1])
   joint hoop_bar_fix = fixed(hoop_bar_at, hoop_bar.foot, same_way: true)
   use hoop_bar_left = part("corner_bracket.part")
   frame hoop_bar_left_at = place(origin: [hoop_x - 0.5 inch, -off - 0.5 inch, tie - 0.5 inch], z: [-1, 0, 0], x: [0, 1, 0])
@@ -101,7 +101,7 @@ assembly "Hung on the open posts" {
   frame hoop_bar_right_at = place(origin: [hoop_x + 0.5 inch, -off - 0.5 inch, tie - 0.5 inch], z: [1, 0, 0], x: [0, -1, 0])
   joint hoop_bar_right_fix = fixed(hoop_bar_right_at, hoop_bar_right.seat, same_way: true)
   use hoop_bar_cap = part("end_cap.part")
-  frame hoop_bar_cap_at = place(origin: [hoop_x, -off - 0.5 inch, tie - 0.5 inch - 10.5 inch], z: [0, 0, -1])
+  frame hoop_bar_cap_at = place(origin: [hoop_x, -off - 0.5 inch, tie - 0.5 inch - 12 inch], z: [0, 0, -1])
   joint hoop_bar_cap_fix = fixed(hoop_bar_cap_at, hoop_bar_cap.seat, same_way: true)
   use hoop_board = part("hoop_board.part")
   frame hoop_board_at = place(origin: [hoop_x, -front, hoop_at], z: [0, 0, 1])
@@ -116,7 +116,7 @@ assembly "Hung on the open posts" {
   // why: the ledge sits above the TV crossbar. A child can still climb the low shelves beside it, so it is not out of reach
   param ledge = 57 inch in 30..70 inch "Rest ledge"
   param hook = 73 inch in 45..76 inch "Rest hook"
-  use ledge_arm = part("bar.part", length: 7 inch)
+  use ledge_arm = part("bar.part", length: 6 inch)
   frame ledge_arm_at = place(origin: [0, -front, ledge - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
   joint ledge_arm_fix = fixed(ledge_arm_at, ledge_arm.foot, same_way: true)
   use ledge_under = part("corner_bracket.part")
@@ -126,10 +126,11 @@ assembly "Hung on the open posts" {
   frame ledge_over_at = place(origin: [0, -front, ledge], z: [0, 0, 1], x: [-1, 0, 0])
   joint ledge_over_fix = fixed(ledge_over_at, ledge_over.seat, same_way: true)
   use ledge_tip = part("end_cap.part")
-  frame ledge_tip_at = place(origin: [0, -front - 7 inch, ledge - 0.5 inch], z: [0, -1, 0])
+  frame ledge_tip_at = place(origin: [0, -front - 6 inch, ledge - 0.5 inch], z: [0, -1, 0])
   joint ledge_tip_fix = fixed(ledge_tip_at, ledge_tip.seat, same_way: true)
+  // why: the tray sits close to the bracket behind it, so its front bolt still has bar all around its nut
   use rest_ledge = part("rest_ledge.part")
-  frame rest_ledge_at = place(origin: [0, -front - 1.4 inch, ledge], z: [0, 0, 1])
+  frame rest_ledge_at = place(origin: [0, -front - 1.1 inch, ledge], z: [0, 0, 1])
   joint rest_ledge_fix = fixed(rest_ledge_at, rest_ledge.seat, same_way: true)
   use rest_ledge_pad = part("rest_ledge_pad.part", wide: rest_ledge.wide - 0.46 inch, deep: rest_ledge.deep - 0.46 inch)
   joint rest_ledge_pad_fix = fixed(rest_ledge.pad_seat, rest_ledge_pad.seat, same_way: true)

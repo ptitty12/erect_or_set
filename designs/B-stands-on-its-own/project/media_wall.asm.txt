@@ -5,15 +5,15 @@ assembly "Shelves around the TV" {
   param bay = 37 inch in 16..40 inch "Post to post"
   // why: the posts stand on the floor, just clear of the baseboard. Measure yours
   param off = 0.7 inch in 0.5..1.5 inch "Posts off the wall"
-  // why: these posts end just above the crossbar that carries the TV, so the wall above stays open
-  param tall = 53.25 inch in 40..95 inch "Post length"
+  // why: the post behind the TV is the same 65 in bar as two of the rails. It stands about 3 or 4 in above a 55 in TV
+  param tall = 65 inch in 40..95 inch "Post length"
   param row_1 = 8 inch in 6..12 inch "Bottom row"
   // why: records stand on the row below with room to spare
   param row_2 = 24 inch in 22..26 inch "Second row"
   // why: the posts right of the TV run as high as the ones over the desk, so shelves can go up there later. The fire alarm is between the first two, 79.5 in up, so keep any shelf there well below it
-  param high = 77.25 inch in 26..95 inch "Posts right of the TV"
+  param high = 77 inch in 26..95 inch "Posts right of the TV"
   // why: the last bay fills the wall up to the hallway. Measure the wall before you place this post
-  param last = 25 inch in 16..37 inch "Last bay"
+  param last = 27 inch in 16..37 inch "Last bay"
   // why: the crossbar that carries the TV sits behind the top rail of its mount
   param tv_bar = 53 inch in 44..62 inch "TV crossbar height"
   let foot = 1.75 inch
@@ -21,17 +21,17 @@ assembly "Shelves around the TV" {
   use post_1 = part("post.part", length: tall)
   frame post_1_at = place(origin: [bay, -off - 0.5 inch, foot], z: [0, 0, 1])
   joint post_1_fix = fixed(post_1_at, post_1.foot, same_way: true)
-  use foot_bar_1 = part("bar.part", length: 14.25 inch)
+  use foot_bar_1 = part("bar.part", length: 15 inch)
   frame foot_bar_1_at = place(origin: [bay, -off, foot - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
   joint foot_bar_1_fix = fixed(foot_bar_1_at, foot_bar_1.foot, same_way: true)
   use foot_bar_1_tip = part("end_cap.part")
-  frame foot_bar_1_tip_at = place(origin: [bay, -off - 14.25 inch, foot - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
+  frame foot_bar_1_tip_at = place(origin: [bay, -off - 15 inch, foot - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
   joint foot_bar_1_tip_fix = fixed(foot_bar_1_tip_at, foot_bar_1_tip.seat, same_way: true)
   use foot_1_back = part("foot.part", tall: 0.75 inch, stud: 0.3 inch)
   frame foot_1_back_at = place(origin: [bay, -off - 1.5 inch, foot - 1 inch], z: [0, 0, 1])
   joint foot_1_back_fix = fixed(foot_1_back_at, foot_1_back.head, same_way: true)
   use foot_1_front = part("foot.part", tall: 0.75 inch, stud: 0.3 inch)
-  frame foot_1_front_at = place(origin: [bay, -off - 13.25 inch, foot - 1 inch], z: [0, 0, 1])
+  frame foot_1_front_at = place(origin: [bay, -off - 14 inch, foot - 1 inch], z: [0, 0, 1])
   joint foot_1_front_fix = fixed(foot_1_front_at, foot_1_front.head, same_way: true)
   use foot_plate_1_a = part("corner_plate.part")
   frame foot_plate_1_a_at = place(origin: [bay + 0.5 inch, -off, foot - 1 inch], z: [1, 0, 0], x: [0, -1, 0])
@@ -48,17 +48,17 @@ assembly "Shelves around the TV" {
   use post_2 = part("post.part", length: high)
   frame post_2_at = place(origin: [2 * bay, -off - 0.5 inch, foot], z: [0, 0, 1])
   joint post_2_fix = fixed(post_2_at, post_2.foot, same_way: true)
-  use foot_bar_2 = part("bar.part", length: 14.25 inch)
+  use foot_bar_2 = part("bar.part", length: 15 inch)
   frame foot_bar_2_at = place(origin: [2 * bay, -off, foot - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
   joint foot_bar_2_fix = fixed(foot_bar_2_at, foot_bar_2.foot, same_way: true)
   use foot_bar_2_tip = part("end_cap.part")
-  frame foot_bar_2_tip_at = place(origin: [2 * bay, -off - 14.25 inch, foot - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
+  frame foot_bar_2_tip_at = place(origin: [2 * bay, -off - 15 inch, foot - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
   joint foot_bar_2_tip_fix = fixed(foot_bar_2_tip_at, foot_bar_2_tip.seat, same_way: true)
   use foot_2_back = part("foot.part", tall: 0.75 inch, stud: 0.3 inch)
   frame foot_2_back_at = place(origin: [2 * bay, -off - 1.5 inch, foot - 1 inch], z: [0, 0, 1])
   joint foot_2_back_fix = fixed(foot_2_back_at, foot_2_back.head, same_way: true)
   use foot_2_front = part("foot.part", tall: 0.75 inch, stud: 0.3 inch)
-  frame foot_2_front_at = place(origin: [2 * bay, -off - 13.25 inch, foot - 1 inch], z: [0, 0, 1])
+  frame foot_2_front_at = place(origin: [2 * bay, -off - 14 inch, foot - 1 inch], z: [0, 0, 1])
   joint foot_2_front_fix = fixed(foot_2_front_at, foot_2_front.head, same_way: true)
   use foot_plate_2_a = part("corner_plate.part")
   frame foot_plate_2_a_at = place(origin: [2 * bay + 0.5 inch, -off, foot - 1 inch], z: [1, 0, 0], x: [0, -1, 0])
@@ -72,17 +72,17 @@ assembly "Shelves around the TV" {
   use post_3 = part("post.part", length: high)
   frame post_3_at = place(origin: [3 * bay, -off - 0.5 inch, foot], z: [0, 0, 1])
   joint post_3_fix = fixed(post_3_at, post_3.foot, same_way: true)
-  use foot_bar_3 = part("bar.part", length: 14.25 inch)
+  use foot_bar_3 = part("bar.part", length: 15 inch)
   frame foot_bar_3_at = place(origin: [3 * bay, -off, foot - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
   joint foot_bar_3_fix = fixed(foot_bar_3_at, foot_bar_3.foot, same_way: true)
   use foot_bar_3_tip = part("end_cap.part")
-  frame foot_bar_3_tip_at = place(origin: [3 * bay, -off - 14.25 inch, foot - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
+  frame foot_bar_3_tip_at = place(origin: [3 * bay, -off - 15 inch, foot - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
   joint foot_bar_3_tip_fix = fixed(foot_bar_3_tip_at, foot_bar_3_tip.seat, same_way: true)
   use foot_3_back = part("foot.part", tall: 0.75 inch, stud: 0.3 inch)
   frame foot_3_back_at = place(origin: [3 * bay, -off - 1.5 inch, foot - 1 inch], z: [0, 0, 1])
   joint foot_3_back_fix = fixed(foot_3_back_at, foot_3_back.head, same_way: true)
   use foot_3_front = part("foot.part", tall: 0.75 inch, stud: 0.3 inch)
-  frame foot_3_front_at = place(origin: [3 * bay, -off - 13.25 inch, foot - 1 inch], z: [0, 0, 1])
+  frame foot_3_front_at = place(origin: [3 * bay, -off - 14 inch, foot - 1 inch], z: [0, 0, 1])
   joint foot_3_front_fix = fixed(foot_3_front_at, foot_3_front.head, same_way: true)
   use foot_plate_3_a = part("corner_plate.part")
   frame foot_plate_3_a_at = place(origin: [3 * bay + 0.5 inch, -off, foot - 1 inch], z: [1, 0, 0], x: [0, -1, 0])
@@ -93,8 +93,9 @@ assembly "Shelves around the TV" {
   use bumper_3 = part("bumper.part")
   frame bumper_3_at = place(origin: [3 * bay, -off, foot + high - 5 inch], z: [0, 1, 0], x: [1, 0, 0])
   joint bumper_3_fix = fixed(bumper_3_at, bumper_3.seat, same_way: true)
+  // why: its bar is the same length as the others, so with no floor bar under it, it ends 3/4 in lower than they do
   // why: the last post stands on one foot, with no bar out in front of it to trip on by the hallway. A low rail along the wall is meant to keep its foot from sliding out
-  use post_4 = part("post.part", length: high + foot - 1 inch)
+  use post_4 = part("post.part", length: high)
   frame post_4_at = place(origin: [3 * bay + last, -off - 0.5 inch, 1 inch], z: [0, 0, 1])
   joint post_4_fix = fixed(post_4_at, post_4.foot, same_way: true)
   use foot_4 = part("foot.part")
@@ -110,10 +111,11 @@ assembly "Shelves around the TV" {
   frame top_3_at = place(origin: [3 * bay, -off - 0.5 inch, foot + high], z: [0, 0, 1])
   joint top_3_fix = fixed(top_3_at, top_3.seat, same_way: true)
   use top_4 = part("end_cap.part")
-  frame top_4_at = place(origin: [3 * bay + last, -off - 0.5 inch, foot + high], z: [0, 0, 1])
+  frame top_4_at = place(origin: [3 * bay + last, -off - 0.5 inch, 1 inch + high], z: [0, 0, 1])
   joint top_4_fix = fixed(top_4_at, top_4.seat, same_way: true)
   // why: a post on its own could fall sideways, so this rail is meant to hold the last one to its neighbor until shelves do that job
-  let tie_at = foot + high - 2 inch
+  // why: low enough that the brackets over it stay on the last post
+  let tie_at = foot + high - 2.5 inch
   use tie_rail = part("bar.part", length: last - 1 inch)
   frame tie_rail_at = place(origin: [3 * bay + 0.5 inch, -off - 0.5 inch, tie_at], z: [1, 0, 0], x: [0, 1, 0])
   joint tie_rail_fix = fixed(tie_rail_at, tie_rail.foot, same_way: true)
@@ -129,7 +131,7 @@ assembly "Shelves around the TV" {
   use tie_right_over = part("corner_bracket.part")
   frame tie_right_over_at = place(origin: [3 * bay + last - 0.5 inch, -off - 0.5 inch, tie_at + 0.5 inch], z: [-1, 0, 0], x: [0, -1, 0])
   joint tie_right_over_fix = fixed(tie_right_over_at, tie_right_over.seat, same_way: true)
-  // rough: drawn for studs every 16 in, starting behind the first post over the desk. Find yours, then slide both tethers of this bay to one
+  // rough: drawn for studs every 16 in, starting behind the first post over the desk. Find yours, then slide both tethers of this bay to one, at least 6 in from a post if there is a choice. In the load model a stud right beside a post left the low rail's joint at its limit
   param stud = 17 inch in 2..35 inch "Stud, from the post before"
   use tether_tie = part("tether.part")
   frame tether_tie_at = place(origin: [3 * bay + stud, 0, tie_at + 0.5 inch], z: [0, 0, 1])
@@ -259,9 +261,14 @@ assembly "Shelves around the TV" {
   frame mid_c_at = place(origin: [2.5 * bay, -front - 0.15 inch, row_2], z: [0, 0, 1])
   joint mid_c_fix = fixed(mid_c_at, mid_c.seat, same_way: true)
   // why: the TV hangs on this bar, which is bolted across three posts with a corner bracket above and below at each
-  use crossbar = part("bar.part", length: 2 * bay + 1 inch)
+  // why: this bar is the same 77 in as the posts. It starts flush at the desk side, so the spare 2 in all stick out past the post on the right
+  use crossbar = part("bar.part", length: 77 inch)
   frame crossbar_at = place(origin: [-0.5 inch, -front - 0.5 inch, tv_bar], z: [1, 0, 0], x: [0, 1, 0])
   joint crossbar_fix = fixed(crossbar_at, crossbar.foot, same_way: true)
+  // why: only the right end has a cap. The display shelf over the desk comes right up to the left end
+  use crossbar_right_cap = part("end_cap.part")
+  frame crossbar_right_cap_at = place(origin: [76.5 inch, -front - 0.5 inch, tv_bar], z: [1, 0, 0], x: [0, 1, 0])
+  joint crossbar_right_cap_fix = fixed(crossbar_right_cap_at, crossbar_right_cap.seat, same_way: true)
   use cross_over_0 = part("corner_bracket.part")
   frame cross_over_0_at = place(origin: [0 inch, -front, tv_bar + 0.5 inch], z: [0, 0, 1], x: [-1, 0, 0])
   joint cross_over_0_fix = fixed(cross_over_0_at, cross_over_0.seat, same_way: true)
@@ -281,8 +288,8 @@ assembly "Shelves around the TV" {
   frame cross_under_2_at = place(origin: [2 * bay, -front, tv_bar - 0.5 inch], z: [0, 0, -1], x: [1, 0, 0])
   joint cross_under_2_fix = fixed(cross_under_2_at, cross_under_2.seat, same_way: true)
   // why: a short piece of the same bar on the middle post, so the bottom rail of the TV's mount has something to bolt to at the same depth
-  use tv_spacer = part("bar.part", length: 3 inch)
-  frame tv_spacer_at = place(origin: [bay - 1.5 inch, -front - 0.5 inch, tv_bar - 8 inch], z: [1, 0, 0], x: [0, 1, 0])
+  use tv_spacer = part("bar.part", length: 6 inch)
+  frame tv_spacer_at = place(origin: [bay - 3 inch, -front - 0.5 inch, tv_bar - 8 inch], z: [1, 0, 0], x: [0, 1, 0])
   joint tv_spacer_fix = fixed(tv_spacer_at, tv_spacer.foot, same_way: true)
   use tv_spacer_under = part("corner_bracket.part")
   frame tv_spacer_under_at = place(origin: [bay, -front, tv_bar - 8.5 inch], z: [0, 0, -1], x: [1, 0, 0])

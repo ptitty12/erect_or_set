@@ -7,14 +7,15 @@ part "Acrylic shelf panel" {
   or made by cnc_router
   or made by saw
 
-  // why: the opening between the two arms and the two rails, plus the edge that goes into each slot
-  param width = 31.5 inch in 14..40 inch "Width"
-  param depth = 8.5 inch in 4..14 inch "Depth"
+  // why: it fits between the brackets at the two ends, with 0.1 in or more to spare at each
+  param width = 30.6 inch in 14..40 inch "Width"
+  // why: the 10 in between the two rails, plus 1/4 in into the slot of each
+  param depth = 10.5 inch in 4..14 inch "Depth"
   // rough: 6 mm cast sheet. Sheet sold as 1/4 in runs from 0.22 to 0.25 in and the slot in the bar is about 0.256 in wide, so measure the sheet before you order the cut
   param sheet = 0.236 inch in 0.11..0.25 inch "Thickness"
-  // why: the corners are cut off so they clear the fasteners that join the rails to the arms
-  param corner = 0.5 inch in 0.25..1 inch "Corner cut"
-  // why: no holes. All four edges sit about 1/4 in deep in the slots of the frame, which is what holds the panel. Have the shop flame-polish or break the edges
+  // why: the corners are cut off so they are not sharp to handle
+  param corner = 0.25 inch in 0.25..1 inch "Corner cut"
+  // why: no holes. The two long edges sit about 1/4 in deep in the slots of the rails, which is what holds the panel. Have the shop flame-polish or break the edges
   sketch plan on xy(-sheet / 2) { outline = polygon([[-width / 2 + corner, -depth / 2], [width / 2 - corner, -depth / 2], [width / 2, -depth / 2 + corner], [width / 2, depth / 2 - corner], [width / 2 - corner, depth / 2], [-width / 2 + corner, depth / 2], [-width / 2, depth / 2 - corner], [-width / 2, -depth / 2 + corner]]) }
   panel = extrude(plan, sheet)
   frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])

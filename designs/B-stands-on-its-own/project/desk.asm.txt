@@ -1,21 +1,23 @@
 partdown 3
 assembly "Desk" {
   // Three plywood tops on a T-slot frame that bolts to three posts, so the desk also steadies the posts
-  param high = 27.5 inch in 24..34 inch "Underside height"
+  param high = 28 inch in 24..34 inch "Underside height"
   // Just past the corner column
-  param start = 17.2 inch in 0.5..40 inch "Start from the window wall"
+  param start = 18.1 inch in 0.5..40 inch "Start from the window wall"
   // The first post, measured from the window wall, and the spacing between posts
-  param first = 22 inch in 1..60 inch "First post"
+  param first = 20 inch in 1..60 inch "First post"
   param bay = 32 inch in 16..36 inch "Post to post"
   // why: the store cuts both tops from one 4 x 8 ft sheet: the jut across its width, and this one from what is left
-  param long = 70.75 inch in 48..98 inch "Length along the wall"
-  param jut = 48 inch in 36..74 inch "Jut length"
-  param deep = 25 inch in 20..30 inch "Desk depth"
+  param long = 69.25 inch in 48..98 inch "Length along the wall"
+  // why: 45 in lets the rails under it be 36 in
+  param jut = 45 inch in 36..74 inch "Jut length"
+  // why: this depth puts the front rail under the joint between the tops with 26 in arms, the same length as the legs
+  param deep = 26.25 inch in 20..30 inch "Desk depth"
   param off = 0.7 inch in 0.5..1.5 inch "Posts off the wall"
   let front = off + 1 inch
   // why: the top stops just in front of the posts, and cables drop down behind
   let back = front + 0.2 inch
-  let seam = back + deep + 0.025 inch
+  let seam = back + deep + 0.05 inch
   let far = start + long
   let foot = 1 inch
   // why: the jut frame ends this far short of the free end, so toes and chair wheels clear its legs
@@ -23,8 +25,10 @@ assembly "Desk" {
   // why: the return turns the corner and stops two thirds of the way across the first window, so the standing desk keeps the rest
   param turn = 43.7 inch in 36..60 inch "Return ends, from the wall"
   param side = 1.5 inch in 0.5..6 inch "Return, off the window wall"
-  // why: 22.7 in is what the 4 x 8 sheet has left beside the main top, so the return needs no second sheet
-  let run = 22.7 inch
+  // why: the back edge stops at the leg nearest the main wall. In the load model, a top that ran past that leg tipped when someone leaned on it. It also fits in what the 4 x 8 sheet has left beside the main top
+  let run = 18.2 inch
+  // why: just wide enough to cover its 26 in end rail
+  let across = 27.5 inch
   use main_top = part("desk_top.part", length: long, depth: deep)
   frame main_top_at = place(origin: [start + long / 2, -back - deep / 2, high], z: [0, 0, 1])
   joint main_top_fix = fixed(main_top_at, main_top.under, same_way: true)
@@ -120,9 +124,17 @@ assembly "Desk" {
   use jut_right_far = part("corner_bracket.part")
   frame jut_right_far_at = place(origin: [first + 2 * bay - 0.5 inch, -seam - jut + tuck + 0.5 inch, high - 0.5 inch], z: [0, 1, 0], x: [0, 0, -1])
   joint jut_right_far_fix = fixed(jut_right_far_at, jut_right_far.seat, same_way: true)
-  use end_rail = part("bar.part", length: 22 inch)
-  frame end_rail_at = place(origin: [first + 2 * bay - 21.5 inch, -seam - jut + tuck, high - 0.5 inch], z: [1, 0, 0], x: [0, 1, 0])
+  // why: as long as the legs. It ends just inside both edges of the top
+  use end_rail = part("bar.part", length: 26 inch)
+  frame end_rail_at = place(origin: [far - deep / 2 - 13 inch, -seam - jut + tuck, high - 0.5 inch], z: [1, 0, 0], x: [0, 1, 0])
   joint end_rail_fix = fixed(end_rail_at, end_rail.foot, same_way: true)
+  // why: these ends sit close to the edge of the top, where a leg can brush them, so they are capped
+  use end_rail_left_cap = part("end_cap.part")
+  frame end_rail_left_cap_at = place(origin: [far - deep / 2 - 13 inch, -seam - jut + tuck, high - 0.5 inch], z: [-1, 0, 0], x: [0, 1, 0])
+  joint end_rail_left_cap_fix = fixed(end_rail_left_cap_at, end_rail_left_cap.seat, same_way: true)
+  use end_rail_right_cap = part("end_cap.part")
+  frame end_rail_right_cap_at = place(origin: [far - deep / 2 + 13 inch, -seam - jut + tuck, high - 0.5 inch], z: [1, 0, 0], x: [0, 1, 0])
+  joint end_rail_right_cap_fix = fixed(end_rail_right_cap_at, end_rail_right_cap.seat, same_way: true)
   use end_left_leg = part("bar.part", length: high - 1 inch - foot)
   frame end_left_leg_at = place(origin: [first + 2 * bay - 19 inch, -seam - jut + tuck, foot], z: [0, 0, 1])
   joint end_left_leg_fix = fixed(end_left_leg_at, end_left_leg.foot, same_way: true)
@@ -170,29 +182,38 @@ assembly "Desk" {
   frame tie_9_at = place(origin: [first + 2 * bay - 0.5 inch, -seam - 30 inch, high], z: [0, 0, 1], x: [0, 1, 0])
   joint tie_9_fix = fixed(tie_9_at, tie_9.seat, same_way: true)
   // The return: a short top under the first window, on three legs. Its fourth corner sits on the main desk's front left leg
-  use return_top = part("desk_return.part", depth: run, notch: turn - seam - 0.025 inch, step: start - 0.05 inch - side)
+  use return_top = part("desk_return.part", wide: across, depth: run, notch: turn - seam - 0.025 inch, step: start - 0.05 inch - side)
   frame return_top_at = place(origin: [side, -turn, high], z: [0, 0, 1])
   joint return_top_fix = fixed(return_top_at, return_top.under, same_way: true)
   let wall_rail = side + 2.5 inch
-  let knee_rail = first + 2 inch
-  let end_line = turn - 2 inch
-  let near_leg = turn - run + 0.5 inch
-  use return_end = part("bar.part", length: knee_rail - wall_rail + 1 inch)
-  frame return_end_at = place(origin: [wall_rail - 0.5 inch, -end_line, high - 0.5 inch], z: [1, 0, 0], x: [0, 1, 0])
+  let end_left = side + 1 inch
+  let knee_rail = end_left + 25.5 inch
+  // why: the knee rail is 12 in and the wall rail 15 in, and the top is cut to suit
+  let end_line = seam + 13 inch
+  let near_leg = end_line - 15 inch
+  use return_end = part("bar.part", length: 26 inch)
+  frame return_end_at = place(origin: [end_left, -end_line, high - 0.5 inch], z: [1, 0, 0], x: [0, 1, 0])
   joint return_end_fix = fixed(return_end_at, return_end.foot, same_way: true)
+  use return_end_left_cap = part("end_cap.part")
+  frame return_end_left_cap_at = place(origin: [end_left, -end_line, high - 0.5 inch], z: [-1, 0, 0], x: [0, 1, 0])
+  joint return_end_left_cap_fix = fixed(return_end_left_cap_at, return_end_left_cap.seat, same_way: true)
+  use return_end_right_cap = part("end_cap.part")
+  frame return_end_right_cap_at = place(origin: [end_left + 26 inch, -end_line, high - 0.5 inch], z: [1, 0, 0], x: [0, 1, 0])
+  joint return_end_right_cap_fix = fixed(return_end_right_cap_at, return_end_right_cap.seat, same_way: true)
   use return_wall = part("bar.part", length: end_line - near_leg)
   frame return_wall_at = place(origin: [wall_rail, -near_leg + 0.5 inch, high - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
   joint return_wall_fix = fixed(return_wall_at, return_wall.foot, same_way: true)
-  use return_wall_far = part("corner_bracket.part")
+  // why: gussets, not plain brackets, in the three inside corners of the return. It has only three legs, so these corners do more work
+  use return_wall_far = part("corner_gusset.part")
   frame return_wall_far_at = place(origin: [wall_rail + 0.5 inch, -end_line + 0.5 inch, high - 0.5 inch], z: [0, 1, 0], x: [0, 0, 1])
   joint return_wall_far_fix = fixed(return_wall_far_at, return_wall_far.seat, same_way: true)
   use return_knee = part("bar.part", length: end_line - seam - 1 inch)
   frame return_knee_at = place(origin: [knee_rail, -seam - 0.5 inch, high - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
   joint return_knee_fix = fixed(return_knee_at, return_knee.foot, same_way: true)
-  use return_knee_near = part("corner_bracket.part")
+  use return_knee_near = part("corner_gusset.part")
   frame return_knee_near_at = place(origin: [knee_rail - 0.5 inch, -seam - 0.5 inch, high - 0.5 inch], z: [0, -1, 0], x: [0, 0, 1])
   joint return_knee_near_fix = fixed(return_knee_near_at, return_knee_near.seat, same_way: true)
-  use return_knee_far = part("corner_bracket.part")
+  use return_knee_far = part("corner_gusset.part")
   frame return_knee_far_at = place(origin: [knee_rail - 0.5 inch, -end_line + 0.5 inch, high - 0.5 inch], z: [0, 1, 0], x: [0, 0, -1])
   joint return_knee_far_fix = fixed(return_knee_far_at, return_knee_far.seat, same_way: true)
   use return_near_leg = part("bar.part", length: high - 1 inch - foot)

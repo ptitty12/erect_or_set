@@ -6,8 +6,8 @@ part "Desk top" {
   made by saw
   or made by cnc_router
 
-  param length = 70.75 inch in 36..98 inch "Length"
-  param depth = 25 inch in 20..30 inch "Depth"
+  param length = 69.25 inch in 36..98 inch "Length"
+  param depth = 26.25 inch in 20..30 inch "Depth"
   param thick = 0.75 inch in 0.5..2 inch "Thickness"
 
   // rough: ask the store to ease the corners, or sand them

@@ -10,11 +10,11 @@
   },
   {
    "title": "Mark the studs",
-   "note": "Run a stud finder along the main wall, and tape the middle of each stud about 80 in, 72 in and 9 in up.\nYou need two studs behind the desk posts, two between the posts right of the TV, and one in the last bay.\nThe posts do not have to line up with them. The six braces slide along their rails to meet a stud, one small screw each.\nThese screws are for wood studs."
+   "note": "Run a stud finder along the main wall, and tape the middle of each stud about 80, 77, 72 and 9 in up.\nYou need two studs behind the desk posts, two between the posts right of the TV, and one in the last bay.\nThe posts do not have to line up with them. The six braces slide along their rails to meet a stud, one small screw each.\nThese screws are for wood studs."
   },
   {
    "title": "Order the frame now, the rest later",
-   "note": "Now: every bar, bracket, plate, gusset, anchor, foot, tether and bolt, the six steel shelves, plywood, pegboard, conduit and TV mount. Have the shop cut, counterbore and tap the bars.\nLater, from the laser shop: the two pot shelves, two display shelves, the acrylic panel, the two steel cradle pieces and the hoop's backboard.\nThe steps are in that order, and the frame is worked out to stand and carry the TV without the later parts.\nOrder one spare of each bracket, plate and gusset."
+   "note": "Now: every bar, bracket, plate, gusset, anchor, foot, tether and bolt, the six steel shelves, plywood, pegboard, conduit and TV mount. Have the shop cut, counterbore and tap the bars. There are only seven lengths, all cut square: 77, 65, 36, 26, 15, 12 and 6 in.\nLater, from the laser shop: the two pot shelves, two display shelves, the acrylic panel, the two steel cradle pieces and the hoop's backboard.\nThe steps are in that order, and the frame is worked out to stand and carry the TV without the later parts.\nOrder one spare of each bracket, plate and gusset."
   }
  ],
  "buy": [
@@ -82,12 +82,12 @@
   },
   {
    "name": "Hidden end fastener, 10 series, with its counterbore",
-   "count": 15,
-   "note": "8 for the low shelf arms, 6 for the acrylic frame, 1 for the filament arm. Ask for the counterbores with the bars"
+   "count": 11,
+   "note": "8 for the low shelf arms and 3 for the arms over the desk. Ask for one counterbore in one end of eleven of the 12 in bars"
   },
   {
    "name": "End tapping, ordered with the bars",
-   "note": "M6 in one end of the eight 25.5 in legs and of the 78 in post",
+   "note": "M6 in one end of eight of the 26 in bars, for the desk legs, and of one 77 in bar, for the last post",
    "count": 9
   },
   {
@@ -219,11 +219,11 @@
  ],
  "inputs": [
   "16.5 in <= main.column <= 18.5 in",
-  "main.first = 22 in",
+  "main.first = 20 in",
   "main.bay = 32 in",
   "main.wide = 37 in",
-  "24 in <= main.last <= 26 in",
-  "desk.high = 27.5 in"
+  "26 in <= main.last <= 28 in",
+  "desk.high = 28 in"
  ],
  "making": [
   {
@@ -383,7 +383,7 @@
  "steps": [
   {
    "title": "Bolt a floor bar to six posts",
-   "note": "Work flat on the floor. The 53 1/4 in post goes behind the TV, and five are 77 1/4 in. Keep the 78 in one for later: it gets no floor bar.\nSlide the nuts into the slots first. One plate on each side, four bolts each.\nThe four posts that carry the low shelves also get a gusset in the front corner.\nCheck each corner with a square, then tighten.\nHere and in every step, tighten the 1/4 in bolts to 4 to 6 ft-lb. A loose bolt lets a joint slip.\nA bolt that is too long hits the bottom of the slot and feels tight while the plate is still loose. If a plate moves or there is a gap under the head, add a washer.",
+   "note": "Work flat on the floor. The 65 in post goes behind the TV, and the other five are 77 in. Keep the 77 in post with the tapped end for later: it gets no floor bar.\nSlide the nuts into the slots first. One plate on each side, four bolts each.\nThe four posts that carry the low shelves also get a gusset in the front corner.\nCheck each corner with a square, then tighten.\nHere and in every step, tighten the 1/4 in bolts to 4 to 6 ft-lb. A loose bolt lets a joint slip.\nA bolt that is too long hits the bottom of the slot and feels tight while the plate is still loose. If a plate moves or there is a gap under the head, add a washer.",
    "moves": [
     {
      "add": "over_desk.foot_bar_1",
@@ -780,7 +780,7 @@
   },
   {
    "title": "Add the middle arms, filament rail and pegboard",
-   "note": "Three arms, with a bracket under each. Press the soft noses on now: the tips are at eye height over the desk. The left two also carry the acrylic shelf later.\nA saddle sits on the middle arm and one on the right arm. Lay the conduit in them and push in its two end caps.\nThe pegboard goes on last, three bolts with washers down each side.",
+   "note": "Three 12 in arms, with a bracket under each. First slide two extra nuts into the top slot of each of the left two, for the acrylic shelf. Press the soft noses on now: the tips are at eye height over the desk.\nA saddle sits on the middle arm and one on the right arm. Lay the conduit in them and push in its two end caps.\nThe pegboard goes on last, three bolts with washers down each side.",
    "moves": [
     {
      "add": "over_desk.mid_1",
@@ -1146,7 +1146,7 @@
   },
   {
    "title": "Add the last post",
-   "note": "Measure the wall first: this post should end about 2 in short of the hallway.\nIt stands on one foot, so nothing sticks out to trip on by the opening. That also means it falls on its own, so have a helper hold it.\nTwo 24 in rails join it to its neighbor, one near the top and one level with the low shelves.\nPut a brace on each rail, into the same stud. Keep the low one clear of outlets.\nThis post counts on both braces. If no stud falls between the two posts, stop and change the last bay first.\nNeither rail is a pull-up bar.",
+   "note": "Measure the wall first: this post should end about 2 in short of the hallway.\nIt stands on one foot, so nothing sticks out to trip on by the opening. That also means it falls on its own, so have a helper hold it.\nTwo 26 in rails join it to its neighbor, one near the top and one level with the low shelves.\nPut a brace on each rail, into the same stud. If there is a choice of studs, use one at least 6 in from a post. Keep the low one clear of outlets.\nIts top ends 3/4 in lower than the others.\nThis post counts on both braces. If no stud falls between the two posts, stop and change the last bay first.\nNeither rail is a pull-up bar.",
    "moves": [
     {
      "add": "media.post_4",
@@ -1240,7 +1240,7 @@
   },
   {
    "title": "Bolt on the TV crossbar",
-   "note": "The 75 in bar crosses three posts, {media.tv_bar as length} up.\nTwo brackets at each post, one over and one under.\nThe short bar on the middle post keeps the bottom of the mount level with the crossbar.",
+   "note": "The 77 in bar crosses three posts, {media.tv_bar as length} up. Set its left end flush with the desk post, so the spare 2 in stick out on the right.\nSlide the two nuts for the TV mount into its front slot, then press the cap on the right end. File the left end smooth.\nTwo brackets at each post, one over and one under.\nThe short bar on the middle post keeps the bottom of the mount level with the crossbar.",
    "moves": [
     {
      "add": "media.crossbar",
@@ -1300,12 +1300,19 @@
      "from": "-y",
      "by": "screw",
      "with": "hex_key"
+    },
+    {
+     "add": "media.crossbar_right_cap",
+     "on": "media.crossbar",
+     "from": "+x",
+     "by": "press",
+     "with": "hand"
     }
    ]
   },
   {
    "title": "Build the desk frame",
-   "note": "Three arms run out from the posts, tops {desk.high as length} up.\nThe 65 in rail goes across their ends, with a leg near each end and a third by the elbow, about 62 in from the window wall.\nScrew the feet into the tapped leg ends by hand, and stick a rubber pad under each so the desk slides less.\nIt is a desk, not a seat: do not sit or stand on it.",
+   "note": "Three 26 in arms run out from the posts, tops {desk.high as length} up.\nThe 65 in rail goes across their ends, with a leg near each end and a third by the elbow, about 60 in from the window wall.\nScrew the feet into the tapped leg ends by hand, and stick a rubber pad under each so the desk slides less.\nIt is a desk, not a seat: do not sit or stand on it.",
    "moves": [
     {
      "add": "desk.arm_1",
@@ -1451,7 +1458,7 @@
   },
   {
    "title": "Add the elbow frame",
-   "note": "Two 39 in rails run into the room from the front rail, and the 22 in rail closes the end.\nTwo legs under that end.",
+   "note": "Two 36 in rails run into the room from the front rail, and a 26 in rail closes the end.\nTwo legs under that end, and a cap on each end of the rail.",
    "moves": [
     {
      "add": "desk.jut_left_rail",
@@ -1533,12 +1540,26 @@
      "from": "+y",
      "by": "screw",
      "with": "hex_key"
+    },
+    {
+     "add": "desk.end_rail_left_cap",
+     "on": "desk.end_rail",
+     "from": "-x",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "desk.end_rail_right_cap",
+     "on": "desk.end_rail",
+     "from": "+x",
+     "by": "press",
+     "with": "hand"
     }
    ]
   },
   {
    "title": "Add the return frame",
-   "note": "This is the short piece under the first window. It ends {desk.turn as length} from the main wall.\nThe short rail starts at the front rail, over the first desk leg.\nBolt the three rails into a U, then stand it on its three legs.\nCheck that the window still opens and the heater or vents stay clear.",
+   "note": "This is the short piece under the first window. It ends {desk.turn as length} from the main wall.\nThe 12 in rail starts at the front rail, about 28 in from the window wall. The 26 in rail closes the end, and the 15 in one runs back beside the window wall.\nUse a gusset, not a plain bracket, in each of the three inside corners. Stand the frame on its three legs, and cap the long rail.\nCheck that the window still opens and the heater or vents stay clear.",
    "moves": [
     {
      "add": "desk.return_knee",
@@ -1628,6 +1649,20 @@
      "from": "-x",
      "by": "screw",
      "with": "hex_key"
+    },
+    {
+     "add": "desk.return_end_left_cap",
+     "on": "desk.return_end",
+     "from": "-x",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "desk.return_end_right_cap",
+     "on": "desk.return_end",
+     "from": "+x",
+     "by": "press",
+     "with": "hand"
     }
    ]
   },
@@ -1736,7 +1771,7 @@
   },
   {
    "title": "Hang the hoop",
-   "note": "The spring side of the rim can pinch: keep fingers out while it moves.\nHang the 10 1/2 in bar from the last rail, then put two 1 1/4 in bolts through the mount and board into its slot.\nHinge the rim on the M5 bolt. Spring and 1 3/4 in bolt go through the slot above it.\nTie the net through the twelve holes.\nFoam balls only, and nobody hangs on the rim.\nThe rim is about 69 in up and sticks out 12 in, so a tall person can walk into it. Keep something on the floor below it.",
+   "note": "The spring side of the rim can pinch: keep fingers out while it moves.\nHang the 12 in bar from the last rail, then put two 1 1/4 in bolts through the mount and board into its slot.\nHinge the rim on the M5 bolt. Spring and 1 3/4 in bolt go through the slot above it.\nTie the net through the twelve holes.\nFoam balls only, and nobody hangs on the rim.\nThe rim is about 68 in up and sticks out 12 in, so a tall person can walk into it. Keep something on the floor below it.",
    "moves": [
     {
      "add": "extras.hoop_bar",
@@ -1905,12 +1940,36 @@
   },
   {
    "title": "Later: build the acrylic shelf",
-   "note": "Slide the back rail between the two left arms, then the panel into its slot, then close it with the front rail.\nHidden anchors join the rails to the arms: tighten through the holes in the bar.\nThe panel must fill the slot: use sheet about 0.22 to 0.25 in thick, not 1/8 in.",
+   "note": "Lay the back rail across the left two arms, against the posts, and bolt a bracket at each arm. It sticks out about 1/2 in past the left post and 2 1/2 in past the other, so keep filament spools clear of that end.\nSlide the panel into its slot, then slide the front rail onto the other edge, flush with the arm tips, and bolt its two brackets.\nCaps go on the back rail's ends, and soft noses on the front one's: they are at head height.\nThe panel must fill the slot: use sheet about 0.22 to 0.25 in thick, not 1/8 in. Check that it cannot slide out past the brackets.",
    "moves": [
     {
      "add": "over_desk.rail_back",
      "on": "over_desk.mid_1",
-     "from": "-y"
+     "from": "+z"
+    },
+    {
+     "add": [
+      "over_desk.rail_back_1",
+      "over_desk.rail_back_2"
+     ],
+     "on": "over_desk.rail_back",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.rail_back_left_cap",
+     "on": "over_desk.rail_back",
+     "from": "-x",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "over_desk.rail_back_right_cap",
+     "on": "over_desk.rail_back",
+     "from": "+x",
+     "by": "press",
+     "with": "hand"
     },
     {
      "add": "over_desk.acrylic",
@@ -1921,12 +1980,36 @@
      "add": "over_desk.rail_front",
      "on": "over_desk.mid_1",
      "from": "-y"
+    },
+    {
+     "add": [
+      "over_desk.rail_front_1",
+      "over_desk.rail_front_2"
+     ],
+     "on": "over_desk.rail_front",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.rail_front_left_nose",
+     "on": "over_desk.rail_front",
+     "from": "-x",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "over_desk.rail_front_right_nose",
+     "on": "over_desk.rail_front",
+     "from": "+x",
+     "by": "press",
+     "with": "hand"
     }
    ]
   },
   {
    "title": "Later: hang the pot shelves",
-   "note": "Two people: one holds, one bolts.\nFour bolts to a shelf, two at each end. The top edge sits about 1 in below the post tops.\nTry an empty pot in each hole before you add soil.\nUse pots with no drain holes, and lift them down to water: screens and plugs sit below.",
+   "note": "Two people: one holds, one bolts.\nFour bolts to a shelf, two at each end. The top edge sits about 1 1/4 in below the post tops.\nTry an empty pot in each hole before you add soil.\nUse pots with no drain holes, and lift them down to water: screens and plugs sit below.",
    "moves": [
     {
      "add": "over_desk.high_a",

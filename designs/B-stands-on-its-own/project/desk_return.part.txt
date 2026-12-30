@@ -6,11 +6,11 @@ part "Desk return" {
   made by saw
   or made by cnc_router
 
-  param wide = 25 inch in 20..30 inch "Width"
-  param depth = 22.7 inch in 18..40 inch "Length"
+  param wide = 27.5 inch in 20..30 inch "Width"
+  param depth = 18.2 inch in 18..40 inch "Length"
   param thick = 0.75 inch in 0.5..2 inch "Thickness"
   // why: one corner is cut away so the return fits around the front corner of the main top
-  param notch = 16.75 inch in 10..40 inch "Front side, up to the notch"
+  param notch = 15.475 inch in 10..40 inch "Front side, up to the notch"
   param step = 16.55 inch in 5..24 inch "Back side, up to the notch"
 
   sketch plan on xy { outline = polygon([[0, 0], [wide, 0], [wide, notch], [step, notch], [step, depth], [0, depth]], corner: 0.25 inch) }
