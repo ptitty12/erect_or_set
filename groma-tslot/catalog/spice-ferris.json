@@ -1,0 +1,331 @@
+{
+ "slug": "spice-ferris",
+ "group": "kitchen",
+ "groma": null,
+ "original": true,
+ "also_fits": [],
+ "changes": [
+  "New part. Our own design."
+ ],
+ "name": "Spice ferris wheel",
+ "tag": "The cumin will be round shortly.",
+ "fit": "one-post",
+ "line": "A small ferris wheel for eight spice jars. The cradles hang free, so every jar stays upright as it goes round.",
+ "material": "5052 aluminum, 1/8 in, and printed PETG",
+ "process": "laser cut, powder coated; printed",
+ "warning": "Fingers can be pinched between a cradle and the wheel. Push the park pin in before taking jars out: with jars missing, the heavy side swings down. Glass jars: keep the lids on.",
+ "notes": "Bolts to the front slot of one post. For round jars up to 2.0 in across and 4.4 in tall with the lid. It sweeps 18 in wide and 21 in tall, and sticks out 7 in from the wall, so leave both bays clear of shelves there. Each jar's weight hangs 3 in below its pivot, so friction can tilt it only about 1 degree. The cradles clear each other all the way round. To turn it, pull the red knob, bring a jar to you, and push the pin into the next of eight holes. Each cradle turns on the plain part of a 3 in bolt, which is locked to the wheel by two nuts. Leave the cradle loose. Print cradles on their backs, solid; the mount and hub at 60 percent fill. Printed parts are not for touching food or drink directly. Jars stay closed in it. Nobody has built or load tested this part.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/spice-ferris/spice-ferris-mount.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#26282b",
+     "grams": 202.0,
+     "fill": 0.6,
+     "weight_lb": 0.45,
+     "print_in": [
+      2.6,
+      5.4,
+      1.3
+     ]
+    },
+    {
+     "path": "parts/spice-ferris/spice-ferris-hub.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#26282b",
+     "grams": 76.0,
+     "fill": 0.6,
+     "weight_lb": 0.17,
+     "print_in": [
+      3.24,
+      3.24,
+      0.85
+     ],
+     "moves": {
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "about": [
+       0,
+       0,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     }
+    },
+    {
+     "path": "parts/spice-ferris/spice-ferris-wheel.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "color": "#d6452f",
+     "weight_lb": 1.03,
+     "blank_in": [
+      16.6,
+      16.6
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "moves": {
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "about": [
+       0,
+       0,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     }
+    },
+    {
+     "path": "parts/spice-ferris/spice-ferris-sun-cap.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#f0b32e",
+     "grams": 10.0,
+     "fill": 1.0,
+     "weight_lb": 0.02,
+     "print_in": [
+      2.1,
+      2.1,
+      0.43
+     ],
+     "moves": {
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "about": [
+       0,
+       0,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     }
+    },
+    {
+     "path": "parts/spice-ferris/spice-ferris-cradle-gold.step",
+     "qty": 4,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#f0b32e",
+     "at": [
+      [
+       7.8,
+       0,
+       0.0
+      ],
+      [
+       0.0,
+       0,
+       7.8
+      ],
+      [
+       -7.8,
+       0,
+       0.0
+      ],
+      [
+       -0.0,
+       0,
+       -7.8
+      ]
+     ],
+     "grams": 117.0,
+     "fill": 1.0,
+     "weight_lb": 0.26,
+     "print_in": [
+      2.35,
+      5.37,
+      2.3
+     ],
+     "moves": {
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "about": [
+       0,
+       0,
+       0
+      ],
+      "from": 0,
+      "to": 360,
+      "level": true
+     }
+    },
+    {
+     "path": "parts/spice-ferris/spice-ferris-cradle-teal.step",
+     "qty": 4,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2a8c8c",
+     "at": [
+      [
+       5.5154,
+       0,
+       5.5154
+      ],
+      [
+       -5.5154,
+       0,
+       5.5154
+      ],
+      [
+       -5.5154,
+       0,
+       -5.5154
+      ],
+      [
+       5.5154,
+       0,
+       -5.5154
+      ]
+     ],
+     "grams": 117.0,
+     "fill": 1.0,
+     "weight_lb": 0.26,
+     "print_in": [
+      2.35,
+      5.37,
+      2.3
+     ],
+     "moves": {
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "about": [
+       0,
+       0,
+       0
+      ],
+      "from": 0,
+      "to": 360,
+      "level": true
+     }
+    },
+    {
+     "path": "parts/spice-ferris/spice-ferris-park-pin.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "rod-steel-0.25",
+     "color": "#b9bdc1",
+     "weight_lb": 0.03,
+     "blank_in": [
+      0.2,
+      2.5
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "length_in": 2.48,
+     "moves": {
+      "slide": [
+       0,
+       -1.2,
+       0
+      ]
+     }
+    },
+    {
+     "path": "parts/spice-ferris/spice-ferris-park-knob.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#d6452f",
+     "grams": 5.0,
+     "fill": 1.0,
+     "weight_lb": 0.01,
+     "print_in": [
+      0.76,
+      0.76,
+      0.7
+     ],
+     "moves": {
+      "slide": [
+       0,
+       -1.2,
+       0
+      ]
+     }
+    }
+   ],
+   "size_in": [
+    17.95,
+    5.06,
+    21.17
+   ],
+   "front_from_wall_in": 6.7,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1+nut",
+     "qty": 2
+    },
+    {
+     "id": "bolt-m8x65",
+     "qty": 1,
+     "bought_as": "M8 x 65 hex bolt, one nut, one lock nut, two washers"
+    },
+    {
+     "id": "bearing-608",
+     "qty": 2,
+     "bought_as": "608-2RS skate bearing"
+    },
+    {
+     "id": "bolt-1/4-20x3-hex",
+     "qty": 8,
+     "bought_as": "1/4-20 x 3 in hex bolt with 3/4 in of thread, one thin jam nut, one lock nut, one nylon washer"
+    },
+    {
+     "id": "screw-m4x20-button",
+     "qty": 4,
+     "bought_as": "M4 x 20 button screw for plastic"
+    }
+   ],
+   "check": {
+    "solids_valid": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "bolts_apart_in": 4.3,
+    "least_gap_between_cradles_in": 0.11,
+    "least_gap_cradle_to_axle_in": 2.6,
+    "jar_2.01_x_4.4_in_overlap_in3": 0.0,
+    "jar_lifts_over_lip": 0.0,
+    "turning_with_8_jars_overlap_in3": {
+     "0 deg": 0,
+     "9 deg": 0,
+     "18 deg": 0,
+     "22.5 deg": 0,
+     "31.5 deg": 0,
+     "45 deg": 0
+    },
+    "cradle_leans_at_most_deg": 0.7,
+    "jar_center_below_pivot_in": 3.0,
+    "turning_force_with_one_jar_out_lb_in": 3.5,
+    "front_from_wall_in": 6.7,
+    "ok": true
+   }
+  }
+ }
+}

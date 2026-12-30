@@ -1,0 +1,658 @@
+{
+ "slug": "arcade-deck",
+ "name": "Two-player arcade deck",
+ "group": "play",
+ "line": "A sloped control panel for two players, to bolt under a TV or monitor. Holes for standard sticks and buttons, and a coin slot that works.",
+ "tag": "It really takes quarters.",
+ "groma": null,
+ "original": true,
+ "fit": "bolt-on",
+ "also_fits": [],
+ "material": "5052 aluminum, 1/8 in, plywood cheeks, 3/4 in, printed coin box",
+ "process": "laser cut, 4 bends, powder coated; router cut cheeks; 3D printed coin chute and box",
+ "changes": [
+  "New part."
+ ],
+ "warning": "Not a handrail or a shelf. Keep hands light, and do not lean on it.",
+ "notes": "Two bolts an end hold the plywood cheeks to the posts' side slots, with a 1/16 in washer between cheek and post. The deck slopes 8 degrees toward the players. Each player gets eight 30 mm holes and one stick. The middle has four 24 mm holes: two start, one select, one pause. Stick holes: 24 mm for the shaft and four slots for M4 bolts at 84 x 40 mm, the pattern of common Japanese lever plates such as the Sanwa JLF. The slots allow 2 mm either way, but check your own plate first. Snap-in buttons want a panel of 2 to 4 mm: this one is 3.2 mm. A US quarter drops down the chute, pushes the wire of a standard 27.8 mm coin microswitch and lands in the box. Wire that switch to the coin input of a USB encoder and the game counts credits. The box slides out to the side for a refund. Everything runs from the USB cable. Wires hide behind the 2.2 in front lip and leave at the back. Set the deck about 40 in off the floor to play standing, 26 in to play sitting. Grams are for 50 percent of solid.",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/arcade-deck/arcade-deck-deck-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "color": "#33363b",
+     "weight_lb": 4.063,
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "blank_in": [
+      30.38,
+      11.84
+     ]
+    },
+    {
+     "path": "parts/arcade-deck/arcade-deck-cheek-right-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.75",
+     "color": "#e2492f",
+     "weight_lb": 0.881,
+     "blank_in": [
+      10.78,
+      7.6
+     ]
+    },
+    {
+     "path": "parts/arcade-deck/arcade-deck-cheek-left-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.75",
+     "color": "#e2492f",
+     "weight_lb": 0.881,
+     "blank_in": [
+      10.78,
+      7.6
+     ]
+    },
+    {
+     "path": "parts/arcade-deck/arcade-deck-coin-chute-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#f4b81f",
+     "grams": 10,
+     "print_in": [
+      1.97,
+      1.69,
+      1.1
+     ]
+    },
+    {
+     "path": "parts/arcade-deck/arcade-deck-coin-box-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#f4b81f",
+     "grams": 12,
+     "print_in": [
+      1.57,
+      1.79,
+      1.5
+     ],
+     "moves": {
+      "slide": [
+       1.8,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "path": "parts/arcade-deck/arcade-deck-button-30-32-in.step",
+     "qty": 8,
+     "source": "ours",
+     "material": "bought",
+     "color": "#e2492f",
+     "at": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       -1.4815,
+       -0.2082
+      ],
+      [
+       1.378,
+       0.5068,
+       0.0712
+      ],
+      [
+       1.378,
+       -0.9747,
+       -0.137
+      ],
+      [
+       2.7953,
+       0.5068,
+       0.0712
+      ],
+      [
+       2.7953,
+       -0.9747,
+       -0.137
+      ],
+      [
+       4.2126,
+       0.2339,
+       0.0329
+      ],
+      [
+       4.2126,
+       -1.2476,
+       -0.1753
+      ]
+     ],
+     "weight_lb": 0.079
+    },
+    {
+     "path": "parts/arcade-deck/arcade-deck-button-30-32-in.step",
+     "qty": 8,
+     "source": "ours",
+     "material": "bought",
+     "color": "#2f6fd0",
+     "at": [
+      [
+       16.22,
+       0.0,
+       0.0
+      ],
+      [
+       16.22,
+       -1.4815,
+       -0.2082
+      ],
+      [
+       17.598,
+       0.5068,
+       0.0712
+      ],
+      [
+       17.598,
+       -0.9747,
+       -0.137
+      ],
+      [
+       19.0153,
+       0.5068,
+       0.0712
+      ],
+      [
+       19.0153,
+       -0.9747,
+       -0.137
+      ],
+      [
+       20.4326,
+       0.2339,
+       0.0329
+      ],
+      [
+       20.4326,
+       -1.2476,
+       -0.1753
+      ]
+     ],
+     "weight_lb": 0.079
+    },
+    {
+     "path": "parts/arcade-deck/arcade-deck-button-24-32-in.step",
+     "qty": 4,
+     "source": "ours",
+     "material": "bought",
+     "color": "#efe9dc",
+     "at": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.3386,
+       0.0,
+       0.0
+      ],
+      [
+       2.6772,
+       0.0,
+       0.0
+      ],
+      [
+       4.0157,
+       0.0,
+       0.0
+      ]
+     ],
+     "weight_lb": 0.05
+    },
+    {
+     "path": "parts/arcade-deck/arcade-deck-stick-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#e2492f",
+     "weight_lb": 0.49
+    },
+    {
+     "path": "parts/arcade-deck/arcade-deck-stick-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#2f6fd0",
+     "at": [
+      [
+       16.22,
+       0.0,
+       0.0
+      ]
+     ],
+     "weight_lb": 0.49
+    }
+   ],
+   "size_in": [
+    30.88,
+    10.78,
+    7.6
+   ],
+   "front_from_wall_in": 11.58,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1-1/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "screw-wood-10x5/8-pan",
+     "qty": 6
+    },
+    {
+     "id": "screw-m3x10",
+     "qty": 2,
+     "bought_as": "M3 x 10 mm pan head screw, cuts its own thread in the print"
+    },
+    {
+     "id": "screw-m4x12+nut",
+     "qty": 8,
+     "bought_as": "M4 x 12 mm button head bolt with nut"
+    },
+    {
+     "id": "arcade-stick",
+     "qty": 2,
+     "bought_as": "Sanwa JLF style 8-way joystick with flat mounting plate"
+    },
+    {
+     "id": "arcade-button-30mm",
+     "qty": 16,
+     "bought_as": "30 mm snap-in arcade button"
+    },
+    {
+     "id": "arcade-button-24mm",
+     "qty": 4,
+     "bought_as": "24 mm snap-in arcade button"
+    },
+    {
+     "id": "microswitch-coin-wire",
+     "qty": 1,
+     "bought_as": "Miniature snap-action microswitch, 27.8 mm body, long wire lever, sold for arcade coin doors"
+    },
+    {
+     "id": "usb-encoder-2p",
+     "qty": 1,
+     "bought_as": "Two-player USB arcade encoder board with wires"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "pieces": 27,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 2e-05,
+    "bolt_overlap_in3": 0.0,
+    "width": 30.88,
+    "holes_30_mm": 16,
+    "holes_24_mm": "4 buttons, 2 stick shafts",
+    "stick_bolts_mm": [
+     84,
+     40
+    ],
+    "least_metal_between_holes_mm": 6.0,
+    "slope_deg": 8.0,
+    "sticks_and_buttons_clear_in3": 0.0,
+    "quarter_falls_clear_in3": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "coin_box_slides_in3": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "stick_depth_allowed_mm": 40,
+    "lip_depth_mm": 56,
+    "bolt_into_slot_in": 0.315,
+    "failed": [],
+    "ok": true
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/arcade-deck/arcade-deck-deck-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "color": "#33363b",
+     "weight_lb": 4.784,
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "blank_in": [
+      35.38,
+      11.84
+     ]
+    },
+    {
+     "path": "parts/arcade-deck/arcade-deck-cheek-right-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.75",
+     "color": "#e2492f",
+     "weight_lb": 0.881,
+     "blank_in": [
+      10.78,
+      7.6
+     ]
+    },
+    {
+     "path": "parts/arcade-deck/arcade-deck-cheek-left-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.75",
+     "color": "#e2492f",
+     "weight_lb": 0.881,
+     "blank_in": [
+      10.78,
+      7.6
+     ]
+    },
+    {
+     "path": "parts/arcade-deck/arcade-deck-coin-chute-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#f4b81f",
+     "grams": 10,
+     "print_in": [
+      1.97,
+      1.69,
+      1.1
+     ]
+    },
+    {
+     "path": "parts/arcade-deck/arcade-deck-coin-box-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#f4b81f",
+     "grams": 12,
+     "print_in": [
+      1.57,
+      1.79,
+      1.5
+     ],
+     "moves": {
+      "slide": [
+       1.8,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "path": "parts/arcade-deck/arcade-deck-button-30-37-in.step",
+     "qty": 8,
+     "source": "ours",
+     "material": "bought",
+     "color": "#e2492f",
+     "at": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       -1.4815,
+       -0.2082
+      ],
+      [
+       1.378,
+       0.5068,
+       0.0712
+      ],
+      [
+       1.378,
+       -0.9747,
+       -0.137
+      ],
+      [
+       2.7953,
+       0.5068,
+       0.0712
+      ],
+      [
+       2.7953,
+       -0.9747,
+       -0.137
+      ],
+      [
+       4.2126,
+       0.2339,
+       0.0329
+      ],
+      [
+       4.2126,
+       -1.2476,
+       -0.1753
+      ]
+     ],
+     "weight_lb": 0.079
+    },
+    {
+     "path": "parts/arcade-deck/arcade-deck-button-30-37-in.step",
+     "qty": 8,
+     "source": "ours",
+     "material": "bought",
+     "color": "#2f6fd0",
+     "at": [
+      [
+       18.72,
+       0.0,
+       0.0
+      ],
+      [
+       18.72,
+       -1.4815,
+       -0.2082
+      ],
+      [
+       20.098,
+       0.5068,
+       0.0712
+      ],
+      [
+       20.098,
+       -0.9747,
+       -0.137
+      ],
+      [
+       21.5153,
+       0.5068,
+       0.0712
+      ],
+      [
+       21.5153,
+       -0.9747,
+       -0.137
+      ],
+      [
+       22.9326,
+       0.2339,
+       0.0329
+      ],
+      [
+       22.9326,
+       -1.2476,
+       -0.1753
+      ]
+     ],
+     "weight_lb": 0.079
+    },
+    {
+     "path": "parts/arcade-deck/arcade-deck-button-24-37-in.step",
+     "qty": 4,
+     "source": "ours",
+     "material": "bought",
+     "color": "#efe9dc",
+     "at": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.3386,
+       0.0,
+       0.0
+      ],
+      [
+       2.6772,
+       0.0,
+       0.0
+      ],
+      [
+       4.0157,
+       0.0,
+       0.0
+      ]
+     ],
+     "weight_lb": 0.05
+    },
+    {
+     "path": "parts/arcade-deck/arcade-deck-stick-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#e2492f",
+     "weight_lb": 0.49
+    },
+    {
+     "path": "parts/arcade-deck/arcade-deck-stick-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#2f6fd0",
+     "at": [
+      [
+       18.72,
+       0.0,
+       0.0
+      ]
+     ],
+     "weight_lb": 0.49
+    }
+   ],
+   "size_in": [
+    35.88,
+    10.78,
+    7.6
+   ],
+   "front_from_wall_in": 11.58,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1-1/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "screw-wood-10x5/8-pan",
+     "qty": 6
+    },
+    {
+     "id": "screw-m3x10",
+     "qty": 2,
+     "bought_as": "M3 x 10 mm pan head screw, cuts its own thread in the print"
+    },
+    {
+     "id": "screw-m4x12+nut",
+     "qty": 8,
+     "bought_as": "M4 x 12 mm button head bolt with nut"
+    },
+    {
+     "id": "arcade-stick",
+     "qty": 2,
+     "bought_as": "Sanwa JLF style 8-way joystick with flat mounting plate"
+    },
+    {
+     "id": "arcade-button-30mm",
+     "qty": 16,
+     "bought_as": "30 mm snap-in arcade button"
+    },
+    {
+     "id": "arcade-button-24mm",
+     "qty": 4,
+     "bought_as": "24 mm snap-in arcade button"
+    },
+    {
+     "id": "microswitch-coin-wire",
+     "qty": 1,
+     "bought_as": "Miniature snap-action microswitch, 27.8 mm body, long wire lever, sold for arcade coin doors"
+    },
+    {
+     "id": "usb-encoder-2p",
+     "qty": 1,
+     "bought_as": "Two-player USB arcade encoder board with wires"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "pieces": 27,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 2e-05,
+    "bolt_overlap_in3": 0.0,
+    "width": 35.88,
+    "holes_30_mm": 16,
+    "holes_24_mm": "4 buttons, 2 stick shafts",
+    "stick_bolts_mm": [
+     84,
+     40
+    ],
+    "least_metal_between_holes_mm": 6.0,
+    "slope_deg": 8.0,
+    "sticks_and_buttons_clear_in3": 0.0,
+    "quarter_falls_clear_in3": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "coin_box_slides_in3": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "stick_depth_allowed_mm": 40,
+    "lip_depth_mm": 56,
+    "bolt_into_slot_in": 0.315,
+    "failed": [],
+    "ok": true
+   }
+  }
+ }
+}

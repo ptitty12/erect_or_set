@@ -1,0 +1,429 @@
+{
+ "slug": "parts-carousel",
+ "name": "Pizza carousel",
+ "group": "workshop",
+ "line": "Three turning trays on one post, each with six lift-out bins for screws and small parts.",
+ "tag": "Eighteen slices. Extra washers, no anchovies.",
+ "groma": null,
+ "original": true,
+ "fit": "one-post",
+ "also_fits": [],
+ "material": "PETG on two 0.12 in steel arms",
+ "process": "3D printed; laser cut, 1 bend each",
+ "changes": [
+  "New part. Our own design."
+ ],
+ "warning": "Small parts are a choking hazard. Full of steel screws this gets heavy, and its weight hangs off the front of one post. Tether the frame before you fill it.",
+ "notes": "Nobody has built or load tested this part. Bolts to the front slot, four bolts, one arm below and one above. Each tray turns by itself on two 608 bearings. Lift a slice 8 mm to clear the rim, then pull it out by the crust. The floor ramps up at the crust so small screws slide out under a finger. The pepperoni are press-in label pegs: write on them or stick a dot in the recess. Tighten the rod nuts against the spacers, which must touch only the inner rings of the bearings. Print eighteen of the single slice and eighteen of the single label. The two files marked posed set show the other five on each tray, for looking at only. Do not print them. Print the slices and pans flat, no supports. Weights use 85 percent of solid, because the walls are thin.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/parts-carousel/parts-carousel-lower-arm.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.12",
+     "color": "#5b6470",
+     "blank_in": [
+      1.57,
+      8.77
+     ],
+     "bends": 1,
+     "weight_lb": 0.45,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/parts-carousel/parts-carousel-upper-arm.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.12",
+     "color": "#5b6470",
+     "blank_in": [
+      1.57,
+      8.77
+     ],
+     "bends": 1,
+     "weight_lb": 0.45,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/parts-carousel/parts-carousel-pizza-pan.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       0.0,
+       0.0,
+       0.157
+      ],
+      [
+       0.0,
+       0.0,
+       2.598
+      ],
+      [
+       0.0,
+       0.0,
+       5.039
+      ]
+     ],
+     "color": "#7d8590",
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -5.118,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     },
+     "grams": 82.1,
+     "print_in": [
+      8.82,
+      8.82,
+      0.94
+     ]
+    },
+    {
+     "path": "parts/parts-carousel/parts-carousel-slice-print-18.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       0.0,
+       0.0,
+       0.157
+      ],
+      [
+       0.0,
+       0.0,
+       2.598
+      ],
+      [
+       0.0,
+       0.0,
+       5.039
+      ]
+     ],
+     "color": "#e9b44c",
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -5.118,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     },
+     "grams": 58.8,
+     "print_in": [
+      4.48,
+      3.96,
+      1.42
+     ]
+    },
+    {
+     "path": "parts/parts-carousel/parts-carousel-posed-set-five-slices-do-not-print.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       0.0,
+       0.0,
+       0.157
+      ],
+      [
+       0.0,
+       0.0,
+       2.598
+      ],
+      [
+       0.0,
+       0.0,
+       5.039
+      ]
+     ],
+     "color": "#e9b44c",
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -5.118,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     },
+     "grams": 293.9,
+     "print_in": [
+      4.61,
+      4.53,
+      1.42
+     ]
+    },
+    {
+     "path": "parts/parts-carousel/parts-carousel-pepperoni-label-print-18.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       0.0,
+       0.0,
+       0.157
+      ],
+      [
+       0.0,
+       0.0,
+       2.598
+      ],
+      [
+       0.0,
+       0.0,
+       5.039
+      ]
+     ],
+     "color": "#c0392b",
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -5.118,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     },
+     "grams": 0.6,
+     "print_in": [
+      0.52,
+      0.52,
+      0.31
+     ]
+    },
+    {
+     "path": "parts/parts-carousel/parts-carousel-posed-set-five-labels-do-not-print.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       0.0,
+       0.0,
+       0.157
+      ],
+      [
+       0.0,
+       0.0,
+       2.598
+      ],
+      [
+       0.0,
+       0.0,
+       5.039
+      ]
+     ],
+     "color": "#c0392b",
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -5.118,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     },
+     "grams": 2.8,
+     "print_in": [
+      0.52,
+      0.52,
+      0.31
+     ]
+    },
+    {
+     "path": "parts/parts-carousel/parts-carousel-foot-spacer.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#444444",
+     "grams": 0.3,
+     "print_in": [
+      0.46,
+      0.46,
+      0.16
+     ]
+    },
+    {
+     "path": "parts/parts-carousel/parts-carousel-inner-spacer.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       0.0,
+       0.0,
+       0.433
+      ],
+      [
+       0.0,
+       0.0,
+       2.874
+      ],
+      [
+       0.0,
+       0.0,
+       5.315
+      ]
+     ],
+     "color": "#444444",
+     "grams": 0.7,
+     "print_in": [
+      0.46,
+      0.46,
+      0.39
+     ]
+    },
+    {
+     "path": "parts/parts-carousel/parts-carousel-tier-spacer.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       0.0,
+       0.0,
+       1.102
+      ],
+      [
+       0.0,
+       0.0,
+       3.543
+      ]
+     ],
+     "color": "#444444",
+     "grams": 2.7,
+     "print_in": [
+      0.46,
+      0.46,
+      1.5
+     ]
+    },
+    {
+     "path": "parts/parts-carousel/parts-carousel-top-spacer.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       0.0,
+       0.0,
+       5.984
+      ]
+     ],
+     "color": "#444444",
+     "grams": 2.4,
+     "print_in": [
+      0.46,
+      0.46,
+      1.34
+     ]
+    },
+    {
+     "path": "parts/parts-carousel/parts-carousel-rod-stand-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#9aa1a9"
+    }
+   ],
+   "size_in": [
+    9.21,
+    9.82,
+    13.46
+   ],
+   "front_from_wall_in": 11.52,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "bearing-608",
+     "qty": 6,
+     "bought_as": "608 ball bearing, 8 x 22 x 7 mm"
+    },
+    {
+     "id": "rod-m8-threaded",
+     "qty": 1,
+     "bought_as": "M8 threaded rod, cut to 214 mm"
+    },
+    {
+     "id": "nut-m8-locking",
+     "qty": 2,
+     "bought_as": "M8 nylon insert lock nut"
+    },
+    {
+     "id": "washer-m8",
+     "qty": 2,
+     "bought_as": "M8 flat washer"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "biggest_step_mb": 0.21,
+    "bolt_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "turn_overlap_mm3": {
+     "0": 0.0,
+     "25": 0.0,
+     "90": 0.0,
+     "200": 0.0,
+     "330": 0.0
+    },
+    "turns_freely": true,
+    "slice_out_overlap_mm3": {
+     "lifted": 0.0,
+     "half": 0.0,
+     "out": 0.0
+    },
+    "slice_lifts_out": true,
+    "lift_needed_mm": 8,
+    "slice_held_by_rim": true,
+    "slices": 18,
+    "room_per_slice_ml": 168,
+    "all_slices_ml": 3018,
+    "ok": true
+   }
+  }
+ }
+}

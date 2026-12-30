@@ -1,0 +1,376 @@
+{
+ "slug": "pour-over-bar",
+ "group": "kitchen",
+ "groma": null,
+ "original": true,
+ "also_fits": [],
+ "changes": [
+  "New part. Our own design."
+ ],
+ "name": "Pour-over bar",
+ "tag": "A cloud, some rain, a pond.",
+ "fit": "bolt-on",
+ "line": "A two-station coffee stand. Each cloud-shaped ring holds a dripper and slides up or down over a rippled drip tray.",
+ "material": "5052 aluminum, 1/8 in, T-slot bar and printed PETG",
+ "process": "laser cut, bent, powder coated; printed",
+ "warning": "Hot water: pour with the cup centered under the ring. Printed grates can soften near 175 F, so keep hot kettles on the metal deck. Printed parts are not for touching food or drink directly. The 37 in size is a longer span and will bend more.",
+ "notes": "The cup stands on a level grate, flush all round, and never on the ring. Loosen the two knobs to set the ring 4.3 to 11.1 in above the grate, enough for a mug or a tall server. The ring hole is 3.0 in. A size 02 cone (about 4.6 in across the top) sits in it, on its base plate if that is wider than 3.1 in, or on its side. Measure yours. The metal between the stations is for a kettle; the cutouts in the back edge take a scoop. Trays and grates lift out for washing by hand in warm water. Print the grate at 80 percent fill, the tray at 50. Put a 1/16 in washer on each bolt between the part and the post, to fill the 0.06 in gap. Nobody has built or load tested this part.",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/pour-over-bar/pour-over-bar-deck-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "color": "#f3ead7",
+     "weight_lb": 4.25,
+     "blank_in": [
+      36.8,
+      14.2
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/pour-over-bar/pour-over-bar-tray.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#26282b",
+     "at": [
+      [
+       -7.6,
+       0,
+       0
+      ],
+      [
+       7.6,
+       0,
+       0
+      ]
+     ],
+     "grams": 136.0,
+     "fill": 0.5,
+     "weight_lb": 0.3,
+     "print_in": [
+      8.9,
+      7.7,
+      1.17
+     ]
+    },
+    {
+     "path": "parts/pour-over-bar/pour-over-bar-ripple-grate.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2a8c8c",
+     "at": [
+      [
+       -7.6,
+       0,
+       0
+      ],
+      [
+       7.6,
+       0,
+       0
+      ]
+     ],
+     "grams": 147.0,
+     "fill": 0.8,
+     "weight_lb": 0.32,
+     "print_in": [
+      8.48,
+      7.28,
+      0.2
+     ]
+    },
+    {
+     "path": "parts/pour-over-bar/pour-over-bar-mast.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bar-1010",
+     "color": "#b9bdc1",
+     "at": [
+      [
+       -7.6,
+       0,
+       0
+      ],
+      [
+       7.6,
+       0,
+       0
+      ]
+     ],
+     "weight_lb": 0.0,
+     "blank_in": [
+      1,
+      14.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "length_in": 14.0
+    },
+    {
+     "path": "parts/pour-over-bar/pour-over-bar-cloud-ring.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "color": "#ffffff",
+     "at": [
+      [
+       -7.6,
+       0,
+       0
+      ],
+      [
+       7.6,
+       0,
+       0
+      ]
+     ],
+     "weight_lb": 0.31,
+     "blank_in": [
+      7.1,
+      9.0
+     ],
+     "bends": 1,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "moves": {
+      "slide": [
+       0,
+       0,
+       3.7
+      ]
+     }
+    }
+   ],
+   "size_in": [
+    30.88,
+    11.1,
+    17.42
+   ],
+   "front_from_wall_in": 11.9,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 8
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 12
+    },
+    {
+     "id": "knob-1/4-20x1/2+nut",
+     "qty": 4,
+     "bought_as": "plastic star knob with 1/4-20 x 1/2 in stud, and a 10 series drop-in T-nut"
+    }
+   ],
+   "check": {
+    "solids_valid": true,
+    "post_overlap_in3": 0,
+    "piece_overlap_in3": 0.0,
+    "bolts": {
+     "width": 30.88,
+     "post_overlap_in3": 0.0,
+     "bolt_overlap_in3": 0.0
+    },
+    "ring_travel_overlap_in3": {
+     "4.3 in above the grate": 0,
+     "7.5 in above the grate": 0,
+     "11.1 in above the grate": 0
+    },
+    "mug_4in_under_lowest_ring": 0,
+    "mug_foot_on_ribs_least_quarter": 0.63,
+    "tilt_to_tip_a_full_mug_deg": 30,
+    "tray_holds_ml": 686,
+    "sag_estimate_in_12_lb_mid": 0.002,
+    "front_from_wall_in": 11.9,
+    "ok": true
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/pour-over-bar/pour-over-bar-deck-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "color": "#f3ead7",
+     "weight_lb": 5.11,
+     "blank_in": [
+      41.8,
+      14.2
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/pour-over-bar/pour-over-bar-tray.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#26282b",
+     "at": [
+      [
+       -9.6,
+       0,
+       0
+      ],
+      [
+       9.6,
+       0,
+       0
+      ]
+     ],
+     "grams": 136.0,
+     "fill": 0.5,
+     "weight_lb": 0.3,
+     "print_in": [
+      8.9,
+      7.7,
+      1.17
+     ]
+    },
+    {
+     "path": "parts/pour-over-bar/pour-over-bar-ripple-grate.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2a8c8c",
+     "at": [
+      [
+       -9.6,
+       0,
+       0
+      ],
+      [
+       9.6,
+       0,
+       0
+      ]
+     ],
+     "grams": 147.0,
+     "fill": 0.8,
+     "weight_lb": 0.32,
+     "print_in": [
+      8.48,
+      7.28,
+      0.2
+     ]
+    },
+    {
+     "path": "parts/pour-over-bar/pour-over-bar-mast.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bar-1010",
+     "color": "#b9bdc1",
+     "at": [
+      [
+       -9.6,
+       0,
+       0
+      ],
+      [
+       9.6,
+       0,
+       0
+      ]
+     ],
+     "weight_lb": 0.0,
+     "blank_in": [
+      1,
+      14.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "length_in": 14.0
+    },
+    {
+     "path": "parts/pour-over-bar/pour-over-bar-cloud-ring.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "color": "#ffffff",
+     "at": [
+      [
+       -9.6,
+       0,
+       0
+      ],
+      [
+       9.6,
+       0,
+       0
+      ]
+     ],
+     "weight_lb": 0.31,
+     "blank_in": [
+      7.1,
+      9.0
+     ],
+     "bends": 1,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "moves": {
+      "slide": [
+       0,
+       0,
+       3.7
+      ]
+     }
+    }
+   ],
+   "size_in": [
+    35.88,
+    11.1,
+    17.42
+   ],
+   "front_from_wall_in": 11.9,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 8
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 12
+    },
+    {
+     "id": "knob-1/4-20x1/2+nut",
+     "qty": 4,
+     "bought_as": "plastic star knob with 1/4-20 x 1/2 in stud, and a 10 series drop-in T-nut"
+    }
+   ],
+   "check": {
+    "solids_valid": true,
+    "post_overlap_in3": 0,
+    "piece_overlap_in3": 0.0,
+    "bolts": {
+     "width": 35.88,
+     "post_overlap_in3": 0.0,
+     "bolt_overlap_in3": 0.0
+    },
+    "ring_travel_overlap_in3": {
+     "4.3 in above the grate": 0,
+     "7.5 in above the grate": 0,
+     "11.1 in above the grate": 0
+    },
+    "mug_4in_under_lowest_ring": 0,
+    "mug_foot_on_ribs_least_quarter": 0.63,
+    "tilt_to_tip_a_full_mug_deg": 30,
+    "tray_holds_ml": 686,
+    "sag_estimate_in_12_lb_mid": 0.004,
+    "front_from_wall_in": 11.9,
+    "ok": true
+   }
+  }
+ }
+}

@@ -1,0 +1,215 @@
+{
+ "slug": "key-maze",
+ "name": "Cheese run",
+ "group": "entry",
+ "line": "Two key mice ride down a slotted cheese and park at the bottom.",
+ "tag": "Hang up your keys. Lose a coin toss.",
+ "groma": null,
+ "original": true,
+ "fit": "one-post",
+ "also_fits": [],
+ "material": "5052 aluminum, 1/8 in, with printed mice",
+ "process": "laser cut, powder coated yellow; mice, spacers and signs printed",
+ "changes": [
+  "Our own design, not a Groma part."
+ ],
+ "warning": "Small parts. Not for young children.",
+ "notes": "Nothing here has been built or load tested. Bolts to the front slot of one post with two bolts. Push a mouse in through a round door at the top and let go. The two tracks join, then split, and the last drop picks your job for the night: DISHES or SOFA. To take the keys, lift the mouse up the side track to the round door and pull it out. The tracks drop at 35 degrees or more. That beats a friction of about 0.39 on the mouse, with keys pulling it off balance. Printed plastic on powder coat should be below that, but it is untested: deburr the tracks and rub them with candle wax. Heavy key bunches may still stick at a corner. The letters are a color change in the last 1.2 mm of each sign. Plastic share: mice 60%, signs 80%, the rest solid.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/key-maze/key-maze-panel.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "color": "#f2b632",
+     "blank_in": [
+      10.0,
+      12.99
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 1.28
+    },
+    {
+     "path": "parts/key-maze/key-maze-spacer.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#8a5a1c",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       11.5748031496063
+      ]
+     ],
+     "grams": 4.9,
+     "print_in": [
+      0.87,
+      0.45,
+      0.87
+     ]
+    },
+    {
+     "path": "parts/key-maze/key-maze-mouse.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#6d7580",
+     "at": [
+      [
+       -4.015748031496063,
+       0,
+       11.023622047244094
+      ],
+      [
+       3.1496062992125986,
+       0,
+       1.4960629921259843
+      ]
+     ],
+     "grams": 4.8,
+     "print_in": [
+      1.22,
+      0.37,
+      2.17
+     ]
+    },
+    {
+     "path": "parts/key-maze/key-maze-button.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2f3338",
+     "at": [
+      [
+       -4.015748031496063,
+       0,
+       11.023622047244094
+      ],
+      [
+       3.1496062992125986,
+       0,
+       1.4960629921259843
+      ]
+     ],
+     "grams": 1.2,
+     "print_in": [
+      0.69,
+      0.28,
+      0.69
+     ]
+    },
+    {
+     "path": "parts/key-maze/key-maze-sign-dishes.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#c8452d",
+     "grams": 2.0,
+     "print_in": [
+      2.2,
+      0.09,
+      0.59
+     ]
+    },
+    {
+     "path": "parts/key-maze/key-maze-sign-dishes-letters.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#f7f4ec",
+     "grams": 0.2,
+     "print_in": [
+      1.28,
+      0.05,
+      0.26
+     ]
+    },
+    {
+     "path": "parts/key-maze/key-maze-sign-sofa.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2f7f6f",
+     "grams": 2.0,
+     "print_in": [
+      2.2,
+      0.09,
+      0.59
+     ]
+    },
+    {
+     "path": "parts/key-maze/key-maze-sign-sofa-letters.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#f7f4ec",
+     "grams": 0.1,
+     "print_in": [
+      0.95,
+      0.05,
+      0.26
+     ]
+    }
+   ],
+   "size_in": [
+    10.0,
+    0.97,
+    12.99
+   ],
+   "front_from_wall_in": 2.67,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x7/8+nut",
+     "qty": 2
+    },
+    {
+     "id": "screw-m3x12-pan",
+     "qty": 2,
+     "bought_as": "M3 x 12 mm pan head screw for plastic"
+    },
+    {
+     "id": "tape-foam-double-sided",
+     "qty": 2,
+     "bought_as": "Double-sided foam tape, about 1 x 2 in"
+    },
+    {
+     "id": "key-ring-1in",
+     "qty": 2,
+     "bought_as": "Split key ring, 1 in"
+    }
+   ],
+   "check": {
+    "pieces": 8,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "track_positions_tested": 64,
+    "track_overlap_in3": 0.0,
+    "flattest_track_deg": 34.9,
+    "slides_if_friction_under": 0.39,
+    "track_width_mm": 10.4,
+    "button_neck_mm": 9.4,
+    "button_mm": 17.6,
+    "door_mm": 20.4,
+    "thinnest_web_mm": 11.0,
+    "bolts_into_slot_in": 0.3,
+    "mouse_clears_track": true,
+    "webs_ok": true,
+    "bolts_reach_slot": true,
+    "ok": true
+   }
+  }
+ }
+}

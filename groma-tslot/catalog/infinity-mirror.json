@@ -1,0 +1,432 @@
+{
+ "slug": "infinity-mirror",
+ "name": "Wormhole mirror",
+ "group": "kinetic",
+ "tag": "Bend the tunnel.",
+ "line": "A round porthole of light that seems to run back forever. Three knobs tilt the rear mirror, and the tunnel curves away.",
+ "groma": null,
+ "original": true,
+ "fit": "bolt-on",
+ "also_fits": [],
+ "material": "5052 aluminum, 0.090 in, mirror acrylic, 1/8 in, and printed PETG",
+ "process": "laser cut, 2 bends, painted, with a printed light ring",
+ "changes": [
+  "New design, not from Groma.",
+  "The rear mirror hangs on three sprung screws, so the tunnel can be bent up, down or sideways.",
+  "The light ring prints in six equal pieces that hook together."
+ ],
+ "warning": "Low-voltage lights only. Do not look at bright LEDs close up.",
+ "notes": "Bolts to the inside slots of two posts. The front is two-way mirror acrylic, the rear is plain mirror acrylic, both face to face. Nine bolts clamp the face, front mirror and ring. The other three, with yellow knobs, push the rear plate against springs. Glue the rear mirror to its plate with mirror glue. Line the edge of the rear mirror with thin black foam to keep light in. The six ring pieces are one file printed six times: the set file shows them in place. Peel film off the mirrors last. Grams are at 25 percent of solid.",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/infinity-mirror/infinity-mirror-face-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#22333b",
+     "weight_lb": 1.84,
+     "blank_in": [
+      34.5,
+      18.2
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/infinity-mirror/infinity-mirror-front-mirror.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "acrylic-0.125",
+     "color": "#9fc3d1",
+     "weight_lb": 0.98,
+     "blank_in": [
+      15.2,
+      15.2
+     ],
+     "notes": "Two-way mirror acrylic"
+    },
+    {
+     "path": "parts/infinity-mirror/infinity-mirror-light-ring-set.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#33e1c5",
+     "grams": 335.7,
+     "print_in": [
+      16.7,
+      1.13,
+      16.7
+     ]
+    },
+    {
+     "path": "parts/infinity-mirror/infinity-mirror-light-ring-piece.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#33e1c5",
+     "grams": 55.9,
+     "print_in": [
+      3.34,
+      1.13,
+      8.0
+     ],
+     "shown": false
+    },
+    {
+     "path": "parts/infinity-mirror/infinity-mirror-back-mirror.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "acrylic-0.125",
+     "color": "#dfe9ee",
+     "weight_lb": 0.95,
+     "blank_in": [
+      15,
+      15
+     ],
+     "notes": "Mirror acrylic"
+    },
+    {
+     "path": "parts/infinity-mirror/infinity-mirror-tilt-plate.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#b9bec2",
+     "weight_lb": 1.17,
+     "blank_in": [
+      15.7,
+      15.7
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       0.205,
+       0
+      ],
+      "from": -0.7,
+      "to": 0.7
+     }
+    },
+    {
+     "path": "parts/infinity-mirror/infinity-mirror-tilt-knob.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#ffc531",
+     "at": [
+      [
+       0.0,
+       0,
+       0.0
+      ],
+      [
+       -6.9109,
+       0,
+       -11.97
+      ],
+      [
+       6.9109,
+       0,
+       -11.97
+      ]
+     ],
+     "grams": 1.9,
+     "print_in": [
+      0.81,
+      0.39,
+      0.81
+     ]
+    },
+    {
+     "path": "parts/infinity-mirror/infinity-mirror-bolts-stand-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#d0a84c"
+    }
+   ],
+   "size_in": [
+    30.88,
+    2.37,
+    18.2
+   ],
+   "front_from_wall_in": 3.17,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "screw-10-24x1-3/8-button+nut",
+     "qty": 9
+    },
+    {
+     "id": "screw-10-24x2",
+     "qty": 3
+    },
+    {
+     "id": "insert-10-24-sheet",
+     "qty": 3,
+     "bought_as": "Self-clinching or rivet nut, 10-24, for 0.09 in sheet"
+    },
+    {
+     "id": "spring-3/8x1/4",
+     "qty": 3,
+     "bought_as": "Compression spring, 3/8 in outside, about 1/2 in long, light, slips over a No. 10 screw"
+    },
+    {
+     "id": "led-strip-5v-10mm-per-ft",
+     "qty": 4,
+     "bought_as": "Addressable LED strip, 5 V, 10 mm wide, 60 LEDs a metre"
+    },
+    {
+     "id": "usb-supply-5v",
+     "qty": 1,
+     "bought_as": "5 V 3 A USB supply"
+    },
+    {
+     "id": "foam-tape-1/8-in",
+     "qty": 1,
+     "bought_as": "Thin soft foam tape, black"
+    }
+   ],
+   "check": {
+    "width": 30.88,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "poses": 4,
+    "pairs_tested": 28,
+    "worst_overlap_in3": 0.0,
+    "opening_in": 14.1,
+    "mirror_gap_in": 1.12,
+    "tilt_limit_deg": 0.74,
+    "led_strip_in": 44.6,
+    "rings_seen_before_the_tunnel_bends_out_of_view_at_full_tilt": 15,
+    "bolt_circle_in": 15.96,
+    "valid": true,
+    "prints_fit_250_mm": true,
+    "ok": true,
+    "failed": []
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/infinity-mirror/infinity-mirror-face-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#22333b",
+     "weight_lb": 2.07,
+     "blank_in": [
+      39.5,
+      18.2
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/infinity-mirror/infinity-mirror-front-mirror.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "acrylic-0.125",
+     "color": "#9fc3d1",
+     "weight_lb": 0.98,
+     "blank_in": [
+      15.2,
+      15.2
+     ],
+     "notes": "Two-way mirror acrylic"
+    },
+    {
+     "path": "parts/infinity-mirror/infinity-mirror-light-ring-set.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#33e1c5",
+     "grams": 335.7,
+     "print_in": [
+      16.7,
+      1.13,
+      16.7
+     ]
+    },
+    {
+     "path": "parts/infinity-mirror/infinity-mirror-light-ring-piece.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#33e1c5",
+     "grams": 55.9,
+     "print_in": [
+      3.34,
+      1.13,
+      8.0
+     ],
+     "shown": false
+    },
+    {
+     "path": "parts/infinity-mirror/infinity-mirror-back-mirror.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "acrylic-0.125",
+     "color": "#dfe9ee",
+     "weight_lb": 0.95,
+     "blank_in": [
+      15,
+      15
+     ],
+     "notes": "Mirror acrylic"
+    },
+    {
+     "path": "parts/infinity-mirror/infinity-mirror-tilt-plate.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#b9bec2",
+     "weight_lb": 1.17,
+     "blank_in": [
+      15.7,
+      15.7
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       0.205,
+       0
+      ],
+      "from": -0.7,
+      "to": 0.7
+     }
+    },
+    {
+     "path": "parts/infinity-mirror/infinity-mirror-tilt-knob.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#ffc531",
+     "at": [
+      [
+       0.0,
+       0,
+       0.0
+      ],
+      [
+       -6.9109,
+       0,
+       -11.97
+      ],
+      [
+       6.9109,
+       0,
+       -11.97
+      ]
+     ],
+     "grams": 1.9,
+     "print_in": [
+      0.81,
+      0.39,
+      0.81
+     ]
+    },
+    {
+     "path": "parts/infinity-mirror/infinity-mirror-bolts-stand-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#d0a84c"
+    }
+   ],
+   "size_in": [
+    35.88,
+    2.37,
+    18.2
+   ],
+   "front_from_wall_in": 3.17,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "screw-10-24x1-3/8-button+nut",
+     "qty": 9
+    },
+    {
+     "id": "screw-10-24x2",
+     "qty": 3
+    },
+    {
+     "id": "insert-10-24-sheet",
+     "qty": 3,
+     "bought_as": "Self-clinching or rivet nut, 10-24, for 0.09 in sheet"
+    },
+    {
+     "id": "spring-3/8x1/4",
+     "qty": 3,
+     "bought_as": "Compression spring, 3/8 in outside, about 1/2 in long, light, slips over a No. 10 screw"
+    },
+    {
+     "id": "led-strip-5v-10mm-per-ft",
+     "qty": 4,
+     "bought_as": "Addressable LED strip, 5 V, 10 mm wide, 60 LEDs a metre"
+    },
+    {
+     "id": "usb-supply-5v",
+     "qty": 1,
+     "bought_as": "5 V 3 A USB supply"
+    },
+    {
+     "id": "foam-tape-1/8-in",
+     "qty": 1,
+     "bought_as": "Thin soft foam tape, black"
+    }
+   ],
+   "check": {
+    "width": 35.88,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "poses": 4,
+    "pairs_tested": 28,
+    "worst_overlap_in3": 0.0,
+    "opening_in": 14.1,
+    "mirror_gap_in": 1.12,
+    "tilt_limit_deg": 0.74,
+    "led_strip_in": 44.6,
+    "rings_seen_before_the_tunnel_bends_out_of_view_at_full_tilt": 15,
+    "bolt_circle_in": 15.96,
+    "valid": true,
+    "prints_fit_250_mm": true,
+    "ok": true,
+    "failed": []
+   }
+  }
+ }
+}

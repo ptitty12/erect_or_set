@@ -190,7 +190,7 @@ def record(slug, key, p):
     r = dict(path=f'parts/{slug}/{f}.step', qty=len(p.at), source='ours', material=p.mat)
     d = sorted(size3(p.w), reverse=True)
     if fam == 'print':
-        r.update(grams=round(v * 16.387 * 1.27 * p.fill), print_in=[round(k, 2) for k in (p.blank or size3(p.w))], weight_lb=round(v * .0459 * p.fill, 2))
+        r.update(grams=round(v * 16.387 * 1.27 * p.fill) or round(v * 16.387 * 1.27 * p.fill, 1), print_in=[round(k, 2) for k in (p.blank or size3(p.w))], weight_lb=round(v * .0459 * p.fill, 2))
     elif fam in ('steel', 'al5052', 'plywood', 'acrylic'):
         r.update(blank_in=[round(k, 1) for k in (p.blank or d[:2])], bends=p.bends, holes_tapped=p.tapped, countersinks=p.csk, weight_lb=round(v * LB[fam], 2))
     elif fam == 'rod-steel': r.update(length_in=round(d[0], 2), weight_lb=round(v * LB[fam], 2))
@@ -602,9 +602,9 @@ def typewriter_lift():
         # key caps that turn on an off-centre screw
         def key(ch_, x, f, turn):
             w = cz(0, 0, .78, 0, .34).union(cz(0, 0, .78, .34, .52).faces('>Z').edges().chamfer(.1)).cut(cz(0, 0, .6, .44, .6))
-            w = w.union(cq.Workplane('XY', origin=(0, 0, .4)).text(ch_, .85, .12, font='Arial', kind='bold'))
-            w = w.cut(cz(0, .38, .1, -1, .44)).cut(cz(0, .38, .2, .28, 1))
-            return rz(w, turn, 0, .38).translate((x, -f - .38, ztop))
+            w = w.union(cq.Workplane('XY', origin=(0, 0, .4)).text(ch_, .66, .12, font='Arial', kind='bold').translate((0, -.17, 0)))
+            w = w.cut(cz(0, .5, .1, -1, .9)).cut(cz(0, .5, .19, .28, 1))
+            return rz(w, turn, 0, .5).translate((x, -f - .5, ztop))
         keys = [key('T', -6.4, MID - 5.3, 0), key('Y', 6.4, MID - 5.3, 0), key('P', -6.4, MID + 4.3, 0), key('E', 6.4, MID + 4.3, 0)]
         # stand-ins: gas strut (open), spacers, pull pin
         xs = (o - .66)
@@ -659,7 +659,7 @@ def typewriter_lift():
                 stops_height_below_the_top_in=[r3(e0[1] - end(a)[1]) for a in stops], middle_of_tray_from_wall_at_each_stop_in=list(mids.values()),
                 middle_of_tray_furthest_from_wall_in=r3(far), middle_inside_13_95=bool(far < SETBACK), arms_gap_at_the_ends_in=r3(3.2 * math.cos(math.radians(55)) - 1.2),
                 strut_force_each_per_lb_on_the_arms=r3(k / 2), left_over_push_at_tray_per_lb=r3(resid), strut_length_in=[r3(min(lens)), r3(max(lens))],
-                typewriter_foot_space_in=dict(wide=[r3(2 * (4.6 - .38 - .78)), r3(2 * (outer + .38 - .78))], deep=[r3(7.6 - 1.56 - .76), r3(10.6 - 1.56 + .76)])))
+                typewriter_foot_space_in=dict(wide=[r3(2 * (4.6 - .5 - .78)), r3(2 * (outer + .5 - .78))], deep=[r3(7.6 - 1.56 - 1), r3(10.6 - 1.56 + 1)])))
     finish('typewriter-lift', dict(name='Typewriter lift', tag='Ding. Down it comes.',
         line='A tray that stores a typewriter up high, then swings down and forward to typing height. It stays level all the way.',
         fit='bolt-on', also_fits=[], material='1/8 in 5052 aluminum, 0.12 in steel arms, printed PETG', process='laser cut, 2 bends in the tray, 1 in each cheek, 3D printed keys',
@@ -667,7 +667,7 @@ def typewriter_lift():
                  'The corner stops are giant T, Y, P and E keys. Each turns on an off-centre screw to hug the machine'],
         warning='Tipping: part way down, the front edge is 20 in from the wall, and 19 in when lowered. The middle of the load stays inside the front feet with little to spare, so do not lean on it, and use the wall tethers. Rest the two front feet on a desk or table before typing. '
                 'The arms can pinch or crush fingers: hold the front of the tray with both hands and get a second person to work the pins. Never pull the pins with the tray empty: the struts will throw it up.',
-        notes=UNTESTED + WASHERS + f'Weigh the typewriter first. Each strut should push about {k / 2:.2f} times the weight of typewriter plus tray (about 7 lb): near 40 lb each for a 15 lb portable, 70 lb each for a 30 lb desk machine. '
+        notes=UNTESTED + WASHERS + f'Weigh the typewriter first. Each strut should push about {k / 2:.2f} times the weight of typewriter plus tray (about 6 lb): near 40 lb each for a 15 lb portable, 70 lb each for a 30 lb desk machine. '
               'With both pins in, the pins hold it and the struts only help. The stops fit machines whose feet stand about 7 to 16 in apart side to side (24 in bay: 7 to 16 in) and 5.5 to 9.8 in front to back; measure yours. '
               'Leave the whole swing clear: from 9 in below the hinge to the top of the typewriter in its high place.'), sizes)
 
@@ -880,12 +880,12 @@ def periscope_shelf():
     tube = tube.cut(cq.Workplane(obj=cq.Solid.makeCylinder(.081, 2, cq.Vector(0, Yc, zpin), cq.Vector(*ang, 0))))
     for z in range(1, 6): tube = tube.cut(cz(0, Yc, RT + 1, z + .6, z + .64).cut(cz(0, Yc, RT - .03, 0, 9)))      # height marks
     # yoke
-    zs0 = zt - 1.0; piv = zt + 3.15
+    zs0 = zt - 1.0; piv = zt + 3.55
     yoke = cz(0, Yc, 1.02, zs0, zt + .15)
     # fork: two arms at 45 degrees, thick enough to print standing up
-    ar = [(-1.0, zt - .3), (1.0, zt - .3), (2.62, piv - .9), (2.62, piv + .42), (2.30, piv + .42), (2.30, piv - .72), (.62, zt + .62), (-.62, zt + .62), (-2.30, piv - .72), (-2.30, piv + .42), (-2.62, piv + .42), (-2.62, piv - .9)]
+    ar = [(-1.0, zt - .3), (1.0, zt - .3), (2.62, piv - .9), (2.62, piv + .42), (2.30, piv + .42), (2.30, piv - .72), (.8, zt + .62), (-.8, zt + .62), (-2.30, piv - .72), (-2.30, piv + .42), (-2.62, piv + .42), (-2.62, piv - .9)]
     yoke = yoke.union(py(ar, Yc - .42, Yc + .42)).cut(cz(0, Yc, RT + .014, 0, zt)).cut(cx(Yc, piv, .135, -5, 5)).cut(cy(0, zt - .55, .08, Yc, Yc + 3))
-    dish = cq.Workplane('XY').polyline([(0, .95), (1.15, .95), (2.0, .1), (2.0, -.72), (2.16, -.88), (2.16, -1.0), (1.91, -1.0), (1.91, -.62), (0, -.62)]).close().revolve(360, (0, 0, 0), (0, 1, 0))
+    dish = cq.Workplane('XY').polyline([(0, .95), (1.15, .95), (2.0, .1), (2.0, -.72), (2.06, -.78), (2.06, -1.0), (1.91, -1.0), (1.91, -.62), (0, -.62)]).close().revolve(360, (0, 0, 0), (0, 1, 0))
     dish = dish.cut(cy(0, 0, 1.1, -.44, .75).union(cq.Workplane(obj=cq.Solid.makeCone(1.75, 1.1, .5, cq.Vector(0, -.44, 0), cq.Vector(0, 1, 0)))))
     dish = dish.union(bx(1.75, 2.27, -.36, .36, -.36, .36)).union(bx(-2.27, -1.75, -.36, .36, -.36, .36)).cut(cx(0, 0, .13, -5, 5))
     for s in (1, -1): dish = dish.cut(cx(0, 0, .26, min(s * 1.2, s * 1.88), max(s * 1.2, s * 1.88)))
@@ -935,7 +935,7 @@ def periscope_shelf():
         changes=['Lift the grips and twist a sixth of a turn: a pin drops into a pocket and holds the mast up', 'Twist the grips to lock the tilt. The head turns on the mast', 'The mirror looks over your head, so you see the door and not yourself', 'Portholes in the ends'],
         warning='The mirror is glass. Keep it out of direct sun: a mirror can throw a hot, bright spot. Things in a convex mirror are closer than they look.',
         notes=UNTESTED + WASHERS + 'With the mast down, the tube hangs 8 in below the shelf, so leave that space clear. For light things only: the 37 in size will sag the most. '
-              'Set the shelf so the mirror ends up about 10 in above your eyes. Tip the dish down until you see the door. The mast can be printed standing up; 90 percent of a solid shell. The fork of the yoke is at 45 degrees and needs no supports.'), sizes)
+              'Set the shelf so the mirror ends up about 10 in above your eyes. Tip the dish down until you see the door. The mast can be printed standing up; 90 percent of a solid shell. The fork of the yoke is steeper than 45 degrees and needs no supports.'), sizes)
 
 
 DIAL = -1                                      # which way the dial turns: worked out from the pin drive

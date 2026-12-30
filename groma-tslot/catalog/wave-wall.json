@@ -1,0 +1,1128 @@
+{
+ "slug": "wave-wall",
+ "name": "Wave wall",
+ "group": "kinetic",
+ "tag": "Turn the crank, make the sea.",
+ "line": "A row of wooden slats that rise and fall in a travelling wave when you turn the crank, with a boat and a whale tail to ride it.",
+ "groma": null,
+ "original": true,
+ "fit": "bolt-on",
+ "also_fits": [],
+ "material": "Plywood, 1/2 in, 5052 aluminum, 1/4 in steel rod and printed PETG",
+ "process": "CNC cut slats, laser cut and bent aluminum, 3D printed cams",
+ "changes": [
+  "New design, not from Groma.",
+  "Every cam is the same print. A tongue on each one fits a pocket in the next and sets it 36 degrees on, so the wave builds itself.",
+  "A round cam under a flat shoe lifts each slat in a true sine curve."
+ ],
+ "warning": "Slats, cams and crank can pinch fingers. The crank stands in front of the right post.",
+ "notes": "Bolts to the inside slots of two posts. The slats drop back by their own weight, so nothing is forced if one is held. Ten slats make one wave. The boat and tail push on to any slat. The cam file shows all the cams in place: print the single cam file 20 times for a 32 in bay and 24 times for a 37 in one. The spare cam in the list is that file. Wax the slats and the slots. The brass or nylon sleeve bearings press into the end plates. Grams are at 25 to 80 percent of solid.",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/wave-wall/wave-wall-cheek-32-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "color": "#b9bec2",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       -30.755,
+       0,
+       0
+      ]
+     ],
+     "weight_lb": 0.46,
+     "blank_in": [
+      4.9,
+      11.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-comb-32-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#d5d9dc",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       6.0
+      ]
+     ],
+     "weight_lb": 0.5,
+     "blank_in": [
+      32.1,
+      2.4
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-slat-a-32-in.step",
+     "qty": 10,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#1f6f8b",
+     "at": [
+      [
+       0.0,
+       0,
+       0.0
+      ],
+      [
+       2.8,
+       0,
+       -0.7267
+      ],
+      [
+       5.6,
+       0,
+       -1.1759
+      ],
+      [
+       8.4,
+       0,
+       -0.7267
+      ],
+      [
+       11.2,
+       0,
+       0.0
+      ],
+      [
+       14.0,
+       0,
+       0.0
+      ],
+      [
+       16.8,
+       0,
+       -0.7267
+      ],
+      [
+       19.6,
+       0,
+       -1.1759
+      ],
+      [
+       22.4,
+       0,
+       -0.7267
+      ],
+      [
+       25.2,
+       0,
+       -0.0
+      ]
+     ],
+     "weight_lb": 0.22,
+     "blank_in": [
+      1.25,
+      14.5
+     ]
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-slat-b-32-in.step",
+     "qty": 10,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#8fd0d6",
+     "at": [
+      [
+       0.0,
+       0,
+       0.0
+      ],
+      [
+       2.8,
+       0,
+       -0.7267
+      ],
+      [
+       5.6,
+       0,
+       -0.7267
+      ],
+      [
+       8.4,
+       0,
+       0.0
+      ],
+      [
+       11.2,
+       0,
+       0.4491
+      ],
+      [
+       14.0,
+       0,
+       0.0
+      ],
+      [
+       16.8,
+       0,
+       -0.7267
+      ],
+      [
+       19.6,
+       0,
+       -0.7267
+      ],
+      [
+       22.4,
+       0,
+       0.0
+      ],
+      [
+       25.2,
+       0,
+       0.4491
+      ]
+     ],
+     "weight_lb": 0.22,
+     "blank_in": [
+      1.25,
+      14.5
+     ]
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-shoe-32-in.step",
+     "qty": 20,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2b2f33",
+     "at": [
+      [
+       0.0,
+       0,
+       0.0
+      ],
+      [
+       1.4,
+       0,
+       -0.325
+      ],
+      [
+       2.8,
+       0,
+       -0.7267
+      ],
+      [
+       4.2,
+       0,
+       -1.0517
+      ],
+      [
+       5.6,
+       0,
+       -1.1759
+      ],
+      [
+       7.0,
+       0,
+       -1.0517
+      ],
+      [
+       8.4,
+       0,
+       -0.7267
+      ],
+      [
+       9.8,
+       0,
+       -0.325
+      ],
+      [
+       11.2,
+       0,
+       0.0
+      ],
+      [
+       12.6,
+       0,
+       0.1241
+      ],
+      [
+       14.0,
+       0,
+       0.0
+      ],
+      [
+       15.4,
+       0,
+       -0.325
+      ],
+      [
+       16.8,
+       0,
+       -0.7267
+      ],
+      [
+       18.2,
+       0,
+       -1.0517
+      ],
+      [
+       19.6,
+       0,
+       -1.1759
+      ],
+      [
+       21.0,
+       0,
+       -1.0517
+      ],
+      [
+       22.4,
+       0,
+       -0.7267
+      ],
+      [
+       23.8,
+       0,
+       -0.325
+      ],
+      [
+       25.2,
+       0,
+       -0.0
+      ],
+      [
+       26.6,
+       0,
+       0.1241
+      ]
+     ],
+     "grams": 4.2,
+     "print_in": [
+      1.31,
+      1.7,
+      0.61
+     ]
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-cams-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#e4572e",
+     "grams": 223.0,
+     "print_in": [
+      28.15,
+      3.54,
+      3.6
+     ],
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -3.0,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     }
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-drive-dog-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2b2f33",
+     "grams": 6.7,
+     "print_in": [
+      0.74,
+      0.9,
+      0.9
+     ],
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -3.0,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     }
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-end-tube-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2b2f33",
+     "grams": 6.6,
+     "print_in": [
+      1.73,
+      0.6,
+      0.6
+     ]
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-shaft-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "rod-steel-0.25",
+     "color": "#c8ccd0",
+     "weight_lb": 0.44,
+     "length_in": 31.65
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-crank-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#e4572e",
+     "grams": 8.2,
+     "print_in": [
+      0.4,
+      2.52,
+      0.92
+     ],
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -3.0,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     }
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-knob-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2b2f33",
+     "grams": 3.2,
+     "print_in": [
+      1.1,
+      0.76,
+      0.76
+     ],
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -3.0,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     }
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-boat-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#ffc531",
+     "grams": 21.0,
+     "print_in": [
+      3.5,
+      0.72,
+      4.14
+     ]
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-whale-tail-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2b4b5a",
+     "grams": 11.3,
+     "print_in": [
+      2.9,
+      0.72,
+      3.1
+     ]
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-one-cam-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#e4572e",
+     "grams": 11.1,
+     "print_in": [
+      1.55,
+      2.3,
+      2.3
+     ],
+     "shown": false
+    }
+   ],
+   "size_in": [
+    32.72,
+    5.78,
+    20.6
+   ],
+   "front_from_wall_in": 6.58,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "screw-10-24x1/2+nut",
+     "qty": 8
+    },
+    {
+     "id": "flange-bushing-1/4x3/8",
+     "qty": 2,
+     "bought_as": "Flanged bronze or nylon sleeve bearing, 1/4 in bore, 3/8 in outside, 1/8 to 1/4 in long"
+    },
+    {
+     "id": "grub-screw-m4x8",
+     "qty": 2,
+     "bought_as": "M4 x 8 mm set screw"
+    },
+    {
+     "id": "screw-10-24x1-3/4+nut",
+     "qty": 1
+    },
+    {
+     "id": "wood-screw-4x3/8",
+     "qty": 40,
+     "bought_as": "No. 4 x 3/8 in pan head wood screw"
+    }
+   ],
+   "check": {
+    "width": 30.88,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "poses": 4,
+    "pairs_tested": 439,
+    "worst_overlap_in3": 0.0,
+    "slats": 20,
+    "travel_in": 1.3,
+    "phase_step_deg": 36.0,
+    "waves": 2.0,
+    "off_true_sine_in": 0,
+    "biggest_step_between_slats_in": 0.402,
+    "contact_swing_in": 0.65,
+    "shoe_half_depth_in": 0.85,
+    "wavelength_in": 14.0,
+    "turning_load_in_lb": 0.0,
+    "crank_to_post_gap_in": 0.65,
+    "valid": true,
+    "prints_fit_250_mm": true,
+    "ok": true,
+    "failed": []
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/wave-wall/wave-wall-cheek-37-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "color": "#b9bec2",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       -35.755,
+       0,
+       0
+      ]
+     ],
+     "weight_lb": 0.46,
+     "blank_in": [
+      4.9,
+      11.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-comb-37-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#d5d9dc",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       6.0
+      ]
+     ],
+     "weight_lb": 0.57,
+     "blank_in": [
+      37.1,
+      2.4
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-slat-a-37-in.step",
+     "qty": 12,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#1f6f8b",
+     "at": [
+      [
+       0.0,
+       0,
+       0.0
+      ],
+      [
+       2.8,
+       0,
+       0.0
+      ],
+      [
+       5.6,
+       0,
+       -0.7267
+      ],
+      [
+       8.4,
+       0,
+       -1.1759
+      ],
+      [
+       11.2,
+       0,
+       -0.7267
+      ],
+      [
+       14.0,
+       0,
+       0.0
+      ],
+      [
+       16.8,
+       0,
+       0.0
+      ],
+      [
+       19.6,
+       0,
+       -0.7267
+      ],
+      [
+       22.4,
+       0,
+       -1.1759
+      ],
+      [
+       25.2,
+       0,
+       -0.7267
+      ],
+      [
+       28.0,
+       0,
+       -0.0
+      ],
+      [
+       30.8,
+       0,
+       0.0
+      ]
+     ],
+     "weight_lb": 0.22,
+     "blank_in": [
+      1.25,
+      14.5
+     ]
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-slat-b-37-in.step",
+     "qty": 12,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#8fd0d6",
+     "at": [
+      [
+       0.0,
+       0,
+       0.0
+      ],
+      [
+       2.8,
+       0,
+       -0.4491
+      ],
+      [
+       5.6,
+       0,
+       -1.1759
+      ],
+      [
+       8.4,
+       0,
+       -1.1759
+      ],
+      [
+       11.2,
+       0,
+       -0.4491
+      ],
+      [
+       14.0,
+       0,
+       0.0
+      ],
+      [
+       16.8,
+       0,
+       -0.4491
+      ],
+      [
+       19.6,
+       0,
+       -1.1759
+      ],
+      [
+       22.4,
+       0,
+       -1.1759
+      ],
+      [
+       25.2,
+       0,
+       -0.4491
+      ],
+      [
+       28.0,
+       0,
+       0.0
+      ],
+      [
+       30.8,
+       0,
+       -0.4491
+      ]
+     ],
+     "weight_lb": 0.22,
+     "blank_in": [
+      1.25,
+      14.5
+     ]
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-shoe-37-in.step",
+     "qty": 24,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2b2f33",
+     "at": [
+      [
+       0.0,
+       0,
+       0.0
+      ],
+      [
+       1.4,
+       0,
+       0.1241
+      ],
+      [
+       2.8,
+       0,
+       0.0
+      ],
+      [
+       4.2,
+       0,
+       -0.325
+      ],
+      [
+       5.6,
+       0,
+       -0.7267
+      ],
+      [
+       7.0,
+       0,
+       -1.0517
+      ],
+      [
+       8.4,
+       0,
+       -1.1759
+      ],
+      [
+       9.8,
+       0,
+       -1.0517
+      ],
+      [
+       11.2,
+       0,
+       -0.7267
+      ],
+      [
+       12.6,
+       0,
+       -0.325
+      ],
+      [
+       14.0,
+       0,
+       0.0
+      ],
+      [
+       15.4,
+       0,
+       0.1241
+      ],
+      [
+       16.8,
+       0,
+       0.0
+      ],
+      [
+       18.2,
+       0,
+       -0.325
+      ],
+      [
+       19.6,
+       0,
+       -0.7267
+      ],
+      [
+       21.0,
+       0,
+       -1.0517
+      ],
+      [
+       22.4,
+       0,
+       -1.1759
+      ],
+      [
+       23.8,
+       0,
+       -1.0517
+      ],
+      [
+       25.2,
+       0,
+       -0.7267
+      ],
+      [
+       26.6,
+       0,
+       -0.325
+      ],
+      [
+       28.0,
+       0,
+       -0.0
+      ],
+      [
+       29.4,
+       0,
+       0.1241
+      ],
+      [
+       30.8,
+       0,
+       0.0
+      ],
+      [
+       32.2,
+       0,
+       -0.325
+      ]
+     ],
+     "grams": 4.2,
+     "print_in": [
+      1.31,
+      1.7,
+      0.61
+     ]
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-cams-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#e4572e",
+     "grams": 267.6,
+     "print_in": [
+      33.75,
+      3.54,
+      3.6
+     ],
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -3.0,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     }
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-drive-dog-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2b2f33",
+     "grams": 3.8,
+     "print_in": [
+      0.44,
+      0.9,
+      0.9
+     ],
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -3.0,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     }
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-end-tube-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2b2f33",
+     "grams": 5.4,
+     "print_in": [
+      1.43,
+      0.6,
+      0.6
+     ]
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-shaft-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "rod-steel-0.25",
+     "color": "#c8ccd0",
+     "weight_lb": 0.51,
+     "length_in": 36.65
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-crank-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#e4572e",
+     "grams": 8.2,
+     "print_in": [
+      0.4,
+      2.52,
+      0.92
+     ],
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -3.0,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     }
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-knob-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2b2f33",
+     "grams": 3.2,
+     "print_in": [
+      1.1,
+      0.76,
+      0.76
+     ],
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -3.0,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     }
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-boat-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#ffc531",
+     "grams": 21.0,
+     "print_in": [
+      3.5,
+      0.72,
+      4.14
+     ]
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-whale-tail-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2b4b5a",
+     "grams": 11.3,
+     "print_in": [
+      2.9,
+      0.72,
+      3.1
+     ]
+    },
+    {
+     "path": "parts/wave-wall/wave-wall-one-cam-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#e4572e",
+     "grams": 11.1,
+     "print_in": [
+      1.55,
+      2.3,
+      2.3
+     ],
+     "shown": false
+    }
+   ],
+   "size_in": [
+    37.72,
+    5.78,
+    20.48
+   ],
+   "front_from_wall_in": 6.58,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "screw-10-24x1/2+nut",
+     "qty": 8
+    },
+    {
+     "id": "flange-bushing-1/4x3/8",
+     "qty": 2,
+     "bought_as": "Flanged bronze or nylon sleeve bearing, 1/4 in bore, 3/8 in outside, 1/8 to 1/4 in long"
+    },
+    {
+     "id": "grub-screw-m4x8",
+     "qty": 2,
+     "bought_as": "M4 x 8 mm set screw"
+    },
+    {
+     "id": "screw-10-24x1-3/4+nut",
+     "qty": 1
+    },
+    {
+     "id": "wood-screw-4x3/8",
+     "qty": 48,
+     "bought_as": "No. 4 x 3/8 in pan head wood screw"
+    }
+   ],
+   "check": {
+    "width": 35.88,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "poses": 4,
+    "pairs_tested": 518,
+    "worst_overlap_in3": 0.0,
+    "slats": 24,
+    "travel_in": 1.3,
+    "phase_step_deg": 36.0,
+    "waves": 2.4,
+    "off_true_sine_in": 0,
+    "biggest_step_between_slats_in": 0.402,
+    "contact_swing_in": 0.65,
+    "shoe_half_depth_in": 0.85,
+    "wavelength_in": 14.0,
+    "turning_load_in_lb": 0.55,
+    "crank_to_post_gap_in": 0.65,
+    "valid": true,
+    "prints_fit_250_mm": true,
+    "ok": true,
+    "failed": []
+   }
+  }
+ }
+}

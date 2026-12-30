@@ -1,0 +1,417 @@
+{
+ "slug": "mug-carousel",
+ "group": "kitchen",
+ "groma": null,
+ "original": true,
+ "also_fits": [],
+ "changes": [
+  "New part. Our own design."
+ ],
+ "name": "Mug carousel",
+ "tag": "Roll up, roll up, pick a mug.",
+ "fit": "one-post",
+ "line": "A turning mug tree under a striped fairground tent. It holds eight mugs by their handles, on one post.",
+ "material": "5052 aluminum, 1/8 in, 1/4 in steel rod and printed PETG",
+ "process": "laser cut, bent, powder coated; printed",
+ "warning": "Eight full-size mugs reach 13.5 in from the wall. That is just inside the front feet, so tether the wall. Do not hang mugs with drink in them.",
+ "notes": "Bolts to the front slot of one post. Checked with mugs 3.3 in across and 3.75 in tall. Allow 11.2 in of width and 21 in of height, clear of shelves on both sides. Pegs lean up 12 degrees and end in a knob, so a mug must be lifted off. The upright axis means a half-full tree does not swing round by itself. The tree turns on two small ball bearings. Push the rods in with a drop of epoxy. Glue the hex joints. Print the tent and its stripes as one job in two colors, rim down; it is 244 mm across, so check your printer. Set-of-four files hold four loose pieces. Fill: columns 40, sleeves and knobs 60, tent 80 percent. Nobody has built or load tested this part.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/mug-carousel/mug-carousel-arm.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "color": "#26282b",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       17.7
+      ]
+     ],
+     "weight_lb": 0.3,
+     "blank_in": [
+      3.2,
+      10.3
+     ],
+     "bends": 3,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/mug-carousel/mug-carousel-spindle.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "rod-steel-0.25",
+     "color": "#b9bdc1",
+     "weight_lb": 0.26,
+     "blank_in": [
+      0.2,
+      18.8
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "length_in": 18.8
+    },
+    {
+     "path": "parts/mug-carousel/mug-carousel-column-lower.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#f3ead7",
+     "grams": 100.0,
+     "fill": 0.4,
+     "weight_lb": 0.22,
+     "print_in": [
+      2.3,
+      2.3,
+      5.58
+     ],
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -6.2,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     }
+    },
+    {
+     "path": "parts/mug-carousel/mug-carousel-column-upper.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#f3ead7",
+     "grams": 135.0,
+     "fill": 0.4,
+     "weight_lb": 0.3,
+     "print_in": [
+      2.3,
+      2.3,
+      8.1
+     ],
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -6.2,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     }
+    },
+    {
+     "path": "parts/mug-carousel/mug-carousel-pegs.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "rod-steel-0.25",
+     "color": "#b9bdc1",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       6.0
+      ]
+     ],
+     "weight_lb": 0.26,
+     "blank_in": [
+      0.2,
+      18.4
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "length_in": 18.4,
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -6.2,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     },
+     "pieces_in_file": 4
+    },
+    {
+     "path": "parts/mug-carousel/mug-carousel-sleeves.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2a8c8c",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       6.0
+      ]
+     ],
+     "grams": 33.0,
+     "fill": 0.6,
+     "weight_lb": 0.07,
+     "print_in": [
+      0.84,
+      0.84,
+      2.2
+     ],
+     "pieces_in_file": 4,
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -6.2,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     }
+    },
+    {
+     "path": "parts/mug-carousel/mug-carousel-knobs.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#f0b32e",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       6.0
+      ]
+     ],
+     "grams": 9.0,
+     "fill": 0.6,
+     "weight_lb": 0.02,
+     "print_in": [
+      0.72,
+      0.72,
+      0.66
+     ],
+     "pieces_in_file": 4,
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -6.2,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     }
+    },
+    {
+     "path": "parts/mug-carousel/mug-carousel-tent.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#f3ead7",
+     "grams": 338.0,
+     "fill": 0.8,
+     "weight_lb": 0.75,
+     "print_in": [
+      9.6,
+      9.6,
+      4.45
+     ],
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -6.2,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     }
+    },
+    {
+     "path": "parts/mug-carousel/mug-carousel-stripes.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#d6452f",
+     "grams": 60.0,
+     "fill": 1.0,
+     "weight_lb": 0.13,
+     "print_in": [
+      9.5,
+      9.5,
+      3.8
+     ],
+     "pieces_in_file": 12,
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -6.2,
+       0
+      ],
+      "from": 0,
+      "to": 360
+     }
+    },
+    {
+     "path": "parts/mug-carousel/mug-carousel-mini-mug.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2a8c8c",
+     "grams": 12.0,
+     "fill": 1.0,
+     "weight_lb": 0.03,
+     "print_in": [
+      1.3,
+      1.0,
+      1.03
+     ]
+    },
+    {
+     "path": "parts/mug-carousel/mug-carousel-collar.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#b9bdc1",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       -0.415
+      ]
+     ]
+    },
+    {
+     "path": "parts/mug-carousel/mug-carousel-bearing.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#b9bdc1",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       16.53
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    9.6,
+    11.0,
+    21.95
+   ],
+   "front_from_wall_in": 13.5,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "bearing-r4-2rs",
+     "qty": 2,
+     "bought_as": "R4-2RS ball bearing, 1/4 x 5/8 x 0.196 in"
+    },
+    {
+     "id": "shaft-collar-1/4",
+     "qty": 2,
+     "bought_as": "1/4 in bore set-screw shaft collar"
+    },
+    {
+     "id": "shim-washer-1/4",
+     "qty": 1,
+     "bought_as": "thin 1/4 in shim washer, 3/8 in outside"
+    }
+   ],
+   "check": {
+    "solids_valid": true,
+    "post_overlap_in3": 0,
+    "piece_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "bolts_apart_in": 19.7,
+    "mug_to_mug_overlap_in3": 0,
+    "mug_to_tree_overlap_in3": 0.0,
+    "turning_with_8_mugs_overlap_in3": {
+     "0 deg": 0.0,
+     "15 deg": 0.0,
+     "30 deg": 0.0,
+     "45 deg": 0.0,
+     "60 deg": 0.0,
+     "75 deg": 0.0
+    },
+    "lift_a_mug_overlap_in3": 0,
+    "sweep_radius_in": 5.6,
+    "gap_from_mugs_to_post_in": 0.6,
+    "front_from_wall_in": 13.5,
+    "ok": true
+   }
+  }
+ }
+}

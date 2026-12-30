@@ -1,0 +1,567 @@
+{
+ "slug": "orrery",
+ "name": "Orrery",
+ "group": "kinetic",
+ "tag": "One turn, one season.",
+ "line": "A hand-cranked model of the four inner planets. Turn the crank once and they move on by a season.",
+ "groma": null,
+ "original": true,
+ "fit": "one-post",
+ "also_fits": [],
+ "material": "Plywood, 1/2 in, clear acrylic, 1/4 in steel rod and printed PETG",
+ "process": "CNC cut plywood, laser cut acrylic, 3D printed",
+ "changes": [
+  "New design, not from Groma.",
+  "The gear pairs are picked so each planet keeps its true pace to within about a quarter of a percent.",
+  "The gears show through a clear front plate."
+ ],
+ "warning": "Keep fingers and hair out of the gears. The arms sweep a 15 in circle in front of the post.",
+ "notes": "Bolts to the front slot of one post with two bolts, sunk in the board so the gears clear them. It needs open space 7.5 in each side of the post, so keep deep shelves out of that height. Sizes and distances of the planets are not to scale. The arms grip nested printed tubes with small set screws: look up where the planets are today, turn each arm to match, then tighten. Rub a little dry lubricant on the tubes. The small moon rides with the Earth and does not circle it. The sun turns with Mercury. Grams are at 40 to 60 percent of solid.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/orrery/orrery-board.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#e9e2d0",
+     "weight_lb": 1.24,
+     "blank_in": [
+      7.9,
+      17.7
+     ]
+    },
+    {
+     "path": "parts/orrery/orrery-front-plate.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "acrylic-0.22",
+     "color": "#cfe6ee",
+     "weight_lb": 0.37,
+     "blank_in": [
+      5.4,
+      7.7
+     ]
+    },
+    {
+     "path": "parts/orrery/orrery-cluster-rear.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#d9a441",
+     "grams": 42.7,
+     "print_in": [
+      3.96,
+      0.55,
+      3.96
+     ],
+     "moves": {
+      "axis": [
+       0,
+       -1,
+       0
+      ],
+      "about": [
+       0,
+       0,
+       -2.7756
+      ],
+      "from": 0,
+      "to": -360
+     }
+    },
+    {
+     "path": "parts/orrery/orrery-cluster-front.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#d9a441",
+     "grams": 20.5,
+     "print_in": [
+      2.71,
+      0.79,
+      2.71
+     ],
+     "moves": {
+      "axis": [
+       0,
+       -1,
+       0
+      ],
+      "about": [
+       0,
+       0,
+       -2.7756
+      ],
+      "from": 0,
+      "to": -360
+     }
+    },
+    {
+     "path": "parts/orrery/orrery-gear-mercury.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#a59c94",
+     "grams": 6.8,
+     "print_in": [
+      1.83,
+      0.36,
+      1.83
+     ],
+     "moves": {
+      "axis": [
+       0,
+       -1,
+       0
+      ],
+      "about": [
+       0,
+       0,
+       0
+      ],
+      "from": 0,
+      "to": 806.897
+     }
+    },
+    {
+     "path": "parts/orrery/orrery-gear-venus.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#e8c07d",
+     "grams": 14.5,
+     "print_in": [
+      3.07,
+      1.87,
+      3.07
+     ],
+     "moves": {
+      "axis": [
+       0,
+       -1,
+       0
+      ],
+      "about": [
+       0,
+       0,
+       0
+      ],
+      "from": 0,
+      "to": 316.8
+     }
+    },
+    {
+     "path": "parts/orrery/orrery-gear-earth.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2f7fc1",
+     "grams": 20.0,
+     "print_in": [
+      3.72,
+      1.32,
+      3.72
+     ],
+     "moves": {
+      "axis": [
+       0,
+       -1,
+       0
+      ],
+      "about": [
+       0,
+       0,
+       0
+      ],
+      "from": 0,
+      "to": 194.754
+     }
+    },
+    {
+     "path": "parts/orrery/orrery-gear-mars.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#c8502d",
+     "grams": 27.3,
+     "print_in": [
+      4.43,
+      0.77,
+      4.43
+     ],
+     "moves": {
+      "axis": [
+       0,
+       -1,
+       0
+      ],
+      "about": [
+       0,
+       0,
+       0
+      ],
+      "from": 0,
+      "to": 103.562
+     }
+    },
+    {
+     "path": "parts/orrery/orrery-arm-mercury.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#a59c94",
+     "grams": 3.6,
+     "print_in": [
+      3.19,
+      0.64,
+      1.73
+     ],
+     "moves": {
+      "axis": [
+       0,
+       -1,
+       0
+      ],
+      "about": [
+       0,
+       0,
+       0
+      ],
+      "from": 0,
+      "to": 806.897
+     }
+    },
+    {
+     "path": "parts/orrery/orrery-arm-venus.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#e8c07d",
+     "grams": 6.7,
+     "print_in": [
+      3.81,
+      0.87,
+      3.49
+     ],
+     "moves": {
+      "axis": [
+       0,
+       -1,
+       0
+      ],
+      "about": [
+       0,
+       0,
+       0
+      ],
+      "from": 0,
+      "to": 316.8
+     }
+    },
+    {
+     "path": "parts/orrery/orrery-arm-earth.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2f7fc1",
+     "grams": 9.3,
+     "print_in": [
+      2.51,
+      0.94,
+      6.58
+     ],
+     "moves": {
+      "axis": [
+       0,
+       -1,
+       0
+      ],
+      "about": [
+       0,
+       0,
+       0
+      ],
+      "from": 0,
+      "to": 194.754
+     }
+    },
+    {
+     "path": "parts/orrery/orrery-arm-mars.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#c8502d",
+     "grams": 7.9,
+     "print_in": [
+      6.81,
+      0.77,
+      4.46
+     ],
+     "moves": {
+      "axis": [
+       0,
+       -1,
+       0
+      ],
+      "about": [
+       0,
+       0,
+       0
+      ],
+      "from": 0,
+      "to": 103.562
+     }
+    },
+    {
+     "path": "parts/orrery/orrery-sun.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#ffc531",
+     "grams": 5.2,
+     "print_in": [
+      2.2,
+      0.3,
+      2.15
+     ]
+    },
+    {
+     "path": "parts/orrery/orrery-idler.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#d9a441",
+     "grams": 23.1,
+     "print_in": [
+      4.88,
+      0.42,
+      4.88
+     ],
+     "moves": {
+      "axis": [
+       0,
+       -1,
+       0
+      ],
+      "about": [
+       0,
+       0,
+       -6.6732
+      ],
+      "from": 0,
+      "to": 234
+     }
+    },
+    {
+     "path": "parts/orrery/orrery-crank.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#c8502d",
+     "grams": 20.6,
+     "print_in": [
+      3.15,
+      0.7,
+      3.15
+     ],
+     "moves": {
+      "axis": [
+       0,
+       -1,
+       0
+      ],
+      "about": [
+       0,
+       0,
+       -9.7441
+      ],
+      "from": 0,
+      "to": -780
+     }
+    },
+    {
+     "path": "parts/orrery/orrery-knob.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2b2f33",
+     "grams": 2.0,
+     "print_in": [
+      0.72,
+      0.75,
+      0.72
+     ],
+     "moves": {
+      "axis": [
+       0,
+       -1,
+       0
+      ],
+      "about": [
+       0,
+       0,
+       -9.7441
+      ],
+      "from": 0,
+      "to": -780
+     }
+    },
+    {
+     "path": "parts/orrery/orrery-rods.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "rod-steel-0.25",
+     "color": "#c8ccd0",
+     "weight_lb": 0.07,
+     "length_in": 5.17
+    },
+    {
+     "path": "parts/orrery/orrery-bearings-stand-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#aab1b6"
+    }
+   ],
+   "size_in": [
+    9.89,
+    3.74,
+    17.7
+   ],
+   "front_from_wall_in": 5.44,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x5/8+nut",
+     "qty": 2
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 2
+    },
+    {
+     "id": "bearing-r4-2rs",
+     "qty": 7,
+     "bought_as": "Small ball bearing R4-2RS, 1/4 in bore, 5/8 in outside, 0.196 in wide"
+    },
+    {
+     "id": "bolt-1/4-20x1-1/4-part-thread",
+     "qty": 2,
+     "bought_as": "1/4-20 button head or hex bolt with a plain shank, with thin lock nut"
+    },
+    {
+     "id": "standoff-8-32x1-5/8",
+     "qty": 6,
+     "bought_as": "Round 8-32 spacer tube, 3/8 in outside, cut to 1.62 in, with a long 8-32 screw and nut"
+    },
+    {
+     "id": "grub-screw-m3x6",
+     "qty": 5,
+     "bought_as": "M3 x 6 mm set screw"
+    },
+    {
+     "id": "screw-10-24x1-1/4",
+     "qty": 1
+    },
+    {
+     "id": "screw-m3x10-flat",
+     "qty": 3
+    }
+   ],
+   "check": {
+    "bolt_overlap_in3": 0.0,
+    "poses": 5,
+    "pairs_tested": 229,
+    "worst_overlap_in3": 0.0,
+    "gears": [
+     {
+      "teeth": [
+       65,
+       29
+      ],
+      "module_mm": 1.5,
+      "centres_mm": 70.5,
+      "angles_tested": 8,
+      "overlap_points": 0,
+      "play_deg": 0.38,
+      "contact_ratio": 1.72
+     },
+     {
+      "teeth": [
+       44,
+       50
+      ],
+      "module_mm": 1.5,
+      "centres_mm": 70.5,
+      "angles_tested": 8,
+      "overlap_points": 0,
+      "play_deg": 0.22,
+      "contact_ratio": 1.74
+     },
+     {
+      "teeth": [
+       33,
+       61
+      ],
+      "module_mm": 1.5,
+      "centres_mm": 70.5,
+      "angles_tested": 8,
+      "overlap_points": 0,
+      "play_deg": 0.18,
+      "contact_ratio": 1.73
+     },
+     {
+      "teeth": [
+       21,
+       73
+      ],
+      "module_mm": 1.5,
+      "centres_mm": 70.5,
+      "angles_tested": 8,
+      "overlap_points": 0,
+      "play_deg": 0.14,
+      "contact_ratio": 1.69
+     },
+     {
+      "teeth": [
+       39,
+       60
+      ],
+      "module_mm": 2.0,
+      "centres_mm": 99.0,
+      "angles_tested": 8,
+      "overlap_points": 0,
+      "play_deg": 0.14,
+      "contact_ratio": 1.75
+     },
+     {
+      "teeth": [
+       18,
+       60
+      ],
+      "module_mm": 2.0,
+      "centres_mm": 78.0,
+      "angles_tested": 8,
+      "overlap_points": 0,
+      "play_deg": 0.12,
+      "contact_ratio": 1.66
+     }
+    ],
+    "planet_error_percent": {
+     "mercury": -0.22,
+     "venus": 0.07,
+     "earth": 0.0,
+     "mars": 0.01
+    },
+    "days_a_crank_turn": 91.2,
+    "bolts_apart_in": 14.05,
+    "planet_gap_in": 0.43,
+    "valid": true,
+    "prints_fit_250_mm": true,
+    "ok": true,
+    "failed": []
+   }
+  }
+ }
+}

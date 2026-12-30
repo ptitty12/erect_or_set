@@ -13,7 +13,7 @@
  "changes": [
   "New part, our own design."
  ],
- "warning": "Fit the anti-tip tethers to studs before a cat uses this. Worked out for one 15 lb cat, and not tested with any animal. Landing on it presses the wall down behind the front feet. But a cat that hauls itself up by its claws pulls outward: we took 22 lb at 48 in above the floor, a tipping moment of about 1,080 in-lb. An empty wall may not resist that by its own weight, so the tethers must (about 14 lb of pull on a 79 in frame, 20 lb on a 55 in one). Keep it 48 in or lower. Never use it without tethers. ",
+ "warning": "Fit the anti-tip tethers to studs before a cat uses this. Worked out for one 15 lb cat, and not tested with any animal. Landing on it presses the wall down behind the front feet. But a cat that hauls itself up by its claws pulls outward: we took 22 lb at 48 in above the floor, a tipping moment of about 1,080 in-lb. An empty wall may not resist that by its own weight, so the tethers must (about 14 lb of pull on a 79 in frame, 20 lb on a 55 in one). Keep its highest edge 48 in or lower. Never use it without tethers. ",
  "notes": "Nobody has built or load tested this part. Both end boards are the same board: a dozing cat in profile, set 9 in lower for the step. The paw-toe lips stop the pad sliding. The front edge is inside the front feet, so weight on it cannot tip the wall by itself. There are no closed holes for a head or paw. Bolt heads sit in front of the back board, so all four can be reached with the pad off. Put one 1/16 in washer between each end board and the post and one under each bolt head. Round over every edge, glue the mat down flat with no loose strands, and cut it back when it frays. Leave 14 in of clear air above the perch. Check the bolts monthly.",
  "sizes": {
   "32": {
@@ -217,7 +217,7 @@
      "tether_pull_55_in_frame_lb": 19.6,
      "wall_weight_that_would_balance_it_without_tethers_lb": 99
     },
-    "tips_when_landing": null,
+    "landing_inside_front_feet": true,
     "ok": true,
     "failed": [],
     "front_inside_front_feet": true
@@ -424,7 +424,7 @@
      "tether_pull_55_in_frame_lb": 19.6,
      "wall_weight_that_would_balance_it_without_tethers_lb": 99
     },
-    "tips_when_landing": null,
+    "landing_inside_front_feet": true,
     "ok": true,
     "failed": [],
     "front_inside_front_feet": true

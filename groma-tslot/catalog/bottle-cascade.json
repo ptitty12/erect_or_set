@@ -1,0 +1,140 @@
+{
+ "slug": "bottle-cascade",
+ "group": "kitchen",
+ "groma": null,
+ "original": true,
+ "also_fits": [],
+ "changes": [
+  "New part. Our own design."
+ ],
+ "name": "Bottle cascade",
+ "tag": "Falls like a stream. Spills nothing.",
+ "fit": "one-post",
+ "line": "Four wine cradles that zigzag down one post like a mountain stream, into a splash that catches the corks.",
+ "material": "5052 aluminum, 0.090 in, and printed PETG",
+ "process": "laser cut, 4 bends, powder coated; printed",
+ "warning": "Glass: bolt each cradle tight and check it before you load it. A full bottle weighs about 3 lb, and up to 3.8 lb for champagne. Do not set hot or loose things in the cradles.",
+ "notes": "Bolts to the front slot of one post. Each bottle lies with its balance point within half an inch of the post, tipped 8 degrees toward the neck, which keeps the cork wet. The shoulder stops at the end notch, because the neck fits through and the body cannot. The wavy front lip is at least 1.05 in high: a bottle would need a sideways push of more than its own weight to climb it. Lift a bottle straight up 1.6 in, then toward you. Line the floors with cork, which also quiets the glass. Checked with an 11.8 in Bordeaux bottle, 3 in across, and a 12.5 in champagne bottle, 3.5 in across. Odd shapes may not fit. It needs about 16 in of width, clear on both sides, and 28 in of height. Nobody has built or load tested this part.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/bottle-cascade/bottle-cascade-cradle-right.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#2a8c8c",
+     "at": [
+      [
+       0,
+       0,
+       6.4
+      ],
+      [
+       0,
+       0,
+       19.2
+      ]
+     ],
+     "weight_lb": 0.58,
+     "blank_in": [
+      12.6,
+      8.4
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/bottle-cascade/bottle-cascade-cradle-left.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#3fb0ac",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       12.8
+      ]
+     ],
+     "weight_lb": 0.58,
+     "blank_in": [
+      12.6,
+      8.4
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/bottle-cascade/bottle-cascade-splash-cup.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2a8c8c",
+     "grams": 92.0,
+     "fill": 0.6,
+     "weight_lb": 0.2,
+     "print_in": [
+      4.84,
+      4.97,
+      3.6
+     ]
+    }
+   ],
+   "size_in": [
+    11.27,
+    4.97,
+    28.06
+   ],
+   "front_from_wall_in": 6.7,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 8
+    },
+    {
+     "id": "bolt-1/4-20x5/8+nut",
+     "qty": 2
+    },
+    {
+     "id": "pad-cork-1/16",
+     "qty": 1,
+     "bought_as": "self-adhesive cork sheet, 1/16 in thick, one 12 x 12 in sheet"
+    }
+   ],
+   "check": {
+    "solids_valid": true,
+    "post_overlap_in3": 0,
+    "piece_overlap_in3": 0,
+    "bolt_overlap_in3": 0.0,
+    "bolts_apart_in": 25.3,
+    "bottles": {
+     "bordeaux": {
+      "seated_overlap_in3": 0.0,
+      "lift_out_overlap_in3": 0.0,
+      "side_push_to_climb_lip_x_weight": 3.3,
+      "balance_point_from_post_center_in": -0.09
+     },
+     "champagne": {
+      "seated_overlap_in3": 0.0,
+      "lift_out_overlap_in3": 0.0,
+      "side_push_to_climb_lip_x_weight": 2.3,
+      "balance_point_from_post_center_in": 0.1
+     }
+    },
+    "tilt_deg": 8.0,
+    "lip_least_in": 1.05,
+    "neck_notch_wide_in": 1.8,
+    "front_from_wall_in": 6.7,
+    "ok": true
+   }
+  }
+ }
+}

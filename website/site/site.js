@@ -82,7 +82,11 @@ function lay(){ORDER=PARTS.map((_,i)=>i).filter(shown);stops.parts=[];ys.parts=[
   for(const o of Q)if(!next.some(q=>q.id==o.id)&&o.on>0){o.n=-1;o.at=o.to;o.big=o.sz;next.push(o)}
   Q=next;fetch_();long.parts=Math.max(0,ph_+(ph?20:0)-h)}
 /* the drawings of what is on the page, fetched when first needed. The places are known before, so nothing jumps when they come */
-function fetch_(){const L=ORDER.map(i=>sizeOf(i)),go_=()=>{S.queue(Q.map(q=>q.m));dirty=true;wake()};want(L).then(go_,e=>{console.error(e);go_();setTimeout(fetch_,4000)})}
+let asked=false;const got=new Set,go_=()=>{S.queue(Q.map(q=>q.m));dirty=true;wake()}
+function fetch_(){if(!asked){if(mode=='wall'||atTop()&&!location.hash)return;asked=true}   // someone still at the top of the page gets the wall only
+  const y=gone(),near=(i,n)=>n==here||(ys.parts[n]??0)-y<H*1.8;   // only what is on the screen or a little below it
+  for(const n of new Set(ORDER.filter(near).flatMap(i=>sizeOf(i).bits.map(b=>BOX[b[0]]?.pack))))if(n!==undefined&&!got.has(n)){got.add(n);Kit.pack(PACK_[n]).then(go_,e=>{got.delete(n);console.error(e);clearTimeout(fetch_.t);fetch_.t=setTimeout(fetch_,4000)})}}
+addEventListener('scroll',()=>{if(S&&(!asked||mode=='parts'))fetch_()},{passive:true});setTimeout(()=>PACK_.includes('parts')&&Kit.pack('parts').catch(()=>{}),6000)
 /* a new filter, order or width */
 function sift(){chosen.clear();if(!S||mode!='parts')return;hold();if(here>=0){here=-1;go0=null;stage.classList.remove('near')}hover=null;lay();stretch();scrollTo({top:topOf('parts'),behavior:'instant'});s0=gone();go0={a:cam,t:performance.now(),d:calm?1:700,n:-1,s:spin3.slice()};for(const q of Q){q.a=q.to;q.as=q.sz;q.ao=q.on}sifting=performance.now();TAKEN.clear();points();words();marks();measure();rolled();wake()}
 /* every piece slides from where it is to where lay() has just put it */
@@ -92,7 +96,7 @@ const p0=n=>{const p=free(n);return p.t+(H-p.t-p.b)/2}
 function goal(n){let c,k;if(n<0||mode=='room'){({c,k}=home())}else{const p=free(n),[w,h]=build.big[n],side=phone()?0:360;/* room for the list on the right */c=stops.parts[n];k=Math.min((W-side-40)*.8/w,(H-p.t-p.b)*.74/h,(W-side)*.62/w);if(Math.min(w,h)<Math.max(w,h)*.08){k*=4.5;if(h>w)c=[c[0],c[1],c[2]-(h/2-(H-p.t-p.b-20)/2/k)/U[2]]}}
   const dy=(p0(n)-H/2)/k,[sx,sz]=mode=='parts'&&n>=0&&!phone()?spot(180/k,0):[0,0];return{c:[c[0]+sx,c[1],c[2]+dy/U[2]+sz],k}}
 const fly=(a,b,t)=>{const e=ease(t),far=Math.hypot(...a.c.map((v,i)=>v-b.c[i]))*Math.min(a.k,b.k)/Math.max(W,1),q=1/(1+Math.min(1.6,far*1.1)*4*e*(1-e));return{c:a.c.map((v,i)=>lerp(v,b.c[i],e)),k:Math.exp(lerp(Math.log(a.k),Math.log(b.k),e))*q}}
-function go(n,by){if(!S)return;if(mode=='wall'){if(n<0)return;view('parts',1)}if(by)hold();if(n==here&&!go0)return;const from=here;here=n;hover=null;sIn=gone();if(mode=='room')room.pick(n);else go0={a:cam,t:performance.now(),d:calm?1:from<0||n<0?1500:1700,n,s:spin3.slice()}
+function go(n,by){if(!S)return;if(mode=='wall'){if(n<0)return;view('parts',1)}if(by)hold();if(n==here&&!go0)return;const from=here;here=n;hover=null;sIn=gone();if(mode=='parts')fetch_();if(mode=='room')room.pick(n);else go0={a:cam,t:performance.now(),d:calm?1:from<0||n<0?1500:1700,n,s:spin3.slice()}
   words();stage.classList.toggle('near',n>=0);since=performance.now();wake();marks()}
 /* change of view */
 function view(m,by){if(m==mode||!S||(m=='room'&&!room))return;point(null);shelf_(false);if(by)hold();const was=mode,wide=here;if(was=='room')room.open(false);mode=m;here=-1;hover=null;stage.dataset.view=m;stage.classList.remove('near');
@@ -108,9 +112,12 @@ function scatter(){const late=.32/Math.max(1,ORDER.length);for(const q of Q){con
 let near1=0,TAKEN=new Set
 /* ---------- parts that move. u goes from 0 to 1 through their travel. A piece may have several moves, done in order: a cradle turns level, then goes round with its wheel */
 const turn_=([x,y,z],w)=>{const c=Math.cos(w),s=Math.sin(w),t=1-c;return[t*x*x+c,t*x*y-s*z,t*x*z+s*y,t*x*y+s*z,t*y*y+c,t*y*z-s*x,t*x*z-s*y,t*y*z+s*x,t*z*z+c]}
-function moved_(q,u){let A=null,o=q.off;for(const m of q.mv){if(m.s){o=o.map((v,a)=>v+m.s[a]*u);continue}const R=turn_(m.a,(m.f+(m.t-m.f)*u)*Math.PI/180);o=K.app(R,o.map((v,a)=>v-m.o[a])).map((v,a)=>v+m.o[a]);A=A?K.mul(R,A):R}return{A:A??[1,0,0,0,1,0,0,0,1],o}}
+function moved_(q,u){let A=null,o=q.off;for(const m of q.mv){if(m.s){o=o.map((v,a)=>v+m.s[a]*u);continue}
+    if(m.k){const x=u*(m.k.length-1),i=Math.min(m.k.length-2,Math.floor(x)),[w,y,z]=m.k[i].map((v,a)=>lerp(v,m.k[i+1][a],x-i)),R=turn_([1,0,0],w*Math.PI/180);o=K.app(R,o.map((v,a)=>v-m.o[a])).map((v,a)=>v+m.o[a]+(a==1?y:a==2?z:0));A=A?K.mul(R,A):R;continue}   // a path worked out step by step
+    const R=turn_(m.a,(m.f+(m.t-m.f)*u)*Math.PI/180);if(m.d){const r=K.app(R,m.d);o=o.map((v,a)=>v+r[a]-m.d[a]);continue}   // goes round but stays upright, like a seat on a big wheel
+    o=K.app(R,o.map((v,a)=>v-m.o[a])).map((v,a)=>v+m.o[a]);A=A?K.mul(R,A):R}return{A:A??[1,0,0,0,1,0,0,0,1],o}}
 let play=null;const setU=u=>{play.u=u;const i=$('mv');if(i)i.value=u}
-function movesOf(p,k){const L=pieces(p,k).flatMap(q=>q.mv??[]);if(!L.length)return null;const T=L.filter(m=>!m.s),loop=T.length==L.length&&T.every(m=>Math.abs(m.t-m.f)%360<.01&&m.t!=m.f),big=Math.max(0,...T.map(m=>Math.abs(m.t-m.f)));const m=T.find(m=>m.f&&m.t!=m.f);return{id:p.slug+'/'+k,loop,u:loop||!m?0:clamp(-m.f/(m.t-m.f)),dur:loop?clamp(big/60,5,24):clamp(big/70,1.8,9),ph:0,on:false,end:null}}
+function movesOf(p,k){const L=pieces(p,k).flatMap(q=>q.mv??[]);if(!L.length)return null;const T=L.filter(m=>!m.s&&!m.k),loop=T.length==L.length&&T.every(m=>Math.abs(m.t-m.f)%360<.01&&m.t!=m.f),big=Math.max(0,...T.map(m=>Math.abs(m.t-m.f)));const m=T.find(m=>m.f&&m.t!=m.f);return{id:p.slug+'/'+k,loop,u:loop||!m?0:clamp(-m.f/(m.t-m.f)),dur:loop?clamp(big/60,5,24):L.some(m=>m.k)?3.6:clamp(big/70,1.8,9),ph:0,on:false,end:null}}
 const phase=u=>{let a=0,b=1;for(let i=0;i<20;i++){const m=(a+b)/2;ease(m)<u?a=m:b=m}return a},face_=()=>{const b=$('mvb');if(b){b.textContent=play?.on?'Pause':calm?'Move it':'Play';b.setAttribute('aria-pressed',!!play?.on)}}
 function start(end){play.ph=play.loop?play.u:phase(play.u);play.end=end?play.ph+end:null;play.on=true;face_();dirty=true;wake()}
 const tick=dt=>{play.ph+=dt/play.dur;if(play.end!=null&&play.ph>=play.end){play.ph=play.end;play.on=false;face_()}const x=play.ph%2;setU(play.loop?play.ph%1:x<1?ease(x):ease(2-x))}

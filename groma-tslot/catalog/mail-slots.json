@@ -1,0 +1,302 @@
+{
+ "slug": "mail-slots",
+ "name": "Mail sorter",
+ "group": "entry",
+ "line": "Three letter pockets with red mailbox flags that flip up and stay up.",
+ "tag": "Now, soon, nope.",
+ "groma": null,
+ "original": true,
+ "fit": "one-post",
+ "also_fits": [],
+ "material": "5052 aluminum, 0.09 in, with printed ends",
+ "process": "laser cut, 2 bends, powder coated; ends, flags and labels printed",
+ "changes": [
+  "Our own design, not a Groma part."
+ ],
+ "warning": null,
+ "notes": "Nothing here has been built or load tested. Three pockets on one post, each bolted to the front slot with two bolts. A business envelope, 9 1/2 in long, lies flat in each. Reach the lower bolt with a hex key through the thumb scoop. The flags need no spring. Up, each leans 18 degrees past upright and faces the room. Flip it forward and it lies flat, out of sight, held by its own weight. A stop screw runs in a curved slot in the flag. Leave both flag screws loose enough to turn. The ends slide onto the metal and one screw locks each. Print them with the outside face down, and the flags with the arm flat and the panel standing up. Change color for the last 1.4 mm of the labels to get the letters. Plastic share: ends 50%, labels 80%, flags solid.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/mail-slots/mail-slots-pocket.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#e9e4d8",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       5.9
+      ],
+      [
+       0,
+       0,
+       11.8
+      ]
+     ],
+     "blank_in": [
+      10.0,
+      8.3
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.7
+    },
+    {
+     "path": "parts/mail-slots/mail-slots-end-left.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#3f6f8f",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       5.9
+      ],
+      [
+       0,
+       0,
+       11.8
+      ]
+     ],
+     "grams": 45.2,
+     "print_in": [
+      1.02,
+      2.17,
+      5.49
+     ]
+    },
+    {
+     "path": "parts/mail-slots/mail-slots-end-right.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#3f6f8f",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       5.9
+      ],
+      [
+       0,
+       0,
+       11.8
+      ]
+     ],
+     "grams": 45.1,
+     "print_in": [
+      1.02,
+      2.17,
+      5.49
+     ]
+    },
+    {
+     "path": "parts/mail-slots/mail-slots-flag.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#d8322a",
+     "grams": 10.4,
+     "print_in": [
+      1.34,
+      1.82,
+      3.62
+     ],
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -0.8071,
+       2.5984
+      ],
+      "from": 0,
+      "to": 113
+     }
+    },
+    {
+     "path": "parts/mail-slots/mail-slots-flag-2.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#d8322a",
+     "grams": 10.4,
+     "print_in": [
+      1.34,
+      1.82,
+      3.62
+     ],
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -0.8071,
+       8.4984
+      ],
+      "from": 0,
+      "to": 113
+     }
+    },
+    {
+     "path": "parts/mail-slots/mail-slots-flag-3.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#d8322a",
+     "grams": 10.4,
+     "print_in": [
+      1.34,
+      1.82,
+      3.62
+     ],
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -0.8071,
+       14.3984
+      ],
+      "from": 0,
+      "to": 113
+     }
+    },
+    {
+     "path": "parts/mail-slots/mail-slots-label-now.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#d8322a",
+     "grams": 4.4,
+     "print_in": [
+      2.76,
+      0.09,
+      1.02
+     ]
+    },
+    {
+     "path": "parts/mail-slots/mail-slots-label-soon.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#e0a51b",
+     "grams": 4.4,
+     "print_in": [
+      2.76,
+      0.09,
+      1.02
+     ]
+    },
+    {
+     "path": "parts/mail-slots/mail-slots-label-nope.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#6d7580",
+     "grams": 4.4,
+     "print_in": [
+      2.76,
+      0.09,
+      1.02
+     ]
+    },
+    {
+     "path": "parts/mail-slots/mail-slots-label-letters.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#f7f4ec",
+     "grams": 1.2,
+     "print_in": [
+      1.67,
+      0.06,
+      12.24
+     ]
+    }
+   ],
+   "size_in": [
+    11.83,
+    2.27,
+    17.78
+   ],
+   "front_from_wall_in": 3.67,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 6
+    },
+    {
+     "id": "screw-m4x10-pan",
+     "qty": 6,
+     "bought_as": "M4 x 10 mm pan head screw for plastic"
+    },
+    {
+     "id": "screw-m4x12-pan",
+     "qty": 6,
+     "bought_as": "M4 x 12 mm pan head screw for plastic, for the flags"
+    },
+    {
+     "id": "washer-m4",
+     "qty": 6,
+     "bought_as": "M4 washer"
+    },
+    {
+     "id": "tape-foam-double-sided",
+     "qty": 3,
+     "bought_as": "Double-sided foam tape, about 1 x 2 in"
+    }
+   ],
+   "check": {
+    "pieces": 10,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "positions_tested": 4,
+    "prints_fit_250_mm": true,
+    "inside_width_in": 9.69,
+    "envelope_in": 9.5,
+    "inside_depth_in": 1.59,
+    "flag_turn_deg": 113,
+    "flag_weight_behind_pivot_mm": 9.2,
+    "flag_weight_ahead_of_pivot_mm": 31.1,
+    "flag_clears_stop_screw": true,
+    "flag_stays_up": true,
+    "flag_stays_down": true,
+    "envelope_fits": true,
+    "bolts_reach_slot": true,
+    "ok": true
+   }
+  }
+ }
+}

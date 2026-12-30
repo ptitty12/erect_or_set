@@ -387,7 +387,7 @@ def gear_clock():
         P.buy('bearing-r4-2rs', 10, R4); P.buy('screw-m4x40+nut', 2);
         P.buy('screw-8-32x2-1/2+nut', 4); P.buy('screw-8-32x1-1/2+nut', 2)
         P.buy('stepper-28byj-48-5v', 1, '28BYJ-48 5 V geared stepper motor with ULN2003 driver board')
-        P.buy('controller-esp32', 1, 'ESP32 development board with USB, to run the motor and fetch the time'); P.buy('usb-supply-5v', 1, '5 V 2 A USB power supply and cable')
+        P.buy('controller-esp32', 1, 'ESP32 development board with USB and a BOOT button, to run the motor'); P.buy('usb-supply-5v', 1, '5 V 2 A USB power supply and cable')
         def pose(d):            # d = degrees the minute wheel turns clockwise
             k = {'minute-numbers': (M, -d), 'hour-numbers': (H, -d / 12), 'day-letters': (K, -d / 168), 'minute-wheel': (M, -d), 'motor-pinion': (D, 3 * d), 'first-idler': (I1, d / 3), 'hour-wheel': (H, -d / 12), 'second-idler': (I2, d / 42), 'day-wheel': (K, -d / 168)}
             q = {n: (lambda p, a: (lambda w: rotf(w, *X(p), a)))(p, a) for n, (p, a) in k.items()}
@@ -402,7 +402,7 @@ def gear_clock():
           material='Plywood, 1/2 in, printed PETG gears and 1/8 in 5052 aluminum brackets', process='CNC cut plywood, 3D printed, two small bent brackets',
           changes=['The minute wheel has 60 teeth, so one tooth is one minute.', 'The gear train is 12 to 1 from minutes to hours, then 14 to 1 to the days of the week. All three wheels turn clockwise.'],
           warning='Gear teeth pinch small fingers. The motor is weak, but the wheels are open.',
-          notes='Bolts to the inside slots of two posts. Every wheel runs on two small bearings on a fixed bolt. A 5 V stepper motor turns the minute wheel three to one. It needs a small controller and a short program, not included: 12,227.3 half steps make one hour. To set the time, run the motor forward or slide the minute wheel off its bolt and turn the others by hand. The motor is drawn from common 28BYJ-48 sizes. Measure yours before you cut the panel. The numbers are thin inlays: print them in a second color in the same print, or glue them in. Grams are at 35 percent of solid, numbers solid.')
+          notes='Bolts to the inside slots of two posts. Every wheel runs on two small bearings on a fixed bolt. A 5 V stepper motor turns the minute wheel three to one. The ESP32 controller runs the program in parts/gear-clock/firmware/gear-clock/gear-clock.ino. That program has not been run on a real board. Pins, driver board to ESP32: IN1 to GPIO 25, IN2 to GPIO 26, IN3 to GPIO 27, IN4 to GPIO 33, plus to 5V, minus to GND. To set the time, hold the BOOT button until the birds point at the right time: an hour takes about 20 seconds. A second button from GPIO 32 to GND runs it back, if you want one. After a power cut the clock carries on from where it stopped, so it must be set again. 12,227.3 half steps make one hour with the usual 63.68 to 1 motor. Some motors are 64 to 1: the program has a setting for that. The motor is drawn from common 28BYJ-48 sizes. Measure yours before you cut the panel. The numbers are thin inlays: print them in a second color in the same print, or glue them in. Grams are at 35 percent of solid, numbers solid.')
 
 
 # ================================================================ orrery
@@ -636,7 +636,7 @@ def infinity_mirror():
     for bay in (32, 37):
         P = Part('infinity-mirror', str(bay), -.25); W = bay - 1.12; h = W / 2
         # face: a ship's porthole with tapering wings that bend back beside the posts
-        up = [(h - .4, 2.6), (h - 2.2, 3.0), (10.4, 4.4)] if bay == 32 else [(h - .4, 2.6), (h - 2.4, 2.9), (12.2, 3.5), (10.4, 4.7)]
+        up = [(h - .4, 2.6), (h - 2.2, 3.0), (10.4, 4.4)] if bay == 32 else [(h - .4, 2.6), (h - 2.4, 2.8), (11.6, 3.7)]
         top = up + circ(0, 0, 9.1, 24, 36, 144) + [(-x, z) for x, z in up[::-1]]
         face = PY(top + [(x, -z) for x, z in top[::-1]], YF, F2)
         for q in (1, -1):

@@ -1,0 +1,291 @@
+{
+ "slug": "drip-cascade",
+ "name": "Drip cascade",
+ "group": "plants-pets",
+ "line": "Three elephant planters down one post. Each trunk drains into the next pot, and the last one fills a peanut tub.",
+ "tag": "An elephant never forgets to water the one below.",
+ "groma": null,
+ "original": true,
+ "fit": "one-post",
+ "also_fits": [],
+ "material": "Printed PETG",
+ "process": "3D printed, 0.2 mm layers, 4 walls",
+ "changes": [
+  "New part, our own design."
+ ],
+ "warning": "Water. Never fit it above or beside plugs, power strips or anything electric, and keep cables off this post. Lead the overflow tube to a sink or a bucket. Test it over a bath first.",
+ "notes": "Nobody has built or load tested this part. Bolts to the front slot of one post. Water the top elephant slowly: it runs through the soil and grid, out of the trunk and into the next pot. If a trunk clogs, a notch in the rim above it spills down the same trunk. The tub takes about 1.5 litres before its overflow tube runs. A cork lifts the little peanut flag as the tub fills. Lift the tub 0.1 in and pull it forward to empty it. Pour what you collect back in at the top. Add as many elephants as the post has room for, 6.4 in apart, left and right by turns. Bolt each pot on before its trunk goes in. Seal each trunk joint with silicone. Print the pots, tub and lid watertight and test them. Trunks and ears print lying flat. Fill: pots 45 percent, tub, lid and grids solid. Some houseplants are poisonous to cats.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/drip-cascade/drip-cascade-elephant-right.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#8fa3b0",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       -12.8
+      ]
+     ],
+     "print_in": [
+      6.92,
+      6.72,
+      4.6
+     ],
+     "grams": 259
+    },
+    {
+     "path": "parts/drip-cascade/drip-cascade-elephant-left.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#8fa3b0",
+     "print_in": [
+      6.92,
+      6.72,
+      4.6
+     ],
+     "grams": 259
+    },
+    {
+     "path": "parts/drip-cascade/drip-cascade-trunk-right.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#8fa3b0",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       -12.8
+      ]
+     ],
+     "print_in": [
+      1.94,
+      3.18,
+      0.97
+     ],
+     "grams": 28
+    },
+    {
+     "path": "parts/drip-cascade/drip-cascade-trunk-left.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#8fa3b0",
+     "print_in": [
+      1.94,
+      3.18,
+      0.97
+     ],
+     "grams": 28
+    },
+    {
+     "path": "parts/drip-cascade/drip-cascade-ear-right.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#e7a9a0",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       -12.8
+      ]
+     ],
+     "print_in": [
+      2.72,
+      3.91,
+      0.38
+     ],
+     "grams": 19
+    },
+    {
+     "path": "parts/drip-cascade/drip-cascade-ear-left.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#e7a9a0",
+     "print_in": [
+      2.72,
+      3.91,
+      0.38
+     ],
+     "grams": 19
+    },
+    {
+     "path": "parts/drip-cascade/drip-cascade-soil-grid.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#f1e6d0",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       -6.4,
+       0,
+       -6.4
+      ],
+      [
+       0,
+       0,
+       -12.8
+      ]
+     ],
+     "print_in": [
+      5.7,
+      5.7,
+      0.12
+     ],
+     "grams": 55
+    },
+    {
+     "path": "parts/drip-cascade/drip-cascade-peanut-tub.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#d8a657",
+     "print_in": [
+      9.65,
+      4.9,
+      3.75
+     ],
+     "grams": 295
+    },
+    {
+     "path": "parts/drip-cascade/drip-cascade-peanut-lid.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#e6bf7c",
+     "print_in": [
+      9.3,
+      4.9,
+      0.55
+     ],
+     "grams": 102
+    },
+    {
+     "path": "parts/drip-cascade/drip-cascade-cork.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#c69c6d",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       1.6
+      ]
+     }
+    },
+    {
+     "path": "parts/drip-cascade/drip-cascade-peanut-float.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#c8643c",
+     "print_in": [
+      0.72,
+      4.56,
+      0.21
+     ],
+     "grams": 6,
+     "moves": {
+      "slide": [
+       0,
+       0,
+       1.6
+      ]
+     }
+    },
+    {
+     "path": "parts/drip-cascade/drip-cascade-tub-bracket.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#8fa3b0",
+     "print_in": [
+      5.08,
+      5.3,
+      1.8
+     ],
+     "grams": 121
+    }
+   ],
+   "size_in": [
+    12.84,
+    6.88,
+    26.2
+   ],
+   "front_from_wall_in": 8.5,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x5/8+nut",
+     "qty": 8
+    },
+    {
+     "id": "wine-cork",
+     "qty": 1,
+     "bought_as": "Natural wine cork, about 24 x 45 mm"
+    },
+    {
+     "id": "tubing-3/8-id-per-ft",
+     "qty": 4,
+     "bought_as": "Clear flexible tubing, 3/8 in inside, per foot"
+    },
+    {
+     "id": "silicone-aquarium",
+     "qty": 1,
+     "bought_as": "Aquarium silicone, small tube"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "pieces": 17,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "bolts": 8,
+    "bolt_overlap_in3": 0.0,
+    "float_rise_positions": 3,
+    "float_rise_overlap_in3": 0.0,
+    "tub_lift_and_pull_positions": 4,
+    "tub_lift_and_pull_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "trunk_tip_inside_next_rim_in": 0.1,
+    "trunk_tip_to_next_pot_wall_in": 4.25,
+    "soil_per_pot_litre": 1.3,
+    "tub_litre_below_overflow": 1.49,
+    "cork_lift_g": 20.1,
+    "float_weight_g": 9.7,
+    "float_floats": true,
+    "ok": true,
+    "failed": [],
+    "front_inside_front_feet": true
+   }
+  }
+ }
+}

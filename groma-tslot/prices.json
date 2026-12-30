@@ -745,6 +745,1000 @@
    "confidence": "estimate"
   }
  },
+ "counted_in_a_set": {
+  "infinity-mirror-light-ring-piece": "infinity-mirror-light-ring-set",
+  "wave-wall-one-cam": "wave-wall-cams"
+ },
+ "patterns": [
+  {
+   "match": "^bolt-1/4-20x[\\d/-]+(-button)?\\+nut$",
+   "price": 0.42,
+   "high": 1.3,
+   "source": "the repo's 1/2 in bolt and T-nut price plus a little for the length",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  {
+   "match": "^bolt-1/4-20x3-hex",
+   "price": 0.95,
+   "high": 2,
+   "source": "No listing found, a guess: a 3 in bolt, a jam nut, a lock nut and a nylon washer",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^bolt-1/4-20x.*(part-thread|\\+locknut)|^screw-1/4-20x.*\\+locknut",
+   "price": 0.6,
+   "high": 1.4,
+   "source": "Zoro, stainless 1/4-20 x 3/4 in button head screw, $43.99 for 100, and stainless 1/4-20 nylon lock nut, $16.19 for 100",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://www.zoro.com/i/G406340370/"
+  },
+  {
+   "match": "^bolt-1/4-20x",
+   "price": 0.44,
+   "high": 1,
+   "source": "Zoro, stainless 1/4-20 x 3/4 in button head screw, $43.99 for 100",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://www.zoro.com/i/G406340370/"
+  },
+  {
+   "match": "^(lock)?nut-1/4-20(-nylon-lock|-lock|-nylon)?$|^locknut-1/4-20",
+   "price": 0.16,
+   "high": 0.4,
+   "source": "Zoro, stainless 1/4-20 nylon lock nut, $16.19 for 100",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://www.zoro.com/midwest-fastener-nylon-insert-lock-nut-14-20-18-8-stainless-steel-not-graded-100-pk-05289/i/G302526700/"
+  },
+  {
+   "match": "^nut-press-1/4-20",
+   "price": 0.6,
+   "high": 1.5,
+   "source": "No listing found, a guess: one self-clinching nut",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^screw-thumb",
+   "price": 1.2,
+   "high": 2.5,
+   "source": "No listing found, a guess: one thumb screw",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^screw-(8|10)-(24|32)x",
+   "price": 0.45,
+   "high": 1,
+   "source": "the 1/4-20 button screw and lock nut prices, less a quarter for the smaller size. Zoro, stainless 1/4-20 x 3/4 in button head screw, $43.99 for 100",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://www.zoro.com/i/G406340370/"
+  },
+  {
+   "match": "^screw-m[2-3](\\.5)?x",
+   "price": 0.06,
+   "high": 0.2,
+   "source": "Zoro, stainless M3 x 8 mm button screw, $6.15 for 100",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://www.zoro.com/i/G614475246/"
+  },
+  {
+   "match": "^screw-m[45]x",
+   "price": 0.15,
+   "high": 0.4,
+   "source": "Scaled up from Zoro, stainless M3 x 8 mm button screw, $6.15 for 100",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://www.zoro.com/i/G614475246/"
+  },
+  {
+   "match": "^(wood-screw|screw-wood)",
+   "price": 0.1,
+   "high": 0.25,
+   "source": "No listing found, a guess: one small wood screw out of a box of 100",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^washer-m\\d",
+   "price": 0.05,
+   "high": 0.12,
+   "source": "Zoro, M3 stainless washers, $4.49 for 50, and boltsandnuts.com, 5 cents each",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://boltsandnuts.com/products/m3-a4-70-stainless-steel-flat-washers"
+  },
+  {
+   "match": "^washer-(nylon-1/4|1/4-nylon)",
+   "price": 0.09,
+   "high": 0.2,
+   "source": "Zoro Select, 1/4 in nylon washer, $9.29 for 100",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://www.zoro.com/i/G716327801"
+  },
+  {
+   "match": "^washer-.*nylon|^washer-nylon",
+   "price": 0.25,
+   "high": 0.5,
+   "source": "Scaled up from Zoro Select, 1/4 in nylon washer, $9.29 for 100",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://www.zoro.com/i/G716327801"
+  },
+  {
+   "match": "^(shim-washer|wave-washer)",
+   "price": 0.5,
+   "high": 1.2,
+   "source": "No listing found, a guess: one special washer",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^e-clip|^push-cap",
+   "price": 0.2,
+   "high": 0.5,
+   "source": "No listing found, a guess: one clip",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^shoulder-screw-1/4",
+   "price": 2.3,
+   "high": 5,
+   "source": "Fastener SuperStore, 1/4 x 1/2 in alloy shoulder screw, $48.83 for 25, plus a lock nut",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://www.fastenersuperstore.com/products/159812/socket-shoulder-screws"
+  },
+  {
+   "match": "^spacer-1/4",
+   "price": 0.4,
+   "high": 0.9,
+   "source": "No listing found, a guess: one nylon spacer",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^bushing-.*nylon",
+   "price": 0.8,
+   "high": 1.8,
+   "source": "No listing found, a guess: one nylon bushing",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^bushing-",
+   "price": 1.8,
+   "high": 3.5,
+   "source": "No listing found, a guess: one bronze bushing",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^bearing-608",
+   "price": 1.32,
+   "high": 2.5,
+   "source": "Walmart, Uxcell 608-2RS, $13.17 for 10",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://www.walmart.com/ip/Uxcell-608-2RS-Deep-Groove-Ball-Bearings-8x22x7mm-Chrome-Steel-ABEC3-Z3-10-Pack/5051430194"
+  },
+  {
+   "match": "^bearing-r4",
+   "price": 2.25,
+   "high": 3.5,
+   "source": "Zoro, Tritan R4-2RS",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://www.zoro.com/tritan-min-ball-bearing-ps-025in-bore-dia-r4-2rs-prx/i/G1828946/"
+  },
+  {
+   "match": "^shaft-collar-1/4",
+   "price": 1.58,
+   "high": 2.5,
+   "source": "Zoro, Dayton 1/4 in set-screw collar, $4.75 for 3",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://zoro.com/dayton-shaft-collar-set-screw-1pc-14-in-st-pk3-2x735/i/G2667332"
+  },
+  {
+   "match": "^knob-.*\\+nut$",
+   "price": 1.8,
+   "high": 4.8,
+   "source": "Essentra, 1/4-20 plastic star knob with a 1 in stud, $0.81 to $1.38 by quantity, plus a T-nut",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://www.essentracomponents.com/en-us/p/clamping-knobs-star"
+  },
+  {
+   "match": "^knob-",
+   "price": 1.38,
+   "high": 4.2,
+   "source": "Essentra, 1/4-20 plastic star knob with a 1 in stud, $0.81 to $1.38 by quantity",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://www.essentracomponents.com/en-us/p/clamping-knobs-star"
+  },
+  {
+   "match": "^marble-16",
+   "price": 0.22,
+   "high": 0.27,
+   "source": "Walmart, 16 mm glass marbles, $10.99 for 50",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://www.walmart.com/c/kp/plastic-marbles"
+  },
+  {
+   "match": "^(rubber-pad|bumper-rubber|rubber-bumper)",
+   "price": 0.28,
+   "high": 0.5,
+   "source": "Home Depot, Everbilt 3/8 in clear round bumpers, $4.47 for 16",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://homedepot.com/p/Everbilt-3-8-in-Clear-Self-Adhesive-Round-Bumper-16-Pack-41-H1006/328914125"
+  },
+  {
+   "match": "^pad-felt",
+   "price": 0.15,
+   "high": 0.35,
+   "source": "No listing found, a guess: one felt pad out of a pack",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^rubber-sleeve",
+   "price": 0.3,
+   "high": 0.7,
+   "source": "No listing found, a guess: a short piece of rubber tube",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^uhmw-strip-1/4x1/8-per-ft",
+   "price": 1,
+   "high": 1.75,
+   "source": "JVCC UHMW tape on eBay, 1/2 in wide, $5.03 for 5 ft. Thinner than the strip asked for",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://ebay.com/itm/192670314268"
+  },
+  {
+   "match": "^carriage-bolt|^bolt-5/16",
+   "price": 1,
+   "high": 2,
+   "source": "No listing found, a guess: one 5/16 in bolt with its nut and washer",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^bolt-3/8",
+   "price": 1,
+   "high": 2,
+   "source": "No listing found, a guess: one 3/8 in bolt with its lock nut",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^bolt-m8",
+   "price": 1.8,
+   "high": 3.5,
+   "source": "No listing found, a guess: one M8 bolt with nuts and washers",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^pin-1/8",
+   "price": 0.4,
+   "high": 1,
+   "source": "No listing found, a guess: one dowel pin",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^tap-bar-end",
+   "price": 2.5,
+   "high": 5,
+   "source": "No listing found, a guess: a shop's charge for tapping one end. Nothing if you own the tap",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^cork-sheet",
+   "price": 4,
+   "high": 8,
+   "source": "No listing found, a guess: one small self-stick sheet",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^(tape-foam|foam-tape-1/8)",
+   "price": 0.8,
+   "high": 5,
+   "source": "No listing found, a guess: a short piece off a roll. The high figure is a whole roll",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^rubber-feet-tape",
+   "price": 5,
+   "high": 9,
+   "source": "No listing found, a guess: one roll",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^edge-trim",
+   "price": 4,
+   "high": 9,
+   "source": "No listing found, a guess: 3 ft of rubber trim",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^cord-",
+   "price": 2,
+   "high": 7,
+   "source": "No listing found, a guess: one piece. The high figure is a whole hank",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^glue-ca",
+   "price": 0.5,
+   "high": 5,
+   "source": "No listing found, a guess: a few drops. The high figure is a whole tube",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^stepper-28byj-48",
+   "price": 3,
+   "high": 4.5,
+   "source": "Elegoo, five motors with ULN2003 boards, $14.99",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://www.elegoo.com/products/elegoo-5-sets-28byj-48-uln2003-5v-stepper-motor-uln2003-driver-board-compatible-with-arduino"
+  },
+  {
+   "match": "^led-strip-5v-10mm-per-ft",
+   "price": 1.71,
+   "high": 2.5,
+   "source": "BTF-Lighting WS2812B, 16.4 ft with 300 LEDs, $27.99 on Newegg",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://www.newegg.com/btf-lighting-ws2812b5m60lb30e/p/35B-00G3-00001"
+  },
+  {
+   "match": "^led-strip-5v-per-ft",
+   "price": 1.2,
+   "high": 2,
+   "source": "No listing found, a guess: about two thirds of the addressable strip's $1.71 a foot",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^led-grow-bar",
+   "price": 35,
+   "high": 75,
+   "source": "No 24 V bar found. A mains one of 24 in, SunBlaster, is $69.95 at Park Seed. $35 is a guess for a plain bar",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://www.parkseed.com/products/sunblaster-24-inch-led-strip-light-26115"
+  },
+  {
+   "match": "^glass-test-tube",
+   "price": 2.25,
+   "high": 3.5,
+   "source": "Eisco 25 x 150 mm tubes on Walmart, $26.99 for 12, with screw caps",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://www.walmart.com/c/kp/test-lab-tubes"
+  },
+  {
+   "match": "^hinge-piano-30",
+   "price": 8.98,
+   "high": 10.98,
+   "source": "Home Depot, Everbilt 1-1/16 x 30 in continuous hinge",
+   "seen": "2026-12-29",
+   "confidence": "listed",
+   "link": "https://www.homedepot.com/p/Everbilt-1-1-16-in-x-30-in-Oil-Rubbed-Bronze-Continuous-Hinge-19321/300985582"
+  },
+  {
+   "match": "^nut-m\\d+-lock",
+   "price": 0.13,
+   "high": 0.3,
+   "source": "Zoro, stainless M3 nylon lock nut, $12.65 for 100",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://www.zoro.com/midwest-fastener-nylon-insert-lock-nut-m3-050-a2-stainless-steel-not-graded-100-pk-55126/i/G702526973"
+  },
+  {
+   "match": "^(thumb-screw)",
+   "price": 0.8,
+   "high": 2,
+   "source": "No listing found, a guess: one small thumb screw",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^grub-screw",
+   "price": 0.1,
+   "high": 0.3,
+   "source": "Scaled from Zoro's stainless M3 x 8 mm button screw, $6.15 for 100",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://www.zoro.com/i/G614475246/"
+  },
+  {
+   "match": "^bolt-m[45]x",
+   "price": 0.5,
+   "high": 1.2,
+   "source": "No listing found, a guess: one long metric bolt with its lock nut",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^(screw|bolt)-m8x",
+   "price": 0.8,
+   "high": 1.8,
+   "source": "No listing found, a guess: one M8 bolt",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^bolt-10-24",
+   "price": 0.5,
+   "high": 1.2,
+   "source": "Scaled from Zoro's 1/4-20 button screw, $43.99 for 100, and a lock nut",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://www.zoro.com/i/G406340370/"
+  },
+  {
+   "match": "^screw-1/4-20x3\\+nut",
+   "price": 0.95,
+   "high": 2,
+   "source": "No listing found, a guess: a 3 in bolt with a lock nut",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^nut-10-series-1/4-20",
+   "price": 0.31,
+   "high": 0.9,
+   "source": "no more than the repo's price for a bolt with its T-nut",
+   "seen": "2026-12-29",
+   "confidence": "estimate"
+  },
+  {
+   "match": "^us-quarter",
+   "price": 0.25,
+   "high": 0.25,
+   "source": "Face value",
+   "seen": "2026-12-29",
+   "confidence": "listed"
+  },
+  {
+   "match": "^pad-cork",
+   "price": 5,
+   "high": 9,
+   "source": "No listing found, a guess: one 12 x 12 in self-stick sheet",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^washer-rubber",
+   "price": 0.4,
+   "high": 0.9,
+   "source": "No listing found, a guess: one sealing washer",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^mesh-stainless",
+   "price": 9,
+   "high": 16,
+   "source": "No listing found, a guess: one small sheet of mesh",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^foam-tape-1/4-in",
+   "price": 5,
+   "high": 8,
+   "source": "No listing found, a guess: one roll",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^silicone-aquarium",
+   "price": 8,
+   "high": 13,
+   "source": "No listing found, a guess: one tube",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^tubing-5/8",
+   "price": 1.6,
+   "high": 2.5,
+   "source": "No listing found, a guess: clear tubing, a foot",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^tubing-3/8",
+   "price": 0.8,
+   "high": 1.4,
+   "source": "No listing found, a guess: clear tubing, a foot",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^clay-pebbles",
+   "price": 12,
+   "high": 20,
+   "source": "No listing found, a guess: one 5 litre bag",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^cat-pad",
+   "price": 20,
+   "high": 40,
+   "source": "No listing found, a guess: foam and a sewn cover",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^hook-and-loop",
+   "price": 1,
+   "high": 2,
+   "source": "No listing found, a guess: a foot of 1 in tape",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^sisal-mat",
+   "price": 12,
+   "high": 22,
+   "source": "No listing found, a guess: one mat, cut down",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^carpet-strip",
+   "price": 10,
+   "high": 20,
+   "source": "No listing found, a guess: one small mat",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^catch-magnetic",
+   "price": 2,
+   "high": 4,
+   "source": "No listing found, a guess: one catch",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^pin-quick",
+   "price": 5,
+   "high": 12,
+   "source": "No listing found, a guess: one quick-release pin",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^rod-1/8",
+   "price": 0.6,
+   "high": 2,
+   "source": "No listing found, a guess: a short piece of 1/8 in rod",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^magnet-6x3",
+   "price": 0.2,
+   "high": 0.5,
+   "source": "No listing found, a guess: one small magnet out of a pack",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^dice-set",
+   "price": 6,
+   "high": 12,
+   "source": "No listing found, a guess: one set",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^wine-cork",
+   "price": 0.4,
+   "high": 1,
+   "source": "No listing found, a guess: one cork",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^dry-box",
+   "price": 12,
+   "high": 25,
+   "source": "No listing found, a guess: one airtight spool box. Brand-name ones cost more",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^tube-ptfe",
+   "price": 0.6,
+   "high": 1.2,
+   "source": "No listing found, a guess: 150 mm off a roll",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^fitting-pc4",
+   "price": 0.9,
+   "high": 2,
+   "source": "No listing found, a guess: one push fitting",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^controller-esp32",
+   "price": 9,
+   "high": 16,
+   "source": "No listing found, a guess: one board",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^usb-supply-5v",
+   "price": 9,
+   "high": 15,
+   "source": "No listing found, a guess: one supply and cable",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^cable-clip",
+   "price": 0.15,
+   "high": 0.4,
+   "source": "No listing found, a guess: one clip out of a pack",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^insert-10-24",
+   "price": 0.6,
+   "high": 1.5,
+   "source": "No listing found, a guess: one insert",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^spring-",
+   "price": 1,
+   "high": 3,
+   "source": "No listing found, a guess: one spring out of an assortment",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^key-ring",
+   "price": 0.3,
+   "high": 0.8,
+   "source": "No listing found, a guess: one ring",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^shock-cord",
+   "price": 10,
+   "high": 18,
+   "source": "No listing found, a guess: about 41 ft of 1/8 in cord",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^net-mini",
+   "price": 4,
+   "high": 8,
+   "source": "No listing found, a guess: one net",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^ball-foam",
+   "price": 5,
+   "high": 10,
+   "source": "No listing found, a guess: one ball",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^standoff-8-32",
+   "price": 1.2,
+   "high": 2.5,
+   "source": "No listing found, a guess: one spacer with its screw and nut",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^dowel-1/4",
+   "price": 0.07,
+   "high": 0.15,
+   "source": "No listing found, a guess: one dowel pin out of a bag of 100",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^rod-m8",
+   "price": 3,
+   "high": 6,
+   "source": "No listing found, a guess: one short threaded rod",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^sand-fine",
+   "price": 6,
+   "high": 12,
+   "source": "No listing found, a guess: one small bag",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^steel-shot",
+   "price": 8,
+   "high": 15,
+   "source": "No listing found, a guess: one small tub",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^o-ring-1/4",
+   "price": 0.2,
+   "high": 0.6,
+   "source": "No listing found, a guess: one small ring",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^o-ring-as568-338",
+   "price": 1.5,
+   "high": 3.5,
+   "source": "No listing found, a guess: one large EPDM ring",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^plunger-ball",
+   "price": 3,
+   "high": 6,
+   "source": "No listing found, a guess: one spring plunger",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^fan-120",
+   "price": 10,
+   "high": 20,
+   "source": "No listing found, a guess: one 120 mm fan",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^supply-12v-1a",
+   "price": 8,
+   "high": 14,
+   "source": "No listing found, a guess: one supply",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^carbon-foam",
+   "price": 4,
+   "high": 8,
+   "source": "No listing found, a guess: one sheet",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^fan-guard",
+   "price": 2,
+   "high": 4,
+   "source": "No listing found, a guess: one wire guard",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^spacer-m4|^spacer-8x12",
+   "price": 0.6,
+   "high": 1.5,
+   "source": "No listing found, a guess: one spacer",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^mat-silicone",
+   "price": 9,
+   "high": 18,
+   "source": "No listing found, a guess: one mat",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^iron-stand",
+   "price": 12,
+   "high": 25,
+   "source": "No listing found, a guess: one stand",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^clip-alligator",
+   "price": 1.5,
+   "high": 3,
+   "source": "No listing found, a guess: one clip",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^hex-key",
+   "price": 2,
+   "high": 5,
+   "source": "No listing found, a guess: one long key",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^wood-glue",
+   "price": 5,
+   "high": 9,
+   "source": "No listing found, a guess: one small bottle",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^jute-twine",
+   "price": 3,
+   "high": 6,
+   "source": "No listing found, a guess: one ball",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^flange-bushing",
+   "price": 1.5,
+   "high": 3,
+   "source": "No listing found, a guess: one flanged bearing",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^gas-strut",
+   "price": 9,
+   "high": 14,
+   "source": "a pair of 9.6 in struts, $17.99 on Newegg",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://www.newegg.com/p/2Z6-00WP-016T1"
+  },
+  {
+   "match": "^indexing-plunger",
+   "price": 8,
+   "high": 16,
+   "source": "No listing found, a guess: one indexing plunger",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^leveling-foot",
+   "price": 1.5,
+   "high": 3,
+   "source": "No listing found, a guess: one small foot",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^mat-non-slip",
+   "price": 6,
+   "high": 12,
+   "source": "No listing found, a guess: one mat, cut down",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^mirror-round",
+   "price": 3,
+   "high": 7,
+   "source": "No listing found, a guess: one small stick-on convex mirror",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^pin-4mm",
+   "price": 0.4,
+   "high": 1,
+   "source": "No listing found, a guess: one steel pin",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^thumb-?screw-m4",
+   "price": 0.8,
+   "high": 2,
+   "source": "No listing found, a guess: one small thumb screw",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^arcade-stick",
+   "price": 12,
+   "high": 28,
+   "source": "No listing found, a guess: one joystick. Name-brand ones cost more",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^arcade-button",
+   "price": 1.5,
+   "high": 3.2,
+   "source": "No listing found, a guess: one button. Name-brand ones cost more",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^microswitch",
+   "price": 1,
+   "high": 2.5,
+   "source": "No listing found, a guess: one microswitch",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^usb-encoder-2p",
+   "price": 15,
+   "high": 28,
+   "source": "No listing found, a guess: one two-player USB board",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^baseplate-32x32",
+   "price": 8,
+   "high": 12,
+   "source": "No listing found, a guess: one 10 in building-brick baseplate",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  },
+  {
+   "match": "^screw-1/4-20x.*button$",
+   "price": 0.44,
+   "high": 1,
+   "source": "Zoro, stainless 1/4-20 x 3/4 in button head screw, $43.99 for 100",
+   "seen": "2026-12-29",
+   "confidence": "estimate",
+   "link": "https://www.zoro.com/i/G406340370/"
+  },
+  {
+   "match": "^threaded-insert-1/4-20",
+   "price": 0.35,
+   "high": 0.8,
+   "source": "No listing found, a guess: one insert out of a bag",
+   "seen": "2026-12-29",
+   "confidence": "guess"
+  }
+ ],
  "aliases": {
   "led-bar-24-in": "led-bar-2700k-24in",
   "led-bar-18-in": "led-bar-2700k-18in",

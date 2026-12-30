@@ -1,0 +1,536 @@
+{
+ "slug": "light-loom",
+ "name": "Light loom",
+ "group": "kinetic",
+ "tag": "Slide the top, shift the pattern.",
+ "line": "Two layers of bright cord, strung in fans and hourglasses, that ripple as you walk past and throw striped shadows on the wall behind.",
+ "groma": null,
+ "original": true,
+ "fit": "bolt-on",
+ "also_fits": [],
+ "material": "T-slot bar, printed PETG combs, elastic cord and 5052 aluminum, 0.090 in",
+ "process": "bar cut to length, 3D printed, one bent light hood",
+ "changes": [
+  "New design, not from Groma.",
+  "The two layers lean opposite ways, so diamonds seem to run across as you move.",
+  "The top combs slide in the bar. Move them and the whole pattern changes. The cord is elastic, so it stays tight."
+ ],
+ "warning": "Elastic cord can snap back while you string it. Wear glasses. Keep the cord ends away from small children and pets.",
+ "notes": "Two level bars fit between the posts, 16 in apart, on corner brackets. The combs are two prints. Front top and rear bottom are one; front bottom and rear top are the other. They are saved four times to show where each one goes. Lace each layer with one long cord: up through a slot, along the back of the comb, down through the next, and knot both ends. A slightly loose lace is best, about 5 percent stretch. The light strip sticks inside the hood and points at the wall. Loosen the comb bolts to slide them. Grams are at 40 percent of solid.",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/light-loom/light-loom-bar-32-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bar-1010",
+     "color": "#c8ccd0",
+     "at": [
+      [
+       0,
+       0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       16.0
+      ]
+     ],
+     "length_in": 31
+    },
+    {
+     "path": "parts/light-loom/light-loom-bottom-front-comb.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2b2f33",
+     "at": [
+      [
+       -7.5,
+       0,
+       0
+      ],
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       7.5,
+       0,
+       0
+      ]
+     ],
+     "grams": 19.8,
+     "print_in": [
+      7.48,
+      0.62,
+      1.07
+     ]
+    },
+    {
+     "path": "parts/light-loom/light-loom-bottom-rear-comb.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#f7f3e3",
+     "at": [
+      [
+       -7.5,
+       0,
+       0
+      ],
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       7.5,
+       0,
+       0
+      ]
+     ],
+     "grams": 19.8,
+     "print_in": [
+      7.48,
+      0.62,
+      1.07
+     ]
+    },
+    {
+     "path": "parts/light-loom/light-loom-top-front-comb-32-in.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2b2f33",
+     "at": [
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       7.5,
+       0,
+       0
+      ],
+      [
+       15.0,
+       0,
+       0
+      ]
+     ],
+     "grams": 19.8,
+     "print_in": [
+      7.48,
+      0.62,
+      1.07
+     ],
+     "moves": {
+      "slide": [
+       -5.0,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "path": "parts/light-loom/light-loom-top-rear-comb-32-in.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#f7f3e3",
+     "at": [
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       7.5,
+       0,
+       0
+      ],
+      [
+       15.0,
+       0,
+       0
+      ]
+     ],
+     "grams": 19.8,
+     "print_in": [
+      7.48,
+      0.62,
+      1.07
+     ],
+     "moves": {
+      "slide": [
+       5.0,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "path": "parts/light-loom/light-loom-front-cords-stand-in-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#ff4f79"
+    },
+    {
+     "path": "parts/light-loom/light-loom-rear-cords-stand-in-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#27c2c9"
+    },
+    {
+     "path": "parts/light-loom/light-loom-light-hood-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#22333b",
+     "weight_lb": 0.35,
+     "blank_in": [
+      21.5,
+      1.86
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0
+    }
+   ],
+   "size_in": [
+    31.0,
+    2.24,
+    17.0
+   ],
+   "front_from_wall_in": 2.32,
+   "hardware": [
+    {
+     "id": "corner-bracket-10s",
+     "qty": 8
+    },
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 24
+    },
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 3
+    },
+    {
+     "id": "shock-cord-1/8-rear",
+     "qty": 1,
+     "bought_as": "Elastic shock cord, 1/8 in, bright color, about 41 ft"
+    },
+    {
+     "id": "shock-cord-1/8-front",
+     "qty": 1,
+     "bought_as": "Elastic shock cord, 1/8 in, bright color, about 41 ft"
+    },
+    {
+     "id": "led-strip-5v-per-ft",
+     "qty": 2,
+     "bought_as": "LED strip, 5 V, dimmable, up to 10 mm wide"
+    },
+    {
+     "id": "usb-supply-5v",
+     "qty": 1,
+     "bought_as": "5 V USB supply"
+    }
+   ],
+   "check": {
+    "poses": 4,
+    "pairs_tested": 12,
+    "worst_overlap_in3": 0.0,
+    "cords": 60,
+    "closest_cords_in": 0.44,
+    "slide_each_way_in": 4.25,
+    "longest_cord_stretch_percent": 5.7,
+    "crossings_seen_from_the_front": 183,
+    "rear_comb_to_wall_in": 0.08,
+    "slot_in": 0.128,
+    "cord_in": 0.125,
+    "valid": true,
+    "prints_fit_250_mm": true,
+    "ok": true,
+    "failed": [],
+    "width": 31,
+    "post_overlap_in3": 0.0,
+    "held_by": "4 corner brackets on each bar, in the side slots"
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/light-loom/light-loom-bar-37-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bar-1010",
+     "color": "#c8ccd0",
+     "at": [
+      [
+       0,
+       0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       16.0
+      ]
+     ],
+     "length_in": 36
+    },
+    {
+     "path": "parts/light-loom/light-loom-bottom-front-comb.step",
+     "qty": 4,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2b2f33",
+     "at": [
+      [
+       -11.25,
+       0,
+       0
+      ],
+      [
+       -3.75,
+       0,
+       0
+      ],
+      [
+       3.75,
+       0,
+       0
+      ],
+      [
+       11.25,
+       0,
+       0
+      ]
+     ],
+     "grams": 19.8,
+     "print_in": [
+      7.48,
+      0.62,
+      1.07
+     ]
+    },
+    {
+     "path": "parts/light-loom/light-loom-bottom-rear-comb.step",
+     "qty": 4,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#f7f3e3",
+     "at": [
+      [
+       -11.25,
+       0,
+       0
+      ],
+      [
+       -3.75,
+       0,
+       0
+      ],
+      [
+       3.75,
+       0,
+       0
+      ],
+      [
+       11.25,
+       0,
+       0
+      ]
+     ],
+     "grams": 19.8,
+     "print_in": [
+      7.48,
+      0.62,
+      1.07
+     ]
+    },
+    {
+     "path": "parts/light-loom/light-loom-top-front-comb-37-in.step",
+     "qty": 4,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2b2f33",
+     "at": [
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       7.5,
+       0,
+       0
+      ],
+      [
+       15.0,
+       0,
+       0
+      ],
+      [
+       22.5,
+       0,
+       0
+      ]
+     ],
+     "grams": 19.8,
+     "print_in": [
+      7.48,
+      0.62,
+      1.07
+     ],
+     "moves": {
+      "slide": [
+       -5.0,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "path": "parts/light-loom/light-loom-top-rear-comb-37-in.step",
+     "qty": 4,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#f7f3e3",
+     "at": [
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       7.5,
+       0,
+       0
+      ],
+      [
+       15.0,
+       0,
+       0
+      ],
+      [
+       22.5,
+       0,
+       0
+      ]
+     ],
+     "grams": 19.8,
+     "print_in": [
+      7.48,
+      0.62,
+      1.07
+     ],
+     "moves": {
+      "slide": [
+       5.0,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "path": "parts/light-loom/light-loom-front-cords-stand-in-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#ff4f79"
+    },
+    {
+     "path": "parts/light-loom/light-loom-rear-cords-stand-in-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#27c2c9"
+    },
+    {
+     "path": "parts/light-loom/light-loom-light-hood-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#22333b",
+     "weight_lb": 0.47,
+     "blank_in": [
+      29.0,
+      1.86
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0
+    }
+   ],
+   "size_in": [
+    36.0,
+    2.24,
+    17.0
+   ],
+   "front_from_wall_in": 2.32,
+   "hardware": [
+    {
+     "id": "corner-bracket-10s",
+     "qty": 8
+    },
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 32
+    },
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 3
+    },
+    {
+     "id": "shock-cord-1/8-rear",
+     "qty": 1,
+     "bought_as": "Elastic shock cord, 1/8 in, bright color, about 54 ft"
+    },
+    {
+     "id": "shock-cord-1/8-front",
+     "qty": 1,
+     "bought_as": "Elastic shock cord, 1/8 in, bright color, about 54 ft"
+    },
+    {
+     "id": "led-strip-5v-per-ft",
+     "qty": 3,
+     "bought_as": "LED strip, 5 V, dimmable, up to 10 mm wide"
+    },
+    {
+     "id": "usb-supply-5v",
+     "qty": 1,
+     "bought_as": "5 V USB supply"
+    }
+   ],
+   "check": {
+    "poses": 4,
+    "pairs_tested": 16,
+    "worst_overlap_in3": 0.0,
+    "cords": 80,
+    "closest_cords_in": 0.44,
+    "slide_each_way_in": 3.0,
+    "longest_cord_stretch_percent": 3.3,
+    "crossings_seen_from_the_front": 252,
+    "rear_comb_to_wall_in": 0.08,
+    "slot_in": 0.128,
+    "cord_in": 0.125,
+    "valid": true,
+    "prints_fit_250_mm": true,
+    "ok": true,
+    "failed": [],
+    "width": 36,
+    "post_overlap_in3": 0.0,
+    "held_by": "4 corner brackets on each bar, in the side slots"
+   }
+  }
+ }
+}

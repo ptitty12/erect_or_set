@@ -1,0 +1,146 @@
+{
+ "slug": "mini-hoop",
+ "name": "Breakaway mini hoop",
+ "group": "play",
+ "line": "A 7 in hoop and wooden backboard for a soft ball. The rim tips down on a spring when you dunk, then snaps back level.",
+ "tag": "Dunk it. It bends, then it springs back.",
+ "groma": null,
+ "original": true,
+ "fit": "one-post",
+ "also_fits": [],
+ "material": "Plywood, 1/2 in, and printed PETG",
+ "process": "laser or router cut board, 2 printed pieces",
+ "changes": [
+  "New part."
+ ],
+ "warning": "Foam balls only. Nobody should hang on the rim. The spring side of the rim is a pinch point: keep fingers out while it moves.",
+ "notes": "Two bolts go through the printed mount and the board into the front slot. Fits foam balls of 4 to 5 in. The rim turns on an M5 bolt and a spring on a 1/4-20 bolt pulls it home, like the breakaway rims in real arenas. Tighten the spring bolt to make it stiffer. Travel is 22 degrees, which drops the front of the rim about 3 in. Tie a net through the twelve holes. Print the rim upside down, flat on its top, and the mount on its back. Grams are for 55 percent of solid: use four walls, since the arms take the bending. Choose a post with nothing fragile near it.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/mini-hoop/mini-hoop-backboard.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#d9b98a",
+     "weight_lb": 1.7,
+     "blank_in": [
+      14.02,
+      11.69
+     ]
+    },
+    {
+     "path": "parts/mini-hoop/mini-hoop-mount.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#33363b",
+     "grams": 65,
+     "print_in": [
+      2.05,
+      1.04,
+      5.59
+     ]
+    },
+    {
+     "path": "parts/mini-hoop/mini-hoop-rim.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#f0702a",
+     "grams": 76,
+     "print_in": [
+      8.07,
+      9.2,
+      2.36
+     ],
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -1.268,
+       -2.126
+      ],
+      "from": 0,
+      "to": 22
+     }
+    }
+   ],
+   "size_in": [
+    14.02,
+    10.22,
+    11.69
+   ],
+   "front_from_wall_in": 11.92,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1-1/4-button+nut",
+     "qty": 2
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 3
+    },
+    {
+     "id": "bolt-1/4-20x1-3/4+hex-nut",
+     "qty": 1,
+     "bought_as": "1/4-20 x 1-3/4 in button head bolt with a plain hex nut"
+    },
+    {
+     "id": "spring-1/2x1",
+     "qty": 1,
+     "bought_as": "Compression spring, about 1/2 in outside, 1 in long, 30 to 40 lb/in, squashes to 0.3 in or less, slides over a 1/4 in bolt"
+    },
+    {
+     "id": "bolt-m5x60+locknut",
+     "qty": 1,
+     "bought_as": "M5 x 60 mm bolt with lock nut"
+    },
+    {
+     "id": "net-mini-hoop",
+     "qty": 1,
+     "bought_as": "Mini basketball hoop net, 12 loops"
+    },
+    {
+     "id": "ball-foam-4in",
+     "qty": 1,
+     "bought_as": "Foam mini basketball, 4 in"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "pieces": 3,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0,
+    "bolt_overlap_in3": 0.0,
+    "hoop_opening_in": 7.09,
+    "ball_in": [
+     4,
+     5
+    ],
+    "rim_overlap_at_5_angles_in3": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "room_left_for_spring_mm": [
+     23.6,
+     16.2,
+     8.1
+    ],
+    "rim_drop_in": 3.3,
+    "bolt_into_slot_in": 0.317,
+    "hinge_and_spring_bolts_clear_in3": 0.0,
+    "failed": [],
+    "ok": true
+   }
+  }
+ }
+}

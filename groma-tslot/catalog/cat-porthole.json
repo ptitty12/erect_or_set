@@ -13,7 +13,7 @@
  "changes": [
   "New part, our own design."
  ],
- "warning": "Fit the anti-tip tethers to studs before a cat uses this. Worked out for one 15 lb cat, and not tested with any animal. Landing on it presses the wall down behind the front feet. But a cat that hauls itself up by its claws pulls outward: we took 22 lb at 48 in above the floor, a tipping moment of about 1,080 in-lb. An empty wall may not resist that by its own weight, so the tethers must (about 14 lb of pull on a 79 in frame, 20 lb on a 55 in one). Keep it 48 in or lower. Never use it without tethers. ",
+ "warning": "Fit the anti-tip tethers to studs before a cat uses this. Worked out for one 15 lb cat, and not tested with any animal. Landing on it presses the wall down behind the front feet. But a cat that hauls itself up by its claws pulls outward: we took 22 lb at 48 in above the floor, a tipping moment of about 1,080 in-lb. An empty wall may not resist that by its own weight, so the tethers must (about 14 lb of pull on a 79 in frame, 20 lb on a 55 in one). Keep its highest edge 48 in or lower. Never use it without tethers. ",
  "notes": "Nobody has built or load tested this part. Both doorways are 7-1/2 in across and always open, so there are two ways out. The bubble holes are air holes under 0.3 in, too small for a toe. The sleeve on each ring covers the cut edge of the plywood. Measure your cat: one that is broad across the chest needs a bigger doorway. The front comes off with eight screws, for cleaning and to reach the four post bolts. Put a 1/16 in washer between each end and the post and one under each bolt head. Cap nuts go inside, so nothing sharp points in. The periscope is held from below by a screw and a wide washer, so it cannot be knocked off. Expect the cat to use the roof too. Print fill 40 to 50 percent. Print the rings front face down.",
  "sizes": {
   "32": {
@@ -266,6 +266,7 @@
     "inside_height_in": 11.6,
     "inside_depth_in": 11.3,
     "ways_out": 2,
+    "landing_inside_front_feet": true,
     "largest_small_hole_in": 0.28,
     "tipping": {
      "cat_lb": 15.0,
@@ -534,6 +535,7 @@
     "inside_height_in": 11.6,
     "inside_depth_in": 11.3,
     "ways_out": 2,
+    "landing_inside_front_feet": true,
     "largest_small_hole_in": 0.28,
     "tipping": {
      "cat_lb": 15.0,

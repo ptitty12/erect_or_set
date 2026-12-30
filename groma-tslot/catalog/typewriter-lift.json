@@ -1,0 +1,1042 @@
+{
+ "slug": "typewriter-lift",
+ "name": "Typewriter lift",
+ "group": "hideaway",
+ "tag": "Ding. Down it comes.",
+ "line": "A tray that stores a typewriter up high, then swings down and forward to typing height. It stays level all the way.",
+ "groma": null,
+ "original": true,
+ "fit": "bolt-on",
+ "also_fits": [],
+ "material": "1/8 in 5052 aluminum, 0.12 in steel arms, printed PETG",
+ "process": "laser cut, 2 bends in the tray, 1 in each cheek, 3D printed keys",
+ "changes": [
+  "Two pairs of matched arms keep the tray level",
+  "Gas struts carry most of the weight, and a pull pin on each side drops into one of six stops",
+  "The corner stops are giant T, Y, P and E keys. Each turns on an off-centre screw to hug the machine"
+ ],
+ "warning": "Tipping: part way down, the front edge is 20 in from the wall, and 19 in when lowered. The middle of the load stays inside the front feet with little to spare, so do not lean on it, and use the wall tethers. Rest the two front feet on a desk or table before typing. The arms can pinch or crush fingers: hold the front of the tray with both hands and get a second person to work the pins. Never pull the pins with the tray empty: the struts will throw it up.",
+ "notes": "Nobody has built or load tested this part. Put a 1/16 in washer on each post bolt, between part and post, to fill the 0.06 in gap. Weigh the typewriter first. Each strut should push about 1.86 times the weight of typewriter plus tray (about 6 lb): near 40 lb each for a 15 lb portable, 70 lb each for a 30 lb desk machine. With both pins in, the pins hold it and the struts only help. The stops fit machines whose feet stand about 7 to 16 in apart side to side (24 in bay: 7 to 16 in) and 5.5 to 9.8 in front to back; measure yours. Leave the whole swing clear: from 9 in below the hinge to the top of the typewriter in its high place.",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-frame-plate-32-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "blank_in": [
+      14.6,
+      6.2
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.78,
+     "at": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       -30.755,
+       0.0,
+       0.0
+      ]
+     ],
+     "color": "#c9ced3"
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-lower-arm-32-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "steel-0.12",
+     "blank_in": [
+      8.1,
+      2.4
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.32,
+     "at": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       -30.45,
+       0.0,
+       0.0
+      ]
+     ],
+     "color": "#8f979e",
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -2.2,
+       0.0
+      ],
+      "from": 0,
+      "to": 110
+     }
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-upper-arm-32-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "steel-0.12",
+     "blank_in": [
+      8.1,
+      2.4
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.32,
+     "at": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       -30.45,
+       0.0,
+       0.0
+      ]
+     ],
+     "color": "#8f979e",
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -0.848,
+       2.9
+      ],
+      "from": 0,
+      "to": 110
+     }
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-cheek-right-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "blank_in": [
+      5.3,
+      5.4
+     ],
+     "bends": 1,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.19,
+     "color": "#c9ced3",
+     "moves": {
+      "slide": [
+       0,
+       -4.847,
+       -10.394
+      ]
+     }
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-cheek-left-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "blank_in": [
+      5.3,
+      5.4
+     ],
+     "bends": 1,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.19,
+     "color": "#c9ced3",
+     "moves": {
+      "slide": [
+       0,
+       -4.847,
+       -10.394
+      ]
+     }
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-tray-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "blank_in": [
+      28.3,
+      14.1
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 4.55,
+     "color": "#3b4a45",
+     "moves": {
+      "slide": [
+       0,
+       -4.847,
+       -10.394
+      ]
+     }
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-key-t-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 7,
+     "print_in": [
+      1.56,
+      1.56,
+      0.52
+     ],
+     "weight_lb": 0.02,
+     "color": "#f3efe2",
+     "moves": {
+      "slide": [
+       0,
+       -4.847,
+       -10.394
+      ]
+     }
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-key-y-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 7,
+     "print_in": [
+      1.56,
+      1.56,
+      0.52
+     ],
+     "weight_lb": 0.02,
+     "color": "#f3efe2",
+     "moves": {
+      "slide": [
+       0,
+       -4.847,
+       -10.394
+      ]
+     }
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-key-p-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 7,
+     "print_in": [
+      1.56,
+      1.56,
+      0.52
+     ],
+     "weight_lb": 0.02,
+     "color": "#f3efe2",
+     "moves": {
+      "slide": [
+       0,
+       -4.847,
+       -10.394
+      ]
+     }
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-key-e-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 7,
+     "print_in": [
+      1.56,
+      1.56,
+      0.52
+     ],
+     "weight_lb": 0.02,
+     "color": "#f3efe2",
+     "moves": {
+      "slide": [
+       0,
+       -4.847,
+       -10.394
+      ]
+     }
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-gas-strut-body-32-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "at": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       -29.56,
+       0.0,
+       0.0
+      ]
+     ],
+     "color": "#2b2b2b",
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -2.2,
+       -6.5
+      ],
+      "from": 0,
+      "to": 15.132
+     }
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-gas-strut-rod-32-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "at": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       -29.56,
+       0.0,
+       0.0
+      ]
+     ],
+     "color": "#dddddd"
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-spacer-32-in.step",
+     "qty": 4,
+     "source": "ours",
+     "material": "bought",
+     "at": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.352,
+       2.9
+      ],
+      [
+       -29.575,
+       0.0,
+       0.0
+      ],
+      [
+       -29.575,
+       1.352,
+       2.9
+      ]
+     ],
+     "color": "#eeeeee",
+     "moves": {
+      "slide": [
+       0,
+       -4.847,
+       -10.394
+      ]
+     }
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-pull-pin-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#e2572b",
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -0.848,
+       2.9
+      ],
+      "from": 0,
+      "to": 110
+     }
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-pull-pin-left-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#e2572b",
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -0.848,
+       2.9
+      ],
+      "from": 0,
+      "to": 110
+     }
+    }
+   ],
+   "size_in": [
+    30.98,
+    13.37,
+    17.39
+   ],
+   "front_from_wall_in": 14.17,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "gas-strut-8.5in",
+     "qty": 2,
+     "bought_as": "gas strut, 8.5 in eye to eye when open, 5.75 in or less closed, 1/4 in eyes. Choose the force from the notes"
+    },
+    {
+     "id": "indexing-plunger-1/4",
+     "qty": 2,
+     "bought_as": "pull-pin indexing plunger, 1/4 in pin, weld-free plate mount"
+    },
+    {
+     "id": "shoulder-screw-1/4x1/4",
+     "qty": 4,
+     "bought_as": "1/4 in shoulder screw, 1/4 in shoulder, with nylon lock nut"
+    },
+    {
+     "id": "shoulder-screw-1/4x1",
+     "qty": 4,
+     "bought_as": "1/4 in shoulder screw, 1 in shoulder, with nylon lock nut"
+    },
+    {
+     "id": "spacer-1/4x3/4",
+     "qty": 4,
+     "bought_as": "steel or nylon spacer, 1/4 in hole, 3/4 in long"
+    },
+    {
+     "id": "bolt-1/4-20x1-1/4",
+     "qty": 4
+    },
+    {
+     "id": "screw-10-24x1/2+nut",
+     "qty": 10,
+     "bought_as": "10-24 x 1/2 in button head screw with lock nut"
+    },
+    {
+     "id": "leveling-foot-1/4-20",
+     "qty": 2,
+     "bought_as": "rubber leveling foot with 1/4-20 stud"
+    },
+    {
+     "id": "mat-non-slip",
+     "qty": 1,
+     "bought_as": "non-slip shelf liner, 12 x 12 in"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "positions_tested": [
+     "up",
+     "58 degrees",
+     "36 degrees",
+     "14 degrees",
+     "-8 degrees",
+     "down"
+    ],
+    "worst_overlap_in3": 0.0,
+    "prints_fit_bed": true,
+    "failed": [],
+    "ok": true,
+    "width": 30.88,
+    "bolt_overlap_in3": 0.0,
+    "frame_ok": true,
+    "tray_drops_in": 10.394,
+    "tray_comes_forward_in": 4.847,
+    "stops_height_below_the_top_in": [
+     0.0,
+     0.957,
+     2.779,
+     5.2,
+     7.868,
+     10.394
+    ],
+    "middle_of_tray_from_wall_at_each_stop_in": [
+     7.666,
+     10.159,
+     12.113,
+     13.242,
+     13.382,
+     12.512
+    ],
+    "middle_of_tray_furthest_from_wall_in": 13.45,
+    "middle_inside_13_95": true,
+    "arms_gap_at_the_ends_in": 0.635,
+    "strut_force_each_per_lb_on_the_arms": 1.855,
+    "left_over_push_at_tray_per_lb": 0.169,
+    "strut_length_in": [
+     5.766,
+     8.477
+    ],
+    "typewriter_foot_space_in": {
+     "wide": [
+      6.64,
+      16.84
+     ],
+     "deep": [
+      5.04,
+      10.04
+     ]
+    },
+    "clear_of_wall_in": 0.8,
+    "furthest_reach_from_wall_in": 19.882
+   }
+  },
+  "24": {
+   "files": [
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-frame-plate-24-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "blank_in": [
+      14.6,
+      6.2
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.78,
+     "at": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       -22.755,
+       0.0,
+       0.0
+      ]
+     ],
+     "color": "#c9ced3"
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-lower-arm-24-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "steel-0.12",
+     "blank_in": [
+      8.1,
+      2.4
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.32,
+     "at": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       -22.45,
+       0.0,
+       0.0
+      ]
+     ],
+     "color": "#8f979e",
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -2.2,
+       0.0
+      ],
+      "from": 0,
+      "to": 110
+     }
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-upper-arm-24-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "steel-0.12",
+     "blank_in": [
+      8.1,
+      2.4
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.32,
+     "at": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       -22.45,
+       0.0,
+       0.0
+      ]
+     ],
+     "color": "#8f979e",
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -0.848,
+       2.9
+      ],
+      "from": 0,
+      "to": 110
+     }
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-cheek-right-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "blank_in": [
+      5.3,
+      5.4
+     ],
+     "bends": 1,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.19,
+     "color": "#c9ced3",
+     "moves": {
+      "slide": [
+       0,
+       -4.847,
+       -10.394
+      ]
+     }
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-cheek-left-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "blank_in": [
+      5.3,
+      5.4
+     ],
+     "bends": 1,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.19,
+     "color": "#c9ced3",
+     "moves": {
+      "slide": [
+       0,
+       -4.847,
+       -10.394
+      ]
+     }
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-tray-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "blank_in": [
+      20.3,
+      14.1
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 3.2,
+     "color": "#3b4a45",
+     "moves": {
+      "slide": [
+       0,
+       -4.847,
+       -10.394
+      ]
+     }
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-key-t-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 7,
+     "print_in": [
+      1.56,
+      1.56,
+      0.52
+     ],
+     "weight_lb": 0.02,
+     "color": "#f3efe2",
+     "moves": {
+      "slide": [
+       0,
+       -4.847,
+       -10.394
+      ]
+     }
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-key-y-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 7,
+     "print_in": [
+      1.56,
+      1.56,
+      0.52
+     ],
+     "weight_lb": 0.02,
+     "color": "#f3efe2",
+     "moves": {
+      "slide": [
+       0,
+       -4.847,
+       -10.394
+      ]
+     }
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-key-p-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 7,
+     "print_in": [
+      1.56,
+      1.56,
+      0.52
+     ],
+     "weight_lb": 0.02,
+     "color": "#f3efe2",
+     "moves": {
+      "slide": [
+       0,
+       -4.847,
+       -10.394
+      ]
+     }
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-key-e-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 7,
+     "print_in": [
+      1.56,
+      1.56,
+      0.52
+     ],
+     "weight_lb": 0.02,
+     "color": "#f3efe2",
+     "moves": {
+      "slide": [
+       0,
+       -4.847,
+       -10.394
+      ]
+     }
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-gas-strut-body-24-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "at": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       -21.56,
+       0.0,
+       0.0
+      ]
+     ],
+     "color": "#2b2b2b",
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -2.2,
+       -6.5
+      ],
+      "from": 0,
+      "to": 15.132
+     }
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-gas-strut-rod-24-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "at": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       -21.56,
+       0.0,
+       0.0
+      ]
+     ],
+     "color": "#dddddd"
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-spacer-24-in.step",
+     "qty": 4,
+     "source": "ours",
+     "material": "bought",
+     "at": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.352,
+       2.9
+      ],
+      [
+       -21.575,
+       0.0,
+       0.0
+      ],
+      [
+       -21.575,
+       1.352,
+       2.9
+      ]
+     ],
+     "color": "#eeeeee",
+     "moves": {
+      "slide": [
+       0,
+       -4.847,
+       -10.394
+      ]
+     }
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-pull-pin-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#e2572b",
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -0.848,
+       2.9
+      ],
+      "from": 0,
+      "to": 110
+     }
+    },
+    {
+     "path": "parts/typewriter-lift/typewriter-lift-pull-pin-left-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#e2572b",
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -0.848,
+       2.9
+      ],
+      "from": 0,
+      "to": 110
+     }
+    }
+   ],
+   "size_in": [
+    22.98,
+    13.37,
+    17.39
+   ],
+   "front_from_wall_in": 14.17,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "gas-strut-8.5in",
+     "qty": 2,
+     "bought_as": "gas strut, 8.5 in eye to eye when open, 5.75 in or less closed, 1/4 in eyes. Choose the force from the notes"
+    },
+    {
+     "id": "indexing-plunger-1/4",
+     "qty": 2,
+     "bought_as": "pull-pin indexing plunger, 1/4 in pin, weld-free plate mount"
+    },
+    {
+     "id": "shoulder-screw-1/4x1/4",
+     "qty": 4,
+     "bought_as": "1/4 in shoulder screw, 1/4 in shoulder, with nylon lock nut"
+    },
+    {
+     "id": "shoulder-screw-1/4x1",
+     "qty": 4,
+     "bought_as": "1/4 in shoulder screw, 1 in shoulder, with nylon lock nut"
+    },
+    {
+     "id": "spacer-1/4x3/4",
+     "qty": 4,
+     "bought_as": "steel or nylon spacer, 1/4 in hole, 3/4 in long"
+    },
+    {
+     "id": "bolt-1/4-20x1-1/4",
+     "qty": 4
+    },
+    {
+     "id": "screw-10-24x1/2+nut",
+     "qty": 10,
+     "bought_as": "10-24 x 1/2 in button head screw with lock nut"
+    },
+    {
+     "id": "leveling-foot-1/4-20",
+     "qty": 2,
+     "bought_as": "rubber leveling foot with 1/4-20 stud"
+    },
+    {
+     "id": "mat-non-slip",
+     "qty": 1,
+     "bought_as": "non-slip shelf liner, 12 x 12 in"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "positions_tested": [
+     "up",
+     "58 degrees",
+     "36 degrees",
+     "14 degrees",
+     "-8 degrees",
+     "down"
+    ],
+    "worst_overlap_in3": 0.0,
+    "prints_fit_bed": true,
+    "failed": [],
+    "ok": true,
+    "width": 22.88,
+    "bolt_overlap_in3": 0.0,
+    "frame_ok": true,
+    "tray_drops_in": 10.394,
+    "tray_comes_forward_in": 4.847,
+    "stops_height_below_the_top_in": [
+     0.0,
+     0.957,
+     2.779,
+     5.2,
+     7.868,
+     10.394
+    ],
+    "middle_of_tray_from_wall_at_each_stop_in": [
+     7.666,
+     10.159,
+     12.113,
+     13.242,
+     13.382,
+     12.512
+    ],
+    "middle_of_tray_furthest_from_wall_in": 13.45,
+    "middle_inside_13_95": true,
+    "arms_gap_at_the_ends_in": 0.635,
+    "strut_force_each_per_lb_on_the_arms": 1.855,
+    "left_over_push_at_tray_per_lb": 0.169,
+    "strut_length_in": [
+     5.766,
+     8.477
+    ],
+    "typewriter_foot_space_in": {
+     "wide": [
+      6.64,
+      16.34
+     ],
+     "deep": [
+      5.04,
+      10.04
+     ]
+    },
+    "clear_of_wall_in": 0.8,
+    "furthest_reach_from_wall_in": 19.882
+   }
+  }
+ }
+}

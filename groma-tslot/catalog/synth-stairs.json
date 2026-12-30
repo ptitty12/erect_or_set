@@ -1,0 +1,279 @@
+{
+ "slug": "synth-stairs",
+ "group": "music",
+ "groma": null,
+ "original": true,
+ "also_fits": [],
+ "changes": [],
+ "name": "Synth stairs",
+ "fit": "bolt-on",
+ "line": "Three tilted steps for small synths and pedals. The cables go through the black keys.",
+ "tag": "Climb your scales.",
+ "material": "Aluminum 5052, 0.090 in, between birch plywood cheeks, 1/2 in",
+ "process": "laser cut, 5 bends, CNC cut",
+ "warning": null,
+ "notes": "One folded sheet makes all three steps. Its ends sit in a zigzag groove in each cheek, 3/16 in deep, so it needs no screws. Put the sheet between the cheeks first, then bolt the cheeks to the posts. The steps tilt 30 degrees. Small tabs, cut out of each tread and left standing in line with the riser, stop things sliding off; they add no bends. Each tread is 5.45 in deep: checked with synths 7.6 x 4.5 x 1.8 in and pedals 2.9 x 5.1 x 2.3 in. Plugs that stick straight out of the back of a pedal need the black-key holes to line up. Big holes in the cheeks take the power leads. Use a bought low-voltage pedal supply. Your own gear may differ, so measure it. Put a 1/16 in washer on each bolt between the end panel and the post, to fill the 0.06 in gap. Nobody has built or load tested this part.",
+ "sizes": {
+  "24": {
+   "files": [
+    {
+     "path": "parts/synth-stairs/synth-stairs-stairs-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "blank_in": [
+      22.2,
+      21.3
+     ],
+     "bends": 5,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 3.88,
+     "color": "#f2efe8"
+    },
+    {
+     "path": "parts/synth-stairs/synth-stairs-cheek-left-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "blank_in": [
+      13.2,
+      14.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.73,
+     "color": "#7a4a2b"
+    },
+    {
+     "path": "parts/synth-stairs/synth-stairs-cheek-right-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "blank_in": [
+      13.2,
+      14.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.73,
+     "color": "#7a4a2b"
+    }
+   ],
+   "size_in": [
+    22.88,
+    13.21,
+    14.05
+   ],
+   "front_from_wall_in": 13.4,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x7/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "rubber-feet-tape",
+     "qty": 1,
+     "bought_as": "non-slip rubber tape, 1/2 in wide"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "width": 22.88,
+    "bolt_overlap_in3": 0.0,
+    "tiers": 3,
+    "slope_deg": 30.0,
+    "tread_in": 5.45,
+    "small_synths_a_tier": 2,
+    "pedals_a_tier": 7,
+    "gear_overlap_in3": 0.0,
+    "lip_tabs": 15,
+    "lip_in": 0.42,
+    "loaded_front_from_wall_in": 13.9,
+    "ok": true
+   }
+  },
+  "32": {
+   "files": [
+    {
+     "path": "parts/synth-stairs/synth-stairs-stairs-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "blank_in": [
+      30.2,
+      21.3
+     ],
+     "bends": 5,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 5.29,
+     "color": "#f2efe8"
+    },
+    {
+     "path": "parts/synth-stairs/synth-stairs-cheek-left-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "blank_in": [
+      13.2,
+      14.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.73,
+     "color": "#7a4a2b"
+    },
+    {
+     "path": "parts/synth-stairs/synth-stairs-cheek-right-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "blank_in": [
+      13.2,
+      14.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.73,
+     "color": "#7a4a2b"
+    }
+   ],
+   "size_in": [
+    30.88,
+    13.21,
+    14.05
+   ],
+   "front_from_wall_in": 13.4,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x7/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "rubber-feet-tape",
+     "qty": 1,
+     "bought_as": "non-slip rubber tape, 1/2 in wide"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "width": 30.88,
+    "bolt_overlap_in3": 0.0,
+    "tiers": 3,
+    "slope_deg": 30.0,
+    "tread_in": 5.45,
+    "small_synths_a_tier": 3,
+    "pedals_a_tier": 9,
+    "gear_overlap_in3": 0.0,
+    "lip_tabs": 18,
+    "lip_in": 0.42,
+    "loaded_front_from_wall_in": 13.9,
+    "ok": true
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/synth-stairs/synth-stairs-stairs-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "blank_in": [
+      35.2,
+      21.3
+     ],
+     "bends": 5,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 6.13,
+     "color": "#f2efe8"
+    },
+    {
+     "path": "parts/synth-stairs/synth-stairs-cheek-left-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "blank_in": [
+      13.2,
+      14.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.73,
+     "color": "#7a4a2b"
+    },
+    {
+     "path": "parts/synth-stairs/synth-stairs-cheek-right-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "blank_in": [
+      13.2,
+      14.0
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.73,
+     "color": "#7a4a2b"
+    }
+   ],
+   "size_in": [
+    35.88,
+    13.21,
+    14.05
+   ],
+   "front_from_wall_in": 13.4,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x7/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "rubber-feet-tape",
+     "qty": 1,
+     "bought_as": "non-slip rubber tape, 1/2 in wide"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "width": 35.88,
+    "bolt_overlap_in3": 0.0,
+    "tiers": 3,
+    "slope_deg": 30.0,
+    "tread_in": 5.45,
+    "small_synths_a_tier": 4,
+    "pedals_a_tier": 11,
+    "gear_overlap_in3": 0.0,
+    "lip_tabs": 24,
+    "lip_in": 0.42,
+    "loaded_front_from_wall_in": 13.9,
+    "ok": true
+   }
+  }
+ }
+}

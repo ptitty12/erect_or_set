@@ -1,0 +1,758 @@
+{
+ "slug": "gridfinity-shelf",
+ "name": "Gridfinity shelf",
+ "group": "workshop",
+ "line": "A shallow shelf with a 42 mm grid that holds Gridfinity bins in place.",
+ "tag": "The shelf with a snap-to-grid setting.",
+ "groma": null,
+ "original": true,
+ "fit": "bolt-on",
+ "also_fits": [],
+ "material": "5052 aluminum, 0.090 in, with PETG tiles",
+ "process": "laser cut, 4 bends; 3D printed",
+ "changes": [
+  "New part. Our own design."
+ ],
+ "warning": null,
+ "notes": "Nobody has built or load tested this part. Gridfinity was created by Zack Freedman of Voidstar Lab. Cells are 42 mm. The socket steps 0.7 mm at 45 degrees, 1.8 mm straight and 2.15 mm at 45 degrees. Those three sizes match the baseplate values in the open-source Gridfinity Extended library (github.com/ostat/gridfinity_extended_openscad, modules/gridfinity_constants.scad). The bin foot used to test the fit follows Gridfinity Rebuilt (github.com/kennetek/gridfinity-rebuilt-openscad). We used the sizes only, not their files. The printed tiles sit in the folded tray. Push the click pins down through the tile corners and they catch under the sheet. To take a tile out, squeeze the two legs from below. The front lip has a notch every centimetre, so the shelf is also a ruler. The width that does not divide by 42 mm is used for a strip that holds twelve 1/4 in hex bits. Print one click pin first and try it in the tray. The turned click pin is the same piece, drawn sideways for the bit strip. Print tiles flat, sockets up; print pins on their side. Weights use 60 percent of solid for tiles and solid for pins. The sag figure is worked out by formula for 20 lb spread along the shelf. It is not a rating. Put a 1/16 in washer on each post bolt, between the end panel and the post, to fill the 0.06 in gap. ",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/gridfinity-shelf/gridfinity-shelf-tray-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#c9ced6",
+     "blank_in": [
+      36.01,
+      10.7
+     ],
+     "bends": 4,
+     "weight_lb": 3.13,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/gridfinity-shelf/gridfinity-shelf-tile-4x5.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       -3.681,
+       -4.637,
+       0.09
+      ],
+      [
+       11.201,
+       -4.637,
+       0.09
+      ]
+     ],
+     "color": "#e07a3f",
+     "grams": 50.5,
+     "print_in": [
+      6.6,
+      8.25,
+      0.3
+     ]
+    },
+    {
+     "path": "parts/gridfinity-shelf/gridfinity-shelf-tile-5x5.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       -11.122,
+       -4.637,
+       0.09
+      ],
+      [
+       3.76,
+       -4.637,
+       0.09
+      ]
+     ],
+     "color": "#2f8f83",
+     "grams": 60.4,
+     "print_in": [
+      8.25,
+      8.25,
+      0.3
+     ]
+    },
+    {
+     "path": "parts/gridfinity-shelf/gridfinity-shelf-bit-strip.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       14.882,
+       -4.637,
+       0.09
+      ]
+     ],
+     "color": "#f2c14e",
+     "grams": 36.2,
+     "print_in": [
+      0.71,
+      8.25,
+      0.59
+     ]
+    },
+    {
+     "path": "parts/gridfinity-shelf/gridfinity-shelf-click-pin.step",
+     "qty": 16,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       -14.429,
+       -7.944,
+       0.09
+      ],
+      [
+       -14.429,
+       -1.33,
+       0.09
+      ],
+      [
+       -7.815,
+       -7.944,
+       0.09
+      ],
+      [
+       -7.815,
+       -1.33,
+       0.09
+      ],
+      [
+       -6.161,
+       -7.944,
+       0.09
+      ],
+      [
+       -6.161,
+       -1.33,
+       0.09
+      ],
+      [
+       -1.2,
+       -7.944,
+       0.09
+      ],
+      [
+       -1.2,
+       -1.33,
+       0.09
+      ],
+      [
+       0.453,
+       -7.944,
+       0.09
+      ],
+      [
+       0.453,
+       -1.33,
+       0.09
+      ],
+      [
+       7.067,
+       -7.944,
+       0.09
+      ],
+      [
+       7.067,
+       -1.33,
+       0.09
+      ],
+      [
+       8.721,
+       -7.944,
+       0.09
+      ],
+      [
+       8.721,
+       -1.33,
+       0.09
+      ],
+      [
+       13.681,
+       -7.944,
+       0.09
+      ],
+      [
+       13.681,
+       -1.33,
+       0.09
+      ]
+     ],
+     "color": "#f2c14e",
+     "grams": 0.3,
+     "print_in": [
+      0.63,
+      0.34,
+      0.24
+     ]
+    },
+    {
+     "path": "parts/gridfinity-shelf/gridfinity-shelf-click-pin-turned.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       14.882,
+       -8.22,
+       0.09
+      ],
+      [
+       14.882,
+       -1.055,
+       0.09
+      ]
+     ],
+     "color": "#f2c14e",
+     "grams": 0.3,
+     "print_in": [
+      0.63,
+      0.34,
+      0.24
+     ]
+    }
+   ],
+   "size_in": [
+    30.88,
+    9.61,
+    2.85
+   ],
+   "front_from_wall_in": 10.41,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 30.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 32.36,
+    "piece_overlap_in3": 0.0,
+    "biggest_step_mb": 0.98,
+    "prints_fit_250_mm": true,
+    "grid": "18 x 5 cells of 42 mm",
+    "cells": 90,
+    "socket_height_mm": 4.65,
+    "bin_foot_overlap_mm3": 0.0,
+    "bin_foot_cannot_slide": true,
+    "bin_foot_fits": true,
+    "pin_barb_past_sheet_mm": 0.35,
+    "pin_leg_strain_percent": 2.91,
+    "sag_in_worked_out_at_20_lb": 0.006,
+    "ok": true
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/gridfinity-shelf/gridfinity-shelf-tray-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#c9ced6",
+     "blank_in": [
+      41.01,
+      10.7
+     ],
+     "bends": 4,
+     "weight_lb": 3.59,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/gridfinity-shelf/gridfinity-shelf-tile-4x5.step",
+     "qty": 4,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       -14.448,
+       -4.637,
+       0.09
+      ],
+      [
+       -7.834,
+       -4.637,
+       0.09
+      ],
+      [
+       7.048,
+       -4.637,
+       0.09
+      ],
+      [
+       13.662,
+       -4.637,
+       0.09
+      ]
+     ],
+     "color": "#e07a3f",
+     "grams": 50.5,
+     "print_in": [
+      6.6,
+      8.25,
+      0.3
+     ]
+    },
+    {
+     "path": "parts/gridfinity-shelf/gridfinity-shelf-tile-5x5.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       -0.393,
+       -4.637,
+       0.09
+      ]
+     ],
+     "color": "#2f8f83",
+     "grams": 60.4,
+     "print_in": [
+      8.25,
+      8.25,
+      0.3
+     ]
+    },
+    {
+     "path": "parts/gridfinity-shelf/gridfinity-shelf-bit-strip.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       17.362,
+       -4.637,
+       0.09
+      ]
+     ],
+     "color": "#f2c14e",
+     "grams": 36.2,
+     "print_in": [
+      0.71,
+      8.25,
+      0.59
+     ]
+    },
+    {
+     "path": "parts/gridfinity-shelf/gridfinity-shelf-click-pin.step",
+     "qty": 20,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       -16.929,
+       -7.944,
+       0.09
+      ],
+      [
+       -16.929,
+       -1.33,
+       0.09
+      ],
+      [
+       -11.968,
+       -7.944,
+       0.09
+      ],
+      [
+       -11.968,
+       -1.33,
+       0.09
+      ],
+      [
+       -10.315,
+       -7.944,
+       0.09
+      ],
+      [
+       -10.315,
+       -1.33,
+       0.09
+      ],
+      [
+       -5.354,
+       -7.944,
+       0.09
+      ],
+      [
+       -5.354,
+       -1.33,
+       0.09
+      ],
+      [
+       -3.7,
+       -7.944,
+       0.09
+      ],
+      [
+       -3.7,
+       -1.33,
+       0.09
+      ],
+      [
+       2.914,
+       -7.944,
+       0.09
+      ],
+      [
+       2.914,
+       -1.33,
+       0.09
+      ],
+      [
+       4.567,
+       -7.944,
+       0.09
+      ],
+      [
+       4.567,
+       -1.33,
+       0.09
+      ],
+      [
+       9.528,
+       -7.944,
+       0.09
+      ],
+      [
+       9.528,
+       -1.33,
+       0.09
+      ],
+      [
+       11.181,
+       -7.944,
+       0.09
+      ],
+      [
+       11.181,
+       -1.33,
+       0.09
+      ],
+      [
+       16.142,
+       -7.944,
+       0.09
+      ],
+      [
+       16.142,
+       -1.33,
+       0.09
+      ]
+     ],
+     "color": "#f2c14e",
+     "grams": 0.3,
+     "print_in": [
+      0.63,
+      0.34,
+      0.24
+     ]
+    },
+    {
+     "path": "parts/gridfinity-shelf/gridfinity-shelf-click-pin-turned.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       17.362,
+       -8.22,
+       0.09
+      ],
+      [
+       17.362,
+       -1.055,
+       0.09
+      ]
+     ],
+     "color": "#f2c14e",
+     "grams": 0.3,
+     "print_in": [
+      0.63,
+      0.34,
+      0.24
+     ]
+    }
+   ],
+   "size_in": [
+    35.88,
+    9.61,
+    2.85
+   ],
+   "front_from_wall_in": 10.41,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 35.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 37.12,
+    "piece_overlap_in3": 0.0,
+    "biggest_step_mb": 0.98,
+    "prints_fit_250_mm": true,
+    "grid": "21 x 5 cells of 42 mm",
+    "cells": 105,
+    "socket_height_mm": 4.65,
+    "bin_foot_overlap_mm3": 0.0,
+    "bin_foot_cannot_slide": true,
+    "bin_foot_fits": true,
+    "pin_barb_past_sheet_mm": 0.35,
+    "pin_leg_strain_percent": 2.91,
+    "sag_in_worked_out_at_20_lb": 0.01,
+    "ok": true
+   }
+  },
+  "24": {
+   "files": [
+    {
+     "path": "parts/gridfinity-shelf/gridfinity-shelf-tray-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#c9ced6",
+     "blank_in": [
+      28.01,
+      10.7
+     ],
+     "bends": 4,
+     "weight_lb": 2.4,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/gridfinity-shelf/gridfinity-shelf-tile-4x5.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       -7.948,
+       -4.637,
+       0.09
+      ],
+      [
+       6.933,
+       -4.637,
+       0.09
+      ]
+     ],
+     "color": "#e07a3f",
+     "grams": 50.5,
+     "print_in": [
+      6.6,
+      8.25,
+      0.3
+     ]
+    },
+    {
+     "path": "parts/gridfinity-shelf/gridfinity-shelf-tile-5x5.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       -0.507,
+       -4.637,
+       0.09
+      ]
+     ],
+     "color": "#2f8f83",
+     "grams": 60.4,
+     "print_in": [
+      8.25,
+      8.25,
+      0.3
+     ]
+    },
+    {
+     "path": "parts/gridfinity-shelf/gridfinity-shelf-bit-strip.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       10.748,
+       -4.637,
+       0.09
+      ]
+     ],
+     "color": "#f2c14e",
+     "grams": 36.2,
+     "print_in": [
+      0.71,
+      8.25,
+      0.59
+     ]
+    },
+    {
+     "path": "parts/gridfinity-shelf/gridfinity-shelf-click-pin.step",
+     "qty": 12,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       -10.429,
+       -7.944,
+       0.09
+      ],
+      [
+       -10.429,
+       -1.33,
+       0.09
+      ],
+      [
+       -5.468,
+       -7.944,
+       0.09
+      ],
+      [
+       -5.468,
+       -1.33,
+       0.09
+      ],
+      [
+       -3.815,
+       -7.944,
+       0.09
+      ],
+      [
+       -3.815,
+       -1.33,
+       0.09
+      ],
+      [
+       2.8,
+       -7.944,
+       0.09
+      ],
+      [
+       2.8,
+       -1.33,
+       0.09
+      ],
+      [
+       4.453,
+       -7.944,
+       0.09
+      ],
+      [
+       4.453,
+       -1.33,
+       0.09
+      ],
+      [
+       9.414,
+       -7.944,
+       0.09
+      ],
+      [
+       9.414,
+       -1.33,
+       0.09
+      ]
+     ],
+     "color": "#f2c14e",
+     "grams": 0.3,
+     "print_in": [
+      0.63,
+      0.34,
+      0.24
+     ]
+    },
+    {
+     "path": "parts/gridfinity-shelf/gridfinity-shelf-click-pin-turned.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       10.748,
+       -8.22,
+       0.09
+      ],
+      [
+       10.748,
+       -1.055,
+       0.09
+      ]
+     ],
+     "color": "#f2c14e",
+     "grams": 0.3,
+     "print_in": [
+      0.63,
+      0.34,
+      0.24
+     ]
+    }
+   ],
+   "size_in": [
+    22.88,
+    9.61,
+    2.85
+   ],
+   "front_from_wall_in": 10.41,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "width": 22.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 24.74,
+    "piece_overlap_in3": 0.0,
+    "biggest_step_mb": 0.98,
+    "prints_fit_250_mm": true,
+    "grid": "13 x 5 cells of 42 mm",
+    "cells": 65,
+    "socket_height_mm": 4.65,
+    "bin_foot_overlap_mm3": 0.0,
+    "bin_foot_cannot_slide": true,
+    "bin_foot_fits": true,
+    "pin_barb_past_sheet_mm": 0.35,
+    "pin_leg_strain_percent": 2.91,
+    "sag_in_worked_out_at_20_lb": 0.003,
+    "ok": true
+   }
+  }
+ }
+}

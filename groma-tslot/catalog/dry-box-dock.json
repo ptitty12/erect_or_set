@@ -1,0 +1,798 @@
+{
+ "slug": "dry-box-dock",
+ "name": "Snail docks",
+ "group": "workshop",
+ "line": "A shelf that docks airtight filament boxes, each with a snail that guides the filament out.",
+ "tag": "The spool is the shell. Slow and very dry.",
+ "groma": null,
+ "original": true,
+ "fit": "bolt-on",
+ "also_fits": [],
+ "material": "5052 aluminum, 0.090 in, with PETG docks",
+ "process": "laser cut, 4 bends; 3D printed",
+ "changes": [
+  "New part. Our own design."
+ ],
+ "warning": "A full row of boxes is a real load on two posts. Tether the frame before you fill it. The tall boxes hide the bolts, so tighten those first.",
+ "notes": "Nobody has built or load tested this part. Drawn for the Polymaker PolyDryer box by itself: 235 mm long, 120 mm wide and 235 mm high, the size shops list for the box alone. The maker's page gives the same length and width but 290 mm high. We take that to be the box on its drying dock, which is listed as 55 mm high, but have not confirmed it. Measure your box first. The rear stop slides about 3 mm either way to suit; for other sizes, move the holes. A box has to rise about 31 mm to clear the snail. Leave 325 mm free above the deck, which covers the maker's 290 mm. 270 mm is enough for a 235 mm box. The dock is not meant to run on this shelf. The filament runs through a 4 mm PTFE tube from the box, through the snail and out of its mouth. If your box has no outlet, drill it 38 mm above its base and fit a push-in coupler. When a spool is resting, plug the mouth with the leaf. The plug slows damp air but does not seal like the box does. The holes under each box follow the spiral of a shell. Print the snails standing up, on the flat foot; the chin may need a little support. Print the leaf face down. Weights use 50 to 60 percent of solid. The sag figure is worked out by formula. It is not a rating. Put a 1/16 in washer on each post bolt, between the end panel and the post, to fill the 0.06 in gap. ",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/dry-box-dock/dry-box-dock-tray-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#c9ced6",
+     "blank_in": [
+      36.71,
+      13.39
+     ],
+     "bends": 4,
+     "weight_lb": 3.92,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/dry-box-dock/dry-box-dock-snail.step",
+     "qty": 5,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       -11.26,
+       -10.512,
+       0.09
+      ],
+      [
+       -5.63,
+       -10.512,
+       0.09
+      ],
+      [
+       0.0,
+       -10.512,
+       0.09
+      ],
+      [
+       5.63,
+       -10.512,
+       0.09
+      ],
+      [
+       11.26,
+       -10.512,
+       0.09
+      ]
+     ],
+     "color": "#8fbf6a",
+     "grams": 38.4,
+     "print_in": [
+      4.09,
+      1.65,
+      3.11
+     ]
+    },
+    {
+     "path": "parts/dry-box-dock/dry-box-dock-rear-stop.step",
+     "qty": 5,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       -11.26,
+       -1.26,
+       0.09
+      ],
+      [
+       -5.63,
+       -1.26,
+       0.09
+      ],
+      [
+       0.0,
+       -1.26,
+       0.09
+      ],
+      [
+       5.63,
+       -1.26,
+       0.09
+      ],
+      [
+       11.26,
+       -1.26,
+       0.09
+      ]
+     ],
+     "color": "#6d9a4e",
+     "grams": 11.9,
+     "print_in": [
+      4.09,
+      0.79,
+      0.71
+     ]
+    },
+    {
+     "path": "parts/dry-box-dock/dry-box-dock-leaf-plug.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       11.26,
+       -10.512,
+       0.09
+      ]
+     ],
+     "color": "#3f8f3f",
+     "grams": 3.4,
+     "print_in": [
+      1.42,
+      1.1,
+      0.53
+     ]
+    },
+    {
+     "path": "parts/dry-box-dock/dry-box-dock-dry-box-stand-in-32-in.step",
+     "qty": 5,
+     "source": "ours",
+     "material": "bought",
+     "at": [
+      [
+       -11.26,
+       -5.886,
+       0.09
+      ],
+      [
+       -5.63,
+       -5.886,
+       0.09
+      ],
+      [
+       0.0,
+       -5.886,
+       0.09
+      ],
+      [
+       5.63,
+       -5.886,
+       0.09
+      ],
+      [
+       11.26,
+       -5.886,
+       0.09
+      ]
+     ],
+     "color": "#dbe9f2"
+    },
+    {
+     "path": "parts/dry-box-dock/dry-box-dock-spool-stand-in-32-in.step",
+     "qty": 5,
+     "source": "ours",
+     "material": "bought",
+     "at": [
+      [
+       -11.26,
+       -5.886,
+       0.09
+      ],
+      [
+       -5.63,
+       -5.886,
+       0.09
+      ],
+      [
+       0.0,
+       -5.886,
+       0.09
+      ],
+      [
+       5.63,
+       -5.886,
+       0.09
+      ],
+      [
+       11.26,
+       -5.886,
+       0.09
+      ]
+     ],
+     "color": "#e07a3f"
+    }
+   ],
+   "size_in": [
+    30.88,
+    12.97,
+    10.51
+   ],
+   "front_from_wall_in": 13.77,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "screw-m4x12+nut",
+     "qty": 20,
+     "bought_as": "M4 x 12 mm button head screw with nut"
+    },
+    {
+     "id": "dry-box-1kg",
+     "qty": 5,
+     "bought_as": "airtight one-spool filament dry box, about 235 mm long, 120 mm wide"
+    },
+    {
+     "id": "tube-ptfe-4x2",
+     "qty": 5,
+     "bought_as": "PTFE tube, 4 mm outside, 2 mm bore, about 150 mm for each box"
+    },
+    {
+     "id": "fitting-pc4-m10",
+     "qty": 5,
+     "bought_as": "PC4-M10 push-fit tube coupler, if your box has no outlet"
+    }
+   ],
+   "check": {
+    "width": 30.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 40.53,
+    "piece_overlap_in3": 0.0,
+    "biggest_step_mb": 0.32,
+    "prints_fit_250_mm": true,
+    "boxes": 5,
+    "box_drawn_for_mm": [
+     235,
+     120,
+     235
+    ],
+    "box_on_its_dock_mm": [
+     235,
+     120,
+     290
+    ],
+    "headroom_to_lift_box_mm": 270,
+    "headroom_to_lift_box_on_dock_mm": 325,
+    "boxes_front_from_wall_in": 11.96,
+    "inside_tipping_limit": true,
+    "gap_between_boxes_mm": 23.0,
+    "box_length_range_mm": [
+     232,
+     238
+    ],
+    "box_lift_overlap_mm3": {
+     "0": 0.0,
+     "15": 0.0,
+     "40": 0.0
+    },
+    "box_lifts_out": true,
+    "tube_height_above_deck_mm": 38.0,
+    "tube_bore_mm": 4.4,
+    "full_boxes_weight_lb": 21.49,
+    "box_middle_from_wall_in": 7.34,
+    "sag_in_worked_out_with_full_boxes": 0.007,
+    "ok": true
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/dry-box-dock/dry-box-dock-tray-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#c9ced6",
+     "blank_in": [
+      41.71,
+      13.39
+     ],
+     "bends": 4,
+     "weight_lb": 4.5,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/dry-box-dock/dry-box-dock-snail.step",
+     "qty": 6,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       -14.075,
+       -10.512,
+       0.09
+      ],
+      [
+       -8.445,
+       -10.512,
+       0.09
+      ],
+      [
+       -2.815,
+       -10.512,
+       0.09
+      ],
+      [
+       2.815,
+       -10.512,
+       0.09
+      ],
+      [
+       8.445,
+       -10.512,
+       0.09
+      ],
+      [
+       14.075,
+       -10.512,
+       0.09
+      ]
+     ],
+     "color": "#8fbf6a",
+     "grams": 38.4,
+     "print_in": [
+      4.09,
+      1.65,
+      3.11
+     ]
+    },
+    {
+     "path": "parts/dry-box-dock/dry-box-dock-rear-stop.step",
+     "qty": 6,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       -14.075,
+       -1.26,
+       0.09
+      ],
+      [
+       -8.445,
+       -1.26,
+       0.09
+      ],
+      [
+       -2.815,
+       -1.26,
+       0.09
+      ],
+      [
+       2.815,
+       -1.26,
+       0.09
+      ],
+      [
+       8.445,
+       -1.26,
+       0.09
+      ],
+      [
+       14.075,
+       -1.26,
+       0.09
+      ]
+     ],
+     "color": "#6d9a4e",
+     "grams": 11.9,
+     "print_in": [
+      4.09,
+      0.79,
+      0.71
+     ]
+    },
+    {
+     "path": "parts/dry-box-dock/dry-box-dock-leaf-plug.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       14.075,
+       -10.512,
+       0.09
+      ]
+     ],
+     "color": "#3f8f3f",
+     "grams": 3.4,
+     "print_in": [
+      1.42,
+      1.1,
+      0.53
+     ]
+    },
+    {
+     "path": "parts/dry-box-dock/dry-box-dock-dry-box-stand-in-37-in.step",
+     "qty": 6,
+     "source": "ours",
+     "material": "bought",
+     "at": [
+      [
+       -14.075,
+       -5.886,
+       0.09
+      ],
+      [
+       -8.445,
+       -5.886,
+       0.09
+      ],
+      [
+       -2.815,
+       -5.886,
+       0.09
+      ],
+      [
+       2.815,
+       -5.886,
+       0.09
+      ],
+      [
+       8.445,
+       -5.886,
+       0.09
+      ],
+      [
+       14.075,
+       -5.886,
+       0.09
+      ]
+     ],
+     "color": "#dbe9f2"
+    },
+    {
+     "path": "parts/dry-box-dock/dry-box-dock-spool-stand-in-37-in.step",
+     "qty": 6,
+     "source": "ours",
+     "material": "bought",
+     "at": [
+      [
+       -14.075,
+       -5.886,
+       0.09
+      ],
+      [
+       -8.445,
+       -5.886,
+       0.09
+      ],
+      [
+       -2.815,
+       -5.886,
+       0.09
+      ],
+      [
+       2.815,
+       -5.886,
+       0.09
+      ],
+      [
+       8.445,
+       -5.886,
+       0.09
+      ],
+      [
+       14.075,
+       -5.886,
+       0.09
+      ]
+     ],
+     "color": "#e07a3f"
+    }
+   ],
+   "size_in": [
+    35.88,
+    12.97,
+    10.51
+   ],
+   "front_from_wall_in": 13.77,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "screw-m4x12+nut",
+     "qty": 24,
+     "bought_as": "M4 x 12 mm button head screw with nut"
+    },
+    {
+     "id": "dry-box-1kg",
+     "qty": 6,
+     "bought_as": "airtight one-spool filament dry box, about 235 mm long, 120 mm wide"
+    },
+    {
+     "id": "tube-ptfe-4x2",
+     "qty": 6,
+     "bought_as": "PTFE tube, 4 mm outside, 2 mm bore, about 150 mm for each box"
+    },
+    {
+     "id": "fitting-pc4-m10",
+     "qty": 6,
+     "bought_as": "PC4-M10 push-fit tube coupler, if your box has no outlet"
+    }
+   ],
+   "check": {
+    "width": 35.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 46.44,
+    "piece_overlap_in3": 0.0,
+    "biggest_step_mb": 0.36,
+    "prints_fit_250_mm": true,
+    "boxes": 6,
+    "box_drawn_for_mm": [
+     235,
+     120,
+     235
+    ],
+    "box_on_its_dock_mm": [
+     235,
+     120,
+     290
+    ],
+    "headroom_to_lift_box_mm": 270,
+    "headroom_to_lift_box_on_dock_mm": 325,
+    "boxes_front_from_wall_in": 11.96,
+    "inside_tipping_limit": true,
+    "gap_between_boxes_mm": 23.0,
+    "box_length_range_mm": [
+     232,
+     238
+    ],
+    "box_lift_overlap_mm3": {
+     "0": 0.0,
+     "15": 0.0,
+     "40": 0.0
+    },
+    "box_lifts_out": true,
+    "tube_height_above_deck_mm": 38.0,
+    "tube_bore_mm": 4.4,
+    "full_boxes_weight_lb": 25.79,
+    "box_middle_from_wall_in": 7.34,
+    "sag_in_worked_out_with_full_boxes": 0.014,
+    "ok": true
+   }
+  },
+  "24": {
+   "files": [
+    {
+     "path": "parts/dry-box-dock/dry-box-dock-tray-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#c9ced6",
+     "blank_in": [
+      28.71,
+      13.39
+     ],
+     "bends": 4,
+     "weight_lb": 3.01,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/dry-box-dock/dry-box-dock-snail.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       -5.63,
+       -10.512,
+       0.09
+      ],
+      [
+       0.0,
+       -10.512,
+       0.09
+      ],
+      [
+       5.63,
+       -10.512,
+       0.09
+      ]
+     ],
+     "color": "#8fbf6a",
+     "grams": 38.4,
+     "print_in": [
+      4.09,
+      1.65,
+      3.11
+     ]
+    },
+    {
+     "path": "parts/dry-box-dock/dry-box-dock-rear-stop.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       -5.63,
+       -1.26,
+       0.09
+      ],
+      [
+       0.0,
+       -1.26,
+       0.09
+      ],
+      [
+       5.63,
+       -1.26,
+       0.09
+      ]
+     ],
+     "color": "#6d9a4e",
+     "grams": 11.9,
+     "print_in": [
+      4.09,
+      0.79,
+      0.71
+     ]
+    },
+    {
+     "path": "parts/dry-box-dock/dry-box-dock-leaf-plug.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "at": [
+      [
+       5.63,
+       -10.512,
+       0.09
+      ]
+     ],
+     "color": "#3f8f3f",
+     "grams": 3.4,
+     "print_in": [
+      1.42,
+      1.1,
+      0.53
+     ]
+    },
+    {
+     "path": "parts/dry-box-dock/dry-box-dock-dry-box-stand-in-24-in.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "bought",
+     "at": [
+      [
+       -5.63,
+       -5.886,
+       0.09
+      ],
+      [
+       0.0,
+       -5.886,
+       0.09
+      ],
+      [
+       5.63,
+       -5.886,
+       0.09
+      ]
+     ],
+     "color": "#dbe9f2"
+    },
+    {
+     "path": "parts/dry-box-dock/dry-box-dock-spool-stand-in-24-in.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "bought",
+     "at": [
+      [
+       -5.63,
+       -5.886,
+       0.09
+      ],
+      [
+       0.0,
+       -5.886,
+       0.09
+      ],
+      [
+       5.63,
+       -5.886,
+       0.09
+      ]
+     ],
+     "color": "#e07a3f"
+    }
+   ],
+   "size_in": [
+    22.88,
+    12.97,
+    10.51
+   ],
+   "front_from_wall_in": 13.77,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "screw-m4x12+nut",
+     "qty": 12,
+     "bought_as": "M4 x 12 mm button head screw with nut"
+    },
+    {
+     "id": "dry-box-1kg",
+     "qty": 3,
+     "bought_as": "airtight one-spool filament dry box, about 235 mm long, 120 mm wide"
+    },
+    {
+     "id": "tube-ptfe-4x2",
+     "qty": 3,
+     "bought_as": "PTFE tube, 4 mm outside, 2 mm bore, about 150 mm for each box"
+    },
+    {
+     "id": "fitting-pc4-m10",
+     "qty": 3,
+     "bought_as": "PC4-M10 push-fit tube coupler, if your box has no outlet"
+    }
+   ],
+   "check": {
+    "width": 22.88,
+    "solids": 1,
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "volume_in3": 31.13,
+    "piece_overlap_in3": 0.0,
+    "biggest_step_mb": 0.23,
+    "prints_fit_250_mm": true,
+    "boxes": 3,
+    "box_drawn_for_mm": [
+     235,
+     120,
+     235
+    ],
+    "box_on_its_dock_mm": [
+     235,
+     120,
+     290
+    ],
+    "headroom_to_lift_box_mm": 270,
+    "headroom_to_lift_box_on_dock_mm": 325,
+    "boxes_front_from_wall_in": 11.96,
+    "inside_tipping_limit": true,
+    "gap_between_boxes_mm": 23.0,
+    "box_length_range_mm": [
+     232,
+     238
+    ],
+    "box_lift_overlap_mm3": {
+     "0": 0.0,
+     "15": 0.0,
+     "40": 0.0
+    },
+    "box_lifts_out": true,
+    "tube_height_above_deck_mm": 38.0,
+    "tube_bore_mm": 4.4,
+    "full_boxes_weight_lb": 12.9,
+    "box_middle_from_wall_in": 7.34,
+    "sag_in_worked_out_with_full_boxes": 0.002,
+    "ok": true
+   }
+  }
+ }
+}

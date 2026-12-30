@@ -14,7 +14,7 @@ import sys
 
 QTY = ("1", "2", "10")
 DENSITY = {"steel": .2836, "al5052": .097}          # lb/in3
-CATS = {"quoted": 2, "listed": 1, "estimate": 0}
+CATS = {"quoted": 2, "listed": 1, "estimate": 0, "guess": -1}
 
 
 def step_edge_length(path):
@@ -248,6 +248,9 @@ class Pricer:
                 if isinstance(price, dict):
                     price = price.get(size) or price.get(min(price, key=lambda k: abs(int(k) - (int(size) if size.isdigit() else 24))))
                 return table, price, it
+        for it in self.p["patterns"]:                       # small fasteners by kind, for ids with no price of their own
+            if re.search(it["match"], key):
+                return "hardware", it["price"], it
         self.say(where, f"no price for '{key}'")
         return None, None, None
 
@@ -272,6 +275,8 @@ class Pricer:
                 if not isinstance(f, dict):
                     self.say(where, "a file is not a table")
                     continue
+                if any(os.path.basename(str(f.get("path"))).startswith(k) for k in self.p["counted_in_a_set"]):
+                    continue                                    # the one piece to print. The set that shows them all is what is counted
                 n = number(f.get("qty"))
                 if not n:
                     self.say(where, "file count missing, taken as 1")

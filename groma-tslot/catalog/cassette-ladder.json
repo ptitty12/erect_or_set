@@ -1,0 +1,120 @@
+{
+ "slug": "cassette-ladder",
+ "group": "music",
+ "groma": null,
+ "original": true,
+ "also_fits": [],
+ "changes": [],
+ "name": "Cassette ladder",
+ "fit": "one-post",
+ "line": "Tapes lie on the rungs of a ladder up one post, with small game cartridges at the top.",
+ "tag": "Someone is already halfway up the B side.",
+ "material": "3D printed PETG",
+ "process": "3D printed",
+ "warning": null,
+ "notes": "Bolts to the front slot of one post, two bolts a section. Each orange section is 3.46 in tall and holds four cassettes in their cases, spines out. The blue section holds twelve Game Boy or Game Boy Advance cartridges. Stack any number, in any order. Every rung slopes back 8 degrees so nothing slides out. The bolts are behind the tapes: fit them before loading. The climber hangs on the pegs at the side. Move him to mark the tape that is playing. Print each section on its back, the climber flat. The set drawn is two tape sections, one cartridge section and one climber: eight tapes and twelve cartridges. Grams are at 40 percent fill. Nobody has built or load tested this part.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/cassette-ladder/cassette-ladder-tape-rungs.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "print_in": [
+      5.2,
+      3.45,
+      2.68
+     ],
+     "grams": 91.9,
+     "color": "#f4a127",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       3.46457
+      ]
+     ]
+    },
+    {
+     "path": "parts/cassette-ladder/cassette-ladder-cartridge-rungs.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "print_in": [
+      5.21,
+      3.45,
+      2.2
+     ],
+     "grams": 77.3,
+     "color": "#3f7cac"
+    },
+    {
+     "path": "parts/cassette-ladder/cassette-ladder-climber.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "print_in": [
+      2.2,
+      2.88,
+      0.2
+     ],
+     "grams": 3.7,
+     "color": "#e4572e"
+    }
+   ],
+   "size_in": [
+    6.96,
+    2.68,
+    10.38
+   ],
+   "front_from_wall_in": 4.4,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 6
+    }
+   ],
+   "check": {
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "bolt_overlap_in3": 0.0,
+    "tapes": 8,
+    "cartridges": 12,
+    "cassette_case_mm": [
+     109,
+     69.5,
+     17
+    ],
+    "tape_slot_mm": [
+     110.6,
+     19.6
+    ],
+    "cartridge_mm": [
+     57,
+     65,
+     8
+    ],
+    "cartridge_slot_mm": [
+     59,
+     12.3
+    ],
+    "held_items_overlap_in3": 0.0,
+    "slope_deg": 8.0,
+    "bolt_spacing_in": [
+     2.57,
+     2.31
+    ],
+    "loaded_front_from_wall_in": 4.9,
+    "ok": true
+   }
+  }
+ }
+}

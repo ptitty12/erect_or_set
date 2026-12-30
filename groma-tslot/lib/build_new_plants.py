@@ -533,7 +533,7 @@ def grow_canopy(slug):
         material='5052 aluminum, 0.090 in, amber acrylic, printed PETG stops', process='laser cut, 4 bends, powder coated white; acrylic laser cut; stops 3D printed',
         warning='Water and electrics meet here. Use only a bought 24 V DC bar rated IP65 or better. Keep its plug-in supply outside the hood, above the plants and away from splashes, and leave a drip loop in the cord. Turn it off before you water. Hold the hood up with one hand before you loosen a knob, or it will drop onto the stops.',
         notes=UNBUILT + 'Light glows through the leaf and sun cut-outs in the amber strip. To move it, loosen both star knobs, slide it, and tighten. The upper bolts stay just snug, on nylon washers, and act as runners. The two printed sprouts are the stops: bolt them right under the hood each time you move it, so it cannot fall if a knob slips. '
-        'They also show how far the plants have come. The back is open, so warm air gets out. The light bars are a stand-in: drill the four slope holes to suit the clips on the bar you buy. Keep the bar as far above the leaves as its maker says. The bay must be clear of shelves over the distance it rides. Nylon washers also fill the gap to the post.')
+        'They also show how far the plants have come. Each covers the front of its post, so two canopies side by side must sit at different heights. The back is open, so warm air gets out. The light bars are a stand-in: drill the four slope holes to suit the clips on the bar you buy. Keep the bar as far above the leaves as its maker says. The bay must be clear of shelves over the distance it rides. Nylon washers also fill the gap to the post.')
 
 
 # ---------------------------------------------------------------- 6 trellis wave

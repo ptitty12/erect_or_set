@@ -1,0 +1,228 @@
+{
+ "slug": "third-hand",
+ "name": "Octo hands",
+ "group": "workshop",
+ "line": "An octopus on a post whose three jointed arms hold small work in metal clips.",
+ "tag": "Three more hands. Five more on request.",
+ "groma": null,
+ "original": true,
+ "fit": "one-post",
+ "also_fits": [],
+ "material": "PETG, with bought metal clips",
+ "process": "3D printed",
+ "changes": [
+  "New part. Our own design."
+ ],
+ "warning": "Keep the soldering iron at the metal clip jaws. A hot tip melts the printed arms at once. The clips stand 62 mm clear of the plastic.",
+ "notes": "Nobody has built or load tested this part. Bolts to the front slot, two bolts 2 in apart, through the two round holes in the head. Each arm turns under the skirt, bends at three joints and turns the clip in its socket. The joints hold by friction: tighten each lock nut until the arm just stays put, with a rubber washer between the links. It is for circuit boards, wires and small glue-ups, not heavy things. Print three each of the yoke, upper link, lower link and clip holder: those files are single pieces. The two files marked posed set show the side arms put together, for looking at only. Do not print them. Clip shanks vary, so measure yours before printing the clip holder. Print the body on its back and the links flat. Weights use 45 percent of solid for the body and 80 percent for the arms.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/third-hand/third-hand-octopus.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#e2574c",
+     "grams": 82.5,
+     "print_in": [
+      3.86,
+      3.46,
+      1.93
+     ]
+    },
+    {
+     "path": "parts/third-hand/third-hand-yoke-print-3.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#e2574c",
+     "grams": 8.8,
+     "print_in": [
+      1.1,
+      1.42,
+      0.51
+     ]
+    },
+    {
+     "path": "parts/third-hand/third-hand-upper-link-print-3.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#ef7d6e",
+     "grams": 12.4,
+     "print_in": [
+      4.33,
+      1.26,
+      0.28
+     ]
+    },
+    {
+     "path": "parts/third-hand/third-hand-lower-link-print-3.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#e2574c",
+     "grams": 8.8,
+     "print_in": [
+      3.62,
+      1.18,
+      0.28
+     ]
+    },
+    {
+     "path": "parts/third-hand/third-hand-clip-holder-print-3.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#ef7d6e",
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -6.408,
+       -2.358
+      ],
+      "from": -40,
+      "to": 40
+     },
+     "grams": 5.0,
+     "print_in": [
+      1.97,
+      0.67,
+      0.35
+     ]
+    },
+    {
+     "path": "parts/third-hand/third-hand-clip-stand-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#aab0b8",
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -6.408,
+       -2.358
+      ],
+      "from": -40,
+      "to": 40
+     }
+    },
+    {
+     "path": "parts/third-hand/third-hand-posed-set-left-arm-do-not-print.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#ef7d6e",
+     "grams": 34.9,
+     "print_in": [
+      4.33,
+      1.26,
+      0.28
+     ]
+    },
+    {
+     "path": "parts/third-hand/third-hand-clip-left-stand-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#aab0b8"
+    },
+    {
+     "path": "parts/third-hand/third-hand-posed-set-right-arm-do-not-print.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#ef7d6e",
+     "grams": 34.9,
+     "print_in": [
+      4.33,
+      1.26,
+      0.28
+     ]
+    },
+    {
+     "path": "parts/third-hand/third-hand-clip-right-stand-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#aab0b8"
+    }
+   ],
+   "size_in": [
+    15.75,
+    10.06,
+    9.04
+   ],
+   "front_from_wall_in": 11.75,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 2
+    },
+    {
+     "id": "washer-1/4",
+     "qty": 2,
+     "bought_as": "1/4 in flat washer, up to 12 mm outside"
+    },
+    {
+     "id": "screw-m5x20+locknut",
+     "qty": 9,
+     "bought_as": "M5 x 20 mm socket head screw with nylon insert lock nut"
+    },
+    {
+     "id": "screw-m5x30+locknut",
+     "qty": 3,
+     "bought_as": "M5 x 30 mm socket head screw with nylon insert lock nut"
+    },
+    {
+     "id": "washer-m5-rubber",
+     "qty": 9,
+     "bought_as": "M5 thin rubber or fiber washer, for friction"
+    },
+    {
+     "id": "screw-m3x8-plastic",
+     "qty": 3,
+     "bought_as": "M3 x 8 mm self-tapping screw"
+    },
+    {
+     "id": "clip-alligator-4mm-shank",
+     "qty": 3,
+     "bought_as": "helping-hand alligator clip with a 4 mm round shank"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "biggest_step_mb": 0.33,
+    "bolt_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "pose_overlap_mm3": {
+     "rest": 0.0,
+     "reach": 0.0,
+     "high": 0.0,
+     "down": 0.0
+    },
+    "poses_clear": true,
+    "joints_per_arm": 4,
+    "longest_reach_from_post_in": 11.51,
+    "longest_reach_from_wall_in": 13.21,
+    "inside_tipping_limit": true,
+    "jaw_to_plastic_mm": 62,
+    "jaws_clear_of_plastic": true,
+    "ok": true
+   }
+  }
+ }
+}

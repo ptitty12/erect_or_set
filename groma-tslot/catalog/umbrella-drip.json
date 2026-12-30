@@ -1,0 +1,159 @@
+{
+ "slug": "umbrella-drip",
+ "name": "Rain cloud umbrella stand",
+ "group": "entry",
+ "line": "A sleepy cloud holds three umbrellas over a pull-out pond that catches the drips.",
+ "tag": "When the duck looks at you, empty the pond.",
+ "groma": null,
+ "original": true,
+ "fit": "one-post",
+ "also_fits": [],
+ "material": "5052 aluminum, 0.09 in, with a printed tray",
+ "process": "laser cut, 2 bends each, powder coated; pond, lily pads and duck printed",
+ "changes": [
+  "Our own design, not a Groma part."
+ ],
+ "warning": null,
+ "notes": "Nothing here has been built or load tested. Bolts to the front slot of one post, two bolts for the cloud and two for the shelf, 22 in below. Each umbrella stands with its tip in a lily pad, above the water. The duck is hollow and floats. As water rises it lifts, up to 0.9 in, until its head shows well over the front wall. Then lift the pond over the lip and slide it out. For full-length umbrellas closed to about 2 1/2 in. Short folding ones will fall through. Print the pond with four walls so it does not weep, fill it once in a sink to test it, and print the duck standing up with no gaps. Reach the lower cloud bolt with the short end of a hex key. Plastic share: solid, lily pads 90%.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/umbrella-drip/umbrella-drip-cloud.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#f4f6f8",
+     "blank_in": [
+      10.63,
+      10.39
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.52
+    },
+    {
+     "path": "parts/umbrella-drip/umbrella-drip-shelf.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#2f6f8f",
+     "blank_in": [
+      9.92,
+      8.36
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.46
+    },
+    {
+     "path": "parts/umbrella-drip/umbrella-drip-pond.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#58a9c9",
+     "grams": 181.3,
+     "print_in": [
+      9.61,
+      5.28,
+      1.65
+     ]
+    },
+    {
+     "path": "parts/umbrella-drip/umbrella-drip-lily-pads.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#4f9a4a",
+     "grams": 35.3,
+     "print_in": [
+      8.66,
+      2.18,
+      0.69
+     ]
+    },
+    {
+     "path": "parts/umbrella-drip/umbrella-drip-duck.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#f6cf2f",
+     "grams": 7.7,
+     "print_in": [
+      1.69,
+      1.3,
+      1.29
+     ],
+     "moves": {
+      "slide": [
+       0,
+       0,
+       0.89
+      ]
+     }
+    },
+    {
+     "path": "parts/umbrella-drip/umbrella-drip-beak.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#ec7a1c",
+     "grams": 0.2,
+     "print_in": [
+      0.32,
+      0.28,
+      0.16
+     ],
+     "moves": {
+      "slide": [
+       0,
+       0,
+       0.89
+      ]
+     }
+    }
+   ],
+   "size_in": [
+    10.63,
+    5.46,
+    25.59
+   ],
+   "front_from_wall_in": 7.16,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "edge-trim-3/32",
+     "qty": 1,
+     "bought_as": "Rubber edge trim for 3/32 in sheet, 3 ft, for the three holes"
+    }
+   ],
+   "check": {
+    "pieces": 6,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "positions_tested": 3,
+    "prints_fit_250_mm": true,
+    "hole_in": 2.76,
+    "hole_above_tray_in": 22.0,
+    "water_when_duck_at_top_cups": 3.7,
+    "duck_grams": 7.7,
+    "duck_draft_mm": 9.0,
+    "duck_starts_to_float_at_mm": 9.0,
+    "duck_rise_mm": 22.6,
+    "duck_stability_gm_mm": 3.9,
+    "duck_head_above_wall_mm": 21.9,
+    "duck_floats_upright": true,
+    "tray_lifts_and_slides_out": true,
+    "bolts_reach_slot": true,
+    "ok": true
+   }
+  }
+ }
+}

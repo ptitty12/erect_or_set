@@ -1,0 +1,737 @@
+{
+ "slug": "periscope-shelf",
+ "name": "Periscope shelf",
+ "group": "hideaway",
+ "tag": "Up periscope. Who is at the door?",
+ "line": "A shelf with a pop-up mirror on a mast. From a desk facing the wall, it shows the room behind you.",
+ "groma": null,
+ "original": true,
+ "fit": "bolt-on",
+ "also_fits": [],
+ "material": "0.09 in 5052 aluminum, printed PETG",
+ "process": "laser cut, 4 bends, 3D printed periscope",
+ "changes": [
+  "Lift the grips and twist a sixth of a turn: a pin drops into a pocket and holds the mast up",
+  "Twist the grips to lock the tilt. The head turns on the mast",
+  "The mirror looks over your head, so you see the door and not yourself",
+  "Portholes in the ends"
+ ],
+ "warning": "The mirror is glass. Keep it out of direct sun: a mirror can throw a hot, bright spot. Things in a convex mirror are closer than they look.",
+ "notes": "Nobody has built or load tested this part. Put a 1/16 in washer on each post bolt, between part and post, to fill the 0.06 in gap. With the mast down, the tube hangs 8 in below the shelf, so leave that space clear. For light things only: the 37 in size will sag the most. Set the shelf so the mirror ends up about 10 in above your eyes. Tip the dish down until you see the door. The mast can be printed standing up; 90 percent of a solid shell. The fork of the yoke is steeper than 45 degrees and needs no supports.",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-shelf-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "blank_in": [
+      39.1,
+      8.7
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 2.65,
+     "color": "#c9ced3"
+    },
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-collar-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 87,
+     "print_in": [
+      3.3,
+      3.3,
+      2.55
+     ],
+     "weight_lb": 0.19,
+     "color": "#2c4a5e"
+    },
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-tube-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 113,
+     "print_in": [
+      1.55,
+      1.55,
+      9.3
+     ],
+     "weight_lb": 0.25,
+     "color": "#f0b429",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -5.84
+      ]
+     }
+    },
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-tube-pin-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#888888",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -5.84
+      ]
+     }
+    },
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-yoke-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 70,
+     "print_in": [
+      5.24,
+      2.04,
+      4.97
+     ],
+     "weight_lb": 0.16,
+     "color": "#f0b429",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -5.84
+      ]
+     }
+    },
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-mirror-dish-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 132,
+     "print_in": [
+      4.54,
+      4.32,
+      1.95
+     ],
+     "weight_lb": 0.29,
+     "color": "#2c4a5e",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -5.84
+      ]
+     }
+    },
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-mirror-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#dfe9ee",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -5.84
+      ]
+     }
+    },
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-grip-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 12,
+     "print_in": [
+      0.84,
+      0.84,
+      2.04
+     ],
+     "weight_lb": 0.03,
+     "color": "#2c4a5e",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -5.84
+      ]
+     }
+    },
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-grip-left-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 12,
+     "print_in": [
+      0.84,
+      0.84,
+      2.04
+     ],
+     "weight_lb": 0.03,
+     "color": "#2c4a5e",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -5.84
+      ]
+     }
+    }
+   ],
+   "size_in": [
+    30.88,
+    8.05,
+    15.01
+   ],
+   "front_from_wall_in": 8.85,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "mirror-round-convex-3.75",
+     "qty": 1,
+     "bought_as": "stick-on round convex blind spot mirror, 3-3/4 in"
+    },
+    {
+     "id": "bolt-1/4-20x2-1/4",
+     "qty": 2,
+     "bought_as": "1/4-20 x 2-1/4 in hex head bolt with nylon washer"
+    },
+    {
+     "id": "screw-m4x10+nut",
+     "qty": 4,
+     "bought_as": "M4 x 10 mm screw with nut"
+    },
+    {
+     "id": "pin-4mm",
+     "qty": 1,
+     "bought_as": "4 mm x 8 mm steel dowel pin, glued in the tube"
+    },
+    {
+     "id": "thumbscrew-m4x12",
+     "qty": 1,
+     "bought_as": "M4 x 12 mm thumb screw"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "positions_tested": [
+     "up and locked",
+     "up, tipped down 20",
+     "up, tipped up 20, turned 45",
+     "lifted out of the pocket",
+     "turned to the groove",
+     "half way down",
+     "down"
+    ],
+    "worst_overlap_in3": 0.0,
+    "prints_fit_bed": true,
+    "failed": [],
+    "ok": true,
+    "width": 30.88,
+    "bolt_overlap_in3": 0.0,
+    "frame_ok": true,
+    "mirror_middle_above_shelf_in": {
+     "up": 11.35,
+     "down": 5.51
+    },
+    "rise_in": 5.84,
+    "pin_locks_height_and_turn": true,
+    "tilt_each_way_deg": 20,
+    "tilt_to_see_level_behind_you_deg": 9.827,
+    "tilt_is_enough": true,
+    "clear_space_needed_below_in": 7.34,
+    "clear_of_wall_in": 0.8,
+    "furthest_reach_from_wall_in": 8.85
+   }
+  },
+  "24": {
+   "files": [
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-shelf-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "blank_in": [
+      31.1,
+      8.7
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 2.05,
+     "color": "#c9ced3"
+    },
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-collar-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 87,
+     "print_in": [
+      3.3,
+      3.3,
+      2.55
+     ],
+     "weight_lb": 0.19,
+     "color": "#2c4a5e"
+    },
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-tube-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 113,
+     "print_in": [
+      1.55,
+      1.55,
+      9.3
+     ],
+     "weight_lb": 0.25,
+     "color": "#f0b429",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -5.84
+      ]
+     }
+    },
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-tube-pin-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#888888",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -5.84
+      ]
+     }
+    },
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-yoke-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 70,
+     "print_in": [
+      5.24,
+      2.04,
+      4.97
+     ],
+     "weight_lb": 0.16,
+     "color": "#f0b429",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -5.84
+      ]
+     }
+    },
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-mirror-dish-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 132,
+     "print_in": [
+      4.54,
+      4.32,
+      1.95
+     ],
+     "weight_lb": 0.29,
+     "color": "#2c4a5e",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -5.84
+      ]
+     }
+    },
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-mirror-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#dfe9ee",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -5.84
+      ]
+     }
+    },
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-grip-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 12,
+     "print_in": [
+      0.84,
+      0.84,
+      2.04
+     ],
+     "weight_lb": 0.03,
+     "color": "#2c4a5e",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -5.84
+      ]
+     }
+    },
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-grip-left-24-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 12,
+     "print_in": [
+      0.84,
+      0.84,
+      2.04
+     ],
+     "weight_lb": 0.03,
+     "color": "#2c4a5e",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -5.84
+      ]
+     }
+    }
+   ],
+   "size_in": [
+    22.88,
+    8.05,
+    15.01
+   ],
+   "front_from_wall_in": 8.85,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "mirror-round-convex-3.75",
+     "qty": 1,
+     "bought_as": "stick-on round convex blind spot mirror, 3-3/4 in"
+    },
+    {
+     "id": "bolt-1/4-20x2-1/4",
+     "qty": 2,
+     "bought_as": "1/4-20 x 2-1/4 in hex head bolt with nylon washer"
+    },
+    {
+     "id": "screw-m4x10+nut",
+     "qty": 4,
+     "bought_as": "M4 x 10 mm screw with nut"
+    },
+    {
+     "id": "pin-4mm",
+     "qty": 1,
+     "bought_as": "4 mm x 8 mm steel dowel pin, glued in the tube"
+    },
+    {
+     "id": "thumbscrew-m4x12",
+     "qty": 1,
+     "bought_as": "M4 x 12 mm thumb screw"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "positions_tested": [
+     "up and locked",
+     "up, tipped down 20",
+     "up, tipped up 20, turned 45",
+     "lifted out of the pocket",
+     "turned to the groove",
+     "half way down",
+     "down"
+    ],
+    "worst_overlap_in3": 0.0,
+    "prints_fit_bed": true,
+    "failed": [],
+    "ok": true,
+    "width": 22.88,
+    "bolt_overlap_in3": 0.0,
+    "frame_ok": true,
+    "mirror_middle_above_shelf_in": {
+     "up": 11.35,
+     "down": 5.51
+    },
+    "rise_in": 5.84,
+    "pin_locks_height_and_turn": true,
+    "tilt_each_way_deg": 20,
+    "tilt_to_see_level_behind_you_deg": 9.827,
+    "tilt_is_enough": true,
+    "clear_space_needed_below_in": 7.34,
+    "clear_of_wall_in": 0.8,
+    "furthest_reach_from_wall_in": 8.85
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-shelf-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "blank_in": [
+      44.1,
+      8.7
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 3.03,
+     "color": "#c9ced3"
+    },
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-collar-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 87,
+     "print_in": [
+      3.3,
+      3.3,
+      2.55
+     ],
+     "weight_lb": 0.19,
+     "color": "#2c4a5e"
+    },
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-tube-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 113,
+     "print_in": [
+      1.55,
+      1.55,
+      9.3
+     ],
+     "weight_lb": 0.25,
+     "color": "#f0b429",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -5.84
+      ]
+     }
+    },
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-tube-pin-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#888888",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -5.84
+      ]
+     }
+    },
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-yoke-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 70,
+     "print_in": [
+      5.24,
+      2.04,
+      4.97
+     ],
+     "weight_lb": 0.16,
+     "color": "#f0b429",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -5.84
+      ]
+     }
+    },
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-mirror-dish-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 132,
+     "print_in": [
+      4.54,
+      4.32,
+      1.95
+     ],
+     "weight_lb": 0.29,
+     "color": "#2c4a5e",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -5.84
+      ]
+     }
+    },
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-mirror-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#dfe9ee",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -5.84
+      ]
+     }
+    },
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-grip-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 12,
+     "print_in": [
+      0.84,
+      0.84,
+      2.04
+     ],
+     "weight_lb": 0.03,
+     "color": "#2c4a5e",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -5.84
+      ]
+     }
+    },
+    {
+     "path": "parts/periscope-shelf/periscope-shelf-grip-left-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 12,
+     "print_in": [
+      0.84,
+      0.84,
+      2.04
+     ],
+     "weight_lb": 0.03,
+     "color": "#2c4a5e",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       -5.84
+      ]
+     }
+    }
+   ],
+   "size_in": [
+    35.88,
+    8.05,
+    15.01
+   ],
+   "front_from_wall_in": 8.85,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "mirror-round-convex-3.75",
+     "qty": 1,
+     "bought_as": "stick-on round convex blind spot mirror, 3-3/4 in"
+    },
+    {
+     "id": "bolt-1/4-20x2-1/4",
+     "qty": 2,
+     "bought_as": "1/4-20 x 2-1/4 in hex head bolt with nylon washer"
+    },
+    {
+     "id": "screw-m4x10+nut",
+     "qty": 4,
+     "bought_as": "M4 x 10 mm screw with nut"
+    },
+    {
+     "id": "pin-4mm",
+     "qty": 1,
+     "bought_as": "4 mm x 8 mm steel dowel pin, glued in the tube"
+    },
+    {
+     "id": "thumbscrew-m4x12",
+     "qty": 1,
+     "bought_as": "M4 x 12 mm thumb screw"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "positions_tested": [
+     "up and locked",
+     "up, tipped down 20",
+     "up, tipped up 20, turned 45",
+     "lifted out of the pocket",
+     "turned to the groove",
+     "half way down",
+     "down"
+    ],
+    "worst_overlap_in3": 0.0,
+    "prints_fit_bed": true,
+    "failed": [],
+    "ok": true,
+    "width": 35.88,
+    "bolt_overlap_in3": 0.0,
+    "frame_ok": true,
+    "mirror_middle_above_shelf_in": {
+     "up": 11.35,
+     "down": 5.51
+    },
+    "rise_in": 5.84,
+    "pin_locks_height_and_turn": true,
+    "tilt_each_way_deg": 20,
+    "tilt_to_see_level_behind_you_deg": 9.827,
+    "tilt_is_enough": true,
+    "clear_space_needed_below_in": 7.34,
+    "clear_of_wall_in": 0.8,
+    "furthest_reach_from_wall_in": 8.85
+   }
+  }
+ }
+}

@@ -111,9 +111,13 @@ def move_of(m, d=(0, 0, 0)):
     """One move for the page, in millimetres: {s: slide} or {a: axis, o: a point on it, f, t: degrees}. d: how far this copy is from the first."""
     if isinstance(m, dict) and three(m.get("slide")):
         return {"s": [round(v * IN, 2) for v in m["slide"]]}
+    if isinstance(m, dict) and "path" in m:                     # see linkages.py
+        return {"k": [[a, round(y * IN, 1), round(z * IN, 1)] for a, y, z in m["path"]], "o": [0, *(round(v * IN, 2) for v in m["at"])]}
     if isinstance(m, dict) and three(m.get("axis")) and any(m["axis"]) and isinstance(m.get("to"), (int, float)):
         n = math.hypot(*m["axis"])
         o = m.get("about") if three(m.get("about")) else (0, 0, 0)
+        if m.get("level"):                                      # goes round the axle but stays upright. d is where it hangs, from the axle
+            return {"a": [round(v / n, 5) for v in m["axis"]], "d": [round(v * IN, 2) for v in d], "f": m.get("from") or 0, "t": m["to"]}
         if m.get("shared"):                                     # every copy turns on one axle, as on a wheel
             d = (0, 0, 0)
         return {"a": [round(v / n, 5) for v in m["axis"]], "o": [round((v + w) * IN, 2) for v, w in zip(o, d)], "f": m.get("from") or 0, "t": m["to"]}

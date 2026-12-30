@@ -1,0 +1,179 @@
+{
+ "slug": "guitar-cradle",
+ "group": "music",
+ "groma": null,
+ "original": true,
+ "also_fits": [],
+ "changes": [],
+ "name": "Guitar cradle",
+ "fit": "one-post",
+ "line": "A rock horns hand that holds a guitar by its headstock. It turns to suit crooked headstocks.",
+ "tag": "It would throw the horns, but its hands are full.",
+ "material": "Mild steel, 3/16 in, inside a printed PETG hand",
+ "process": "laser cut, bent, powder coated, 3D printed",
+ "warning": "Not load tested. Check the bolts, and hang a bag of the same weight for a day, before trusting it with a guitar.",
+ "notes": "Bolts to the side slot of one post, right side as drawn, with two bolts. The bracket is flat stock with one bend, so a left-hand one is the same blank bent the other way. The steel fork carries the guitar. The printed hand is a cover that clamps on with two small screws. The hand turns 18 degrees each way on its 3/8 in bolt, so both fingers touch a lopsided headstock; a small screw in a curved slot stops it. The gap between the fingers is 2.06 in. It suits most electric, acoustic and bass necks, but many classical guitar necks are 2 in or more at the nut: measure first. The fingertips stand up about 1.3 in, so lift the guitar over them. The neck hangs about 6 in in front of the post, which leaves room for a deep acoustic body. Stick thin cork or felt on the fingers: some lacquers react with plastic and rubber. Drawn at its middle position. Print both halves split side down. Grams are at 40 percent fill; use more for the fingers. Nobody has built or load tested this part.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/guitar-cradle/guitar-cradle-bracket.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      5.2,
+      4.2
+     ],
+     "bends": 1,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.76,
+     "color": "#2b2d31"
+    },
+    {
+     "path": "parts/guitar-cradle/guitar-cradle-fork.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.188",
+     "blank_in": [
+      4.0,
+      7.2
+     ],
+     "bends": 3,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.57,
+     "color": "#6f747c",
+     "moves": {
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "about": [
+       0,
+       0,
+       1.0
+      ],
+      "from": -18,
+      "to": 18
+     }
+    },
+    {
+     "path": "parts/guitar-cradle/guitar-cradle-hand-top.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "print_in": [
+      3.9,
+      3.98,
+      1.71
+     ],
+     "grams": 57.1,
+     "color": "#ffb347",
+     "moves": {
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "about": [
+       0,
+       0,
+       1.0
+      ],
+      "from": -18,
+      "to": 18
+     }
+    },
+    {
+     "path": "parts/guitar-cradle/guitar-cradle-hand-palm.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "print_in": [
+      3.9,
+      4.04,
+      1.11
+     ],
+     "grams": 42.7,
+     "color": "#ffb347",
+     "moves": {
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "about": [
+       0,
+       0,
+       1.0
+      ],
+      "from": -18,
+      "to": 18
+     }
+    }
+   ],
+   "size_in": [
+    3.9,
+    8.71,
+    4.2
+   ],
+   "front_from_wall_in": 9.5,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 2
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 2
+    },
+    {
+     "id": "bolt-3/8-16x1+locknut",
+     "qty": 1,
+     "bought_as": "3/8-16 x 1 in hex bolt with nylon lock nut"
+    },
+    {
+     "id": "washer-3/8-nylon-1/16",
+     "qty": 1,
+     "bought_as": "nylon washer, 3/8 in hole, 1/16 in thick"
+    },
+    {
+     "id": "screw-10-32x5/8+locknut",
+     "qty": 1,
+     "bought_as": "10-32 x 5/8 in button head screw with lock nut"
+    },
+    {
+     "id": "screw-m3x16-plastic",
+     "qty": 2,
+     "bought_as": "M3 x 16 mm self-tapping screw for plastic"
+    },
+    {
+     "id": "cork-sheet-1/16",
+     "qty": 1,
+     "bought_as": "self-stick cork sheet, 1/16 in thick"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "positions_tested": 5,
+    "prints_fit_250_mm": true,
+    "bolt_overlap_in3": 0.0,
+    "neck_gap_in": 2.06,
+    "turn_deg": [
+     -18,
+     18
+    ],
+    "neck_and_head_overlap_in3": 0.0,
+    "neck_front_of_post_in": 6.1,
+    "fork_stress_psi_with_15_lb_calculated": 4100.0,
+    "loaded_front_from_wall_in": 9.5,
+    "ok": true
+   }
+  }
+ }
+}

@@ -128,13 +128,15 @@ def turned(o, R):
     return {**o, "lo": [round(v, 3) for v in lo], "hi": [round(v, 3) for v in hi], "p": b(flat), "i": b(list(t))}
 
 
-def frame(h):
+def frame(h, P):
     """Posts, floor bars, desk frame and tops, as in designs/B-stands-on-its-own."""
     bar_y = lambda n: tslot(n).rotate((0, 0, 0), (1, 0, 0), 90)                 # from y = 0 toward the room
     bar_x = lambda n: tslot(n).rotate((0, 0, 0), (0, 1, 0), 90)
     def bar(way, n, x, y, z, col=ALU):
         return h.put(f"bar{way}{n}", {"z": tslot, "y": bar_y, "x": bar_x}[way](n) if f"bar{way}{n}" not in h.ref else None, x, y, z, col)
     for x, tall in POSTS:
+        if x == POSTS[-1][0] and "marble-run" in P:             # the marble run needs a taller post at the end
+            tall = 53.25
         i, at = bar("z", tall, x, -OFF - .5, FOOT)
         h.sys.append([None, None, [[i, *at]], "T-slot post", f"{tall:g} in long. The wall stands on six."])
         i, at = bar("y", 14.25, x, -OFF, FOOT - .5)
@@ -189,7 +191,7 @@ def shelf_bought(h, bay, z, arms):
 
 def build(parts, shapes):
     h, P = Hero(shapes), {p["slug"]: p for p in parts}
-    frame(h)
+    frame(h, P)
     lamps = dress(h, P)
     mm = lambda x: round((x - MID) * I, 1)
     return {"lamps": lamps, "bays": [[mm(a), mm(b), 1] for a, b in BAYS], "rail": 0, "floor": [-4300, 4300, -3950], "cols": h.cols, "shapes": h.shapes,
@@ -204,6 +206,11 @@ def dress(h, P):
     def hang(slug, bay, z, key=None, dx=0, y=NATIVE):
         return h.part(P, slug, key or str(BAYS[bay][1] - BAYS[bay][0]), mid(bay) + dx, y, z)
 
+    def post(slug, n, z):
+        """A part on one post. Its zero is the middle of the post's front face."""
+        return h.part(P, slug, "one", POSTS[n][0], -FRONT, z)
+
+    post("headphone-perch", 0, 41)
     # over the desk, left: a pot shelf, a lit shelf, a screen on a bar
     if hang("pot-shelf", 0, 71):
         for i, (c, leaf) in enumerate((("#b9543f", "#5f8f57"), ("#e9dfca", "#4f7f52"), ("#4d7a86", "#6f9c5a"))):
@@ -217,15 +224,20 @@ def dress(h, P):
         hang("thin-screen-bar", 0, 48)
     h.thing("monitor", props.monitor(), mid(0), -3.0, 36.6)
     # over the desk, right: books between bookends, a shelf, records on show, a rail with hooks
-    if hang("bookend-shelf", 1, 71):
+    secret = hang("secret-books", 1, 52)
+    if secret:                                                  # it has its own books, and leaves the top of the bay free
+        post("mini-hoop", 2, 70)
+        post("test-tube-garden", 1, 65)
+        post("zoetrope", 2, 45.6)
+    elif hang("bookend-shelf", 1, 71):
         h.row(64.2, 75.6, 71 + F, -3, (5.4, 6.8), (4.4, 5.4), lean=False)
         h.thing("globe", props.globe(), 59, -6, 71 + F)
         h.thing("vase", props.vase(), 81, -6, 71 + F)
-    if hang("two-way-shelf", 1, 58):
+    if not secret and hang("two-way-shelf", 1, 58):
         h.row(55.2, 65, 58 + F, -2.2, (7, 9))
         for i, c in enumerate(("#e8501f", "#4d8a86", "#e3b341")):
             h.thing("spool", props.spool(c), 71 + i * 4.1, -6, 58 + F, 78)
-    if hang("display-shelf", 1, 51):
+    if not secret and hang("display-shelf", 1, 51):
         for i in range(2):
             L = props.tilt(props.cover((4, 1)[i]), -15)
             h.thing("display", L, mid(1) - 7 + i * 14, NATIVE - 4.35, 51 - 7.05)
@@ -243,15 +255,20 @@ def dress(h, P):
         h.thing("bowl", props.bowl(), 114, -6, 22.8 + F)
     else:
         shelf_bought(h, 2, 24, arms)
-    if hang("shelf-with-a-rail", 3, 22.8):
+    mugs = post("mug-carousel", 4, 28.6)
+    if hang("speaker-float", 3, 23.2):
+        h.thing("speaker", props.speaker(), mid(3), -6.4, 23.2)
+    elif hang("shelf-with-a-rail", 3, 22.8):
         h.row(124.4, 137, 22.8 + F, -2.2, (7, 9.4))
         h.thing("books", props.stack(), 145, -6, 22.8 + F)
-        h.thing("speaker", props.speaker(), 155, -6.4, 22.8 + F)
+        if not mugs:
+            h.thing("speaker", props.speaker(), 155, -6.4, 22.8 + F)
     else:
         shelf_bought(h, 3, 24, arms)
     if hang("record-shelf", 4, 22.8):
         h.thing("player", props.player(), 173, -8.2, 22.8 + F)
-        h.thing("plant", props.plant(), 189, -7, 22.8 + F)
+        if not post("marble-run", 5, 28):
+            h.thing("plant", props.plant(), 189, -7, 22.8 + F)
     else:
         shelf_bought(h, 4, 24, arms)
     h.thing("box", props.box_(), 94.5, -7.4, 8)

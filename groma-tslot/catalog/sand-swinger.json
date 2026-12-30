@@ -1,0 +1,668 @@
+{
+ "slug": "sand-swinger",
+ "name": "Sand swinger",
+ "group": "kinetic",
+ "tag": "A balloon that signs its name in the desert.",
+ "line": "A small hot-air balloon swings over a tray of sand and draws looping patterns with the rod under its basket.",
+ "groma": null,
+ "original": true,
+ "fit": "bolt-on",
+ "also_fits": [],
+ "material": "5052 aluminum, plywood, 1/2 in, T-slot bar and printed PETG",
+ "process": "laser cut and bent tray, CNC cut rim, 3D printed balloon and scenery",
+ "changes": [
+  "New design, not from Groma.",
+  "The cord hangs in a V, so the balloon swings faster across than front to back. Slide the bead to change the beat and the pattern.",
+  "The rod slides freely in the balloon, so its tip stays in the sand as the balloon rises."
+ ],
+ "warning": "The front of the tray is 12.7 in from the wall and full of sand. Fix the wall unit so it cannot tip. The swinging balloon weighs about a pound and the rod under it has a point: keep faces clear. Sand and steel shot are not for small children or pets to eat.",
+ "notes": "Tray and arms bolt to the inside slots of two posts, about 25 in tall in all. Everything that swings stays in front of the posts. Bead heights above the tray floor are in the checks for 3 to 2, 4 to 3 and 5 to 4 beats. Pull the balloon to a corner and let go. Keep strokes inside the opening. Nothing stops a hard push, so be gentle. Tape foam under the rim and fill the opening with 3/8 in of fine dry sand. The rake wipes it flat with one edge and combs lines with the other. Glue the balloon halves over the joint ring, then pour in the shot through the open lower half first. The bar needs a 1/4-20 thread tapped in each end. The number of loops drawn depends on the sand: this has not been tried. Grams are at 20 to 95 percent of solid.",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/sand-swinger/sand-swinger-tray-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#22333b",
+     "weight_lb": 3.7,
+     "blank_in": [
+      38.6,
+      12.9
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-rim-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#e2c79a",
+     "weight_lb": 2.32,
+     "blank_in": [
+      30.6,
+      9.6
+     ]
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-cacti-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#5d9b57",
+     "grams": 7.3,
+     "print_in": [
+      25.61,
+      6.76,
+      2.95
+     ]
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-rake-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#e4572e",
+     "grams": 20.9,
+     "print_in": [
+      0.26,
+      4.7,
+      1.55
+     ]
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-arm-32-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "color": "#b9bec2",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       -30.755,
+       0,
+       0
+      ]
+     ],
+     "weight_lb": 0.21,
+     "blank_in": [
+      7.6,
+      4.7
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-bar-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bar-1010",
+     "color": "#c8ccd0",
+     "length_in": 30.62,
+     "holes_tapped": 2
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-cord-cleats.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#e4572e",
+     "grams": 5.9,
+     "print_in": [
+      10.2,
+      0.8,
+      0.45
+     ]
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-beat-bead.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#ffc531",
+     "grams": 3.6,
+     "print_in": [
+      0.72,
+      0.72,
+      0.65
+     ]
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-balloon-top.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#e4572e",
+     "grams": 45.7,
+     "print_in": [
+      3.16,
+      3.16,
+      1.55
+     ],
+     "moves": {
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "about": [
+       0,
+       -6.2,
+       14.734
+      ],
+      "from": -21.4,
+      "to": 21.4
+     }
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-balloon-bottom.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#f7f3e3",
+     "grams": 57.3,
+     "print_in": [
+      3.16,
+      3.16,
+      2.8
+     ],
+     "moves": {
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "about": [
+       0,
+       -6.2,
+       14.734
+      ],
+      "from": -21.4,
+      "to": 21.4
+     }
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-joint-ring.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#f7f3e3",
+     "grams": 9.4,
+     "print_in": [
+      2.84,
+      2.84,
+      0.4
+     ],
+     "moves": {
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "about": [
+       0,
+       -6.2,
+       14.734
+      ],
+      "from": -21.4,
+      "to": 21.4
+     }
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-stylus.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "rod-steel-0.25",
+     "color": "#c8ccd0",
+     "weight_lb": 0.07,
+     "length_in": 4.75,
+     "moves": {
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "about": [
+       0,
+       -6.2,
+       14.734
+      ],
+      "from": -21.4,
+      "to": 21.4
+     }
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-cords-stand-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#3a3a3a"
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-sand-stand-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#fff3d6"
+    }
+   ],
+   "size_in": [
+    30.88,
+    11.9,
+    24.9
+   ],
+   "front_from_wall_in": 12.7,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 8
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 8
+    },
+    {
+     "id": "bolt-1/4-20x3/4",
+     "qty": 2
+    },
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 2
+    },
+    {
+     "id": "cord-braided-1/16",
+     "qty": 1,
+     "bought_as": "Braided low-stretch cord, 1/16 in, 6 ft"
+    },
+    {
+     "id": "sand-fine-white",
+     "qty": 1,
+     "bought_as": "Fine dry craft or zen-garden sand, about 1.9 lb"
+    },
+    {
+     "id": "steel-shot",
+     "qty": 1,
+     "bought_as": "Steel shot or BBs, about 1.2 lb, to fill the lower half of the balloon"
+    },
+    {
+     "id": "o-ring-1/4",
+     "qty": 1,
+     "bought_as": "Rubber O-ring, 1/4 in inside, as the stop on the rod"
+    },
+    {
+     "id": "foam-tape-1/8-in",
+     "qty": 1,
+     "bought_as": "Thin foam tape to seal under the rim"
+    }
+   ],
+   "check": {
+    "width": 30.88,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "poses": 7,
+    "pairs_tested": 87,
+    "worst_overlap_in3": 0.0,
+    "beat": "4 swings across to 3 front to back",
+    "cord_lengths_in": [
+     19.35,
+     10.88
+    ],
+    "bead_height_for_3_to_2_in": 12.45,
+    "bead_height_for_4_to_3_in": 14.73,
+    "bead_height_for_5_to_4_in": 16.23,
+    "stroke_at_the_sand_in": [
+     11.2,
+     7.4
+    ],
+    "lean_deg": [
+     21.4,
+     9.2
+    ],
+    "rod_slide_needed_in": 1.06,
+    "rod_left_in_guide_in": 2.43,
+    "balloon_back_in_front_of_post_face_in": 1.36,
+    "balloon_front_from_wall_in": 12.24,
+    "shot_lb": 1.18,
+    "seconds_a_swing": [
+     1.41,
+     1.05
+    ],
+    "valid": true,
+    "prints_fit_250_mm": true,
+    "ok": true,
+    "failed": []
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/sand-swinger/sand-swinger-tray-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#22333b",
+     "weight_lb": 4.22,
+     "blank_in": [
+      43.6,
+      12.9
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-rim-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "plywood-0.5",
+     "color": "#e2c79a",
+     "weight_lb": 2.92,
+     "blank_in": [
+      35.6,
+      9.6
+     ]
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-cacti-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#5d9b57",
+     "grams": 7.3,
+     "print_in": [
+      30.61,
+      6.76,
+      2.95
+     ]
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-rake-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#e4572e",
+     "grams": 20.9,
+     "print_in": [
+      0.26,
+      4.7,
+      1.55
+     ]
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-arm-37-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "color": "#b9bec2",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       -35.755,
+       0,
+       0
+      ]
+     ],
+     "weight_lb": 0.21,
+     "blank_in": [
+      7.6,
+      4.7
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-bar-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bar-1010",
+     "color": "#c8ccd0",
+     "length_in": 35.62,
+     "holes_tapped": 2
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-cord-cleats.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#e4572e",
+     "grams": 5.9,
+     "print_in": [
+      10.2,
+      0.8,
+      0.45
+     ]
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-beat-bead.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#ffc531",
+     "grams": 3.6,
+     "print_in": [
+      0.72,
+      0.72,
+      0.65
+     ]
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-balloon-top.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#e4572e",
+     "grams": 45.7,
+     "print_in": [
+      3.16,
+      3.16,
+      1.55
+     ],
+     "moves": {
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "about": [
+       0,
+       -6.2,
+       14.734
+      ],
+      "from": -21.4,
+      "to": 21.4
+     }
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-balloon-bottom.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#f7f3e3",
+     "grams": 57.3,
+     "print_in": [
+      3.16,
+      3.16,
+      2.8
+     ],
+     "moves": {
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "about": [
+       0,
+       -6.2,
+       14.734
+      ],
+      "from": -21.4,
+      "to": 21.4
+     }
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-joint-ring.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#f7f3e3",
+     "grams": 9.4,
+     "print_in": [
+      2.84,
+      2.84,
+      0.4
+     ],
+     "moves": {
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "about": [
+       0,
+       -6.2,
+       14.734
+      ],
+      "from": -21.4,
+      "to": 21.4
+     }
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-stylus.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "rod-steel-0.25",
+     "color": "#c8ccd0",
+     "weight_lb": 0.07,
+     "length_in": 4.75,
+     "moves": {
+      "axis": [
+       0,
+       1,
+       0
+      ],
+      "about": [
+       0,
+       -6.2,
+       14.734
+      ],
+      "from": -21.4,
+      "to": 21.4
+     }
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-cords-stand-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#3a3a3a"
+    },
+    {
+     "path": "parts/sand-swinger/sand-swinger-sand-stand-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#fff3d6"
+    }
+   ],
+   "size_in": [
+    35.88,
+    11.9,
+    24.9
+   ],
+   "front_from_wall_in": 12.7,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 8
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 8
+    },
+    {
+     "id": "bolt-1/4-20x3/4",
+     "qty": 2
+    },
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 2
+    },
+    {
+     "id": "cord-braided-1/16",
+     "qty": 1,
+     "bought_as": "Braided low-stretch cord, 1/16 in, 6 ft"
+    },
+    {
+     "id": "sand-fine-white",
+     "qty": 1,
+     "bought_as": "Fine dry craft or zen-garden sand, about 1.9 lb"
+    },
+    {
+     "id": "steel-shot",
+     "qty": 1,
+     "bought_as": "Steel shot or BBs, about 1.2 lb, to fill the lower half of the balloon"
+    },
+    {
+     "id": "o-ring-1/4",
+     "qty": 1,
+     "bought_as": "Rubber O-ring, 1/4 in inside, as the stop on the rod"
+    },
+    {
+     "id": "foam-tape-1/8-in",
+     "qty": 1,
+     "bought_as": "Thin foam tape to seal under the rim"
+    }
+   ],
+   "check": {
+    "width": 35.88,
+    "post_overlap_in3": 0.0,
+    "bolt_overlap_in3": 0.0,
+    "poses": 7,
+    "pairs_tested": 87,
+    "worst_overlap_in3": 0.0,
+    "beat": "4 swings across to 3 front to back",
+    "cord_lengths_in": [
+     19.35,
+     10.88
+    ],
+    "bead_height_for_3_to_2_in": 12.45,
+    "bead_height_for_4_to_3_in": 14.73,
+    "bead_height_for_5_to_4_in": 16.23,
+    "stroke_at_the_sand_in": [
+     11.2,
+     7.4
+    ],
+    "lean_deg": [
+     21.4,
+     9.2
+    ],
+    "rod_slide_needed_in": 1.06,
+    "rod_left_in_guide_in": 2.43,
+    "balloon_back_in_front_of_post_face_in": 1.36,
+    "balloon_front_from_wall_in": 12.24,
+    "shot_lb": 1.18,
+    "seconds_a_swing": [
+     1.41,
+     1.05
+    ],
+    "valid": true,
+    "prints_fit_250_mm": true,
+    "ok": true,
+    "failed": []
+   }
+  }
+ }
+}

@@ -1,0 +1,316 @@
+{
+ "slug": "test-tube-garden",
+ "name": "Test-tube garden",
+ "group": "plants-pets",
+ "line": "Six cuttings in glass tubes on a leafy arm that swings round a post and clicks every 30 degrees.",
+ "tag": "Every cutting gets a turn in the sun.",
+ "groma": null,
+ "original": true,
+ "fit": "one-post",
+ "also_fits": [],
+ "material": "5052 aluminum, 1/8 in, printed PETG, 1/4 in steel pin",
+ "process": "laser cut and painted, 3D printed",
+ "changes": [
+  "New part, our own design."
+ ],
+ "warning": "Glass. Hang it where nobody walks into it and a cat cannot bat it, and swing it slowly. Keep it away from plugs and electric things: a knocked tube spills. Fingers can be pinched at the hinge.",
+ "notes": "Nobody has built or load tested this part. Bolts to the front slot of one post, two bolts. The arm lies flat in front of the bay on either side, or stands straight out to catch the light. It needs 12 in of clear space on the sides you swing it to, so fit it where no shelf sticks out. It clicks by its own weight: four ribs drop into twelve grooves, and it rides up 0.07 in to turn. The tubes stand at rising and falling heights, like pan pipes, so leaves have room. The cups have closed bottoms, to catch drips. Fill the tubes no more than three quarters, and lift them out to top up. Lift the pin out and the whole arm comes off. Leave the tubes out until it is up. Tubes sold as 25 mm vary: the cup takes up to 26 mm. Front distance is with the arm straight out. Fill 60 percent, knuckles solid. Print the cradles on their backs.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/test-tube-garden/test-tube-garden-vine-plate.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "color": "#7f9c7a",
+     "weight_lb": 0.48,
+     "blank_in": [
+      10.5,
+      11.2
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -1.5,
+       0
+      ],
+      "from": 0,
+      "to": -180
+     }
+    },
+    {
+     "path": "parts/test-tube-garden/test-tube-garden-knuckle-low.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#d1a03f",
+     "print_in": [
+      1.12,
+      1.0,
+      1.27
+     ],
+     "grams": 19,
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -1.5,
+       0
+      ],
+      "from": 0,
+      "to": -180
+     }
+    },
+    {
+     "path": "parts/test-tube-garden/test-tube-garden-knuckle-high.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#d1a03f",
+     "print_in": [
+      1.12,
+      1.0,
+      0.85
+     ],
+     "grams": 13,
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -1.5,
+       0
+      ],
+      "from": 0,
+      "to": -180
+     }
+    },
+    {
+     "path": "parts/test-tube-garden/test-tube-garden-block-low.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2f4858",
+     "print_in": [
+      1.1,
+      2.13,
+      1.99
+     ],
+     "grams": 24
+    },
+    {
+     "path": "parts/test-tube-garden/test-tube-garden-block-high.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2f4858",
+     "print_in": [
+      1.1,
+      2.13,
+      1.8
+     ],
+     "grams": 20
+    },
+    {
+     "path": "parts/test-tube-garden/test-tube-garden-pin.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "rod-steel-0.25",
+     "color": "#8d9399",
+     "weight_lb": 0.14,
+     "blank_in": [
+      9.94,
+      0.25
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0
+    },
+    {
+     "path": "parts/test-tube-garden/test-tube-garden-cradle.step",
+     "qty": 6,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#f1e6d0",
+     "at": [
+      [
+       0.0,
+       0,
+       0.0
+      ],
+      [
+       1.45,
+       0,
+       0.8588
+      ],
+      [
+       2.9,
+       0,
+       0.9344
+      ],
+      [
+       4.35,
+       0,
+       0.1223
+      ],
+      [
+       5.8,
+       0,
+       -0.4552
+      ],
+      [
+       7.25,
+       0,
+       -0.0
+      ]
+     ],
+     "print_in": [
+      1.24,
+      4.0,
+      1.35
+     ],
+     "grams": 17,
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -1.5,
+       0
+      ],
+      "from": 0,
+      "to": -180
+     }
+    },
+    {
+     "path": "parts/test-tube-garden/test-tube-garden-tube.step",
+     "qty": 6,
+     "source": "ours",
+     "material": "bought",
+     "color": "#bfe3e0",
+     "at": [
+      [
+       0.0,
+       0,
+       0.0
+      ],
+      [
+       1.45,
+       0,
+       0.8588
+      ],
+      [
+       2.9,
+       0,
+       0.9344
+      ],
+      [
+       4.35,
+       0,
+       0.1223
+      ],
+      [
+       5.8,
+       0,
+       -0.4552
+      ],
+      [
+       7.25,
+       0,
+       -0.0
+      ]
+     ],
+     "moves": {
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "about": [
+       0,
+       -1.5,
+       0
+      ],
+      "from": 0,
+      "to": -180
+     }
+    }
+   ],
+   "size_in": [
+    10.86,
+    2.99,
+    12.2
+   ],
+   "front_from_wall_in": 13.51,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x5/8+nut",
+     "qty": 2
+    },
+    {
+     "id": "glass-test-tube-25x150",
+     "qty": 6,
+     "bought_as": "Glass test tube, 25 x 150 mm, round bottom, with a rolled or plain rim"
+    },
+    {
+     "id": "screw-m3x12-flat",
+     "qty": 12,
+     "bought_as": "M3 x 12 mm flat head screws"
+    },
+    {
+     "id": "screw-m3x16-button",
+     "qty": 4,
+     "bought_as": "M3 x 16 mm button head screws"
+    },
+    {
+     "id": "nut-m3-lock",
+     "qty": 16,
+     "bought_as": "M3 lock nuts"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "pieces": 18,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "bolts": 2,
+    "bolt_overlap_in3": 0.0,
+    "swing_clicks_positions": 6,
+    "swing_clicks_overlap_in3": 0.0,
+    "swing_between_clicks_positions": 4,
+    "swing_between_clicks_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "reach_from_pin_in": 10.31,
+    "straight_out_front_from_wall_in": 13.51,
+    "straight_out_inside_front_feet": true,
+    "click_every_deg": 30,
+    "lift_over_a_click_in": 0.07,
+    "tubes": 6,
+    "tube_od_mm": 25,
+    "water_litre": 0.31,
+    "ok": true,
+    "failed": [],
+    "front_inside_front_feet": true
+   }
+  }
+ }
+}

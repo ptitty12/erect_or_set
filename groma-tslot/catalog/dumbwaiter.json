@@ -1,0 +1,368 @@
+{
+ "slug": "dumbwaiter",
+ "name": "Dumbwaiter",
+ "group": "hideaway",
+ "tag": "Snacks to the third floor, please.",
+ "line": "A tiny hand-cranked lift that carries small things up and down the outside of an end post.",
+ "groma": null,
+ "original": true,
+ "fit": "one-post",
+ "also_fits": [],
+ "material": "Printed PETG",
+ "process": "3D printed, 11 pieces",
+ "changes": [
+  "A toothed wheel and a paw-shaped catch hold the car whenever you let go. Press the paw down only to lower",
+  "A dial moves on one number for every turn of the crank, like an old hotel lift"
+ ],
+ "warning": "For small, light things only: keys, snacks, tea bags. Never hot drinks, glass, pets or anything over your head. If you hold the paw down and let go of the crank, the car will run down fast. Keep fingers, hair and the cord away from the drum, and keep it out of reach of small children.",
+ "notes": "Nobody has built or load tested this part. Fits one end post with nothing on its outer side: winch and pulley bolt to the front slot, the car slides round the front, outer and back faces. It needs about 6 in of room beside the post. Drawn with 24 in of travel. The drum holds 8 turns side by side, about 40 in. The paw drops by its own weight; check that it clicks at every tooth before each use, and replace it if it wears. Knot the cord under the sleeve and through the hole in the drum. To take the car off, unbolt the pulley and slide it up off the top of the post. Print the frame on its back plate, the sleeve standing up. Print fill: 50 to 100 percent, most for the paw and drum.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/dumbwaiter/dumbwaiter-winch-frame.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 136,
+     "print_in": [
+      1.7,
+      4.49,
+      8.31
+     ],
+     "weight_lb": 0.3,
+     "color": "#2f6f6d"
+    },
+    {
+     "path": "parts/dumbwaiter/dumbwaiter-drum.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 54,
+     "print_in": [
+      2.1,
+      2.6,
+      2.6
+     ],
+     "weight_lb": 0.12,
+     "color": "#f3e9d2",
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -2.39,
+       0
+      ],
+      "from": 0,
+      "to": -1718.873
+     }
+    },
+    {
+     "path": "parts/dumbwaiter/dumbwaiter-paw.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 13,
+     "print_in": [
+      0.94,
+      3.24,
+      0.86
+     ],
+     "weight_lb": 0.03,
+     "color": "#c8452f",
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -4.09,
+       1.38
+      ],
+      "from": 0,
+      "to": 14
+     }
+    },
+    {
+     "path": "parts/dumbwaiter/dumbwaiter-dial-driver.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 12,
+     "print_in": [
+      0.37,
+      1.9,
+      1.9
+     ],
+     "weight_lb": 0.03,
+     "color": "#c8452f",
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -2.39,
+       0
+      ],
+      "from": 0,
+      "to": -1718.873
+     }
+    },
+    {
+     "path": "parts/dumbwaiter/dumbwaiter-dial.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 47,
+     "print_in": [
+      0.38,
+      4.71,
+      4.71
+     ],
+     "weight_lb": 0.1,
+     "color": "#d3a03a",
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -2.39,
+       -2.8
+      ],
+      "from": 0,
+      "to": 150.0
+     }
+    },
+    {
+     "path": "parts/dumbwaiter/dumbwaiter-crank.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 13,
+     "print_in": [
+      0.32,
+      1.0,
+      3.24
+     ],
+     "weight_lb": 0.03,
+     "color": "#d3a03a",
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -2.39,
+       0
+      ],
+      "from": 0,
+      "to": -1718.873
+     }
+    },
+    {
+     "path": "parts/dumbwaiter/dumbwaiter-knob.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 5,
+     "print_in": [
+      1.33,
+      0.72,
+      0.72
+     ],
+     "weight_lb": 0.01,
+     "color": "#c8452f",
+     "moves": {
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "about": [
+       0,
+       -2.39,
+       0
+      ],
+      "from": 0,
+      "to": -1718.873
+     }
+    },
+    {
+     "path": "parts/dumbwaiter/dumbwaiter-pulley.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 8,
+     "print_in": [
+      0.34,
+      1.42,
+      1.42
+     ],
+     "weight_lb": 0.02,
+     "color": "#f3e9d2"
+    },
+    {
+     "path": "parts/dumbwaiter/dumbwaiter-pulley-bracket.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 19,
+     "print_in": [
+      1.02,
+      1.39,
+      3.32
+     ],
+     "weight_lb": 0.04,
+     "color": "#2f6f6d"
+    },
+    {
+     "path": "parts/dumbwaiter/dumbwaiter-sleeve.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 73,
+     "print_in": [
+      1.3,
+      1.82,
+      4.6
+     ],
+     "weight_lb": 0.16,
+     "color": "#2f6f6d",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       24.0
+      ]
+     }
+    },
+    {
+     "path": "parts/dumbwaiter/dumbwaiter-car.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "grams": 154,
+     "print_in": [
+      5.07,
+      5.29,
+      4.15
+     ],
+     "weight_lb": 0.34,
+     "color": "#f3e9d2",
+     "moves": {
+      "slide": [
+       0,
+       0,
+       24.0
+      ]
+     }
+    },
+    {
+     "path": "parts/dumbwaiter/dumbwaiter-cord.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#ffffff"
+    }
+   ],
+   "size_in": [
+    6.5,
+    6.99,
+    41.71
+   ],
+   "front_from_wall_in": 7.34,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4",
+     "qty": 6
+    },
+    {
+     "id": "bolt-1/4-20x3",
+     "qty": 1,
+     "bought_as": "1/4-20 x 3 in button head bolt with nylon lock nut"
+    },
+    {
+     "id": "bolt-1/4-20x1-1/4",
+     "qty": 1
+    },
+    {
+     "id": "bolt-1/4-20x3/4-flat",
+     "qty": 1,
+     "bought_as": "1/4-20 x 3/4 in flat head bolt with thin nylon lock nut"
+    },
+    {
+     "id": "bolt-m4x50",
+     "qty": 1,
+     "bought_as": "M4 x 50 mm bolt with lock nut"
+    },
+    {
+     "id": "bolt-10-24x2",
+     "qty": 1,
+     "bought_as": "10-24 x 2 in button head screw with lock nut"
+    },
+    {
+     "id": "screw-m4x12",
+     "qty": 4,
+     "bought_as": "M4 x 12 mm self-tapping screw for plastic"
+    },
+    {
+     "id": "cord-braided-2mm-per-ft",
+     "qty": 8,
+     "bought_as": "2 mm braided nylon or polyester cord"
+    }
+   ],
+   "check": {
+    "valid": true,
+    "positions_tested": [
+     "bottom, paw in",
+     "paw lifted",
+     "crank at 110",
+     "crank at 129",
+     "crank at 140",
+     "crank at 160",
+     "crank at 180",
+     "crank at 205",
+     "crank at 231",
+     "crank at 250",
+     "half way",
+     "top"
+    ],
+    "worst_overlap_in3": 0.0,
+    "prints_fit_bed": true,
+    "failed": [],
+    "ok": true,
+    "ratchet_teeth": 16,
+    "most_the_car_can_drop_before_it_catches_in": 0.314,
+    "paw_stops_the_drum": true,
+    "slack_deg": 0.0,
+    "lift_per_turn_in": 5.027,
+    "turns_for_this_travel": 4.775,
+    "dial_gear_centres_in": 2.8,
+    "dial_steps_a_turn": 12,
+    "push_on_knob_for_1_lb": 0.333,
+    "slides_without_jamming": true,
+    "jam_ratio_at_friction_0_3": 0.452,
+    "clear_of_wall_in": 0.35,
+    "furthest_reach_from_wall_in": 7.42
+   }
+  }
+ }
+}

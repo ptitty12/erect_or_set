@@ -1,0 +1,792 @@
+{
+ "slug": "post-toppers",
+ "name": "Post toppers",
+ "group": "entry",
+ "line": "Finials for the top of a post: a rocket, a smiling cactus, a lighthouse, a chess knight or a flying saucer.",
+ "tag": "Every post needs a hat.",
+ "groma": null,
+ "original": true,
+ "fit": "one-post",
+ "also_fits": [],
+ "material": "Printed PLA and PETG",
+ "process": "3D printed in colors, glued or pushed together",
+ "changes": [
+  "Our own design, not a Groma part."
+ ],
+ "warning": "Small parts. Not for young children. The figures are loose on their keys, so keep them where nothing will knock them onto someone below.",
+ "notes": "Nothing here has been built or load tested. The black base drops three legs into the slots of a cut post end and one bolt holds it to the back slot. Turn it so the bolt faces any free slot. The figure stands on a loose square key, so you can lift it off and swap it for another. The slot shape in our drawings is approximate. Print one base and try it on a real offcut first; sand the legs if they are tight. The legs need the top 1 in of three slots empty. Print the base upside down. The knight is two flat halves, one black and one white. Print the lamp room in glow-in-the-dark plastic. The saucer dome has four open windows so you can see the pilot. Print the dome with supports inside, and the beam and stem slowly. Plastic share: 30 to 50% for big pieces, up to solid for small ones.",
+ "sizes": {
+  "rocket": {
+   "files": [
+    {
+     "path": "parts/post-toppers/post-toppers-base.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#30343a",
+     "grams": 15.9,
+     "print_in": [
+      1.73,
+      1.73,
+      1.34
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-key.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#30343a",
+     "grams": 3.1,
+     "print_in": [
+      0.47,
+      0.47,
+      0.86
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-rocket-smoke.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#dfe3e6",
+     "grams": 7.8,
+     "print_in": [
+      1.72,
+      1.72,
+      1.57
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-rocket-flame.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#f28c28",
+     "grams": 1.0,
+     "print_in": [
+      0.68,
+      0.6,
+      0.5
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-rocket-body.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#f5f1e6",
+     "grams": 16.0,
+     "print_in": [
+      1.29,
+      1.28,
+      2.64
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-rocket-fins.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#d23b2f",
+     "grams": 7.6,
+     "print_in": [
+      1.6,
+      1.6,
+      1.33
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-rocket-nose.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#d23b2f",
+     "grams": 2.6,
+     "print_in": [
+      0.83,
+      0.83,
+      1.48
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-rocket-window.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#2f8fc4",
+     "grams": 1.7,
+     "print_in": [
+      0.76,
+      0.29,
+      0.76
+     ]
+    }
+   ],
+   "size_in": [
+    1.73,
+    1.73,
+    6.32
+   ],
+   "front_from_wall_in": 2.07,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 1
+    },
+    {
+     "id": "glue-ca",
+     "qty": 1,
+     "bought_as": "Super glue, a few drops"
+    }
+   ],
+   "check": {
+    "pieces": 8,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "grams_total": 55.7,
+    "height_above_post_in": 5.3,
+    "leg_mm": 5.9,
+    "slot_opening_mm": 6.5,
+    "key_clearance_mm": 0.4,
+    "bolt_into_slot_in": 0.31,
+    "bolt_reaches_slot": true,
+    "ok": true
+   }
+  },
+  "cactus": {
+   "files": [
+    {
+     "path": "parts/post-toppers/post-toppers-base.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#30343a",
+     "grams": 15.9,
+     "print_in": [
+      1.73,
+      1.73,
+      1.34
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-key.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#30343a",
+     "grams": 3.1,
+     "print_in": [
+      0.47,
+      0.47,
+      0.86
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-cactus-pot.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#c96f45",
+     "grams": 14.4,
+     "print_in": [
+      1.81,
+      1.81,
+      1.38
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-cactus-plant.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#4e9a57",
+     "grams": 18.4,
+     "print_in": [
+      2.4,
+      1.11,
+      3.21
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-cactus-flower.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#ef6fa2",
+     "grams": 1.3,
+     "print_in": [
+      0.8,
+      0.73,
+      0.37
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-cactus-flower-middle.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#f7cf3d",
+     "grams": 0.1,
+     "print_in": [
+      0.24,
+      0.24,
+      0.13
+     ]
+    }
+   ],
+   "size_in": [
+    2.4,
+    1.81,
+    5.56
+   ],
+   "front_from_wall_in": 2.11,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 1
+    },
+    {
+     "id": "glue-ca",
+     "qty": 1,
+     "bought_as": "Super glue, a few drops"
+    }
+   ],
+   "check": {
+    "pieces": 6,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "grams_total": 53.2,
+    "height_above_post_in": 4.53,
+    "leg_mm": 5.9,
+    "slot_opening_mm": 6.5,
+    "key_clearance_mm": 0.4,
+    "bolt_into_slot_in": 0.31,
+    "bolt_reaches_slot": true,
+    "ok": true
+   }
+  },
+  "lighthouse": {
+   "files": [
+    {
+     "path": "parts/post-toppers/post-toppers-base.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#30343a",
+     "grams": 15.9,
+     "print_in": [
+      1.73,
+      1.73,
+      1.34
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-key.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#30343a",
+     "grams": 3.1,
+     "print_in": [
+      0.47,
+      0.47,
+      0.86
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-lighthouse-rock.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#6c7178",
+     "grams": 10.7,
+     "print_in": [
+      1.69,
+      1.61,
+      3.86
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-lighthouse-band-1.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#f7f4ec",
+     "grams": 7.0,
+     "print_in": [
+      1.21,
+      1.2,
+      0.7
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-lighthouse-band-2.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#d23b2f",
+     "grams": 5.9,
+     "print_in": [
+      1.12,
+      1.12,
+      0.7
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-lighthouse-band-3.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#f7f4ec",
+     "grams": 4.7,
+     "print_in": [
+      1.03,
+      1.03,
+      0.7
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-lighthouse-band-4.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#d23b2f",
+     "grams": 3.8,
+     "print_in": [
+      0.94,
+      0.94,
+      0.7
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-lighthouse-gallery.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#30343a",
+     "grams": 4.2,
+     "print_in": [
+      1.3,
+      1.3,
+      0.54
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-lighthouse-lamp-room.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#ffe27a",
+     "grams": 3.2,
+     "print_in": [
+      0.83,
+      0.83,
+      0.67
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-lighthouse-roof.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#d23b2f",
+     "grams": 1.6,
+     "print_in": [
+      1.02,
+      1.02,
+      0.73
+     ]
+    }
+   ],
+   "size_in": [
+    1.73,
+    1.73,
+    6.37
+   ],
+   "front_from_wall_in": 2.07,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 1
+    },
+    {
+     "id": "glue-ca",
+     "qty": 1,
+     "bought_as": "Super glue, a few drops"
+    }
+   ],
+   "check": {
+    "pieces": 10,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "grams_total": 60.1,
+    "height_above_post_in": 5.34,
+    "leg_mm": 5.9,
+    "slot_opening_mm": 6.5,
+    "key_clearance_mm": 0.4,
+    "bolt_into_slot_in": 0.31,
+    "bolt_reaches_slot": true,
+    "ok": true
+   }
+  },
+  "knight": {
+   "files": [
+    {
+     "path": "parts/post-toppers/post-toppers-base.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#30343a",
+     "grams": 15.9,
+     "print_in": [
+      1.73,
+      1.73,
+      1.34
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-key.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#30343a",
+     "grams": 3.1,
+     "print_in": [
+      0.47,
+      0.47,
+      0.86
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-knight-base.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#23262b",
+     "grams": 12.2,
+     "print_in": [
+      1.69,
+      1.69,
+      1.02
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-knight-half-black.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#23262b",
+     "grams": 10.4,
+     "print_in": [
+      1.77,
+      0.45,
+      3.07
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-knight-half-white.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#f5f1e6",
+     "grams": 10.4,
+     "print_in": [
+      1.77,
+      0.45,
+      3.07
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-knight-pin.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#8a8f96",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0.2362204724409449,
+       0,
+       0.8661417322834646
+      ]
+     ],
+     "grams": 0.1,
+     "print_in": [
+      0.16,
+      0.3,
+      0.16
+     ]
+    }
+   ],
+   "size_in": [
+    1.91,
+    1.73,
+    5.12
+   ],
+   "front_from_wall_in": 2.07,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 1
+    },
+    {
+     "id": "glue-ca",
+     "qty": 1,
+     "bought_as": "Super glue, a few drops"
+    }
+   ],
+   "check": {
+    "pieces": 6,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "grams_total": 52.2,
+    "height_above_post_in": 4.1,
+    "leg_mm": 5.9,
+    "slot_opening_mm": 6.5,
+    "key_clearance_mm": 0.4,
+    "bolt_into_slot_in": 0.31,
+    "bolt_reaches_slot": true,
+    "ok": true
+   }
+  },
+  "ufo": {
+   "files": [
+    {
+     "path": "parts/post-toppers/post-toppers-base.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#30343a",
+     "grams": 15.9,
+     "print_in": [
+      1.73,
+      1.73,
+      1.34
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-key.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#30343a",
+     "grams": 3.1,
+     "print_in": [
+      0.47,
+      0.47,
+      0.86
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-ufo-field.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#6cab4e",
+     "grams": 6.0,
+     "print_in": [
+      1.69,
+      1.69,
+      0.71
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-ufo-beam.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#ffe27a",
+     "grams": 5.1,
+     "print_in": [
+      1.65,
+      1.65,
+      2.32
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-ufo-stem.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#ffe27a",
+     "grams": 0.2,
+     "print_in": [
+      0.12,
+      0.12,
+      1.04
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-ufo-cow.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#f7f4ec",
+     "grams": 0.6,
+     "print_in": [
+      0.74,
+      0.31,
+      0.54
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-ufo-hull-lower.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#9aa3ad",
+     "grams": 10.7,
+     "print_in": [
+      2.76,
+      2.76,
+      0.51
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-ufo-hull-upper.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#c3cad1",
+     "grams": 11.7,
+     "print_in": [
+      2.76,
+      2.76,
+      0.81
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-ufo-light.step",
+     "qty": 8,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#f28c28",
+     "at": [
+      [
+       1.0708661417322836,
+       0.0,
+       0
+      ],
+      [
+       0.7572167105619723,
+       0.7572167105619723,
+       0
+      ],
+      [
+       6.557163963938584e-17,
+       1.0708661417322836,
+       0
+      ],
+      [
+       -0.7572167105619722,
+       0.7572167105619723,
+       0
+      ],
+      [
+       -1.0708661417322836,
+       1.311432792787717e-16,
+       0
+      ],
+      [
+       -0.7572167105619724,
+       -0.7572167105619722,
+       0
+      ],
+      [
+       -1.967149189181575e-16,
+       -1.0708661417322836,
+       0
+      ],
+      [
+       0.7572167105619719,
+       -0.7572167105619724,
+       0
+      ]
+     ],
+     "grams": 0.3,
+     "print_in": [
+      0.23,
+      0.23,
+      0.35
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-ufo-dome.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#bfe3f2",
+     "grams": 1.4,
+     "print_in": [
+      1.11,
+      1.11,
+      0.81
+     ]
+    },
+    {
+     "path": "parts/post-toppers/post-toppers-ufo-alien.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-pla",
+     "color": "#7ccf52",
+     "grams": 2.0,
+     "print_in": [
+      0.6,
+      0.6,
+      0.66
+     ]
+    }
+   ],
+   "size_in": [
+    2.76,
+    2.76,
+    5.68
+   ],
+   "front_from_wall_in": 2.58,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 1
+    },
+    {
+     "id": "glue-ca",
+     "qty": 1,
+     "bought_as": "Super glue, a few drops"
+    }
+   ],
+   "check": {
+    "pieces": 11,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "grams_total": 59.1,
+    "height_above_post_in": 4.65,
+    "leg_mm": 5.9,
+    "slot_opening_mm": 6.5,
+    "key_clearance_mm": 0.4,
+    "bolt_into_slot_in": 0.31,
+    "bolt_reaches_slot": true,
+    "ok": true
+   }
+  }
+ }
+}

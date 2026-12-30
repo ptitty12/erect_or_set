@@ -13,12 +13,12 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import meshes, scene                                            # noqa: E402
+import linkages
 from assembly import assemble, lay_out                                  # noqa: E402
 
 ORDER = ["shelves", "corners", "storage", "desk", "screens", "lights", "rail", "bars", "adapters", "play", "music", "plants-pets", "kinetic", "kitchen", "workshop", "hideaway", "entry"]
 LABEL = {"shelves": "Shelves", "corners": "Corners", "storage": "Storage", "desk": "Desk", "screens": "Screens", "lights": "Lights", "rail": "Rail", "bars": "Bars", "adapters": "Adapters",
          "play": "Play", "music": "Music", "plants-pets": "Plants and pets", "kinetic": "Kinetic", "kitchen": "Kitchen", "workshop": "Workshop", "hideaway": "Hideaway", "entry": "Entry"}
-PACKS = ["wall", "parts", "new", "design", "37", "32", "24", "16", "more"]
 KEYS = ["37", "32", "24", "16", "one"]
 HARDWARE = {
     "bolt-1/4-20x3/8+nut": "1/4-20 x 3/8 in button head bolt, with a T-nut", "bolt-1/4-20x1/2+nut": "1/4-20 x 1/2 in button head bolt, with a T-nut",
@@ -90,6 +90,27 @@ def crop(bits, shapes):
     return [[b[0], a, round(hi[a] - 14 * 25.4 - b[1 + a], 2)] for b in bits]
 
 
+# Some printed parts are saved as one piece to print, "...-print-18", and sets of copies that only show where the rest go
+posed = lambda f: "do-not-print" in f["path"] or f.get("_n") == 0
+
+
+def count(f):
+    m = re.search(r"-print-(\d+)\.\w+$", f["path"])
+    return int(m[1]) if m else f.get("_n") or f.get("qty", 1)
+
+
+def sets(files, one_of):
+    """Where a file shows a whole set in place and another holds the one piece to print: count the piece, leave the set out of the lists."""
+    for f in files:
+        whole = next((v for k, v in one_of.items() if Path(f["path"]).name.startswith(k)), None)
+        g = whole and next((x for x in files if x is not f and Path(x["path"]).name.startswith(whole)), None)
+        if g and f.get("grams") and g.get("grams"):
+            f["_n"], g["_n"] = round(g["grams"] * g.get("qty", 1) / f["grams"]), 0
+
+
+EXTRA = ("grams", "print_in", "length_in", "color", "pieces_in_file")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("groma", type=Path)
@@ -104,6 +125,10 @@ def main():
 
     # ---------- the catalog
     cat = []
+    try:
+        one_of = json.loads((a.parts / "prices.json").read_text("utf-8")).get("counted_in_a_set", {})
+    except (OSError, ValueError):
+        one_of = {}
     for p in sorted((a.parts / "catalog").glob("*.json")):
         if p.name.startswith("_"):
             continue
@@ -114,6 +139,7 @@ def main():
                 raise ValueError("sizes not complete")
             for s in c["sizes"].values():
                 s["files"] = s.get("files") or []
+                sets(s["files"], one_of)
             cat.append(c)
         except Exception as e:                                  # someone may be half way through writing it
             left.append(f"catalog/{p.name}: {e!r}")
@@ -172,6 +198,7 @@ def main():
             s = c["sizes"][key]
             files = [f for f in s.get("files", []) if f["path"] in jobs and f["path"] not in failed]
             if c.get("original") or any("at" in f or "moves" in f for f in files):
+                linkages.paths(c["slug"], [(name(f["path"]), f) for f in files], left)
                 bits = [[m, x, y, z, None] + ([col, mv] if mv else [col] if col else []) for m, x, y, z, col, mv in lay_out([(name(f["path"]), f) for f in files], shapes, left)]
             else:
                 bits = assemble(c["slug"], key, [(name(f["path"]), f.get("qty", 1), f["path"]) for f in files], shapes)
@@ -191,10 +218,11 @@ def main():
                     i.compress_type, i.external_attr = zipfile.ZIP_DEFLATED, 0o644 << 16
                     q.writestr(i, data)
                 for f in files:
-                    put(Path(f["path"]).name, where(f).read_bytes())
+                    if not posed(f) and Path(f["path"]).name not in q.namelist():        # one file may be listed twice, in two places or colors
+                        put(Path(f["path"]).name, where(f).read_bytes())
                 put("LICENSE.txt", licence)
                 put("NOTICE.txt", (NOTICE_NEW if c.get("original") else NOTICE).format(name=c["name"], size="one size" if key == "one" else f"{key} in long" if c["slug"].startswith("hook-strip") else f"for {key} in bays" if key.isdigit() else key.replace("-", " "),
-                    files="\n".join(f"- {Path(f['path']).name}: make {f.get('qty', 1)}" + (" (Groma's file, not changed)" if f.get("source") == "groma" else "") for f in files),
+                    files="\n".join(f"- {Path(f['path']).name}: make {count(f)}" + (" (Groma's file, not changed)" if f.get("source") == "groma" else "") for f in files if not posed(f)),
                     changes="\n".join("- " + x for x in c.get("changes") or ["Nothing."])))
             zips.add(z)
             k = cost_of(costs, c["slug"], key)
@@ -203,7 +231,7 @@ def main():
             ok = (s.get("check") or {}).get("ok")
             w = [f.get("weight_lb") or (f["grams"] / 453.6 if isinstance(f.get("grams"), (int, float)) else None) for f in s["files"]]
             sizes[key] = {"bits": bits, "size": s.get("size_in"), "front": s.get("front_from_wall_in"), "zip": z, "kb": round((models / z).stat().st_size / 1024),
-                "files": [[Path(f["path"]).name, f.get("qty", 1), f.get("source", "ours"), f.get("material"), f.get("blank_in"), f.get("bends"), *([{k: f[k] for k in ("grams", "print_in", "length_in", "color") if f.get(k)}] if any(f.get(k) for k in ("grams", "print_in", "length_in", "color")) else [])] for f in files],
+                "files": [[Path(f["path"]).name, count(f), f.get("source", "ours"), f.get("material"), f.get("blank_in"), f.get("bends"), *([{k: f[k] for k in EXTRA if f.get(k)}] if any(f.get(k) for k in EXTRA) else [])] for f in files if not posed(f)],
                 "rails": (s.get("check") or {}).get("rail_bays"),
                 "lb": round(sum(x * f.get("qty", 1) for x, f in zip(w, s["files"])), 1) if w and all(isinstance(x, (int, float)) for x in w) else None,
                 "hw": [[h.get("qty", 1), h["id"]] for h in s.get("hardware") or [] if h.get("id")], "ok": ok, "cost": k}
@@ -225,27 +253,28 @@ def main():
     first = lambda p: next((k for k in ("one", "32", "48", "24", "37", "16") if k in p["sizes"]), next(iter(p["sizes"])))      # as keyOf in site.js
     for p in parts:
         for b in p["sizes"][first(p)]["bits"]:
-            pack_of.setdefault(b[0], "new" if p.get("original") else "parts")
+            pack_of.setdefault(b[0], "new-" + p["group"] if p.get("original") else "parts")
     for p in parts:
         for k, s in p["sizes"].items():
             for b in s["bits"]:
-                pack_of.setdefault(b[0], k if k in PACKS else "more")
+                pack_of.setdefault(b[0], "more-" + p["group"] if p.get("original") else k if k in ("37", "32", "24", "16") else "more")
     for n in shapes:
         if n.startswith("aux:"):
             pack_of.setdefault(n, "design")
-    packs = {q: [n for n, p in pack_of.items() if p == q] for q in PACKS}
+    packs = {}
+    for n, p in pack_of.items():
+        packs.setdefault(p, []).append(n)
     said = {h["id"]: h["bought_as"] for c in cat for s in c["sizes"].values() for h in s.get("hardware") or [] if h.get("id") and h.get("bought_as")}
     ids = sorted({h[1] for p in parts for s in p["sizes"].values() for h in s["hw"]})
     groups = [g for g in ORDER if any(p["group"] == g for p in parts)]
     groups += sorted({p["group"] for p in parts} - set(groups))
-    dump("parts.json", {"asof": costs.get("asof"), "about": costs.get("about"), "fit": costs.get("fit"), "groups": [[g, LABEL.get(g, str(g).capitalize())] for g in groups], "not_needed": spare, "hardware": {i: said.get(i) or hw_text(i) for i in ids}, "packs": [n for n in PACKS if packs[n]],
+    dump("parts.json", {"asof": costs.get("asof"), "about": costs.get("about"), "fit": costs.get("fit"), "groups": [[g, LABEL.get(g, str(g).capitalize())] for g in groups], "not_needed": spare, "hardware": {i: said.get(i) or hw_text(i) for i in ids}, "packs": list(packs),
         # how big each shape is and which file it is in, so the page can lay everything out before the shapes are there
-        "boxes": {n: [round(v, 1) for v in shapes[n]["lo"] + shapes[n]["hi"]] + [[q for q in PACKS if packs[q]].index(p)] for n, p in pack_of.items()}, "crops": crops, "parts": parts})
-    for n in PACKS:
-        f = a.out / "data" / f"shapes-{n}.json"
-        if packs[n]:
-            dump(f.name, {"shapes": {k: shapes[k] for k in packs[n]}, "crops": [c for c in crops if c[0] in packs[n]]})
-        elif f.exists():
+        "boxes": {n: [round(v, 1) for v in shapes[n]["lo"] + shapes[n]["hi"]] + [list(packs).index(p)] for n, p in pack_of.items()}, "crops": crops, "parts": parts})
+    for n in packs:
+        dump(f"shapes-{n}.json", {"shapes": {k: shapes[k] for k in packs[n]}, "crops": [c for c in crops if c[0] in packs[n]]})
+    for f in (a.out / "data").glob("shapes-*.json"):
+        if f.stem[7:] not in packs:
             f.unlink()
     (a.out / "data/shapes.json").unlink(missing_ok=True)
     dump("fits.json", fits)
