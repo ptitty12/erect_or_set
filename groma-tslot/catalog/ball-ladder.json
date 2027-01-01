@@ -1,0 +1,251 @@
+{
+ "slug": "ball-ladder",
+ "name": "Ball ladder",
+ "group": "gear",
+ "kind": "mount",
+ "line": "Signed and game baseballs climb one post, each in its own cup on a home plate.",
+ "tag": "Every one has a story.",
+ "groma": null,
+ "original": true,
+ "fit": "one-post",
+ "also_fits": [],
+ "material": "Printed PETG",
+ "process": "printed upright, no supports",
+ "changes": [
+  "Our own design, not a Groma part."
+ ],
+ "warning": "A hard knock can still throw a ball out. Small children should not reach for these: a baseball is hard and hurts when it falls.",
+ "notes": "Nothing here has been built or load tested. Each cup is its own piece with two bolts to the front slot, so slide it where you like, add more, or mix them with other parts on the post. One file, printed as many times as you have balls. Sized for a regulation baseball, 9 to 9 1/4 in around, which is 2.86 to 2.94 in across, about 5 1/4 oz. Softballs are too big. Turn the ball so the signature faces out. The ball sits in a round dish with the rim more than half an inch above its lowest point. Take the ball out to reach the bolts, and snug them only: this is plastic under a washer. 60% fill, four walls. Sun fades ink, so keep signed balls out of direct light. The ball in the picture is a stand-in.",
+ "sizes": {
+  "three-balls": {
+   "files": [
+    {
+     "path": "parts/ball-ladder/ball-ladder-cup.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#27496b",
+     "at": [
+      [
+       0,
+       0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       4.4
+      ],
+      [
+       0,
+       0,
+       8.8
+      ]
+     ],
+     "grams": 40.8,
+     "print_in": [
+      2.83,
+      3.25,
+      3.51
+     ]
+    },
+    {
+     "path": "parts/ball-ladder/ball-ladder-ball-stand-in.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "bought",
+     "color": "#f3efe6",
+     "at": [
+      [
+       0,
+       0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       4.4
+      ],
+      [
+       0,
+       0,
+       8.8
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    2.83,
+    3.25,
+    12.31
+   ],
+   "front_from_wall_in": 4.95,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 6
+    },
+    {
+     "id": "washer-1/4",
+     "qty": 6,
+     "bought_as": "1/4 in flat washer, 5/8 in across"
+    }
+   ],
+   "check": {
+    "pieces": 2,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "balls": 3,
+    "spacing_in": 4.4,
+    "pocket_across_in": 2.98,
+    "ball_in": [
+     2.86,
+     2.94
+    ],
+    "opening_at_rim_in": 2.67,
+    "rim_above_ball_bottom_in": 0.82,
+    "side_push_to_roll_out_times_ball_weight": 2.16,
+    "room_above_ball_in": 1.67,
+    "bolt_into_slot_in": 0.32,
+    "ball_weight_oz": 5.25,
+    "ball_lifts_out": true,
+    "room_over_rim": true,
+    "bolts_reach_slot": true,
+    "ok": true
+   }
+  },
+  "six-balls": {
+   "files": [
+    {
+     "path": "parts/ball-ladder/ball-ladder-cup.step",
+     "qty": 6,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#27496b",
+     "at": [
+      [
+       0,
+       0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       4.4
+      ],
+      [
+       0,
+       0,
+       8.8
+      ],
+      [
+       0,
+       0,
+       13.2
+      ],
+      [
+       0,
+       0,
+       17.6
+      ],
+      [
+       0,
+       0,
+       22.0
+      ]
+     ],
+     "grams": 40.8,
+     "print_in": [
+      2.83,
+      3.25,
+      3.51
+     ]
+    },
+    {
+     "path": "parts/ball-ladder/ball-ladder-ball-stand-in.step",
+     "qty": 6,
+     "source": "ours",
+     "material": "bought",
+     "color": "#f3efe6",
+     "at": [
+      [
+       0,
+       0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       4.4
+      ],
+      [
+       0,
+       0,
+       8.8
+      ],
+      [
+       0,
+       0,
+       13.2
+      ],
+      [
+       0,
+       0,
+       17.6
+      ],
+      [
+       0,
+       0,
+       22.0
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    2.83,
+    3.25,
+    25.51
+   ],
+   "front_from_wall_in": 4.95,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 12
+    },
+    {
+     "id": "washer-1/4",
+     "qty": 12,
+     "bought_as": "1/4 in flat washer, 5/8 in across"
+    }
+   ],
+   "check": {
+    "pieces": 2,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "balls": 6,
+    "spacing_in": 4.4,
+    "pocket_across_in": 2.98,
+    "ball_in": [
+     2.86,
+     2.94
+    ],
+    "opening_at_rim_in": 2.67,
+    "rim_above_ball_bottom_in": 0.82,
+    "side_push_to_roll_out_times_ball_weight": 2.16,
+    "room_above_ball_in": 1.67,
+    "bolt_into_slot_in": 0.32,
+    "ball_weight_oz": 5.25,
+    "ball_lifts_out": true,
+    "room_over_rim": true,
+    "bolts_reach_slot": true,
+    "ok": true
+   }
+  }
+ }
+}

@@ -54,7 +54,6 @@ Nothing here is drawn, checked or priced. Rules for building one are in NEW-PART
 - ★ **Weather soldier:** a little figure that comes out with an umbrella, moved by hand or a small bought servo.
 - **Leaving checklist:** keys, wallet, phone. Each has a flag that flips when it is lifted.
 - **Hat orbit:** hats on a slow turning ring.
-- **Sunglasses line-up:** a row of printed noses.
 - **Postcard river:** cards clipped along a wave of wire across a bay.
 
 ## Whole-wall ideas

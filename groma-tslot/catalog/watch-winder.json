@@ -1,0 +1,412 @@
+{
+ "slug": "watch-winder",
+ "name": "Watch winder",
+ "group": "everyday",
+ "kind": "mount",
+ "line": "Two turning cups keep two automatic watches wound, from a 5 V USB supply.",
+ "tag": "Keeps ticking on your days off.",
+ "groma": null,
+ "original": true,
+ "fit": "one-post",
+ "also_fits": [],
+ "material": "5052 aluminum, 0.090 in, with printed cups, cushions and cover",
+ "process": "one laser cut piece, 2 bends, powder coated; the rest printed",
+ "changes": [
+  "Our own design, not a Groma part."
+ ],
+ "warning": "Turning parts: keep hair, cords and small fingers away. Use a 5 V USB supply only, no mains wiring. Keep the boards off the bare metal. Not for hand-wound or quartz watches.",
+ "notes": "Nothing here has been built or load tested. Bolts to the front slot of one post, with both bolts under the shelf where a hex key goes straight in. Each cup sits on a hub, held by three screws reached from inside the cup. The hub is turned by a 28BYJ-48 geared stepper motor and runs on a 30 x 42 x 7 mm ball bearing, so the small motor shaft does not carry the weight. Motor sizes used: body 28 mm wide and 20 mm deep, shaft 5 mm with 3 mm flats and 8 mm long (protosupplies.com). The 35 mm hole spacing and 8 mm shaft offset are the usual figures for this motor; we could not read them off a drawing, so measure yours. Torque is 300 gf cm (maker data sheet). The program parts/watch-winder/watch-winder.ino runs on the ESP32 board: every 30 minutes each head makes 8 turns one way and 8 back, one head after the other, then rests with the motors off. That is 768 turns a day. Change one number for 672 or 864. Most automatics want 650 to 900 a day. This program winds both ways; a watch that winds one way only gets about half, so look yours up and set ONE_WAY if needed. The program has not been run on a real board. To load: squeeze the cushion, slip it through the closed bracelet with the opening at the clasp, and drop it into the cup with the dial facing out. The cups lean back 25 degrees, so gravity holds the cushion in. The bare cushion is 7.1 in around and is meant to squeeze to about 6.3 in; that squeeze is worked out, not tested. For a loose bracelet, wrap it in foam. For a small one, print it smaller. The rest of the parts list goes under the cover: tape the three boards to the shelf and run the USB cable out through the notch. Print each cup on its flat back and each hub on its flange. Put velvet on the cushion and in the slot. Cover the live pins of the boards so they do not touch the metal. Plastic share: collars, hubs and cushions solid, cover 80%, cups 25%.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/watch-winder/watch-winder-frame.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#2b2f36",
+     "blank_in": [
+      8.82,
+      10.88
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.66
+    },
+    {
+     "path": "parts/watch-winder/watch-winder-collar.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2b2f36",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       4.40945,
+       0,
+       0
+      ]
+     ],
+     "grams": 9.9,
+     "print_in": [
+      1.97,
+      1.17,
+      1.93
+     ]
+    },
+    {
+     "path": "parts/watch-winder/watch-winder-bearing-stand-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#c8ccd0",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       4.40945,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "path": "parts/watch-winder/watch-winder-motor-stand-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#9aa3a8",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       4.40945,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "path": "parts/watch-winder/watch-winder-motor-shaft-stand-in.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#c8ccd0",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       4.40945,
+       0,
+       0
+      ]
+     ],
+     "moves": {
+      "axis": [
+       0,
+       -0.906308,
+       0.422618
+      ],
+      "about": [
+       -2.20472,
+       -2.84168,
+       1.9268
+      ],
+      "from": 0,
+      "to": 360
+     }
+    },
+    {
+     "path": "parts/watch-winder/watch-winder-hub.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#2b2f36",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       4.40945,
+       0,
+       0
+      ]
+     ],
+     "grams": 14.0,
+     "print_in": [
+      1.73,
+      1.05,
+      1.62
+     ],
+     "moves": {
+      "axis": [
+       0,
+       -0.906308,
+       0.422618
+      ],
+      "about": [
+       -2.20472,
+       -2.84168,
+       1.9268
+      ],
+      "from": 0,
+      "to": 360
+     }
+    },
+    {
+     "path": "parts/watch-winder/watch-winder-cup.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#efe9dc",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       4.40945,
+       0,
+       0
+      ]
+     ],
+     "grams": 42.2,
+     "print_in": [
+      3.7,
+      3.0,
+      3.99
+     ],
+     "moves": {
+      "axis": [
+       0,
+       -0.906308,
+       0.422618
+      ],
+      "about": [
+       -2.20472,
+       -2.84168,
+       1.9268
+      ],
+      "from": 0,
+      "to": 360
+     }
+    },
+    {
+     "path": "parts/watch-winder/watch-winder-cushion.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#6b5344",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       4.40945,
+       0,
+       0
+      ]
+     ],
+     "grams": 19.4,
+     "print_in": [
+      2.52,
+      2.1,
+      2.01
+     ],
+     "moves": {
+      "axis": [
+       0,
+       -0.906308,
+       0.422618
+      ],
+      "about": [
+       -2.20472,
+       -2.84168,
+       1.9268
+      ],
+      "from": 0,
+      "to": 360
+     }
+    },
+    {
+     "path": "parts/watch-winder/watch-winder-watch.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#b4b9bf",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       4.40945,
+       0,
+       0
+      ]
+     ],
+     "moves": {
+      "axis": [
+       0,
+       -0.906308,
+       0.422618
+      ],
+      "about": [
+       -2.20472,
+       -2.84168,
+       1.9268
+      ],
+      "from": 0,
+      "to": 360
+     }
+    },
+    {
+     "path": "parts/watch-winder/watch-winder-cover.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#efe9dc",
+     "grams": 101.0,
+     "print_in": [
+      8.74,
+      3.81,
+      3.34
+     ]
+    }
+   ],
+   "size_in": [
+    8.82,
+    5.78,
+    7.79
+   ],
+   "front_from_wall_in": 7.48,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 2
+    },
+    {
+     "id": "stepper-28byj-48-5v",
+     "qty": 2,
+     "bought_as": "28BYJ-48 5 V geared stepper motor with ULN2003 driver board"
+    },
+    {
+     "id": "controller-esp32",
+     "qty": 1,
+     "bought_as": "ESP32 development board with USB"
+    },
+    {
+     "id": "usb-supply-5v",
+     "qty": 1,
+     "bought_as": "5 V 2 A USB power supply and cable"
+    },
+    {
+     "id": "bearing-6806",
+     "qty": 2,
+     "bought_as": "6806ZZ thin ball bearing, 30 x 42 x 7 mm"
+    },
+    {
+     "id": "screw-m4x12-flat",
+     "qty": 4,
+     "bought_as": "M4 x 12 mm flat head screw"
+    },
+    {
+     "id": "screw-m3x10-flat",
+     "qty": 6,
+     "bought_as": "M3 x 10 mm flat head screw for plastic"
+    },
+    {
+     "id": "nut-m4-lock",
+     "qty": 4,
+     "bought_as": "M4 nylon lock nut"
+    },
+    {
+     "id": "screw-m3x8-pan",
+     "qty": 2,
+     "bought_as": "M3 x 8 mm pan head screw for plastic"
+    },
+    {
+     "id": "tape-foam-double-sided",
+     "qty": 3,
+     "bought_as": "Double-sided foam tape, about 1 x 2 in"
+    },
+    {
+     "id": "velvet-sheet-adhesive",
+     "qty": 1,
+     "bought_as": "Self-adhesive velvet or felt sheet, about 8 x 12 in, under 1 mm thick"
+    }
+   ],
+   "check": {
+    "pieces": 10,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "positions_tested": 9,
+    "prints_fit_250_mm": true,
+    "watches_held": 2,
+    "tilt_deg": 25,
+    "turning_circle_mm": 94.0,
+    "gap_between_cups_mm": 18.0,
+    "rpm": 8.2,
+    "half_steps_a_turn": 4076,
+    "turns_each_way_every_30_min": 8,
+    "turns_a_day": 768,
+    "choices_turns_a_day": {
+     "7_each_way": 672,
+     "8_each_way": 768,
+     "9_each_way": 864
+    },
+    "run_seconds_each_half_hour": 117,
+    "percent_of_day_running": 6.5,
+    "pull_of_gravity_kept_at_this_tilt": 0.91,
+    "torque_needed_mNm": 21.3,
+    "motor_torque_mNm": 29.4,
+    "torque_margin": 1.4,
+    "torque_assumes": "200 g watch, 12 mm off centre",
+    "shaft_grip_mm": 3.5,
+    "cushion_around_in": 7.17,
+    "cushion_squeezed_in": 6.31,
+    "clasp_room_mm": 10,
+    "load_lb": 2.8,
+    "root": {
+     "stress_psi": 3433,
+     "share_of_yield": 0.12
+    },
+    "root_with_10_lb_tug": {
+     "stress_psi": 12347,
+     "share_of_yield": 0.44
+    },
+    "top_bolt_pull_lb": 5.8,
+    "electronics_overlap_mm3": 0,
+    "bolts_reach_slot": true,
+    "key_path_clear": true,
+    "electronics_fit": true,
+    "watch_lifts_out": true,
+    "turns_in_range": true,
+    "torque_ok": true,
+    "ok": true
+   }
+  }
+ }
+}

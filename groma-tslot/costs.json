@@ -317,6 +317,317 @@
     }
    }
   },
+  "ball-ladder": {
+   "three-balls": {
+    "made": {
+     "1": 3.1,
+     "2": 3.1,
+     "10": 3.1
+    },
+    "hardware": 2.34,
+    "bought": 0.0,
+    "each": {
+     "1": 5.44,
+     "2": 5.44,
+     "10": 5.44
+    },
+    "low": 4.15,
+    "high": 10.2,
+    "confidence": "listed",
+    "lines": [
+     {
+      "what": "ball-ladder-cup",
+      "qty": 3,
+      "each": 1.03,
+      "source": "40.8 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 6,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4",
+      "qty": 6,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ],
+    "printed": {
+     "grams": 122.4,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    }
+   },
+   "six-balls": {
+    "made": {
+     "1": 6.19,
+     "2": 6.19,
+     "10": 6.19
+    },
+    "hardware": 4.68,
+    "bought": 0.0,
+    "each": {
+     "1": 10.87,
+     "2": 10.87,
+     "10": 10.87
+    },
+    "low": 8.31,
+    "high": 20.4,
+    "confidence": "listed",
+    "lines": [
+     {
+      "what": "ball-ladder-cup",
+      "qty": 6,
+      "each": 1.03,
+      "source": "40.8 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 12,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4",
+      "qty": 12,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ],
+    "printed": {
+     "grams": 244.8,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    }
+   }
+  },
+  "bat-rack": {
+   "one-bat": {
+    "made": {
+     "1": 76.6,
+     "2": 60.21,
+     "10": 50.56
+    },
+    "hardware": 5.24,
+    "bought": 0.6,
+    "each": {
+     "1": 82.44,
+     "2": 66.05,
+     "10": 56.4
+    },
+    "low": 52.41,
+    "high": 136.85,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "bat-rack-knob-plate",
+      "qty": 1,
+      "each": 22.53,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bat-rack-knob-cup",
+      "qty": 1,
+      "each": 0.34,
+      "source": "13.5 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "bat-rack-barrel-rest",
+      "qty": 1,
+      "each": 23.73,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Powder coat",
+      "qty": 1,
+      "each": 30,
+      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/8+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "confidence": "listed"
+     },
+     {
+      "what": "screw-m4x10-button",
+      "qty": 3,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "edge-trim-1/8",
+      "qty": 1,
+      "each": 4,
+      "source": "No listing found, a guess: 3 ft of rubber trim",
+      "confidence": "guess"
+     }
+    ],
+    "weak": true,
+    "printed": {
+     "grams": 13.5,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    }
+   },
+   "32": {
+    "made": {
+     "1": 200.25,
+     "2": 149.54,
+     "10": 124.41
+    },
+    "hardware": 22.48,
+    "bought": 4.2,
+    "each": {
+     "1": 226.93,
+     "2": 176.22,
+     "10": 151.09
+    },
+    "low": 145.26,
+    "high": 368.13,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "bat-rack-knob-shelf-32-in",
+      "qty": 1,
+      "each": 70.08,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bat-rack-knob-cup-row",
+      "qty": 7,
+      "each": 0.34,
+      "source": "13.5 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "bat-rack-barrel-comb-32-in",
+      "qty": 1,
+      "each": 68.15,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Powder coat",
+      "qty": 1,
+      "each": 59.63,
+      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/8+nut",
+      "qty": 8,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "confidence": "listed"
+     },
+     {
+      "what": "screw-m4x10-button",
+      "qty": 21,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "edge-trim-1/8",
+      "qty": 5,
+      "each": 4,
+      "source": "No listing found, a guess: 3 ft of rubber trim",
+      "confidence": "guess"
+     }
+    ],
+    "weak": true,
+    "printed": {
+     "grams": 94.5,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    }
+   },
+   "37": {
+    "made": {
+     "1": 219.11,
+     "2": 164.43,
+     "10": 137.76
+    },
+    "hardware": 26.48,
+    "bought": 4.8,
+    "each": {
+     "1": 250.39,
+     "2": 195.71,
+     "10": 169.04
+    },
+    "low": 160.13,
+    "high": 408.58,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "bat-rack-knob-shelf-37-in",
+      "qty": 1,
+      "each": 75.5,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bat-rack-knob-cup-row",
+      "qty": 8,
+      "each": 0.34,
+      "source": "13.5 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "bat-rack-barrel-comb-37-in",
+      "qty": 1,
+      "each": 73.32,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Powder coat",
+      "qty": 1,
+      "each": 67.57,
+      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/8+nut",
+      "qty": 8,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "confidence": "listed"
+     },
+     {
+      "what": "screw-m4x10-button",
+      "qty": 24,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "edge-trim-1/8",
+      "qty": 6,
+      "each": 4,
+      "source": "No listing found, a guess: 3 ft of rubber trim",
+      "confidence": "guess"
+     }
+    ],
+    "weak": true,
+    "printed": {
+     "grams": 108.0,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    }
+   }
+  },
   "bay-bridge": {
    "37": {
     "made": {
@@ -598,6 +909,256 @@
       "confidence": "estimate"
      }
     ]
+   }
+  },
+  "bottle-bunk": {
+   "32-small": {
+    "made": {
+     "1": 323.03,
+     "2": 239.74,
+     "10": 198.85
+    },
+    "hardware": 7.64,
+    "bought": 0.0,
+    "each": {
+     "1": 330.67,
+     "2": 247.38,
+     "10": 206.49
+    },
+    "low": 210.4,
+    "high": 511.55,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "bottle-bunk-tray-32-small",
+      "qty": 1,
+      "each": 138.95,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bottle-bunk-gate-32-small",
+      "qty": 1,
+      "each": 93.27,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Powder coat",
+      "qty": 1,
+      "each": 90.81,
+      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x5/8+nut",
+      "qty": 4,
+      "each": 0.33,
+      "source": "the 1/2 in price plus 2 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "mat-non-slip",
+      "qty": 1,
+      "each": 6,
+      "source": "No listing found, a guess: one mat, cut down",
+      "confidence": "guess"
+     }
+    ],
+    "weak": true
+   },
+   "32-large": {
+    "made": {
+     "1": 351.88,
+     "2": 263.68,
+     "10": 221.58
+    },
+    "hardware": 7.64,
+    "bought": 0.0,
+    "each": {
+     "1": 359.52,
+     "2": 271.32,
+     "10": 229.22
+    },
+    "low": 228.28,
+    "high": 561.77,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "bottle-bunk-tray-32-large",
+      "qty": 1,
+      "each": 139.07,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bottle-bunk-gate-32-large",
+      "qty": 1,
+      "each": 104.66,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Powder coat",
+      "qty": 1,
+      "each": 108.16,
+      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x5/8+nut",
+      "qty": 4,
+      "each": 0.33,
+      "source": "the 1/2 in price plus 2 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "mat-non-slip",
+      "qty": 1,
+      "each": 6,
+      "source": "No listing found, a guess: one mat, cut down",
+      "confidence": "guess"
+     }
+    ],
+    "weak": true
+   },
+   "37-small": {
+    "made": {
+     "1": 358.17,
+     "2": 266.71,
+     "10": 222.3
+    },
+    "hardware": 7.64,
+    "bought": 0.0,
+    "each": {
+     "1": 365.81,
+     "2": 274.35,
+     "10": 229.94
+    },
+    "low": 232.61,
+    "high": 567.15,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "bottle-bunk-tray-37-small",
+      "qty": 1,
+      "each": 153.37,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bottle-bunk-gate-37-small",
+      "qty": 1,
+      "each": 101.44,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Powder coat",
+      "qty": 1,
+      "each": 103.37,
+      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x5/8+nut",
+      "qty": 4,
+      "each": 0.33,
+      "source": "the 1/2 in price plus 2 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "mat-non-slip",
+      "qty": 1,
+      "each": 6,
+      "source": "No listing found, a guess: one mat, cut down",
+      "confidence": "guess"
+     }
+    ],
+    "weak": true
+   },
+   "37-large": {
+    "made": {
+     "1": 391.5,
+     "2": 294.16,
+     "10": 248.18
+    },
+    "hardware": 7.64,
+    "bought": 0.0,
+    "each": {
+     "1": 399.14,
+     "2": 301.8,
+     "10": 255.82
+    },
+    "low": 253.31,
+    "high": 624.67,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "bottle-bunk-tray-37-large",
+      "qty": 1,
+      "each": 154.76,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bottle-bunk-gate-37-large",
+      "qty": 1,
+      "each": 114.1,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Powder coat",
+      "qty": 1,
+      "each": 122.64,
+      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x5/8+nut",
+      "qty": 4,
+      "each": 0.33,
+      "source": "the 1/2 in price plus 2 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "mat-non-slip",
+      "qty": 1,
+      "each": 6,
+      "source": "No listing found, a guess: one mat, cut down",
+      "confidence": "guess"
+     }
+    ],
+    "weak": true
    }
   },
   "bottle-cascade": {
@@ -1761,6 +2322,217 @@
     }
    }
   },
+  "candle-holder": {
+   "jar": {
+    "made": {
+     "1": 104.67,
+     "2": 75.48,
+     "10": 47.24
+    },
+    "hardware": 1.5,
+    "bought": 8.09,
+    "each": {
+     "1": 114.26,
+     "2": 85.07,
+     "10": 56.83
+    },
+    "low": 74.72,
+    "high": 145.61,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "candle-holder-arm",
+      "qty": 1,
+      "each": 62.06,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "candle-holder-ring-jar",
+      "qty": 1,
+      "each": 35.66,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 6.95,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 2,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x1/2-button",
+      "qty": 2,
+      "each": 0.44,
+      "source": "Zoro, stainless 1/4-20 x 3/4 in button head screw, $43.99 for 100",
+      "confidence": "estimate",
+      "link": "https://www.zoro.com/i/G406340370/"
+     },
+     {
+      "what": "locknut-1/4-20-all-metal",
+      "qty": 2,
+      "each": 0.3,
+      "source": "No listing found, a guess: one all-metal 1/4-20 lock nut",
+      "confidence": "guess"
+     },
+     {
+      "what": "cake-pan-6x2-round",
+      "qty": 1,
+      "each": 7.49,
+      "source": "WebstaurantStore, Fat Daddio's PRD-62 6 x 2 in round anodized aluminum pan, $7.49 each",
+      "confidence": "listed",
+      "link": "https://www.webstaurantstore.com/fat-daddios-prd-62-proseries-6-x-2-round-anodized-aluminum-straight-sided-cake-deep-dish-pizza-pan/627PRD62.html"
+     }
+    ]
+   },
+   "pillar": {
+    "made": {
+     "1": 106.56,
+     "2": 76.98,
+     "10": 48.29
+    },
+    "hardware": 1.5,
+    "bought": 21.09,
+    "each": {
+     "1": 129.15,
+     "2": 99.57,
+     "10": 70.88
+    },
+    "low": 84.38,
+    "high": 172.79,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "candle-holder-arm",
+      "qty": 1,
+      "each": 62.06,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "candle-holder-ring-pillar",
+      "qty": 1,
+      "each": 37.56,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Zinc plating",
+      "qty": 1,
+      "each": 6.95,
+      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 2,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x1/2-button",
+      "qty": 2,
+      "each": 0.44,
+      "source": "Zoro, stainless 1/4-20 x 3/4 in button head screw, $43.99 for 100",
+      "confidence": "estimate",
+      "link": "https://www.zoro.com/i/G406340370/"
+     },
+     {
+      "what": "locknut-1/4-20-all-metal",
+      "qty": 2,
+      "each": 0.3,
+      "source": "No listing found, a guess: one all-metal 1/4-20 lock nut",
+      "confidence": "guess"
+     },
+     {
+      "what": "cake-pan-6x2-round",
+      "qty": 1,
+      "each": 7.49,
+      "source": "WebstaurantStore, Fat Daddio's PRD-62 6 x 2 in round anodized aluminum pan, $7.49 each",
+      "confidence": "listed",
+      "link": "https://www.webstaurantstore.com/fat-daddios-prd-62-proseries-6-x-2-round-anodized-aluminum-straight-sided-cake-deep-dish-pizza-pan/627PRD62.html"
+     },
+     {
+      "what": "glass-hurricane-5x8-open",
+      "qty": 1,
+      "each": 13,
+      "source": "No price found, a guess: At Home sells a 5 x 8 in open-ended glass hurricane, but its page showed no price",
+      "confidence": "guess",
+      "link": "https://www.athome.com/clear-glass-open-ended-hurricane-8/124368022.html"
+     }
+    ]
+   }
+  },
+  "cap-ladder": {
+   "one": {
+    "made": {
+     "1": 163.62,
+     "2": 152.67,
+     "10": 152.67
+    },
+    "hardware": 4.3,
+    "bought": 0.0,
+    "each": {
+     "1": 167.92,
+     "2": 156.97,
+     "10": 156.97
+    },
+    "low": 123.34,
+    "high": 267.16,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "cap-ladder-shelf",
+      "qty": 5,
+      "each": 16.97,
+      "source": "Model from SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cap-ladder-ring",
+      "qty": 5,
+      "each": 0.75,
+      "source": "29.7 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "Powder coat",
+      "qty": 1,
+      "each": 75,
+      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/8+nut",
+      "qty": 10,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "confidence": "listed"
+     },
+     {
+      "what": "screw-m3x10-pan",
+      "qty": 20,
+      "each": 0.06,
+      "source": "Zoro, stainless M3 x 8 mm button screw, $6.15 for 100",
+      "confidence": "estimate",
+      "link": "https://www.zoro.com/i/G614475246/"
+     }
+    ],
+    "printed": {
+     "grams": 148.5,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    }
+   }
+  },
   "cassette-ladder": {
    "one": {
     "made": {
@@ -2663,6 +3435,66 @@
      }
     ],
     "weak": true
+   }
+  },
+  "controller-dock": {
+   "one": {
+    "made": {
+     "1": 3.49,
+     "2": 3.49,
+     "10": 3.49
+    },
+    "hardware": 2.46,
+    "bought": 12.0,
+    "each": {
+     "1": 17.95,
+     "2": 17.95,
+     "10": 17.95
+    },
+    "low": 11.84,
+    "high": 35.54,
+    "confidence": "guess",
+    "lines": [
+     {
+      "what": "controller-dock-cradle",
+      "qty": 2,
+      "each": 1.24,
+      "source": "48.9 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "controller-dock-headset-hook",
+      "qty": 1,
+      "each": 1.02,
+      "source": "40.3 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x5/8+nut",
+      "qty": 6,
+      "each": 0.33,
+      "source": "the 1/2 in price plus 2 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 6,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "charging-cable-usb-c",
+      "qty": 2,
+      "each": 6,
+      "source": "No listing checked, a guess: one thin 6 ft USB-C charging cable",
+      "confidence": "guess"
+     }
+    ],
+    "printed": {
+     "grams": 138.1,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    }
    }
   },
   "cookbook-easel": {
@@ -3709,6 +4541,130 @@
       "each": 0.08,
       "source": "guess",
       "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "dram-rail": {
+   "32": {
+    "made": {
+     "1": 231.35,
+     "2": 174.24,
+     "10": 143.74
+    },
+    "hardware": 5.56,
+    "bought": 0.0,
+    "each": {
+     "1": 236.91,
+     "2": 179.8,
+     "10": 149.3
+    },
+    "low": 180.04,
+    "high": 347.78,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "dram-rail-tray-32-in",
+      "qty": 1,
+      "each": 78.15,
+      "source": "Model from SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "dram-rail-gate-32-in",
+      "qty": 1,
+      "each": 71.07,
+      "source": "Model from SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Powder coat",
+      "qty": 1,
+      "each": 82.14,
+      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cork-sheet",
+      "qty": 1,
+      "each": 4,
+      "source": "No listing found, a guess: one small self-stick sheet",
+      "confidence": "guess"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 254.57,
+     "2": 192.77,
+     "10": 160.14
+    },
+    "hardware": 5.56,
+    "bought": 0.0,
+    "each": {
+     "1": 260.13,
+     "2": 198.33,
+     "10": 165.7
+    },
+    "low": 196.81,
+    "high": 384.54,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "dram-rail-tray-37-in",
+      "qty": 1,
+      "each": 84.02,
+      "source": "Model from SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "dram-rail-gate-37-in",
+      "qty": 1,
+      "each": 76.57,
+      "source": "Model from SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Powder coat",
+      "qty": 1,
+      "each": 93.98,
+      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "cork-sheet",
+      "qty": 1,
+      "each": 4,
+      "source": "No listing found, a guess: one small self-stick sheet",
+      "confidence": "guess"
      }
     ]
    }
@@ -5837,6 +6793,143 @@
       "link": "https://bulbrite.com/products/776897"
      }
     ]
+   }
+  },
+  "golf-hook": {
+   "bag": {
+    "made": {
+     "1": 100.44,
+     "2": 77.44,
+     "10": 56.28
+    },
+    "hardware": 1.24,
+    "bought": 3.0,
+    "each": {
+     "1": 104.68,
+     "2": 81.68,
+     "10": 60.52
+    },
+    "low": 60.51,
+    "high": 162.16,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "golf-hook-hook",
+      "qty": 1,
+      "each": 30.93,
+      "source": "Model from OSH Cut and SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "golf-hook-saddle",
+      "qty": 1,
+      "each": 0.6,
+      "source": "23.8 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "golf-hook-rest",
+      "qty": 1,
+      "each": 37.3,
+      "source": "Model from OSH Cut and SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "golf-hook-rest-pad",
+      "qty": 1,
+      "each": 1.61,
+      "source": "63.5 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "Powder coat",
+      "qty": 1,
+      "each": 30,
+      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 2,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x3/8+nut",
+      "qty": 2,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "confidence": "listed"
+     },
+     {
+      "what": "screw-m4x10-button",
+      "qty": 5,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "foam-neoprene-1/8x1-1/4x9",
+      "qty": 1,
+      "each": 2,
+      "source": "No listing found, a guess: 9 in off a roll of sticky-back neoprene strip. The high figure is a whole roll",
+      "confidence": "guess"
+     }
+    ],
+    "weak": true,
+    "printed": {
+     "grams": 87.3,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    }
+   },
+   "loose-clubs": {
+    "made": {
+     "1": 51.72,
+     "2": 39.7,
+     "10": 34.36
+    },
+    "hardware": 8.62,
+    "bought": 0.0,
+    "each": {
+     "1": 60.34,
+     "2": 48.32,
+     "10": 42.98
+    },
+    "low": 38.63,
+    "high": 99.63,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "golf-hook-club-rack",
+      "qty": 1,
+      "each": 36.72,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Powder coat",
+      "qty": 1,
+      "each": 15,
+      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/8+nut",
+      "qty": 2,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "confidence": "listed"
+     },
+     {
+      "what": "edge-trim-1/8",
+      "qty": 2,
+      "each": 4,
+      "source": "No listing found, a guess: 3 ft of rubber trim",
+      "confidence": "guess"
+     }
+    ],
+    "weak": true
    }
   },
   "gridfinity-shelf": {
@@ -9186,6 +10279,63 @@
     }
    }
   },
+  "mat-cradle": {
+   "one": {
+    "made": {
+     "1": 118.86,
+     "2": 109.9,
+     "10": 98.05
+    },
+    "hardware": 9.56,
+    "bought": 0.0,
+    "each": {
+     "1": 128.42,
+     "2": 119.46,
+     "10": 107.61
+    },
+    "low": 81.66,
+    "high": 209.96,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "mat-cradle-cradle",
+      "qty": 2,
+      "each": 38.21,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Powder coat",
+      "qty": 1,
+      "each": 42.44,
+      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "edge-trim-1/8",
+      "qty": 2,
+      "each": 4,
+      "source": "No listing found, a guess: 3 ft of rubber trim",
+      "confidence": "guess"
+     }
+    ],
+    "weak": true
+   }
+  },
   "mini-hoop": {
    "one": {
     "made": {
@@ -12511,6 +13661,168 @@
     ]
    }
   },
+  "remote-dock": {
+   "one": {
+    "made": {
+     "1": 4.77,
+     "2": 4.77,
+     "10": 4.77
+    },
+    "hardware": 0.82,
+    "bought": 0.0,
+    "each": {
+     "1": 5.59,
+     "2": 5.59,
+     "10": 5.59
+    },
+    "low": 3.87,
+    "high": 8.89,
+    "confidence": "listed",
+    "lines": [
+     {
+      "what": "remote-dock-tray",
+      "qty": 1,
+      "each": 4.77,
+      "source": "188.6 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x5/8+nut",
+      "qty": 2,
+      "each": 0.33,
+      "source": "the 1/2 in price plus 2 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 2,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     }
+    ],
+    "printed": {
+     "grams": 188.6,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    }
+   },
+   "32": {
+    "made": {
+     "1": 13.33,
+     "2": 13.33,
+     "10": 13.33
+    },
+    "hardware": 12.5,
+    "bought": 0.0,
+    "each": {
+     "1": 25.83,
+     "2": 25.83,
+     "10": 25.83
+    },
+    "low": 22.09,
+    "high": 53.8,
+    "confidence": "listed",
+    "lines": [
+     {
+      "what": "remote-dock-bar-32-in",
+      "qty": 1,
+      "each": 8.56,
+      "source": "31 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "remote-dock-tray-on-bar",
+      "qty": 1,
+      "each": 4.77,
+      "source": "188.6 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x5/8+nut",
+      "qty": 2,
+      "each": 0.33,
+      "source": "the 1/2 in price plus 2 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 2,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "corner-bracket-10s",
+      "qty": 4,
+      "each": 2.92,
+      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "confidence": "listed"
+     }
+    ],
+    "printed": {
+     "grams": 188.6,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    }
+   },
+   "37": {
+    "made": {
+     "1": 14.63,
+     "2": 14.63,
+     "10": 14.63
+    },
+    "hardware": 12.5,
+    "bought": 0.0,
+    "each": {
+     "1": 27.13,
+     "2": 27.13,
+     "10": 27.13
+    },
+    "low": 23.26,
+    "high": 56.05,
+    "confidence": "listed",
+    "lines": [
+     {
+      "what": "remote-dock-bar-37-in",
+      "qty": 1,
+      "each": 9.86,
+      "source": "36 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "remote-dock-tray-on-bar",
+      "qty": 1,
+      "each": 4.77,
+      "source": "188.6 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x5/8+nut",
+      "qty": 2,
+      "each": 0.33,
+      "source": "the 1/2 in price plus 2 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 2,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "corner-bracket-10s",
+      "qty": 4,
+      "each": 2.92,
+      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "confidence": "listed"
+     }
+    ],
+    "printed": {
+     "grams": 188.6,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    }
+   }
+  },
   "ridge-shelf": {
    "32": {
     "made": {
@@ -12699,6 +14011,258 @@
       "confidence": "estimate"
      }
     ]
+   }
+  },
+  "rifle-rest": {
+   "32": {
+    "made": {
+     "1": 108.42,
+     "2": 98.6,
+     "10": 87.35
+    },
+    "hardware": 15.12,
+    "bought": 8.79,
+    "each": {
+     "1": 132.33,
+     "2": 122.51,
+     "10": 111.26
+    },
+    "low": 87.8,
+    "high": 241.05,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "rifle-rest-bar-32-in",
+      "qty": 1,
+      "each": 8.56,
+      "source": "31 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "rifle-rest-cradle",
+      "qty": 2,
+      "each": 18.97,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "rifle-rest-saddle",
+      "qty": 2,
+      "each": 0.8,
+      "source": "31.5 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "rifle-rest-lock-plate",
+      "qty": 1,
+      "each": 15.33,
+      "source": "Model from OSH Cut and SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Powder coat",
+      "qty": 1,
+      "each": 45,
+      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "confidence": "estimate"
+     },
+     {
+      "what": "corner-bracket-10s",
+      "qty": 4,
+      "each": 2.92,
+      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 6,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2-pin-hex-button",
+      "qty": 2,
+      "each": 0.44,
+      "source": "Zoro, stainless 1/4-20 x 3/4 in button head screw, $43.99 for 100",
+      "confidence": "estimate",
+      "link": "https://www.zoro.com/i/G406340370/"
+     },
+     {
+      "what": "nut-1/4-20-slide-in",
+      "qty": 2,
+      "each": 0.16,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "screw-m4x12-button",
+      "qty": 4,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "nut-m4-lock",
+      "qty": 4,
+      "each": 0.13,
+      "source": "Zoro, stainless M3 nylon lock nut, $12.65 for 100",
+      "confidence": "estimate",
+      "link": "https://www.zoro.com/midwest-fastener-nylon-insert-lock-nut-m3-050-a2-stainless-steel-not-graded-100-pk-55126/i/G702526973"
+     },
+     {
+      "what": "felt-self-stick-1/8",
+      "qty": 1,
+      "each": 4,
+      "source": "No listing found, a guess: one small self-stick felt sheet",
+      "confidence": "guess"
+     },
+     {
+      "what": "cable-gun-lock-14-in",
+      "qty": 1,
+      "each": 3.99,
+      "source": "Brownells, 15 in cable gun lock, $3.99, on sale at $2.49. Allen 15 in at Tractor Supply, $12.99",
+      "confidence": "listed",
+      "link": "https://www.brownells.com/gear/gun-cases-storage/storage-accessories/cable-gun-lock/"
+     }
+    ],
+    "weak": true,
+    "printed": {
+     "grams": 63.0,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    }
+   },
+   "37": {
+    "made": {
+     "1": 109.72,
+     "2": 99.9,
+     "10": 88.65
+    },
+    "hardware": 15.12,
+    "bought": 8.79,
+    "each": {
+     "1": 133.63,
+     "2": 123.81,
+     "10": 112.56
+    },
+    "low": 88.97,
+    "high": 243.3,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "rifle-rest-bar-37-in",
+      "qty": 1,
+      "each": 9.86,
+      "source": "36 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "rifle-rest-cradle",
+      "qty": 2,
+      "each": 18.97,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "rifle-rest-saddle",
+      "qty": 2,
+      "each": 0.8,
+      "source": "31.5 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "rifle-rest-lock-plate",
+      "qty": 1,
+      "each": 15.33,
+      "source": "Model from OSH Cut and SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "Powder coat",
+      "qty": 1,
+      "each": 45,
+      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "confidence": "estimate"
+     },
+     {
+      "what": "corner-bracket-10s",
+      "qty": 4,
+      "each": 2.92,
+      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4-1/16-thick",
+      "qty": 6,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2-pin-hex-button",
+      "qty": 2,
+      "each": 0.44,
+      "source": "Zoro, stainless 1/4-20 x 3/4 in button head screw, $43.99 for 100",
+      "confidence": "estimate",
+      "link": "https://www.zoro.com/i/G406340370/"
+     },
+     {
+      "what": "nut-1/4-20-slide-in",
+      "qty": 2,
+      "each": 0.16,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "screw-m4x12-button",
+      "qty": 4,
+      "each": 0.2,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate"
+     },
+     {
+      "what": "nut-m4-lock",
+      "qty": 4,
+      "each": 0.13,
+      "source": "Zoro, stainless M3 nylon lock nut, $12.65 for 100",
+      "confidence": "estimate",
+      "link": "https://www.zoro.com/midwest-fastener-nylon-insert-lock-nut-m3-050-a2-stainless-steel-not-graded-100-pk-55126/i/G702526973"
+     },
+     {
+      "what": "felt-self-stick-1/8",
+      "qty": 1,
+      "each": 4,
+      "source": "No listing found, a guess: one small self-stick felt sheet",
+      "confidence": "guess"
+     },
+     {
+      "what": "cable-gun-lock-14-in",
+      "qty": 1,
+      "each": 3.99,
+      "source": "Brownells, 15 in cable gun lock, $3.99, on sale at $2.49. Allen 15 in at Tractor Supply, $12.99",
+      "confidence": "listed",
+      "link": "https://www.brownells.com/gear/gun-cases-storage/storage-accessories/cable-gun-lock/"
+     }
+    ],
+    "weak": true,
+    "printed": {
+     "grams": 63.0,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    }
    }
   },
   "sand-swinger": {
@@ -16454,6 +18018,74 @@
     ]
    }
   },
+  "sunglasses-rail": {
+   "one": {
+    "made": {
+     "1": 62.71,
+     "2": 46.95,
+     "10": 37.8
+    },
+    "hardware": 1.23,
+    "bought": 2.0,
+    "each": {
+     "1": 65.94,
+     "2": 50.18,
+     "10": 41.03
+    },
+    "low": 51.71,
+    "high": 95.26,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "sunglasses-rail-strip",
+      "qty": 1,
+      "each": 46.52,
+      "source": "Model from SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "sunglasses-rail-nose",
+      "qty": 5,
+      "each": 0.24,
+      "source": "9.4 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "Powder coat",
+      "qty": 1,
+      "each": 15,
+      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/8+nut",
+      "qty": 3,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "confidence": "listed"
+     },
+     {
+      "what": "screw-m3x10-pan",
+      "qty": 5,
+      "each": 0.06,
+      "source": "Zoro, stainless M3 x 8 mm button screw, $6.15 for 100",
+      "confidence": "estimate",
+      "link": "https://www.zoro.com/i/G614475246/"
+     },
+     {
+      "what": "velvet-sheet-adhesive",
+      "qty": 1,
+      "each": 2,
+      "source": "No price read: Walmart and eBay list self-adhesive velvet and felt sheets in packs. A guess: one sheet out of a pack",
+      "confidence": "guess"
+     }
+    ],
+    "printed": {
+     "grams": 47.0,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    }
+   }
+  },
   "synth-stairs": {
    "24": {
     "made": {
@@ -19694,6 +21326,239 @@
       "link": "https://www.mcmaster.com/8127A51/"
      }
     ]
+   }
+  },
+  "watch-bar": {
+   "one": {
+    "made": {
+     "1": 90.06,
+     "2": 68.44,
+     "10": 57.68
+    },
+    "hardware": 0.74,
+    "bought": 2.0,
+    "each": {
+     "1": 92.8,
+     "2": 71.18,
+     "10": 60.42
+    },
+    "low": 59.45,
+    "high": 146.98,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "watch-bar-bracket",
+      "qty": 1,
+      "each": 58.36,
+      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "watch-bar-roll-right",
+      "qty": 1,
+      "each": 2.79,
+      "source": "110.5 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "watch-bar-roll-left",
+      "qty": 1,
+      "each": 2.79,
+      "source": "110.5 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "Powder coat",
+      "qty": 1,
+      "each": 26.12,
+      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 2,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "screw-m3x16-pan",
+      "qty": 2,
+      "each": 0.06,
+      "source": "Zoro, stainless M3 x 8 mm button screw, $6.15 for 100",
+      "confidence": "estimate",
+      "link": "https://www.zoro.com/i/G614475246/"
+     },
+     {
+      "what": "velvet-sheet-adhesive",
+      "qty": 1,
+      "each": 2,
+      "source": "No price read: Walmart and eBay list self-adhesive velvet and felt sheets in packs. A guess: one sheet out of a pack",
+      "confidence": "guess"
+     }
+    ],
+    "weak": true,
+    "printed": {
+     "grams": 221.0,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    }
+   }
+  },
+  "watch-winder": {
+   "one": {
+    "made": {
+     "1": 60.5,
+     "2": 47.45,
+     "10": 41.19
+    },
+    "hardware": 28.02,
+    "bought": 13.0,
+    "each": {
+     "1": 101.52,
+     "2": 88.47,
+     "10": 82.21
+    },
+    "low": 77.37,
+    "high": 171.55,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "watch-winder-frame",
+      "qty": 1,
+      "each": 38.27,
+      "source": "Model from SendCutSend prices.",
+      "confidence": "estimate"
+     },
+     {
+      "what": "watch-winder-collar",
+      "qty": 2,
+      "each": 0.25,
+      "source": "9.9 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "watch-winder-hub",
+      "qty": 2,
+      "each": 0.35,
+      "source": "14 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "watch-winder-cup",
+      "qty": 2,
+      "each": 1.07,
+      "source": "42.2 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "watch-winder-cushion",
+      "qty": 2,
+      "each": 0.49,
+      "source": "19.4 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "watch-winder-cover",
+      "qty": 1,
+      "each": 2.55,
+      "source": "101 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "confidence": "listed"
+     },
+     {
+      "what": "Powder coat",
+      "qty": 1,
+      "each": 15.35,
+      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x3/8+nut",
+      "qty": 2,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "confidence": "listed"
+     },
+     {
+      "what": "stepper-28byj-48-5v",
+      "qty": 2,
+      "each": 3,
+      "source": "Elegoo, five motors with ULN2003 boards, $14.99",
+      "confidence": "listed",
+      "link": "https://www.elegoo.com/products/elegoo-5-sets-28byj-48-uln2003-5v-stepper-motor-uln2003-driver-board-compatible-with-arduino"
+     },
+     {
+      "what": "controller-esp32",
+      "qty": 1,
+      "each": 9,
+      "source": "No listing found, a guess: one board",
+      "confidence": "guess"
+     },
+     {
+      "what": "usb-supply-5v",
+      "qty": 1,
+      "each": 9,
+      "source": "No listing found, a guess: one supply and cable",
+      "confidence": "guess"
+     },
+     {
+      "what": "bearing-6806",
+      "qty": 2,
+      "each": 5,
+      "source": "VXB, 6806ZZ bearings 30 x 42 x 7 mm, $49.98 for 10",
+      "confidence": "listed",
+      "link": "https://vxb.com/products/10pcs-6806zz-ball-bearings-30x42x7mm-thin-section"
+     },
+     {
+      "what": "screw-m4x12-flat",
+      "qty": 4,
+      "each": 0.25,
+      "source": "pack price split, guess: the shop page would not load",
+      "confidence": "estimate",
+      "link": "https://accu-components.com/us/torx-countersunk-screws/474375-SHK-M4-12-V2-A2"
+     },
+     {
+      "what": "screw-m3x10-flat",
+      "qty": 6,
+      "each": 0.06,
+      "source": "Zoro, stainless M3 x 8 mm button screw, $6.15 for 100",
+      "confidence": "estimate",
+      "link": "https://www.zoro.com/i/G614475246/"
+     },
+     {
+      "what": "nut-m4-lock",
+      "qty": 4,
+      "each": 0.13,
+      "source": "Zoro, stainless M3 nylon lock nut, $12.65 for 100",
+      "confidence": "estimate",
+      "link": "https://www.zoro.com/midwest-fastener-nylon-insert-lock-nut-m3-050-a2-stainless-steel-not-graded-100-pk-55126/i/G702526973"
+     },
+     {
+      "what": "screw-m3x8-pan",
+      "qty": 2,
+      "each": 0.06,
+      "source": "Zoro, stainless M3 x 8 mm button screw, $6.15 for 100",
+      "confidence": "estimate",
+      "link": "https://www.zoro.com/i/G614475246/"
+     },
+     {
+      "what": "tape-foam-double-sided",
+      "qty": 3,
+      "each": 0.8,
+      "source": "No listing found, a guess: a short piece off a roll. The high figure is a whole roll",
+      "confidence": "guess"
+     },
+     {
+      "what": "velvet-sheet-adhesive",
+      "qty": 1,
+      "each": 2,
+      "source": "No price read: Walmart and eBay list self-adhesive velvet and felt sheets in packs. A guess: one sheet out of a pack",
+      "confidence": "guess"
+     }
+    ],
+    "printed": {
+     "grams": 272.0,
+     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
+    }
    }
   },
   "wave-wall": {

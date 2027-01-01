@@ -23,11 +23,12 @@ Sheet metal: inside bend radius about the sheet thickness, relief at corners, ho
 Prefer 0.090 in 5052, plywood and prints over 3/16 steel: it is cheaper and lighter.
 
 ## Hard limits
-- Nothing a person climbs, sits, hangs or swings on. Nothing for babies. No mains wiring: low-voltage bought supplies only. No naked flames. Knives and glass must be held well.
+- Nothing a person climbs, sits, hangs or swings on. Nothing for babies. No mains wiring: low-voltage bought supplies only. No naked flames, except in the candle holder, which PT asked for: metal only near the flame, with its clearances in the warning. Knives and glass must be held well.
 - Pets: say the animal's weight you designed around, that it is untested, and what stops tipping.
 - Small balls, magnets and pinch points get a `warning`. So does anything loaded past 13.95 in from the wall (post face 1.7 in from the wall).
 
 ## Checks, in `check`
 valid solids, no overlap with posts, no overlap between pieces, moving parts tested at 3 or more positions through their travel, printed pieces fit the bed. "ok" is true only if all pass. Numbers that matter to the idea (a ball fits its track, a slope is steep enough, gears mesh at the right centre distance) go in too.
 `tag`: one short playful line for the site. `line` stays a plain description.
-Groups: play, music, plants-pets, kinetic, kitchen, workshop, hideaway, entry (or an existing group).
+Groups: play, music, plants-pets, kinetic, kitchen, workshop, hideaway, entry, everyday, gear (or an existing group).
+`kind`: "mount" if it holds, hangs or carries something, "contraption" if it is a whole gadget, game, toy or display set. The website lists the two apart. Parts with no `kind` are mounts unless contraptions.json names them. Shared helpers for new parts are in lib/kit.py.

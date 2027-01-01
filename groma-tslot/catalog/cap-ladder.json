@@ -1,0 +1,198 @@
+{
+ "slug": "cap-ladder",
+ "name": "Cap ladder",
+ "group": "everyday",
+ "kind": "mount",
+ "line": "Five small shelves up one post, each holding one baseball cap by its rim.",
+ "tag": "Every cap keeps its shape.",
+ "groma": null,
+ "original": true,
+ "fit": "one-post",
+ "also_fits": [],
+ "material": "5052 aluminum, 0.09 in, with printed rings",
+ "process": "laser cut, 1 bend each, powder coated; rings printed",
+ "changes": [
+  "Our own design, not a Groma part."
+ ],
+ "warning": "Bills stick out about 13 in from the wall. Mount the shelves where nobody walks into them.",
+ "notes": "Nothing here has been built or load tested. Each shelf bolts to the front slot of one post with two bolts 2 in apart, so you can use as many as you like, at any height. Keep them 6 in apart or more. The cap stands on its rim over a low ring, so nothing pushes on the crown. The shelf is narrow at the front, so a curved bill hangs free. To take one cap, lift it about 3/4 in and pull it toward you. The others stay put. Sizes used: 22 to 23 7/8 in around, 6 1/2 in from button to bill seam measured over the curve, and a 2 5/8 in bill, from the New Era NE209 spec sheet at SanMar. A Port Authority washed cap has a 2 7/8 in bill. We worked out the oval (8.2 x 6.9 in) and the greatest crown height (5.0 in) from those. Soft, unstructured crowns may sag, as they do on a table. The bill tip ends about 13 in from the wall, at head height on some walls. The sum assumes 5 lb, a resting hand, not a cap. Undo the cap below to reach a bolt. Plastic share: 50%.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/cap-ladder/cap-ladder-shelf.step",
+     "qty": 5,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#2b2f34",
+     "at": [
+      [
+       0,
+       0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       6.0
+      ],
+      [
+       0,
+       0,
+       12.0
+      ],
+      [
+       0,
+       0,
+       18.0
+      ],
+      [
+       0,
+       0,
+       24.0
+      ]
+     ],
+     "blank_in": [
+      7.1,
+      11.27
+     ],
+     "bends": 1,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.34
+    },
+    {
+     "path": "parts/cap-ladder/cap-ladder-ring.step",
+     "qty": 5,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#d8a14a",
+     "at": [
+      [
+       0,
+       0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       6.0
+      ],
+      [
+       0,
+       0,
+       12.0
+      ],
+      [
+       0,
+       0,
+       18.0
+      ],
+      [
+       0,
+       0,
+       24.0
+      ]
+     ],
+     "grams": 29.7,
+     "print_in": [
+      5.4,
+      6.6,
+      0.6
+     ]
+    },
+    {
+     "path": "parts/cap-ladder/cap-ladder-cap-stand-in.step",
+     "qty": 5,
+     "source": "ours",
+     "material": "bought",
+     "color": "#8fa3b5",
+     "at": [
+      [
+       0,
+       0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       6.0
+      ],
+      [
+       0,
+       0,
+       12.0
+      ],
+      [
+       0,
+       0,
+       18.0
+      ],
+      [
+       0,
+       0,
+       24.0
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    7.01,
+    8.3,
+    27.65
+   ],
+   "front_from_wall_in": 10.0,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 10
+    },
+    {
+     "id": "screw-m3x10-pan",
+     "qty": 20,
+     "bought_as": "M3 x 10 mm pan head screw for plastic"
+    }
+   ],
+   "check": {
+    "pieces": 3,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "caps": 5,
+    "shelf_spacing_in": 6.0,
+    "tallest_crown_in": 5.04,
+    "room_to_lift_in": 0.87,
+    "ring_height_in": 0.6,
+    "cap_oval_outside_in": [
+     8.2,
+     6.9
+    ],
+    "smallest_cap_oval_in": [
+     7.6,
+     6.4
+    ],
+    "ring_oval_in": [
+     6.6,
+     5.4
+    ],
+    "bill_tip_from_wall_in": 13.2,
+    "load_assumed_lb": 5.0,
+    "at_the_bend": {
+     "stress_psi": 5617,
+     "share_of_yield": 0.2
+    },
+    "at_the_lower_width": {
+     "stress_psi": 9798,
+     "share_of_yield": 0.35
+    },
+    "top_bolt_pull_lb": 11.4,
+    "cap_lifts_and_comes_forward": true,
+    "bolts_reach_slot": true,
+    "ring_shorter_than_lift": true,
+    "ok": true
+   }
+  }
+ }
+}

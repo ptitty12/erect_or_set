@@ -17,6 +17,8 @@ const pieces=(p,k)=>{const s=p.sizes[k];if(s.pieces)return s.pieces;const out=[]
   return s.pieces=out}
 /* fetch the files these sizes need. true once they are all here */
 const want=L=>Promise.all([...new Set(L.flatMap(s=>s.bits.map(b=>BOX[b[0]]?.pack)))].filter(n=>n!==undefined).map(n=>Kit.pack(PACK_[n])))
+/* the two sets the parts come in, by their kind in parts.json */
+const SETS=[['mount','Shelves, hooks and holders'],['contraption','Contraptions']]
 /* some sizes are bays, some are how long a strip is */
 /* a size is a bay (37), a bay and more (24-two-drawers), only more (two-drawers), or one. bayOf: 0 if it fits any bay */
 const bayOf=k=>+(/^\d+/.exec(k)?.[0]??0),sizeShort=(p,k)=>k=='one'?'One size':k.replace(/^(\d+)-?/,(_,n)=>n+' in'+(/^\d+$/.test(k)?'':', ')).replace(/-/g,' ').replace(/^./,c=>c.toUpperCase()),sizeName=(p,k)=>k=='one'?'one size':p.lengths?k+' in long':bayOf(k)?'for a '+sizeShort(p,k).replace(' in',' in bay'):sizeShort(p,k).toLowerCase(),byBay=(a,b)=>bayOf(b)-bayOf(a)||a.length-b.length
@@ -55,7 +57,7 @@ PARTS_.then(j=>{Object.assign(HW,j.hardware);PACK_=j.packs;for(const n in j.boxe
   let by=-1,down=1;const draw=()=>{const R=by<0?rows:[...rows].sort((a,b)=>{const x=COLS[by][1](a),y=COLS[by][1](b);return(x<y?-1:x>y?1:0)*down});let g=null
     box.replaceChildren(el('table',null,el('thead',null,el('tr',null,...COLS.map(([t],i)=>{const b=el('button',null,t);b.type='button';b.onclick=()=>{if(by==i)down=-down;else{by=i;down=1}draw()};const h=el('th',i>2&&i<7?'n':null,b);h.scope='col';h.setAttribute('aria-sort',by==i?down>0?'ascending':'descending':'none');return h}))),
       el('tbody',null,...R.flatMap(r=>{const a=el('a',null,r.p.name),nu=r.p.original?el('small',null,' New'):null;a.href=`#part/${r.p.slug}/${r.k}`;const row=el('tr',null,el('td',null,a,nu),el('td',null,sizeShort(r.p,r.k)+(r.p.lengths?' long':'')),el('td',null,FIT[r.p.fit]?.[0]??r.p.fit),...[1,2,10].map(n=>el('td','n',usd(at_n(r.c?.each,n))+(r.c?.missing?'+':''))),el('td','n',r.c?`${usd(at_n(r.c.low,1))} to ${usd(at_n(r.c.high,1))}`:'\u2013'),el('td',null,r.c?r.c.missing?`Not complete, ${r.c.missing} without a price`:sure(r.c.confidence):'Not worked out'))
-        if(by<0&&g!=r.p.group){g=r.p.group;const h=el('th',null,(j.groups.find(q=>q[0]==g)??[g,g])[1]);h.colSpan=8;h.scope='colgroup';return[el('tr','group',h),row]}return[row]}))))}
+        if(by<0&&g!=r.p.kind+r.p.group){const cell=(t,c)=>{const h=el('th',null,t);h.colSpan=8;h.scope='colgroup';return el('tr',c,h)},top=g?.startsWith(r.p.kind)?[]:[cell(SETS.find(q=>q[0]==r.p.kind)[1],'group set')];g=r.p.kind+r.p.group;return[...top,cell((j.groups.find(q=>q[0]==r.p.group)??[0,r.p.group])[1],'group'),row]}return[row]}))))}
   draw();document.getElementById('asof').textContent=j.asof?new Date(j.asof+'T12:00').toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'}):''
   const no=document.getElementById('notneeded');if(j.not_needed?.length)no.append(el('dl',null,...j.not_needed.map(q=>el('div',null,el('dt',null,q.name),el('dd',null,q.why)))));else no.hidden=true
   document.getElementById('count').textContent=`${j.parts.length} parts, ${rows.length} sizes.`}).catch(e=>{console.error(e);document.getElementById('table').textContent='The parts list did not load. Try again in a moment.'})

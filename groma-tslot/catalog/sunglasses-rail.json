@@ -1,0 +1,169 @@
+{
+ "slug": "sunglasses-rail",
+ "name": "Sunglasses rail",
+ "group": "everyday",
+ "kind": "mount",
+ "line": "A slim strip with five soft noses, each holding one pair by the bridge.",
+ "tag": "Five noses, no faces.",
+ "groma": null,
+ "original": true,
+ "fit": "one-post",
+ "also_fits": [],
+ "material": "5052 aluminum, 0.090 in, with printed noses",
+ "process": "one laser cut strip, 5 small bends, powder coated; noses printed",
+ "changes": [
+  "Our own design, not a Groma part."
+ ],
+ "warning": "The noses stick out about 2.5 in at eye height. Do not put the rail on a post people walk close to. Open glasses reach further, about 9.6 in from the wall.",
+ "notes": "Nothing here has been built or load tested. Holds 5 pairs. Bolts to the front slot of one post with three bolts between the noses. Take the glasses off and a hex key goes straight in. Each pair rests on its bridge, the same way it sits on your nose, so the lenses hang in the air. Lift about 1/2 in and pull forward to take one. Fits folded pairs with the arms behind, or open pairs turned round with the arms pointing into the room. Open arms do not fit toward the wall. Sizes from the Revo guide: bridge 14 to 24 mm, one lens up to 63 mm wide, arms 120 to 150 mm. The pair drawn is 144 mm wide, 48 mm tall, with an 18 mm bridge; its height, curve and folded depth are our estimates. Pairs up to about 65 mm tall and 48 mm deep when folded should fit. Very wrapped sport shields with no bridge gap will not. The metal tongues are cut from the strip and bent out, so there is nothing to weld. Push a printed nose over each, add the screw from below, and stick velvet on the top and sides. Print each nose on its flat underside. Plastic share: 50%.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/sunglasses-rail/sunglasses-rail-strip.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#2b2f36",
+     "blank_in": [
+      1.97,
+      18.27
+     ],
+     "bends": 5,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.29
+    },
+    {
+     "path": "parts/sunglasses-rail/sunglasses-rail-nose.step",
+     "qty": 5,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#6b5344",
+     "at": [
+      [
+       0,
+       0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       3.30709
+      ],
+      [
+       0,
+       0,
+       6.61417
+      ],
+      [
+       0,
+       0,
+       9.92126
+      ],
+      [
+       0,
+       0,
+       13.22835
+      ]
+     ],
+     "grams": 9.4,
+     "print_in": [
+      0.83,
+      1.31,
+      2.22
+     ]
+    },
+    {
+     "path": "parts/sunglasses-rail/sunglasses-rail-sunglasses.step",
+     "qty": 5,
+     "source": "ours",
+     "material": "bought",
+     "color": "#4a4f57",
+     "at": [
+      [
+       0,
+       0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       3.30709
+      ],
+      [
+       0,
+       0,
+       6.61417
+      ],
+      [
+       0,
+       0,
+       9.92126
+      ],
+      [
+       0,
+       0,
+       13.22835
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    1.97,
+    2.51,
+    18.27
+   ],
+   "front_from_wall_in": 4.21,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 3
+    },
+    {
+     "id": "screw-m3x10-pan",
+     "qty": 5,
+     "bought_as": "M3 x 10 mm pan head screw for plastic"
+    },
+    {
+     "id": "velvet-sheet-adhesive",
+     "qty": 1,
+     "bought_as": "Self-adhesive velvet or felt sheet, about 8 x 12 in, under 1 mm thick"
+    }
+   ],
+   "check": {
+    "pieces": 3,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "pairs_held": 5,
+    "room_up_and_down_for_each_pair_mm": 84.0,
+    "drawn_width_mm": 144,
+    "drawn_height_mm": 48,
+    "drawn_bridge_mm": 18,
+    "folded_depth_mm": 31.0,
+    "deepest_folded_pair_mm": 48,
+    "narrowest_bridge_mm": 14,
+    "drawn_pair_to_metal_gap_mm": 21.2,
+    "lift_to_clear_lip_mm": 12.5,
+    "lift_room_mm": 23.5,
+    "open_pair_reach_from_wall_in": 9.6,
+    "one_pair_lb": 0.1,
+    "tongue_with_5_lb_tug": {
+     "stress_psi": 16463,
+     "share_of_yield": 0.59
+    },
+    "top_bolt_pull_lb": 0.1,
+    "lift_out_overlap_mm3": 0,
+    "open_pair_overlap_mm3": 0,
+    "bolts_reach_slot": true,
+    "key_path_clear": true,
+    "lifts_out": true,
+    "open_pair_fits": true,
+    "ok": true
+   }
+  }
+ }
+}

@@ -1,0 +1,383 @@
+{
+ "slug": "rifle-rest",
+ "name": "Rifle rest",
+ "group": "gear",
+ "kind": "mount",
+ "line": "Two padded cradles on a level bar hold one unloaded AR-15 pattern rifle, with a steel eye for a cable lock.",
+ "tag": "Level, padded, locked.",
+ "groma": null,
+ "original": true,
+ "fit": "bolt-on",
+ "also_fits": [],
+ "material": "5052 aluminum, 1/8 in, on a 1 in T-slot bar, with a mild steel lock plate",
+ "process": "laser cut; cradles bent and powder coated; saddles printed and lined with felt",
+ "changes": [
+  "Our own design, not a Groma part."
+ ],
+ "warning": "For one unloaded rifle only. Take the magazine out, open the action, and check the chamber by eye and by touch before it goes on the wall and each time it comes off. Keep it locked with a cable lock through the action, with the key and ammunition kept somewhere else. This is an open stand, not a safe: it does not stop a child or a thief. Where children live or visit, use a locked cabinet or safe instead. Follow your local storage law. Not load tested.",
+ "notes": "Nothing here has been built or load tested. The bar fits between two posts, with a corner bracket above and below each end. Each cradle bolts to the front slot of the bar with two bolts 2 1/4 in apart, so it slides along to suit the rifle. Put the front one under the handguard, a few inches ahead of the magazine well, and the back one under the stock or its tube, at least 1 1/2 in behind the receiver. Neither may touch the trigger guard, grip, magazine or charging handle. The cradles have two rows of holes 1/2 in apart: use the lower row to lift one end. Screw the saddles in and stick felt in the channel before the rifle goes in. To take the rifle out, unlock it, lift it straight up 1.6 in and bring it forward. To lock it: magazine out, bolt back, slide the red plate behind the magazine well, then pass the cable in through the magazine well, out of the ejection port and through the eye, and lock it. The cable leaves some slack, so the rifle may shift, but it stays tied to the bar. The lock plate uses tamper-resistant bolts, but someone with tools can still take the bar apart. Sizes used: 33 in long with the stock in, 36 1/4 in with it out, 7 1/2 in high, 2 1/2 in wide and 9 lb, from a Smith & Wesson M&P15 spec sheet. A Ruger AR-556 is listed at 32 1/4 to 35 1/2 in and 6 1/2 lb. Handguards: 1.53 in wide (AT3 Tactical) to 2.0 in (Midwest Industries). Stock tubes are 1.15 to 1.17 in. The cable is 14 in long and 0.22 in thick, from the Master Lock 107DSPT page. The sums assume 12 lb, which allows about 3 lb for a sight and sling. The places of the magazine well, grip and stock, and the way the cable runs, are our estimates: measure the rifle first. Handguards over about 2.1 in wide do not fit once the felt is in. The block shape in the picture is a plain stand-in. Each 1/2 in bolt takes one thin washer, so it does not bottom out in the slot. If you pull the stock out, slide the back cradle with it. Plastic share: 35%. A soft TPU filament works too.",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/rifle-rest/rifle-rest-bar-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bar-1010",
+     "color": "#c9cdd2",
+     "length_in": 31
+    },
+    {
+     "path": "parts/rifle-rest/rifle-rest-cradle.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "color": "#2b2f34",
+     "at": [
+      [
+       -7.6,
+       0,
+       0
+      ],
+      [
+       10.899999999999999,
+       0,
+       0
+      ]
+     ],
+     "blank_in": [
+      3.25,
+      8.02
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.23
+    },
+    {
+     "path": "parts/rifle-rest/rifle-rest-saddle.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#6d7580",
+     "at": [
+      [
+       -7.6,
+       0,
+       0
+      ],
+      [
+       10.899999999999999,
+       0,
+       0
+      ]
+     ],
+     "grams": 31.5,
+     "print_in": [
+      1.62,
+      3.44,
+      2.12
+     ]
+    },
+    {
+     "path": "parts/rifle-rest/rifle-rest-lock-plate.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.12",
+     "color": "#c8452d",
+     "blank_in": [
+      3.25,
+      2.3
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.16
+    },
+    {
+     "path": "parts/rifle-rest/rifle-rest-rifle-stand-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#a9a49a"
+    }
+   ],
+   "size_in": [
+    31.0,
+    4.71,
+    2.98
+   ],
+   "front_from_wall_in": 5.41,
+   "hardware": [
+    {
+     "id": "corner-bracket-10s",
+     "qty": 4
+    },
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 6
+    },
+    {
+     "id": "bolt-1/4-20x1/2-pin-hex-button",
+     "qty": 2,
+     "bought_as": "1/4-20 x 1/2 in tamper-resistant button head bolt, hex with a center pin, for the lock plate"
+    },
+    {
+     "id": "nut-1/4-20-slide-in",
+     "qty": 2
+    },
+    {
+     "id": "screw-m4x12-button",
+     "qty": 4
+    },
+    {
+     "id": "nut-m4-lock",
+     "qty": 4,
+     "bought_as": "M4 nylon lock nut"
+    },
+    {
+     "id": "felt-self-stick-1/8",
+     "qty": 1,
+     "bought_as": "Self-stick wool or polyester felt, 1/8 in or thinner, 6 x 12 in"
+    },
+    {
+     "id": "cable-gun-lock-14-in",
+     "qty": 1,
+     "bought_as": "Keyed cable gun lock, 14 or 15 in vinyl-covered cable"
+    }
+   ],
+   "check": {
+    "pieces": 5,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "channel_in": 2.4,
+    "widest_handguard_in": 2.1,
+    "lip_above_pad_in": 1.5,
+    "lift_to_clear_lip_in": 1.6,
+    "cradles_apart_in": 18.5,
+    "cradles_can_be_apart_in": [
+     3.4,
+     27.6
+    ],
+    "bore_line_ahead_of_bar_in": 2.23,
+    "stand_in_in": {
+     "length_stock_in": 33.0,
+     "length_stock_out": 36.25,
+     "handguard": 2.0,
+     "receiver_width": 1.25
+    },
+    "front_cradle_to_magazine_well_in": 6.1,
+    "rear_cradle_to_back_of_receiver_in": 2.5,
+    "load_assumed_lb": 12.0,
+    "front_cradle_lb": 6.1,
+    "rear_cradle_lb": 5.9,
+    "one_cradle_takes_it_all": {
+     "stress_psi": 4399,
+     "share_of_yield": 0.16
+    },
+    "pull_on_each_bolt_lb": 25.2,
+    "bar_sag_in": 0.017,
+    "bolts_into_slot_in": 0.31,
+    "lock_eye_in": [
+     1.0,
+     0.6
+    ],
+    "cable_in": 0.22,
+    "lifts_up_and_out_stock_in_and_out": true,
+    "cradle_bolts_reach_slot": true,
+    "lock_bolts_reach_slot": true,
+    "heads_clear_saddle": true,
+    "cable_passes_eye": true,
+    "ok": true
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/rifle-rest/rifle-rest-bar-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bar-1010",
+     "color": "#c9cdd2",
+     "length_in": 36
+    },
+    {
+     "path": "parts/rifle-rest/rifle-rest-cradle.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "color": "#2b2f34",
+     "at": [
+      [
+       -7.6,
+       0,
+       0
+      ],
+      [
+       10.899999999999999,
+       0,
+       0
+      ]
+     ],
+     "blank_in": [
+      3.25,
+      8.02
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.23
+    },
+    {
+     "path": "parts/rifle-rest/rifle-rest-saddle.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#6d7580",
+     "at": [
+      [
+       -7.6,
+       0,
+       0
+      ],
+      [
+       10.899999999999999,
+       0,
+       0
+      ]
+     ],
+     "grams": 31.5,
+     "print_in": [
+      1.62,
+      3.44,
+      2.12
+     ]
+    },
+    {
+     "path": "parts/rifle-rest/rifle-rest-lock-plate.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "steel-0.12",
+     "color": "#c8452d",
+     "blank_in": [
+      3.25,
+      2.3
+     ],
+     "bends": 0,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.16
+    },
+    {
+     "path": "parts/rifle-rest/rifle-rest-rifle-stand-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#a9a49a"
+    }
+   ],
+   "size_in": [
+    36.0,
+    4.71,
+    2.98
+   ],
+   "front_from_wall_in": 5.41,
+   "hardware": [
+    {
+     "id": "corner-bracket-10s",
+     "qty": 4
+    },
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 6
+    },
+    {
+     "id": "bolt-1/4-20x1/2-pin-hex-button",
+     "qty": 2,
+     "bought_as": "1/4-20 x 1/2 in tamper-resistant button head bolt, hex with a center pin, for the lock plate"
+    },
+    {
+     "id": "nut-1/4-20-slide-in",
+     "qty": 2
+    },
+    {
+     "id": "screw-m4x12-button",
+     "qty": 4
+    },
+    {
+     "id": "nut-m4-lock",
+     "qty": 4,
+     "bought_as": "M4 nylon lock nut"
+    },
+    {
+     "id": "felt-self-stick-1/8",
+     "qty": 1,
+     "bought_as": "Self-stick wool or polyester felt, 1/8 in or thinner, 6 x 12 in"
+    },
+    {
+     "id": "cable-gun-lock-14-in",
+     "qty": 1,
+     "bought_as": "Keyed cable gun lock, 14 or 15 in vinyl-covered cable"
+    }
+   ],
+   "check": {
+    "pieces": 5,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "channel_in": 2.4,
+    "widest_handguard_in": 2.1,
+    "lip_above_pad_in": 1.5,
+    "lift_to_clear_lip_in": 1.6,
+    "cradles_apart_in": 18.5,
+    "cradles_can_be_apart_in": [
+     3.4,
+     32.6
+    ],
+    "bore_line_ahead_of_bar_in": 2.23,
+    "stand_in_in": {
+     "length_stock_in": 33.0,
+     "length_stock_out": 36.25,
+     "handguard": 2.0,
+     "receiver_width": 1.25
+    },
+    "front_cradle_to_magazine_well_in": 6.1,
+    "rear_cradle_to_back_of_receiver_in": 2.5,
+    "load_assumed_lb": 12.0,
+    "front_cradle_lb": 6.1,
+    "rear_cradle_lb": 5.9,
+    "one_cradle_takes_it_all": {
+     "stress_psi": 4399,
+     "share_of_yield": 0.16
+    },
+    "pull_on_each_bolt_lb": 25.2,
+    "bar_sag_in": 0.027,
+    "bolts_into_slot_in": 0.31,
+    "lock_eye_in": [
+     1.0,
+     0.6
+    ],
+    "cable_in": 0.22,
+    "lifts_up_and_out_stock_in_and_out": true,
+    "cradle_bolts_reach_slot": true,
+    "lock_bolts_reach_slot": true,
+    "heads_clear_saddle": true,
+    "cable_passes_eye": true,
+    "ok": true
+   }
+  }
+ }
+}

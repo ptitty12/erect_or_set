@@ -743,6 +743,73 @@
    "source": "pack price split, guess: the shop page would not load",
    "seen": "2026-12-29",
    "confidence": "estimate"
+  },
+  "charging-cable-usb-c": {
+   "price": 6,
+   "high": 12,
+   "source": "No listing checked, a guess: one thin 6 ft USB-C charging cable",
+   "seen": "2026-12-31",
+   "confidence": "guess"
+  },
+  "cake-pan-6x2-round": {
+   "price": 7.49,
+   "high": 14,
+   "source": "WebstaurantStore, Fat Daddio's PRD-62 6 x 2 in round anodized aluminum pan, $7.49 each",
+   "link": "https://www.webstaurantstore.com/fat-daddios-prd-62-proseries-6-x-2-round-anodized-aluminum-straight-sided-cake-deep-dish-pizza-pan/627PRD62.html",
+   "seen": "2026-12-31",
+   "confidence": "listed"
+  },
+  "locknut-1/4-20-all-metal": {
+   "price": 0.3,
+   "high": 0.8,
+   "source": "No listing found, a guess: one all-metal 1/4-20 lock nut",
+   "seen": "2026-12-31",
+   "confidence": "guess"
+  },
+  "glass-hurricane-5x8-open": {
+   "price": 13,
+   "high": 25,
+   "source": "No price found, a guess: At Home sells a 5 x 8 in open-ended glass hurricane, but its page showed no price",
+   "link": "https://www.athome.com/clear-glass-open-ended-hurricane-8/124368022.html",
+   "seen": "2026-12-31",
+   "confidence": "guess"
+  },
+  "felt-self-stick-1/8": {
+   "price": 4,
+   "high": 8,
+   "source": "No listing found, a guess: one small self-stick felt sheet",
+   "seen": "2026-12-31",
+   "confidence": "guess"
+  },
+  "cable-gun-lock-14-in": {
+   "price": 3.99,
+   "high": 12.99,
+   "source": "Brownells, 15 in cable gun lock, $3.99, on sale at $2.49. Allen 15 in at Tractor Supply, $12.99",
+   "link": "https://www.brownells.com/gear/gun-cases-storage/storage-accessories/cable-gun-lock/",
+   "seen": "2026-12-31",
+   "confidence": "listed"
+  },
+  "foam-neoprene-1/8x1-1/4x9": {
+   "price": 2,
+   "high": 8,
+   "source": "No listing found, a guess: 9 in off a roll of sticky-back neoprene strip. The high figure is a whole roll",
+   "seen": "2026-12-31",
+   "confidence": "guess"
+  },
+  "velvet-sheet-adhesive": {
+   "price": 2,
+   "high": 6,
+   "source": "No price read: Walmart and eBay list self-adhesive velvet and felt sheets in packs. A guess: one sheet out of a pack",
+   "seen": "2026-12-31",
+   "confidence": "guess"
+  },
+  "bearing-6806": {
+   "price": 5,
+   "high": 10,
+   "source": "VXB, 6806ZZ bearings 30 x 42 x 7 mm, $49.98 for 10",
+   "link": "https://vxb.com/products/10pcs-6806zz-ball-bearings-30x42x7mm-thin-section",
+   "seen": "2026-12-31",
+   "confidence": "listed"
   }
  },
  "counted_in_a_set": {

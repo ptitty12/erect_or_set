@@ -1,0 +1,320 @@
+{
+ "slug": "dram-rail",
+ "name": "Dram rail",
+ "group": "kitchen",
+ "kind": "mount",
+ "line": "A bay-wide rack that stands rocks glasses and nosing glasses upright, each in its own round opening.",
+ "tag": "The bottles brought friends.",
+ "groma": null,
+ "original": true,
+ "fit": "bolt-on",
+ "also_fits": [],
+ "material": "5052 aluminum, 0.090 in",
+ "process": "laser cut, bent, powder coated",
+ "changes": [
+  "Our own design, not a Groma part."
+ ],
+ "warning": "Glass breaks. Check that all four bolts are tight, and do not put it over a bed, a seat or a doorway.",
+ "notes": "Nothing here has been built or load tested. Holds 4 rocks glasses and 4 nosing glasses in a 32 in bay, or 5 and 4 in a 37 in bay. It matches the Bottle bunk. Glass sizes: Libbey 12 oz rocks glasses are listed at 3 1/2 to 3 5/8 in across the rim, 2 3/4 in across the base and 3 3/4 to 3 7/8 in tall, and a 13.5 oz one at 3 3/8 x 4 1/4 in. The Glencairn nosing glass is listed at 2 1/2 in at its widest and 4 1/2 in tall. The foot and neck of the nosing glass in the drawing, and the loads (1.6 lb for a full rocks glass, 0.8 lb for a full nosing glass), are our estimate. Openings are 3.9 in and 2.75 in, so anything wider will not go in. Each glass stands on cork, with the upper deck round its lower part and a lip in front. Lift it 1 1/2 in and it is free; leave about 6 in clear above. Glasses stand rim up, so wipe out the dust. The two decks share two bolts an end. Fit them from behind, before the glasses go in. Put a 1/16 in washer on each bolt between the part and the post, to fill the 0.06 in gap. The sums are not a rating.",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/dram-rail/dram-rail-tray-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#2e3338",
+     "blank_in": [
+      36.56,
+      7.65
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 1.74
+    },
+    {
+     "path": "parts/dram-rail/dram-rail-gate-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#b8793f",
+     "blank_in": [
+      32.68,
+      7.15
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.97
+    },
+    {
+     "path": "parts/dram-rail/dram-rail-rocks-glass-stand-in-32.step",
+     "qty": 4,
+     "source": "ours",
+     "material": "bought",
+     "color": "#c9dbe0",
+     "at": [
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       4.31,
+       0,
+       0
+      ],
+      [
+       8.62,
+       0,
+       0
+      ],
+      [
+       12.93,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "path": "parts/dram-rail/dram-rail-nosing-glass-stand-in-32.step",
+     "qty": 4,
+     "source": "ours",
+     "material": "bought",
+     "color": "#c9dbe0",
+     "at": [
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       3.16,
+       0,
+       0
+      ],
+      [
+       6.32,
+       0,
+       0
+      ],
+      [
+       9.48,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    30.88,
+    6.15,
+    3.0
+   ],
+   "front_from_wall_in": 6.95,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "cork-sheet",
+     "qty": 1,
+     "bought_as": "Self-stick cork sheet, 1/16 in thick, cut to fit the floor"
+    }
+   ],
+   "check": {
+    "pieces": 4,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "rocks_glasses": 4,
+    "nosing_glasses": 4,
+    "rocks_opening_in": 3.9,
+    "nosing_opening_in": 2.75,
+    "metal_between_openings_in": 0.41,
+    "space_between_glasses_in": 0.66,
+    "glass_held_up_to_in": 1.4,
+    "rocks_glass_above_deck_in": 2.48,
+    "nosing_glass_above_deck_in": 3.1,
+    "load_lb": 9.6,
+    "tray_as_a_beam": {
+     "stress_psi": 1305,
+     "share_of_yield": 0.047,
+     "sag_in": 0.0205
+    },
+    "bolts_apart_in": 2.15,
+    "extra_shear_on_each_bolt_lb": 7.6,
+    "load_center_from_wall_in": 4.6,
+    "headroom_to_lift_out_in": 6.0,
+    "lift_overlap_in3": 0.0,
+    "bolts_into_slot_in": 0.258,
+    "glasses_lift_out": true,
+    "glasses_do_not_touch": true,
+    "bolts_reach_slot": true,
+    "two_bolts_2_in_apart": true,
+    "hex_key_reaches": true,
+    "ok": true
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/dram-rail/dram-rail-tray-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#2e3338",
+     "blank_in": [
+      41.56,
+      7.65
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 2.0
+    },
+    {
+     "path": "parts/dram-rail/dram-rail-gate-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.09",
+     "color": "#b8793f",
+     "blank_in": [
+      37.68,
+      7.15
+     ],
+     "bends": 4,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 1.1
+    },
+    {
+     "path": "parts/dram-rail/dram-rail-rocks-glass-stand-in-37.step",
+     "qty": 5,
+     "source": "ours",
+     "material": "bought",
+     "color": "#c9dbe0",
+     "at": [
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       4.3867,
+       0,
+       0
+      ],
+      [
+       8.7733,
+       0,
+       0
+      ],
+      [
+       13.16,
+       0,
+       0
+      ],
+      [
+       17.5467,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "path": "parts/dram-rail/dram-rail-nosing-glass-stand-in-37.step",
+     "qty": 4,
+     "source": "ours",
+     "material": "bought",
+     "color": "#c9dbe0",
+     "at": [
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       3.2367,
+       0,
+       0
+      ],
+      [
+       6.4733,
+       0,
+       0
+      ],
+      [
+       9.71,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    35.88,
+    6.15,
+    3.0
+   ],
+   "front_from_wall_in": 6.95,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 4
+    },
+    {
+     "id": "cork-sheet",
+     "qty": 1,
+     "bought_as": "Self-stick cork sheet, 1/16 in thick, cut to fit the floor"
+    }
+   ],
+   "check": {
+    "pieces": 4,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "rocks_glasses": 5,
+    "nosing_glasses": 4,
+    "rocks_opening_in": 3.9,
+    "nosing_opening_in": 2.75,
+    "metal_between_openings_in": 0.49,
+    "space_between_glasses_in": 0.74,
+    "glass_held_up_to_in": 1.4,
+    "rocks_glass_above_deck_in": 2.48,
+    "nosing_glass_above_deck_in": 3.1,
+    "load_lb": 11.2,
+    "tray_as_a_beam": {
+     "stress_psi": 1768,
+     "share_of_yield": 0.063,
+     "sag_in": 0.0376
+    },
+    "bolts_apart_in": 2.15,
+    "extra_shear_on_each_bolt_lb": 8.9,
+    "load_center_from_wall_in": 4.6,
+    "headroom_to_lift_out_in": 6.0,
+    "lift_overlap_in3": 0.0,
+    "bolts_into_slot_in": 0.258,
+    "glasses_lift_out": true,
+    "glasses_do_not_touch": true,
+    "bolts_reach_slot": true,
+    "two_bolts_2_in_apart": true,
+    "hex_key_reaches": true,
+    "ok": true
+   }
+  }
+ }
+}
