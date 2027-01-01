@@ -18,7 +18,7 @@ After any change to `groma-tslot/catalog`, `parts` or `costs.json`:
 python -I website/tools/build.py PATH_TO_GROMA_CLONE
 ```
 
-Python needs `cadquery`. The first run takes about a minute, later ones are quicker. It writes `site/data` and `site/models`, and lists anything it had to leave out. Commit both folders: the Docker build uses them as they are.
+Python needs `cadquery`. The first run takes about a minute, later ones are quicker. Parts come in two sets, mounts and contraptions: a catalog entry's `kind` decides, or `groma-tslot/contraptions.json` if it has none. It writes `site/data` and `site/models`, and lists anything it had to leave out. Commit both folders: the Docker build uses them as they are.
 
 ## The room page
 

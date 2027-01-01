@@ -16,9 +16,9 @@ import meshes, scene                                            # noqa: E402
 import linkages
 from assembly import assemble, lay_out                                  # noqa: E402
 
-ORDER = ["shelves", "corners", "storage", "desk", "screens", "lights", "rail", "bars", "adapters", "play", "music", "plants-pets", "kinetic", "kitchen", "workshop", "hideaway", "entry"]
+ORDER = ["shelves", "everyday", "gear", "corners", "storage", "desk", "screens", "lights", "rail", "bars", "adapters", "play", "music", "plants-pets", "kinetic", "kitchen", "workshop", "hideaway", "entry"]
 LABEL = {"shelves": "Shelves", "corners": "Corners", "storage": "Storage", "desk": "Desk", "screens": "Screens", "lights": "Lights", "rail": "Rail", "bars": "Bars", "adapters": "Adapters",
-         "play": "Play", "music": "Music", "plants-pets": "Plants and pets", "kinetic": "Kinetic", "kitchen": "Kitchen", "workshop": "Workshop", "hideaway": "Hideaway", "entry": "Entry"}
+         "play": "Play", "music": "Music", "plants-pets": "Plants and pets", "kinetic": "Kinetic", "kitchen": "Kitchen", "workshop": "Workshop", "hideaway": "Hideaway", "entry": "Entry", "everyday": "Everyday", "gear": "Sport and gear"}
 KEYS = ["37", "32", "24", "16", "one"]
 HARDWARE = {
     "bolt-1/4-20x3/8+nut": "1/4-20 x 3/8 in button head bolt, with a T-nut", "bolt-1/4-20x1/2+nut": "1/4-20 x 1/2 in button head bolt, with a T-nut",
@@ -143,6 +143,14 @@ def main():
             cat.append(c)
         except Exception as e:                                  # someone may be half way through writing it
             left.append(f"catalog/{p.name}: {e!r}")
+    try:                                                        # what holds things, and what is a gadget of its own
+        gadgets = set(json.loads((a.parts / "contraptions.json").read_text("utf-8"))["slugs"])
+    except Exception as e:
+        gadgets = set()
+        left.append(f"contraptions.json: {e!r}")
+    for c in cat:
+        c["kind"] = c.get("kind") or ("contraption" if c["slug"] in gadgets else "mount")
+    left += [f"contraptions.json: no part {g}" for g in sorted(gadgets - {c["slug"] for c in cat})]
     try:                                                        # Groma parts that posts and adapters replace
         spare = json.loads((a.parts / "catalog/_not-needed.json").read_text("utf-8"))
     except Exception:
@@ -152,7 +160,7 @@ def main():
     except Exception as e:
         costs = {}
         left.append(f"costs.json: {e!r}")
-    cat.sort(key=lambda c: (ORDER.index(c.get("group")) if c.get("group") in ORDER else 99, c["name"].lower()))
+    cat.sort(key=lambda c: (c["kind"] != "mount", ORDER.index(c.get("group")) if c.get("group") in ORDER else 99, c["name"].lower()))
 
     # ---------- meshes, one for each STEP file
     jobs = {}
@@ -236,7 +244,7 @@ def main():
                 "lb": round(sum(x * f.get("qty", 1) for x, f in zip(w, s["files"])), 1) if w and all(isinstance(x, (int, float)) for x in w) else None,
                 "hw": [[h.get("qty", 1), h["id"]] for h in s.get("hardware") or [] if h.get("id")], "ok": ok, "cost": k}
         if sizes:
-            parts.append({**{k: c.get(k) for k in ("slug", "name", "group", "line", "groma", "fit", "also_fits", "material", "process", "changes", "warning", "notes", "original", "tag") if c.get(k) is not None}, "sizes": sizes})
+            parts.append({**{k: c.get(k) for k in ("slug", "name", "group", "kind", "line", "groma", "fit", "also_fits", "material", "process", "changes", "warning", "notes", "original", "tag") if c.get(k) is not None}, "sizes": sizes})
     for z in models.glob("*.zip"):
         if z.name not in zips:
             z.unlink()

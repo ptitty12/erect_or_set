@@ -1,0 +1,12 @@
+{
+ "about": "Parts the website lists as contraptions: whole gadgets, games, toys and display sets. Everything else is a mount: it holds, hangs or carries something. A catalog entry's own \"kind\" wins over this list.",
+ "slugs": [
+  "arcade-deck", "brick-wall", "dice-tower", "marble-run", "mini-hoop", "pachinko-panel", "wall-chess",
+  "bug-hotel-terrarium", "cat-perch", "cat-porthole", "drip-cascade", "test-tube-garden",
+  "gear-clock", "infinity-mirror", "light-loom", "orrery", "sand-swinger", "wave-wall", "zoetrope",
+  "bottle-cascade", "cocktail-drop", "mug-carousel", "snack-chute", "spice-ferris",
+  "parts-carousel", "solder-station", "third-hand", "tool-turret",
+  "dumbwaiter", "murphy-table", "periscope-shelf", "pop-out-cup", "secret-books", "sliding-screen", "typewriter-lift",
+  "key-maze", "post-toppers", "shoe-swing", "slot-signals", "split-flap-frame"
+ ]
+}

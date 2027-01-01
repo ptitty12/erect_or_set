@@ -8,15 +8,15 @@ if(HASH0.startsWith('#part/')){document.getElementById('load').hidden=false;PART
 const $=i=>document.getElementById(i),K=Kit,{lerp,clamp,ease}=K,calm=matchMedia('(prefers-reduced-motion:reduce)').matches,TAU=2*Math.PI
 /* Three views share one sun. wall: every layout down one long page, drawn live. parts: the same walls taken to pieces, one of each. room: the renders. */
 /* one of each, from data/parts.json: how it is drawn, name, line, kind, and all the rest of it */
-const FITS=['','bolt-on','one-post','hook-strip','rail','as-is'];let KINDS=['All'],PARTS=[],fit=0,from=0;const chosen=new Map
+const FITS=['','bolt-on','one-post','hook-strip','rail','as-is'];let KINDS=['All'],PARTS=[],fit=0,from=1;const chosen=new Map
 /* the size a part is shown in: the one picked for it, the chosen bay, or 32 in */
 const keyOf=p=>chosen.get(p.slug)||(!p.lengths&&bay&&Object.keys(p.sizes).find(k=>bayOf(k)==bay))||(['one','32','48','24','37','16'].find(k=>p.sizes[k])??Object.keys(p.sizes)[0]),sizeOf=n=>PARTS[n][4].sizes[keyOf(PARTS[n][4])]
 const fits=(p,f)=>!f||p.fit==f||f=='one-post'&&/ one post/.test(p.line)||p.also_fits?.includes(f)||p.fit=='adapter'&&(f=='rail'?p.slug=='rail':f=='hook-strip'?/^(hook-strip|bay-bridge)/.test(p.slug):false)
-const shown=i=>{const p=PARTS[i][4];return(!from||!!p.original==(from==2))&&(!kind||PARTS[i][3]==kind)&&fits(p,FITS[fit])&&(!bay||p.lengths||Object.keys(p.sizes).some(k=>!bayOf(k)||bayOf(k)==bay))}
+const shown=i=>{const p=PARTS[i][4];return(!from||(p.kind=='contraption')==(from==2))&&(!kind||PARTS[i][3]==kind)&&fits(p,FITS[fit])&&(!bay||p.lengths||Object.keys(p.sizes).some(k=>!bayOf(k)||bayOf(k)==bay))}
 function stock(j){KINDS=['All',...j.groups.map(g=>g[1])];PARTS=j.parts.map(p=>[()=>pieces(p,keyOf(p)),p.name,p.line,1+j.groups.findIndex(g=>g[0]==p.group),p]);ORDER=PARTS.map((_,i)=>i)
-  $('from').innerHTML=['All','From Groma','New designs'].map((k,i)=>`<label><input type="radio" name="from" value="${i}"${i?'':' checked'}><span>${k}</span></label>`).join('');$('from').hidden=!j.parts.some(p=>p.original);kinds_()}
-/* the kinds come after the two sets, and only the kinds in the set that is picked: all of them at once would be a wall of words */
-function kinds_(){const solo=$('from').hidden,on=KINDS.map((_,i)=>!i||PARTS.some(p=>p[3]==i&&(solo||!!p[4].original==(from==2))));$('kinds').hidden=!solo&&!from;$('kinds').innerHTML=KINDS.map((k,i)=>on[i]?`<label><input type="radio" name="kind" value="${i}"${i==kind?' checked':''}><span>${i||solo?k:'Every kind'}</span></label>`:'').join('')}
+  $('from').innerHTML=SETS.map(([,k],i)=>`<label><input type="radio" name="from" value="${i+1}"${i?'':' checked'}><span>${k}</span></label>`).join('');$('from').hidden=!j.parts.some(p=>p.kind=='contraption');if($('from').hidden)from=0;kinds_()}
+/* two sets: what holds things, and whole gadgets. The kinds come after them, and only the kinds in the set that is picked: all of them at once would be a wall of words */
+function kinds_(){const solo=$('from').hidden,on=KINDS.map((_,i)=>!i||PARTS.some(p=>p[3]==i&&(solo||(p[4].kind=='contraption')==(from==2))));$('kinds').hidden=!solo&&!from;$('kinds').innerHTML=KINDS.map((k,i)=>on[i]?`<label><input type="radio" name="kind" value="${i}"${i==kind?' checked':''}><span>${i||solo?k:'Every kind'}</span></label>`:'').join('')}
 /* Horizon Time, by Paragon Day: how long until the sun next sets or rises. Here it rises at 6:24 and sets at 19:18. */
 const{RISE,SET}=K,wrap=h=>((h%24)+24)%24,clock=(h,by=1)=>{h=wrap(h);const day=h>=RISE&&h<SET,m=Math.ceil(((day?SET:RISE)-h+24)%24*60/by-.5/by)*by;return`−${Math.floor(m/60)}:${String(m%60).padStart(2,'0')} ${day?'tilset':'tilrise'}`}
 const bits=n=>PARTS[n][0](),END=m=>box_(m+'~')?m+'~':m   // a long bar is shown by one end
@@ -252,7 +252,7 @@ function stir(dt,T){let on=false;const t=calm?0:1
 let came=null;
 function back_(){if(here<0)return;const c=came;came=null;if(!c)return go(-1,1);chosen.clear();bay=c.bay;kind=c.kind;fit=c.fit;from=c.from;kinds_();for(const e of document.querySelectorAll('#from input'))e.checked=+e.value==from;for(const e of document.querySelectorAll('#fit input'))e.checked=+e.value==fit;for(const e of document.querySelectorAll('#bay input'))e.checked=+e.value==bay;const n=here;go(-1,1);lay();stretch();slide();scrollTo({top:c.y,behavior:calm?'instant':'smooth'})}
 $('out').onclick=back_;$('all').onclick=e=>{e.preventDefault();view('parts',1);scrollTo({top:topOf('parts'),behavior:calm?'instant':'smooth'})};addEventListener('keydown',e=>{if(e.key=='Escape'&&here>=0&&!$('paints').classList.contains('open')&&!document.documentElement.classList.contains('b-open'))back_()})
-function toPart(n,w){if(n<0||!S)return;solo=n;const c_={y:scrollY,bay,kind,fit,from},p=PARTS[n][4];point(null);from=kind=fit=bay=0;kinds_();for(const f of['bay','from','fit'])for(const e of document.querySelectorAll('#'+f+' input'))e.checked=e.value=='0'
+function toPart(n,w){if(n<0||!S)return;solo=n;const c_={y:scrollY,bay,kind,fit,from},p=PARTS[n][4];point(null);kind=fit=bay=0;from=$('from').hidden?0:p.kind=='contraption'?2:1;kinds_();for(const f of['bay','from','fit'])for(const e of document.querySelectorAll('#'+f+' input'))e.checked=+e.value==(f=='from'?from:0)
   view('parts',1);sift();if(p.sizes[w]){chosen.set(p.slug,String(w));lay();stretch();measure();slide()}const at=ORDER.indexOf(n);rollTo(at);s0=gone();solo=-1;go(at,1);came=c_;acts()}
 /* another size of the part being looked at */
 function resize_(p,key){chosen.set(p.slug,key);hold();lay();stretch();measure();slide();TAKEN.clear();go0={a:cam,t:performance.now(),d:calm?1:700,n:here,s:spin3.slice()};words();wake()}

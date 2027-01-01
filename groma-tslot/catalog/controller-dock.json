@@ -1,0 +1,150 @@
+{
+ "slug": "controller-dock",
+ "name": "Controller dock",
+ "group": "everyday",
+ "kind": "mount",
+ "line": "Two game controllers and a headset on one post, with charging cables tucked in the side slot.",
+ "tag": "Player two, your seat is ready.",
+ "groma": null,
+ "original": true,
+ "fit": "one-post",
+ "also_fits": [],
+ "material": "3D printed PETG",
+ "process": "3D printed, each piece on its side",
+ "changes": [
+  "Our own design, not a Groma part."
+ ],
+ "warning": null,
+ "notes": "Nothing here has been built or load tested. Three pieces bolt to the front slot of one post, two bolts each: two cradles that are the same print, and a headset hook. Set them at any height. The picture has the cradles 6.5 in apart and the hook 10.8 in above the upper one. A controller stands on a 1.6 in wide saddle, one grip on each side of it, and leans back 25 degrees. Lift it up a little and forward. The common pads have the charging socket in the middle of the top edge, so leave the cable end there. Press the cable into either side slot of the post, bring it out at the notch in the side of the cradle, and over to the plug. The side slot is used because the bolts block the front one. The slot takes a cable up to about 4 mm thick, not the plug, so press it in from the side. It must have no other bolts in the way: on a post shared with a shelf, use the free side. Sizes used, wide x tall x thick: PlayStation 5 DualSense 160 x 106 x 66 mm (Sony figures at hd-report.com), Switch Pro Controller 152 x 106 x 60 mm, 246 g (Nintendo), Xbox 178 x 140 x 69 mm (dimensions.com, which looks like it is rounded up). The gap between the grips, 64 mm, and the body thickness of 34 mm at the bottom edge are our estimates. The ledge takes up to 48 mm. The lip is only 0.94 in wide at the top so it sits between the thumbsticks. Measure your pad between the grips first: it needs 42 mm or more. The headset hook has 1.9 in of room for the band. Load assumed: 1 lb on each piece. Leave 4 in clear each side of the post. Print each piece on its side so the layers run along the arm. Grams are at 40 percent fill.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/controller-dock/controller-dock-cradle.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#3f6f8f",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       6.496062992125984
+      ]
+     ],
+     "grams": 48.9,
+     "print_in": [
+      3.7,
+      3.38,
+      1.57
+     ]
+    },
+    {
+     "path": "parts/controller-dock/controller-dock-headset-hook.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#3f6f8f",
+     "grams": 40.3,
+     "print_in": [
+      3.46,
+      2.64,
+      1.57
+     ]
+    },
+    {
+     "path": "parts/controller-dock/controller-dock-controller.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#d5d7da",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       6.496062992125984
+      ]
+     ]
+    },
+    {
+     "path": "parts/controller-dock/controller-dock-headset.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#3b3e44"
+    }
+   ],
+   "size_in": [
+    1.57,
+    3.38,
+    20.55
+   ],
+   "front_from_wall_in": 5.0,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x5/8+nut",
+     "qty": 6
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 6
+    },
+    {
+     "id": "charging-cable-usb-c",
+     "qty": 2,
+     "bought_as": "USB-C charging cable, thin, 6 ft (use the charger you have)"
+    }
+   ],
+   "check": {
+    "pieces": 4,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "controllers": 2,
+    "lean_deg": 25.0,
+    "saddle_width_in": 1.57,
+    "ledge_depth_in": 1.89,
+    "lip_in": 0.51,
+    "lip_width_at_top_in": 0.94,
+    "stick_to_lip_mm": 3.5,
+    "stand_in_controller_mm": [
+     160,
+     105,
+     46
+    ],
+    "gap_between_grips_assumed_mm": 64,
+    "gap_each_side_of_saddle_mm": 12,
+    "cradle_spacing_in": 6.5,
+    "plug_room_above_controller_in": 1.57,
+    "headset_gap_above_controller_in": 0.74,
+    "headband_room_in": 1.87,
+    "cable_up_to_mm": 4,
+    "bolt_spacing_in": 2.32,
+    "hook_bolt_spacing_in": 2.44,
+    "bolt_past_post_face_in": 0.312,
+    "load_assumed_lb_each": 1.0,
+    "cradle_root_stress_psi": 14,
+    "hook_root_stress_psi": 7,
+    "top_bolt_pull_lb": 1.0,
+    "bolts_reach_slot": true,
+    "hex_key_reaches": true,
+    "things_lift_out": true,
+    "cable_path_clear": true,
+    "plug_room_clear": true,
+    "ok": true
+   }
+  }
+ }
+}

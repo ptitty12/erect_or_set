@@ -1,0 +1,488 @@
+{
+ "slug": "bat-rack",
+ "name": "Bat rack",
+ "group": "gear",
+ "kind": "mount",
+ "line": "Bats hang by the knob in a dished cup, with a notch lower down that keeps the barrel from swinging.",
+ "tag": "On deck, off the floor.",
+ "groma": null,
+ "original": true,
+ "fit": "bolt-on",
+ "also_fits": [
+  "one-post"
+ ],
+ "material": "5052 aluminum, 1/8 in, with printed knob cups",
+ "process": "laser cut, bent, powder coated; cups printed",
+ "changes": [
+  "Our own design, not a Groma part."
+ ],
+ "warning": "Not for pulling, climbing or hanging on: a tugged bat lifts out. A bat that is dropped can hurt a foot or a child. Hang it where small children cannot reach.",
+ "notes": "Nothing here has been built or load tested. One post, or a full row across a bay: 7 bats at 32 in, 8 at 37 in. The one-bat plates use the front slot. The rows bolt to the side slots, two bolts an end on each piece. To take a bat, lift it about 3/4 in and pull it toward you. A bat that is only bumped stays in the dish. Sizes used: 2 5/8 in barrels, 2 3/4 in for youth big barrels (the usual league limits). A published template for turning a 33 in ash bat gives a 2 in knob, a 1 in handle and a 2 1/2 in barrel (Penn State Industries). One owner measured a 33 in wood model at 1.95 in across the knob. A grip maker lists 1 1/2 to 1 3/4 in knobs on metal and composite bats. Handles with tape, up to 1 1/4 in, are our estimate. Knobs under 1 1/2 in, or over 2 1/4 in, and slanted or axe-shaped ones do not fit this cup. A very wide flare under the knob makes the bat sit up to about 3/8 in higher. It is still held, by less. The lower piece is drawn 24 in below the upper one, for bats from about 28 to 34 in. Slide it to suit. Push rubber trim onto the notch edges. Load cases: 20 lb pulled down on the one-bat plate, 3 lb a bat on the rows. A bat weighs about 2 lb. Fit the bolts before the bats. Cups print flat side down, 60% fill. Bats in the picture are stand-ins.",
+ "sizes": {
+  "one-bat": {
+   "files": [
+    {
+     "path": "parts/bat-rack/bat-rack-knob-plate.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "color": "#2f3a45",
+     "blank_in": [
+      2.99,
+      7.57
+     ],
+     "bends": 1,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.18
+    },
+    {
+     "path": "parts/bat-rack/bat-rack-knob-cup.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#c98a4b",
+     "grams": 13.5,
+     "print_in": [
+      2.6,
+      2.43,
+      0.79
+     ]
+    },
+    {
+     "path": "parts/bat-rack/bat-rack-barrel-rest.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "color": "#2f3a45",
+     "blank_in": [
+      4.21,
+      6.71
+     ],
+     "bends": 1,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.14
+    },
+    {
+     "path": "parts/bat-rack/bat-rack-bat-stand-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#d9b27c"
+    }
+   ],
+   "size_in": [
+    4.21,
+    3.17,
+    31.48
+   ],
+   "front_from_wall_in": 4.87,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 4
+    },
+    {
+     "id": "screw-m4x10-button",
+     "qty": 3,
+     "bought_as": "M4 x 10 mm button head screw, stainless"
+    },
+    {
+     "id": "edge-trim-1/8",
+     "qty": 1,
+     "bought_as": "Rubber edge trim (U channel) for 1/8 in sheet, about 3 ft"
+    }
+   ],
+   "check": {
+    "pieces": 4,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "handle_opening_in": 1.28,
+    "knob_recess_in": 2.28,
+    "lift_to_release_in": [
+     0.63,
+     0.75
+    ],
+    "barrel_notch_in": 3.11,
+    "barrel_notch_with_trim_in": 2.95,
+    "room_around_2_75_in_barrel_in": 0.2,
+    "load_case_lb": 20,
+    "bend_at_load": {
+     "stress_psi": 6016,
+     "share_of_yield": 0.21
+    },
+    "top_bolt_pull_lb": 18.1,
+    "bat_lifts_out": true,
+    "small_knob_cannot_slide_out": true,
+    "bolts_reach_slot": true,
+    "ok": true
+   }
+  },
+  "32": {
+   "files": [
+    {
+     "path": "parts/bat-rack/bat-rack-knob-shelf-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "color": "#2f3a45",
+     "blank_in": [
+      37.57,
+      5.08
+     ],
+     "bends": 3,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 1.76
+    },
+    {
+     "path": "parts/bat-rack/bat-rack-knob-cup-row.step",
+     "qty": 7,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#c98a4b",
+     "at": [
+      [
+       -12.0,
+       0,
+       0
+      ],
+      [
+       -8.0,
+       0,
+       0
+      ],
+      [
+       -4.0,
+       0,
+       0
+      ],
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       4.0,
+       0,
+       0
+      ],
+      [
+       8.0,
+       0,
+       0
+      ],
+      [
+       12.0,
+       0,
+       0
+      ]
+     ],
+     "grams": 13.5,
+     "print_in": [
+      2.6,
+      2.43,
+      0.79
+     ]
+    },
+    {
+     "path": "parts/bat-rack/bat-rack-barrel-comb-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "color": "#2f3a45",
+     "blank_in": [
+      37.57,
+      4.84
+     ],
+     "bends": 3,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 1.28
+    },
+    {
+     "path": "parts/bat-rack/bat-rack-bat-stand-in-row.step",
+     "qty": 6,
+     "source": "ours",
+     "material": "bought",
+     "color": "#d9b27c",
+     "at": [
+      [
+       -12.0,
+       0,
+       0
+      ],
+      [
+       -8.0,
+       0,
+       0
+      ],
+      [
+       -4.0,
+       0,
+       0
+      ],
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       4.0,
+       0,
+       0
+      ],
+      [
+       12.0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    30.88,
+    4.06,
+    28.3
+   ],
+   "front_from_wall_in": 4.52,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 8
+    },
+    {
+     "id": "screw-m4x10-button",
+     "qty": 21,
+     "bought_as": "M4 x 10 mm button head screw, stainless"
+    },
+    {
+     "id": "edge-trim-1/8",
+     "qty": 5,
+     "bought_as": "Rubber edge trim (U channel) for 1/8 in sheet, about 3 ft"
+    }
+   ],
+   "check": {
+    "pieces": 4,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "bats": 7,
+    "bat_spacing_in": 4,
+    "gap_between_2_75_in_barrels_in": 1.25,
+    "handle_opening_in": 1.28,
+    "knob_recess_in": 2.28,
+    "lift_to_release_in": [
+     0.63,
+     0.75
+    ],
+    "barrel_notch_in": 3.11,
+    "barrel_notch_with_trim_in": 2.95,
+    "room_around_2_75_in_barrel_in": 0.2,
+    "load_case_lb": 21,
+    "middle_sag_in": 0.0204,
+    "arm_from_bolts_in": 1.9,
+    "top_bolt_share_lb": 10.0,
+    "wall_gap_behind_barrel_in": 1.73,
+    "bats_lift_out": true,
+    "small_knob_cannot_slide_out": true,
+    "narrower_than_bay": true,
+    "wall_clear": true,
+    "bolts_reach_slot": true,
+    "ok": true
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/bat-rack/bat-rack-knob-shelf-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "color": "#2f3a45",
+     "blank_in": [
+      42.57,
+      5.08
+     ],
+     "bends": 3,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 2.03
+    },
+    {
+     "path": "parts/bat-rack/bat-rack-knob-cup-row.step",
+     "qty": 8,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#c98a4b",
+     "at": [
+      [
+       -14.0,
+       0,
+       0
+      ],
+      [
+       -10.0,
+       0,
+       0
+      ],
+      [
+       -6.0,
+       0,
+       0
+      ],
+      [
+       -2.0,
+       0,
+       0
+      ],
+      [
+       2.0,
+       0,
+       0
+      ],
+      [
+       6.0,
+       0,
+       0
+      ],
+      [
+       10.0,
+       0,
+       0
+      ],
+      [
+       14.0,
+       0,
+       0
+      ]
+     ],
+     "grams": 13.5,
+     "print_in": [
+      2.6,
+      2.43,
+      0.79
+     ]
+    },
+    {
+     "path": "parts/bat-rack/bat-rack-barrel-comb-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "color": "#2f3a45",
+     "blank_in": [
+      42.57,
+      4.84
+     ],
+     "bends": 3,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 1.48
+    },
+    {
+     "path": "parts/bat-rack/bat-rack-bat-stand-in-row.step",
+     "qty": 7,
+     "source": "ours",
+     "material": "bought",
+     "color": "#d9b27c",
+     "at": [
+      [
+       -14.0,
+       0,
+       0
+      ],
+      [
+       -10.0,
+       0,
+       0
+      ],
+      [
+       -6.0,
+       0,
+       0
+      ],
+      [
+       -2.0,
+       0,
+       0
+      ],
+      [
+       2.0,
+       0,
+       0
+      ],
+      [
+       6.0,
+       0,
+       0
+      ],
+      [
+       14.0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    35.88,
+    4.06,
+    28.3
+   ],
+   "front_from_wall_in": 4.52,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/8+nut",
+     "qty": 8
+    },
+    {
+     "id": "screw-m4x10-button",
+     "qty": 24,
+     "bought_as": "M4 x 10 mm button head screw, stainless"
+    },
+    {
+     "id": "edge-trim-1/8",
+     "qty": 6,
+     "bought_as": "Rubber edge trim (U channel) for 1/8 in sheet, about 3 ft"
+    }
+   ],
+   "check": {
+    "pieces": 4,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "bats": 8,
+    "bat_spacing_in": 4,
+    "gap_between_2_75_in_barrels_in": 1.25,
+    "handle_opening_in": 1.28,
+    "knob_recess_in": 2.28,
+    "lift_to_release_in": [
+     0.63,
+     0.75
+    ],
+    "barrel_notch_in": 3.11,
+    "barrel_notch_with_trim_in": 2.95,
+    "room_around_2_75_in_barrel_in": 0.2,
+    "load_case_lb": 24,
+    "middle_sag_in": 0.0366,
+    "arm_from_bolts_in": 1.9,
+    "top_bolt_share_lb": 11.4,
+    "wall_gap_behind_barrel_in": 1.73,
+    "bats_lift_out": true,
+    "small_knob_cannot_slide_out": true,
+    "narrower_than_bay": true,
+    "wall_clear": true,
+    "bolts_reach_slot": true,
+    "ok": true
+   }
+  }
+ }
+}

@@ -1,0 +1,367 @@
+{
+ "slug": "remote-dock",
+ "name": "Remote dock",
+ "group": "everyday",
+ "kind": "mount",
+ "line": "Four remotes lean back in shallow troughs, on one post or along a level bar.",
+ "tag": "So that is where the remote was.",
+ "groma": null,
+ "original": true,
+ "fit": "one-post",
+ "also_fits": [],
+ "material": "3D printed PETG",
+ "process": "3D printed in one piece, standing on its base",
+ "changes": [
+  "Our own design, not a Groma part."
+ ],
+ "warning": null,
+ "notes": "Nothing here has been built or load tested. On one post, two bolts go into the front slot through the middle of the tray. Under or beside a TV, the same print goes on a level T-slot bar with the two outer holes, and slides along it. The bar has a corner bracket above and below each end. Each trough is a wide, shallow V, so a remote of any width rests on both sides, centers itself and has no side play. The floor slopes back, the front lip dips so low buttons show, and the corners of each pocket are open for crumbs. Lift a remote straight up. The signal end is up and uncovered. Sizes used, wide x thick x long: Apple TV remote 35 x 9.25 x 136 mm (Apple support page). LG AI Magic Remote 41 x 15 x 174 mm (LG UK shop page). Yamaha receiver remote 2 x 1 x 9 in (replacementremotes.com, rounded by the shop). Roku voice remote 42 x 20 x 140 mm (B&H). The slim Samsung remote, 36 x 13 x 165 mm, is our estimate. It takes remotes up to 2.05 in wide. An older curved remote with a deep belly may sit less neatly. With tall remotes, leave 7 in clear above the bar, so set it that far below the TV. Load assumed: 2 lb for four remotes. Print it with no supports. Grams are at 35 percent fill.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/remote-dock/remote-dock-tray.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#8ea38f",
+     "grams": 188.6,
+     "print_in": [
+      9.69,
+      3.11,
+      4.21
+     ]
+    },
+    {
+     "path": "parts/remote-dock/remote-dock-remote-slim.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#d5d7da"
+    },
+    {
+     "path": "parts/remote-dock/remote-dock-remote-big.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#3b3e44"
+    }
+   ],
+   "size_in": [
+    9.69,
+    3.11,
+    4.21
+   ],
+   "front_from_wall_in": 4.73,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x5/8+nut",
+     "qty": 2
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 2
+    }
+   ],
+   "check": {
+    "pieces": 3,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "remotes": 4,
+    "lean_deg": 14.0,
+    "pocket_pitch_in": 2.13,
+    "widest_remote_in": 2.05,
+    "thickest_at_widest_in": 1.18,
+    "tried_sizes_mm": {
+     "apple": [
+      35,
+      9.25,
+      136
+     ],
+     "lg": [
+      41,
+      15,
+      174
+     ],
+     "receiver": [
+      50.8,
+      25.4,
+      228.6
+     ],
+     "roku": [
+      42,
+      20,
+      140
+     ],
+     "samsung": [
+      36,
+      13,
+      165
+     ]
+    },
+    "side_play_in": 0.0,
+    "leans_in_by_mm": {
+     "apple": 12.3,
+     "lg": 14.2,
+     "receiver": 15.8,
+     "roku": 7.5,
+     "samsung": 14.1
+    },
+    "gap_to_wall_behind_tallest_in": 1.04,
+    "shortest_shows_above_tray_in": 1.5,
+    "bolt_past_post_face_in": 0.312,
+    "bolt_spacing_in": 2.17,
+    "load_assumed_lb": 2.0,
+    "top_bolt_pull_lb": 1.8,
+    "all_remotes_fit_and_lift_out": true,
+    "all_lean_back": true,
+    "bolts_reach_slot": true,
+    "hex_key_reaches": true,
+    "ok": true
+   }
+  },
+  "32": {
+   "files": [
+    {
+     "path": "parts/remote-dock/remote-dock-bar-32-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bar-1010",
+     "color": "#c9cdd2",
+     "length_in": 31
+    },
+    {
+     "path": "parts/remote-dock/remote-dock-tray-on-bar.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#8ea38f",
+     "grams": 188.6,
+     "print_in": [
+      9.69,
+      3.11,
+      4.21
+     ]
+    },
+    {
+     "path": "parts/remote-dock/remote-dock-remote-slim-on-bar.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#d5d7da"
+    },
+    {
+     "path": "parts/remote-dock/remote-dock-remote-big-on-bar.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#3b3e44"
+    }
+   ],
+   "size_in": [
+    31.0,
+    4.03,
+    4.21
+   ],
+   "front_from_wall_in": 4.73,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x5/8+nut",
+     "qty": 2
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 2
+    },
+    {
+     "id": "corner-bracket-10s",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "pieces": 4,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "remotes": 4,
+    "lean_deg": 14.0,
+    "pocket_pitch_in": 2.13,
+    "widest_remote_in": 2.05,
+    "thickest_at_widest_in": 1.18,
+    "tried_sizes_mm": {
+     "apple": [
+      35,
+      9.25,
+      136
+     ],
+     "lg": [
+      41,
+      15,
+      174
+     ],
+     "receiver": [
+      50.8,
+      25.4,
+      228.6
+     ],
+     "roku": [
+      42,
+      20,
+      140
+     ],
+     "samsung": [
+      36,
+      13,
+      165
+     ]
+    },
+    "side_play_in": 0.0,
+    "leans_in_by_mm": {
+     "apple": 12.3,
+     "lg": 14.2,
+     "receiver": 15.8,
+     "roku": 7.5,
+     "samsung": 14.1
+    },
+    "gap_to_wall_behind_tallest_in": 1.04,
+    "shortest_shows_above_tray_in": 1.5,
+    "bolt_past_post_face_in": 0.312,
+    "bolt_spacing_in": 5.43,
+    "load_assumed_lb": 2.0,
+    "pull_on_each_bar_bolt_lb": 4.0,
+    "slides_each_way_in": 10.7,
+    "tallest_above_bar_in": 5.8,
+    "all_remotes_fit_and_lift_out": true,
+    "all_lean_back": true,
+    "bolts_reach_slot": true,
+    "hex_key_reaches": true,
+    "ok": true
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/remote-dock/remote-dock-bar-37-in.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bar-1010",
+     "color": "#c9cdd2",
+     "length_in": 36
+    },
+    {
+     "path": "parts/remote-dock/remote-dock-tray-on-bar.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#8ea38f",
+     "grams": 188.6,
+     "print_in": [
+      9.69,
+      3.11,
+      4.21
+     ]
+    },
+    {
+     "path": "parts/remote-dock/remote-dock-remote-slim-on-bar.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#d5d7da"
+    },
+    {
+     "path": "parts/remote-dock/remote-dock-remote-big-on-bar.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#3b3e44"
+    }
+   ],
+   "size_in": [
+    36.0,
+    4.03,
+    4.21
+   ],
+   "front_from_wall_in": 4.73,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x5/8+nut",
+     "qty": 2
+    },
+    {
+     "id": "washer-1/4-1/16-thick",
+     "qty": 2
+    },
+    {
+     "id": "corner-bracket-10s",
+     "qty": 4
+    }
+   ],
+   "check": {
+    "pieces": 4,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "remotes": 4,
+    "lean_deg": 14.0,
+    "pocket_pitch_in": 2.13,
+    "widest_remote_in": 2.05,
+    "thickest_at_widest_in": 1.18,
+    "tried_sizes_mm": {
+     "apple": [
+      35,
+      9.25,
+      136
+     ],
+     "lg": [
+      41,
+      15,
+      174
+     ],
+     "receiver": [
+      50.8,
+      25.4,
+      228.6
+     ],
+     "roku": [
+      42,
+      20,
+      140
+     ],
+     "samsung": [
+      36,
+      13,
+      165
+     ]
+    },
+    "side_play_in": 0.0,
+    "leans_in_by_mm": {
+     "apple": 12.3,
+     "lg": 14.2,
+     "receiver": 15.8,
+     "roku": 7.5,
+     "samsung": 14.1
+    },
+    "gap_to_wall_behind_tallest_in": 1.04,
+    "shortest_shows_above_tray_in": 1.5,
+    "bolt_past_post_face_in": 0.312,
+    "bolt_spacing_in": 5.43,
+    "load_assumed_lb": 2.0,
+    "pull_on_each_bar_bolt_lb": 4.0,
+    "slides_each_way_in": 13.2,
+    "tallest_above_bar_in": 5.8,
+    "all_remotes_fit_and_lift_out": true,
+    "all_lean_back": true,
+    "bolts_reach_slot": true,
+    "hex_key_reaches": true,
+    "ok": true
+   }
+  }
+ }
+}

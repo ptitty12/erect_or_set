@@ -1,0 +1,171 @@
+{
+ "slug": "watch-bar",
+ "name": "Watch bar",
+ "group": "everyday",
+ "kind": "mount",
+ "line": "A padded bar with two open ends that shows eight watches face out.",
+ "tag": "Pick a favorite. Change your mind.",
+ "groma": null,
+ "original": true,
+ "fit": "one-post",
+ "also_fits": [],
+ "material": "5052 aluminum, 1/8 in, with printed rolls",
+ "process": "one laser cut piece, 2 bends, powder coated; rolls printed and covered in velvet",
+ "changes": [
+  "Our own design, not a Groma part."
+ ],
+ "warning": "Do not hang bags or coats on the arms. A knock from below can lift a watch off, so do not put it where people brush past.",
+ "notes": "Nothing here has been built or load tested. Holds 8 watches, four on each side. Bolts to the front slot of one post; both bolts sit under the bar, so a hex key goes straight in. Slide a closed bracelet or buckled strap on from either end. Low ridges on the top keep the watches apart, and a taller lip stops the last one. Lift each watch a little to pass them. With velvet on, the roll is 5.6 in around, and about 6 in around at the end lip. A forum poll of 1,563 men (theslenderwrist.com) gives an average wrist of 7.25 in. That is the loop drawn. Loops under about 6 1/4 in are a tight fit: open the clasp for those. Loose loops hang about 3/4 in below the bar. Each watch has 55 mm of room. Common cases are 36 to 44 mm wide (bobswatches.com size guide), plus about 3 mm for the crown, which is our estimate. The front leans back 15 degrees so the case rests on it. A 100 g watch head against a 35 g clasp stays up if the velvet grips with a friction above 0.33. Those weights, and 0.4 lb for a whole watch, are estimates. Cover the rolls with thin velvet before you fit them, then push them over the metal arms and fix each with one screw from behind. Print them standing on the closed end. Plastic share: 35%.",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/watch-bar/watch-bar-bracket.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "al5052-0.125",
+     "color": "#2b2f36",
+     "blank_in": [
+      18.98,
+      8.6
+     ],
+     "bends": 2,
+     "holes_tapped": 0,
+     "countersinks": 0,
+     "weight_lb": 0.5
+    },
+    {
+     "path": "parts/watch-bar/watch-bar-roll-right.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#6b5344",
+     "grams": 110.5,
+     "print_in": [
+      2.3,
+      1.36,
+      8.66
+     ]
+    },
+    {
+     "path": "parts/watch-bar/watch-bar-roll-left.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "print-petg",
+     "color": "#6b5344",
+     "grams": 110.5,
+     "print_in": [
+      2.3,
+      1.36,
+      8.66
+     ]
+    },
+    {
+     "path": "parts/watch-bar/watch-bar-watch.step",
+     "qty": 8,
+     "source": "ours",
+     "material": "bought",
+     "color": "#b4b9bf",
+     "at": [
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       2.1654,
+       0,
+       0
+      ],
+      [
+       4.3307,
+       0,
+       0
+      ],
+      [
+       6.4961,
+       0,
+       0
+      ],
+      [
+       -4.2126,
+       0,
+       0
+      ],
+      [
+       -6.378,
+       0,
+       0
+      ],
+      [
+       -8.5433,
+       0,
+       0
+      ],
+      [
+       -10.7087,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    19.37,
+    3.23,
+    5.68
+   ],
+   "front_from_wall_in": 4.93,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 2
+    },
+    {
+     "id": "screw-m3x16-pan",
+     "qty": 2,
+     "bought_as": "M3 x 16 mm pan head screw for plastic"
+    },
+    {
+     "id": "velvet-sheet-adhesive",
+     "qty": 1,
+     "bought_as": "Self-adhesive velvet or felt sheet, about 8 x 12 in, under 1 mm thick"
+    }
+   ],
+   "check": {
+    "pieces": 4,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "prints_fit_250_mm": true,
+    "watches_held": 8,
+    "room_for_each_watch_mm": 55.0,
+    "gap_between_42_mm_watches_mm": 10.0,
+    "roll_around_in": 5.62,
+    "around_ridge_in": 5.85,
+    "around_end_lip_in": 6.05,
+    "loop_drawn_in": 7.25,
+    "loop_slack_in": 1.63,
+    "slips_round_only_if_friction_under": 0.33,
+    "assumed_watch_lb": 0.4,
+    "load_lb": 3.2,
+    "root_all_watches": {
+     "stress_psi": 1843,
+     "share_of_yield": 0.07
+    },
+    "root_with_10_lb_tug": {
+     "stress_psi": 5760,
+     "share_of_yield": 0.21
+    },
+    "top_bolt_pull_lb": 5.2,
+    "one_side_full_twist_in_lb": 8.6,
+    "slide_off_overlap_mm3": 0,
+    "bolts_reach_slot": true,
+    "closed_loop_slides_off": true,
+    "key_path_clear": true,
+    "ok": true
+   }
+  }
+ }
+}
