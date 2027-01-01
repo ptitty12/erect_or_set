@@ -322,7 +322,7 @@ def key_maze():
         thinnest_web_mm=round(web, 1), bolts_into_slot_in=.3),
         tests=dict(mouse_clears_track=worst < 1e-3, webs_ok=web > 5, bolts_reach_slot=front_bolts(p, holes)))
     catalog('key-maze', 'Cheese run', 'Two key mice ride down a slotted cheese and park at the bottom.', 'Hang up your keys. Lose a coin toss.',
-            '5052 aluminum, 1/8 in, with printed mice', 'laser cut, powder coated yellow; mice, spacers and signs printed', {'one': z},
+            '5052 aluminum, 1/8 in, with printed mice', 'laser cut, spray painted at home yellow; mice, spacers and signs printed', {'one': z},
             NOTE + 'Bolts to the front slot of one post with two bolts. Push a mouse in through a round door at the top and let go. The two tracks join, then split, '
             'and the last drop picks your job for the night: DISHES or SOFA. To take the keys, lift the mouse up the side track to the round door and pull it out. '
             'The tracks drop at 35 degrees or more. That beats a friction of about 0.39 on the mouse, with keys pulling it off balance. Printed plastic on powder coat should be below that, but it is untested: '
@@ -409,7 +409,7 @@ def split_flap():
             tests=dict(lock_bolt_stays_in_arc=bolt < 1e-3, faces_down_at_end=ahead > 20))
         sizes[str(bay)] = z
     catalog(slug, 'Departure board frame', 'A tilting cradle for a split-flap display, with ends that slide to fit its width, height and depth.', 'The next train is always the sofa.',
-            '5052 aluminum, 1/8 in, on a 1 in T-slot bar', 'laser cut, bent, powder coated; stops, knobs and sign printed', sizes,
+            '5052 aluminum, 1/8 in, on a 1 in T-slot bar', 'laser cut, bent, spray painted at home; stops, knobs and sign printed', sizes,
             NOTE + 'The drawing shows a made-up display 16 x 6.5 x 2.6 in. Measure yours, and weigh it, before you buy anything. '
             'The bar fits between the posts with a corner bracket above and below each end. Slide the two sides along the bar until each is about 3/8 in from the display, which leaves room for the lock nuts. The yellow stops hold its bottom front edge, and the clips hold its top. '
             'It tips 20 degrees down for a high spot and 8 degrees up for a low one. Tighten both knobs. Line the metal with foam tape. The display must have a hard edge of about 1/4 in all round, and its cable needs a gap at the back. The sign hangs from the bar on cord. Change color for the last 1.4 mm to get the letters. Plastic share: 70 to 80%.',
@@ -474,7 +474,7 @@ def mail_slots():
                   flag_weight_behind_pivot_mm=round(up, 1), flag_weight_ahead_of_pivot_mm=round(-dn, 1)),
                   tests=dict(flag_clears_stop_screw=stop_hit < 1e-3, flag_stays_up=up > 3, flag_stays_down=dn < -5, envelope_fits=2 * (HL - 4) / I > 9.6, bolts_reach_slot=front_bolts(sh, zs)))
     catalog(slug, 'Mail sorter', 'Three letter pockets with red mailbox flags that flip up and stay up.', 'Now, soon, nope.',
-            '5052 aluminum, 0.09 in, with printed ends', 'laser cut, 2 bends, powder coated; ends, flags and labels printed', {'one': z_},
+            '5052 aluminum, 0.09 in, with printed ends', 'laser cut, 2 bends, spray painted at home; ends, flags and labels printed', {'one': z_},
             NOTE + 'Three pockets on one post, each bolted to the front slot with two bolts. A business envelope, 9 1/2 in long, lies flat in each. Reach the lower bolt with a hex key through the thumb scoop. '
             'The flags need no spring. Up, each leans 18 degrees past upright and faces the room. Flip it forward and it lies flat, out of sight, held by its own weight. A stop screw runs in a curved slot in the flag. Leave both flag screws loose enough to turn. '
             'The ends slide onto the metal and one screw locks each. Print them with the outside face down, and the flags with the arm flat and the panel standing up. Change color for the last 1.4 mm of the labels to get the letters. Plastic share: ends 50%, labels 80%, flags solid.')
@@ -573,7 +573,7 @@ def umbrella():
                   duck_draft_mm=round(draft, 1), duck_starts_to_float_at_mm=round(draft, 1), duck_rise_mm=round(rise, 1), duck_stability_gm_mm=round(GM, 1), duck_head_above_wall_mm=round(2.6 + 32.7 + rise - (H - 6), 1)),
                   tests=dict(duck_floats_upright=fl_ok, tray_lifts_and_slides_out=out_ok, bolts_reach_slot=front_bolts(cloud, zs)))
     catalog(slug, 'Rain cloud umbrella stand', 'A sleepy cloud holds three umbrellas over a pull-out pond that catches the drips.', 'When the duck looks at you, empty the pond.',
-            '5052 aluminum, 0.09 in, with a printed tray', 'laser cut, 2 bends each, powder coated; pond, lily pads and duck printed', {'one': z_},
+            '5052 aluminum, 0.09 in, with a printed tray', 'laser cut, 2 bends each, spray painted at home; pond, lily pads and duck printed', {'one': z_},
             NOTE + 'Bolts to the front slot of one post, two bolts for the cloud and two for the shelf, 22 in below. Each umbrella stands with its tip in a lily pad, above the water. '
             f'The duck is hollow and floats. As water rises it lifts, up to {rise / I:.1f} in, until its head shows well over the front wall. Then lift the pond over the lip and slide it out. '
             'For full-length umbrellas closed to about 2 1/2 in. Short folding ones will fall through. Print the pond with four walls so it does not weep, fill it once in a sink to test it, and print the duck standing up with no gaps. Reach the lower cloud bolt with the short end of a hex key. Plastic share: solid, lily pads 90%.')
@@ -653,7 +653,7 @@ def shoe_swing():
     if SHOTS:
         for j, v in enumerate(((-.55, -1, .45), (.8, -.75, -.1))): render([('f', brk, '#2c5f8a'), ('d', top, '#e8dfc8'), ('p', s.posts[0], '#b9bec4')], v, Path(SHOTS) / f'{slug}-one-1{j}.png')
     catalog(slug, 'Shoe swing', 'A fold-up seat on ropes that holds one pair of shoes, toes down.', 'Shoes get the good seat.',
-            '5052 aluminum, 0.09 and 1/8 in, with cord', 'laser cut, 2 and 3 bends, powder coated', {'one': z_},
+            '5052 aluminum, 0.09 and 1/8 in, with cord', 'laser cut, 2 and 3 bends, spray painted at home', {'one': z_},
             NOTE + f'Bolts to the front slot of one post with two bolts. The seat slopes down 38 degrees and hangs from two cords, {rl / I:.1f} in between the holes, knotted on both sides. The toes rest on the front lip and the tread cut-outs let water through. '
             f'Lift the front and the seat folds up, {lean:.0f} degrees past upright, where it leans on two rubber bumpers and stays by its own weight. The cords hang in loops when it is folded. '
             f'For a pair up to {2 * (W - A09) / I:.1f} in wide, side by side. Shoes over about 11 1/2 in long stick out at the heel. Hang each one at least 24 in above the next, and the lowest hinge at least 11 in off the floor. Water drips on whatever is below.',

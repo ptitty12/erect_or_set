@@ -1,0 +1,134 @@
+{
+ "slug": "corner-board",
+ "name": "Corner boards",
+ "group": "corners",
+ "kind": "mount",
+ "line": "Two pine boards that meet in an inside corner, 27 in each way, on three steel brackets.",
+ "tag": "Turns the corner for under $40.",
+ "groma": null,
+ "original": true,
+ "fit": "bolt-on",
+ "also_fits": [],
+ "material": "Pine board, 1x10, on bought steel brackets",
+ "process": "two saw cuts, joined with mending plates, oiled",
+ "changes": [
+  "Our own design, not a Groma part."
+ ],
+ "warning": null,
+ "notes": "Made from things a hardware store sells, plus T-slot bolts and nuts. Nothing is laser cut. Nothing here has been built or load tested. Open the two holes that go on the post to 9/32 in with a drill, since store brackets are punched for wood screws. We could not read the hole spacing from the store page, so hold the bracket up first. Does the job of the laser-cut corner shelves. Three posts, front faces 1.7 in from their wall: two on the main wall, centered 1.2 and 25.9 in from the corner, and one on the second wall, centered 25.9 in from the corner. It needs 27 in clear on both walls. In our room a column is in the way at the desk corner. Put the short board on last, then screw the plates on from below. For a longer run, use longer boards and one more bracket for each post. Costs count the length of board used. You buy whole boards, so a single one costs a few dollars more. ",
+ "sizes": {
+  "one": {
+   "files": [
+    {
+     "path": "parts/corner-board/corner-board-board-long.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "pine-1x10",
+     "color": "#d9b583",
+     "length_in": 26.8
+    },
+    {
+     "path": "parts/corner-board/corner-board-board-short.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "pine-1x10",
+     "color": "#d9b583",
+     "length_in": 15.88
+    },
+    {
+     "path": "parts/corner-board/corner-board-bracket.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#7d838a",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       24.7,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "path": "parts/corner-board/corner-board-bracket-side.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#7d838a"
+    },
+    {
+     "path": "parts/corner-board/corner-board-mending-plate.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#b9bec4",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       3.6,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    26.8,
+    25.15,
+    0.75
+   ],
+   "front_from_wall_in": 11.0,
+   "hardware": [
+    {
+     "id": "shelf-bracket-6x8-gray",
+     "qty": 3,
+     "bought_as": "Steel shelf bracket, 6 x 8 in, gray (Everbilt 14814 or like it)"
+    },
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 6
+    },
+    {
+     "id": "mending-plate-4in",
+     "qty": 2,
+     "bought_as": "Steel mending plate, 4 in, with screws"
+    },
+    {
+     "id": "screw-wood-8x5/8",
+     "qty": 14,
+     "bought_as": "#8 x 5/8 in wood screw"
+    }
+   ],
+   "check": {
+    "pieces": 5,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "from_corner_in": [
+     26.9,
+     26.9
+    ],
+    "board": {
+     "load_lb": 20,
+     "stress_psi": 71,
+     "share_of_1000_psi": 0.07,
+     "sag_in": 0.01
+    },
+    "joint": "two mending plates under the boards",
+    "bolts_reach_slot": true,
+    "ok": true
+   }
+  }
+ },
+ "store": true
+}

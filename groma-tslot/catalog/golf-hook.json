@@ -3,87 +3,146 @@
  "name": "Golf bag hook",
  "group": "gear",
  "kind": "mount",
- "line": "A steel hook takes the bag by its top handle, and a padded V lower down keeps it from swinging or twisting.",
+ "line": "A hook made of T-slot bar takes the bag by its top handle, and a padded bar lower down keeps it from swinging.",
  "tag": "Nineteenth hole, zero floor space.",
  "groma": null,
  "original": true,
  "fit": "one-post",
  "also_fits": [],
- "material": "Mild steel, 3/16 in hook and 0.12 in rest, with printed pads",
- "process": "laser cut, 2 bends and 1 bend, powder coated; pads printed",
+ "material": "T-slot bar, standard plates and brackets, foam pipe cover",
+ "process": "saw cuts only",
  "changes": [
   "Our own design, not a Groma part."
  ],
- "warning": "Heavy. The front of a wide bag reaches 15.4 in from the wall, past the front feet at 13.95 in. Do not hang anything on the front of the bag, pull down on it, or let anyone climb on it. Keep the wall held to the studs before you hang it. A dropped bag or club can hurt.",
- "notes": "Nothing here has been built or load tested. Both pieces bolt to the front slot of one post, two bolts each. Slide them to suit the bag. Drawn with the rest 18 in below the hook. Mount the hook at least 40 in off the floor so a 36 in bag hangs clear, and leave about 20 in above it for the clubs. To take the bag, lift it about 1 1/3 in and pull it toward you. That is a full bag, so use two hands. Turn the pockets to the front so the V meets the plain back of the bag. Load case: 50 lb, the most a bag maker (Vessel) gives for a loaded tour bag. It gives about 30 lb for a loaded cart bag, 8 to 12 in deep and 36 to 38 in tall. We found no slip test for the plain T-nut joint used here. The nearest is a T-slot catalog (TSLOTS) with direct loads on 10 series bar: 175 lb for a flat joining plate and 325 lb for a corner bracket. Those are other parts and other bolts, so read them only as a rough size. Tighten the bolts well and check them for creep. Handle sizes are our estimate: the hook takes a handle up to 1 3/4 in thick, with an opening at least 2 1/2 in wide and 1/2 in deep behind the grip. Measure yours. A soft strap ring fits if it passes over the 2 in tip. The weight of an 11 in bag sits 9.9 in from the wall, inside the front feet at 13.95 in, but the front of the bag reaches past them. Size \"loose-clubs\" is a separate plate: four clubs hang by their heads. Slide a shaft in and step it to the side. Irons and putters fit side by side, a driver head takes two places. Put it 48 in or more off the floor. Shaft room of 0.59 in inside the trim is our estimate. Plastic share: saddle solid, rest pad 40%. The bag, clubs and foam strip in the picture are stand-ins, and the bag is drawn cut in half to show the hook and the rest.",
+ "warning": "A full golf bag is heavy. Anchor the wall to studs before you hang one, and do not let children pull on it.",
+ "notes": "Made from things a hardware store sells, plus T-slot bolts and nuts. Nothing is laser cut. Nothing here has been built or load tested. This replaces a laser-cut steel hook and rest. The arm is the same bar as the wall, held by a flat plate on the side of the post and a bracket below. Wrap the arm, the lower bar and its two horns in foam pipe cover so nothing rubs the bag. Set the lower bar about 18 in below the hook. Mount the hook at least 40 in off the floor so a 36 in bag hangs clear. To take the bag, lift it about 2 1/2 in and pull it toward you. That is a full bag, so use two hands. Load case: 50 lb, the most a bag maker (Vessel) gives for a loaded tour bag. A T-slot catalog (TSLOTS) gives direct loads on 10 series bar of 175 lb for a flat joining plate and 325 lb for a corner bracket. Those are other bolts, so read them only as a rough size. Tighten the bolts well and check them for creep. The hook takes a handle up to about 1 3/4 in thick. The lower bar stands out on its own short arm, so the bag hangs clear of the tip. Measure yours. A tip 2 in high stops a bumped bag. The bag in the drawing is a plain stand-in. Size \"loose-clubs\" is a short pine board with four slots. Line the slots with felt.",
  "sizes": {
   "bag": {
    "files": [
     {
-     "path": "parts/golf-hook/golf-hook-hook.step",
+     "path": "parts/golf-hook/golf-hook-arm-bag.step",
      "qty": 1,
      "source": "ours",
-     "material": "steel-0.188",
-     "color": "#2f3a45",
-     "blank_in": [
-      2.0,
-      9.02
-     ],
-     "bends": 2,
-     "holes_tapped": 0,
-     "countersinks": 0,
-     "weight_lb": 0.95
+     "material": "bar-1010",
+     "color": "#c9cdd2",
+     "length_in": 3.5
     },
     {
-     "path": "parts/golf-hook/golf-hook-saddle.step",
+     "path": "parts/golf-hook/golf-hook-tip-bag.step",
      "qty": 1,
      "source": "ours",
-     "material": "print-petg",
-     "color": "#c98a4b",
-     "grams": 23.8,
-     "print_in": [
-      2.36,
-      0.54,
-      1.73
-     ]
+     "material": "bar-1010",
+     "color": "#c9cdd2",
+     "length_in": 2
     },
     {
-     "path": "parts/golf-hook/golf-hook-rest.step",
-     "qty": 1,
-     "source": "ours",
-     "material": "steel-0.12",
-     "color": "#2f3a45",
-     "blank_in": [
-      7.87,
-      7.74
-     ],
-     "bends": 1,
-     "holes_tapped": 0,
-     "countersinks": 0,
-     "weight_lb": 0.97
-    },
-    {
-     "path": "parts/golf-hook/golf-hook-rest-pad.step",
-     "qty": 1,
-     "source": "ours",
-     "material": "print-petg",
-     "color": "#c98a4b",
-     "grams": 63.5,
-     "print_in": [
-      7.87,
-      2.42,
-      1.5
-     ]
-    },
-    {
-     "path": "parts/golf-hook/golf-hook-foam-strip.step",
+     "path": "parts/golf-hook/golf-hook-tip-plate-bag.step",
      "qty": 1,
      "source": "ours",
      "material": "bought",
-     "color": "#1f2326"
+     "color": "#b9bec4"
     },
     {
-     "path": "parts/golf-hook/golf-hook-bag-stand-in.step",
+     "path": "parts/golf-hook/golf-hook-post-plate-bag.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#b9bec4"
+    },
+    {
+     "path": "parts/golf-hook/golf-hook-bracket-low-bag.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#b9bec4"
+    },
+    {
+     "path": "parts/golf-hook/golf-hook-saddle-pad-bag.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#3a3f45"
+    },
+    {
+     "path": "parts/golf-hook/golf-hook-rest-arm-bag.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bar-1010",
+     "color": "#c9cdd2",
+     "length_in": 2.6
+    },
+    {
+     "path": "parts/golf-hook/golf-hook-rest-bar-bag.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bar-1010",
+     "color": "#c9cdd2",
+     "length_in": 12.4
+    },
+    {
+     "path": "parts/golf-hook/golf-hook-rest-bracket-top-bag.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#b9bec4"
+    },
+    {
+     "path": "parts/golf-hook/golf-hook-rest-bracket-low-bag.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#b9bec4"
+    },
+    {
+     "path": "parts/golf-hook/golf-hook-bar-bracket-left-bag.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#b9bec4"
+    },
+    {
+     "path": "parts/golf-hook/golf-hook-bar-bracket-right-bag.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#b9bec4"
+    },
+    {
+     "path": "parts/golf-hook/golf-hook-horn-bag.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bar-1010",
+     "color": "#c9cdd2",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       11.4,
+       0,
+       0
+      ]
+     ],
+     "length_in": 3
+    },
+    {
+     "path": "parts/golf-hook/golf-hook-horn-bracket-bag.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#b9bec4"
+    },
+    {
+     "path": "parts/golf-hook/golf-hook-horn-bracket-right-bag.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#b9bec4"
+    },
+    {
+     "path": "parts/golf-hook/golf-hook-bag-stand-in-bag.step",
      "qty": 1,
      "source": "ours",
      "material": "bought",
@@ -91,119 +150,93 @@
     }
    ],
    "size_in": [
-    7.87,
-    3.78,
-    27.37
+    12.4,
+    6.6,
+    21.0
    ],
-   "front_from_wall_in": 15.4,
+   "front_from_wall_in": 8.3,
    "hardware": [
     {
-     "id": "bolt-1/4-20x1/2+nut",
+     "id": "corner-bracket-10s",
+     "qty": 7
+    },
+    {
+     "id": "corner-plate-10s",
      "qty": 2
     },
     {
-     "id": "bolt-1/4-20x3/8+nut",
-     "qty": 2
+     "id": "foam-pipe-1in-per-ft",
+     "qty": 2,
+     "bought_as": "Foam pipe insulation for 1 in pipe, 3/8 in wall, by the foot"
     },
     {
-     "id": "screw-m4x10-button",
-     "qty": 5,
-     "bought_as": "M4 x 10 mm button head screw, stainless"
-    },
-    {
-     "id": "foam-neoprene-1/8x1-1/4x9",
-     "qty": 1,
-     "bought_as": "Neoprene foam strip with a sticky back, 1/8 in thick, 1 1/4 in wide, 9 in long"
+     "id": "end-cap-10s",
+     "qty": 6
     }
    ],
    "check": {
-    "pieces": 6,
+    "pieces": 16,
     "valid": true,
     "one_solid_each": true,
     "post_overlap_in3": 0.0,
     "piece_overlap_in3": 0.0,
-    "prints_fit_250_mm": true,
-    "load_case_lb": 50.0,
-    "handle_room_front_to_back_in": 1.75,
-    "hook_width_in": 2,
-    "saddle_width_in": 2.36,
-    "tip_above_saddle_in": 1.27,
-    "lift_to_release_in": 1.35,
-    "hook_bend_at_load": {
-     "stress_psi": 4511,
-     "share_of_yield": 0.13
-    },
-    "hook_bend_if_dropped_on_twice_load": {
-     "stress_psi": 9023,
-     "share_of_yield": 0.25
-    },
-    "hook_bend_handle_out_at_tip": {
-     "stress_psi": 8225,
-     "share_of_yield": 0.23
-    },
-    "top_bolt_pull_lb": 23.3,
-    "rest_below_hook_in": 18,
-    "rest_push_lb": 19.9,
-    "rest_bend_30_lb_leaned_on_it": {
-     "stress_psi": 9525,
-     "share_of_yield": 0.26
-    },
+    "load_case_lb": 50,
+    "handle_room_front_to_back_in": 2.5,
+    "tip_above_arm_in": 2,
+    "lift_to_release_in": 2.2,
+    "arm_bending_stress_psi": 852,
+    "share_of_6063_T5_yield": 0.041,
     "published_10_series_corner_bracket_lb": 325,
     "published_10_series_flat_plate_lb": 175,
-    "load_share_of_flat_plate_figure": 0.29,
-    "bag_11_in_centre_from_post_in": 8.23,
-    "bag_11_in_centre_from_wall_in": 9.93,
-    "bag_11_in_front_from_wall_in": 15.43,
-    "stand_bag_8_in_centre_from_wall_in": 8.27,
-    "bag_lifts_off": true,
-    "handle_held_by_tip": true,
-    "centre_inside_feet": true,
+    "bag_11_in_centre_from_wall_in": 11.2,
+    "lower_bar_below_hook_in": 18,
     "bolts_reach_slot": true,
-    "lower_hook_bolt_clears_tip": true,
+    "bag_lifts_off": true,
+    "center_inside_feet": true,
     "ok": true
    }
   },
   "loose-clubs": {
    "files": [
     {
-     "path": "parts/golf-hook/golf-hook-club-rack.step",
+     "path": "parts/golf-hook/golf-hook-rack-loose-clubs.step",
      "qty": 1,
      "source": "ours",
-     "material": "al5052-0.125",
-     "color": "#2f3a45",
-     "blank_in": [
-      10.87,
-      8.2
-     ],
-     "bends": 1,
-     "holes_tapped": 0,
-     "countersinks": 0,
-     "weight_lb": 0.59
+     "material": "pine-1x6",
+     "color": "#d9b583",
+     "length_in": 11
     },
     {
-     "path": "parts/golf-hook/golf-hook-club-stand-in.step",
+     "path": "parts/golf-hook/golf-hook-brace-loose-clubs.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#b9bec4"
+    },
+    {
+     "path": "parts/golf-hook/golf-hook-club-stand-in-loose-clubs.step",
      "qty": 4,
      "source": "ours",
      "material": "bought",
      "color": "#9aa3ab",
      "at": [
       [
-       2.6378,
+       0.0,
        0,
        0
       ],
       [
-       5.2756,
+       2.65,
        0,
        0
       ],
       [
-       7.9134,
+       5.35,
        0,
        0
       ],
       [
-       0,
+       8.0,
        0,
        0
       ]
@@ -211,44 +244,46 @@
     }
    ],
    "size_in": [
-    10.87,
-    4.8,
-    3.62
+    11.0,
+    5.5,
+    0.75
    ],
-   "front_from_wall_in": 6.5,
+   "front_from_wall_in": 7.25,
    "hardware": [
     {
-     "id": "bolt-1/4-20x3/8+nut",
+     "id": "corner-brace-4in",
+     "qty": 1,
+     "bought_as": "Steel corner brace, 4 in, zinc plated (Everbilt 24355, two in a pack, or like it)"
+    },
+    {
+     "id": "bolt-1/4-20x1/2+nut",
      "qty": 2
     },
     {
-     "id": "edge-trim-1/8",
+     "id": "screw-wood-8x5/8",
      "qty": 2,
-     "bought_as": "Rubber edge trim (U channel) for 1/8 in sheet, about 3 ft"
+     "bought_as": "#8 x 5/8 in wood screw"
+    },
+    {
+     "id": "felt-self-stick-1/8",
+     "qty": 1,
+     "bought_as": "Self-stick felt, to line the slots"
     }
    ],
    "check": {
-    "pieces": 2,
+    "pieces": 3,
     "valid": true,
     "one_solid_each": true,
     "post_overlap_in3": 0.0,
     "piece_overlap_in3": 0.0,
     "clubs": 4,
-    "club_spacing_in": 2.64,
     "slot_in": 0.75,
-    "slot_with_trim_in": 0.59,
-    "side_step_in": 0.94,
-    "load_case_lb": 20,
-    "bend_at_load": {
-     "stress_psi": 5852,
-     "share_of_yield": 0.21
-    },
-    "top_bolt_pull_lb": 29.3,
-    "club_slides_out": true,
-    "club_stopped_by_side_step": true,
+    "load_case_lb": 8,
+    "top_bolt_pull_lb": 12.2,
     "bolts_reach_slot": true,
     "ok": true
    }
   }
- }
+ },
+ "store": true
 }

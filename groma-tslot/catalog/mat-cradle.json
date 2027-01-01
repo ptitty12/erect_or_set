@@ -3,117 +3,144 @@
  "name": "Mat cradle",
  "group": "gear",
  "kind": "mount",
- "line": "A bent metal cradle on one post holds a rolled yoga mat, foam roller or blanket.",
+ "line": "A short pine shelf with a front lip holds a rolled yoga mat, foam roller or blanket on one post.",
  "tag": "Roll it up, set it down.",
  "groma": null,
  "original": true,
  "fit": "one-post",
  "also_fits": [],
- "material": "5052 aluminum, 1/8 in",
- "process": "laser cut, 2 bends each, powder coated",
+ "material": "Pine boards on bought steel brackets",
+ "process": "saw cuts, screws, oiled",
  "changes": [
   "Our own design, not a Groma part."
  ],
  "warning": "Rolls stick out past the cradle and can be knocked off. Do not mount it over a bed or a doorway, and do not put hard or heavy rolls in it, such as weights.",
- "notes": "Nothing here has been built or load tested. Each cradle bolts to the front slot of one post with two bolts 3 in apart, with a thin washer under each head. Use one or several, 10 in apart or more. The floor falls 8 degrees toward the wall, so a roll settles back instead of creeping out. To take it, lift 1 1/2 in and pull it toward you. Set the roll down centered on the post. The cradle is 12 in wide, so a 24 in mat sticks out 6 in at each end. It takes rolls from 4 to 7 in across. Sizes used: mats 24 to 28 in wide and 68 to 73 in long; a thin 3 mm mat rolls to about 4 in and an 8 mm one to over 6.3 in (Lazada sports guide); foam rollers 6 in across and 18 or 36 in long (Rogue). We worked out that a 6 mm mat rolled tight is about 4.6 in and a 1/2 in mat about 6.8 in. Loose rolls are bigger: measure yours. A 36 in roller reaches past the posts of a 32 in bay. The sums assume 10 lb, more than a heavy mat; that weight is our estimate. Trim the lip and side edges with rubber so foam does not snag. Take the roll out to reach the bolts.",
+ "notes": "Made from things a hardware store sells, plus T-slot bolts and nuts. Nothing is laser cut. Nothing here has been built or load tested. Open the two holes that go on the post to 9/32 in with a drill, since store brackets are punched for wood screws. We could not read the hole spacing from the store page, so hold the bracket up first. This replaces a laser-cut and bent aluminum cradle. It takes rolls up to 7 in across. Set the roll down centered on the post: a 24 in mat sticks out 6 in at each end. Round the edges of the wood so foam does not snag. The sum assumes 10 lb. Costs count the length of board used. You buy whole boards, so a single one costs a few dollars more. ",
  "sizes": {
   "one": {
    "files": [
     {
-     "path": "parts/mat-cradle/mat-cradle-cradle.step",
+     "path": "parts/mat-cradle/mat-cradle-floor.step",
      "qty": 2,
      "source": "ours",
-     "material": "al5052-0.125",
-     "color": "#2f6f6a",
+     "material": "pine-1x8",
+     "color": "#d9b583",
      "at": [
       [
        0,
        0,
-       0.0
+       0
       ],
       [
        0,
        0,
-       10.0
+       12.0
       ]
      ],
-     "blank_in": [
-      12.0,
-      12.63
+     "length_in": 12
+    },
+    {
+     "path": "parts/mat-cradle/mat-cradle-lip.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "pine-1x3",
+     "color": "#d9b583",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       12.0
+      ]
      ],
-     "bends": 2,
-     "holes_tapped": 0,
-     "countersinks": 0,
-     "weight_lb": 1.19
+     "length_in": 12
+    },
+    {
+     "path": "parts/mat-cradle/mat-cradle-bracket.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#7d838a",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       12.0
+      ]
+     ]
     },
     {
      "path": "parts/mat-cradle/mat-cradle-mat-stand-in.step",
-     "qty": 1,
+     "qty": 2,
      "source": "ours",
      "material": "bought",
-     "color": "#8d7fb0"
-    },
-    {
-     "path": "parts/mat-cradle/mat-cradle-roller-stand-in.step",
-     "qty": 1,
-     "source": "ours",
-     "material": "bought",
-     "color": "#4a4f57"
+     "color": "#8d7fb0",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       12.0
+      ]
+     ]
     }
    ],
    "size_in": [
     12.0,
-    6.83,
-    15.51
+    8.0,
+    14.5
    ],
-   "front_from_wall_in": 8.53,
+   "front_from_wall_in": 9.75,
    "hardware": [
+    {
+     "id": "shelf-bracket-6x8-gray",
+     "qty": 2,
+     "bought_as": "Steel shelf bracket, 6 x 8 in, gray (Everbilt 14814 or like it)"
+    },
     {
      "id": "bolt-1/4-20x1/2+nut",
      "qty": 4
     },
     {
-     "id": "washer-1/4-1/16-thick",
-     "qty": 4
+     "id": "screw-wood-8x5/8",
+     "qty": 4,
+     "bought_as": "#8 x 5/8 in wood screw"
     },
     {
-     "id": "edge-trim-1/8",
-     "qty": 2,
-     "bought_as": "Rubber edge trim for 1/8 in sheet, 3 ft, for the front lip"
+     "id": "screw-wood-8x1-5/8",
+     "qty": 6,
+     "bought_as": "#8 x 1 5/8 in wood screw"
     }
    ],
    "check": {
-    "pieces": 3,
+    "pieces": 4,
     "valid": true,
     "one_solid_each": true,
     "post_overlap_in3": 0.0,
     "piece_overlap_in3": 0.0,
     "cradles": 2,
-    "spacing_in": 10.0,
-    "largest_roll_in": 7.0,
-    "tightest_roll_1_4x71_in": 4.6,
-    "tightest_roll_1_2x72_in": 6.8,
-    "floor_slope_deg": 8,
-    "bolts_into_slot_in": 0.31,
-    "lip_height_in": 1.0,
-    "roll_front_to_lip_foot_in": {
-     "4": 1.76,
-     "5": 0.76,
-     "6": -0.24,
-     "7": -1.24
-    },
-    "lift_to_clear_lip_in": 1.5,
-    "load_assumed_lb": 10.0,
-    "at_the_neck": {
-     "stress_psi": 5365,
-     "share_of_yield": 0.19
-    },
-    "top_bolt_pull_lb": 12.7,
-    "off_center_2_in_twist_lb_in": 20.0,
-    "rolls_4_to_7_in_lift_out": true,
+    "spacing_in": 12.0,
+    "largest_roll_in": 7,
+    "lip_above_floor_in": 1.75,
+    "load_assumed_lb": 10,
+    "top_bolt_pull_lb": 6.4,
     "bolts_reach_slot": true,
     "ok": true
    }
   }
- }
+ },
+ "store": true
 }

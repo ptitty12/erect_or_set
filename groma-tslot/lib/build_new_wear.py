@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
-"""Everyday mounts for things you wear: a watch bar, a watch winder and a sunglasses rail.
+"""Everyday mounts for things you wear: a watch winder. The watch bar and sunglasses rail are in build_store.py.
 Usage: python -I build_new_wear.py [--shots <folder>] [slug ...]
 Millimetres. One post each: front face y = 0, part at y < 0. Frames follow NEW-PARTS.md."""
 import math, sys
@@ -38,80 +38,13 @@ def bracket(a, D, top, half, neck, drop, th):
     return w.cut(corners), fl
 
 
-# ---------- 1 watch bar ----------
-def watch_bar():
-    slug, A, D, TH = 'watch-bar', 15, 72., A125
-    H, T, UC = 54., 26., 31.                                       # roll height, depth, and its middle above the fold
-    X0, PIT, N = 26., 55., 4                                        # roll starts, room for each watch, watches a side
-    X1 = X0 + PIT * N
-    s = Size(slug, posts=[one_post(-120, 130)])
-    zs = [-18, -18 - 2 * I]
-    br, fl = bracket(A, D, 70, X1 - 5, 24, 82, TH)
-    keep = lean(B(-24, 24, -4, 63, -20, 20).edges('|Z and >Y').fillet(9).union(B(-X1 + 5, X1 - 5, UC - 19, UC + 19, -20, 20).edges('|Z').fillet(4)), A, D)
-    br = br.intersect(keep.union(B(-24, 24, -D - 8, 1, -90, 6)))
-    for z in zs: br = br.cut(cyl('y', (0, z), 3.56, -8, 2))
-    for x in (-1, 1): br = br.cut(lean(cyl('z', (x * (X0 + 14), UC), 1.7, -5, 9), A, D))
-    s.add('bracket', br, 'al5052-0.125', BLACK, blank=(2 * (X1 - 5), fl), bends=2)
-    zc = TH / 2
-    def hump(x, h, w):                                             # a low ridge on top only, ramped both ways
-        def sec(up, a, b): return oval(H, T, a, b, UC + up, zc)
-        return uni([sec(h * k / 4, x - w / 2 * (1 - (k - 1) / 5), x + w / 2 * (1 - (k - 1) / 5)) for k in range(1, 5)])
-    r = oval(H, T, X0, X1, UC, zc)
-    for k in range(1, N): r = r.union(hump(X0 + PIT * k, 3, 6))
-    r = r.union(oval(H, T, X1 - 2.5, X1, UC + 5.5, zc)).union(oval(H, T, X1 - 4, X1, UC + 3, zc))
-    r = r.cut(B(X0 - 1, X1 - 4.6, UC - 19.25, UC + 19.25, zc - TH / 2 - .2, zc + TH / 2 + .2))
-    sx = X0 + 14
-    r = r.cut(cyl('z', (sx, UC), 1.7, -20, 0)).cut(cyl('z', (sx, UC), 3.3, -20, zc - T / 2 + 4)).cut(cyl('z', (sx, UC), 1.3, 0, TH + 9))
-    right = lean(r, A, D)
-    s.add('roll-right', right, 'print-petg', SOFT, fill=.35, lay='y')
-    s.add('roll-left', right.mirror('YZ'), 'print-petg', SOFT, fill=.35, lay='y')
-    # stand-in: a 42 mm watch on a closed 7.25 in loop, hung over the top of the roll
-    LOOP, gap = 184., .6
-    d = T + 2 * gap; h = (LOOP - math.pi * d) / 2 + d
-    top = UC + H / 2 + gap; mid = top - h / 2
-    band = oval(h + 6, d + 6, -10, 10, mid, zc).cut(oval(h, d, -11, 11, mid, zc))
-    zf = zc + d / 2
-    case = cyl('z', (0, UC), 21, zf, zf + 11).edges('>Z').chamfer(1.5).union(cyl('x', (UC, zf + 5), 3, 20, 24))
-    clasp = B(-10, 10, mid - 18, mid + 18, zc - d / 2 - 8, zc - d / 2 - 2)
-    w = lean(shift(band.union(case).union(clasp), X0 + PIT / 2, 0, 0), A, D)
-    xs = [k * PIT for k in range(N)]; ats = [[round(x / I, 4), 0, 0] for x in xs] + [[round((-2 * X0 - PIT - x) / I, 4), 0, 0] for x in xs]
-    s.add('watch', w, 'bought', STEEL, at=ats)
-    # slide a closed watch off the end: raised to ride with its loop hung on the ridges
-    hit = 0; full = br.union(right)
-    for up in (2.6, 5.7):
-        for k in range(12):
-            x = PIT * (N - 1) + k * 8 if up > 3 else k * 15
-            hit = max(hit, vol(shift(w, x, up * S(A), up * C(A)).intersect(full)))
-    hw(s, (B38, 0), ('bolt-1/4-20x1/2+nut', 2), ('screw-m3x16-pan', 2, 'M3 x 16 mm pan head screw for plastic'), VELVET)
-    s.hw = [q for q in s.hw if q['qty']]
-    lb = 2 * N * .4; arm = (D + 10) / I
-    root = bending(lb, D / I, 48 / I, .125); tug = bending(10, D / I, 48 / I, .125)
-    side = N * .4 * (X0 + X1) / 2 / I
-    p0, p1, p2 = [loop_len(H + 1.6 + u, T + 1.6) for u in (0, 3, 5.5)]            # with 0.8 mm velvet on
-    z = s.finish(numbers=dict(watches_held=2 * N, room_for_each_watch_mm=PIT, gap_between_42_mm_watches_mm=PIT - 45, roll_around_in=round(p0 / I, 2),
-        around_ridge_in=round(p1 / I, 2), around_end_lip_in=round(p2 / I, 2), loop_drawn_in=7.25, loop_slack_in=round((LOOP - p0) / I, 2),
-        slips_round_only_if_friction_under=round(math.log(100 / 35) / math.pi, 2), assumed_watch_lb=.4, load_lb=lb, root_all_watches=root, root_with_10_lb_tug=tug,
-        top_bolt_pull_lb=bolt_pull(lb, arm, 2), one_side_full_twist_in_lb=round(side, 1), slide_off_overlap_mm3=round(hit, 3)),
-        tests=dict(bolts_reach_slot=front_bolts(br, zs), closed_loop_slides_off=hit < .01, key_path_clear=key_clear(s, zs)))
-    catalog(slug, 'Watch bar', 'everyday', 'A padded bar with two open ends that shows eight watches face out.', 'Pick a favorite. Change your mind.',
-            '5052 aluminum, 1/8 in, with printed rolls', 'one laser cut piece, 2 bends, powder coated; rolls printed and covered in velvet', {'one': z},
-            NOTE + 'Holds 8 watches, four on each side. Bolts to the front slot of one post; both bolts sit under the bar, so a hex key goes straight in. '
-            'Slide a closed bracelet or buckled strap on from either end. Low ridges on the top keep the watches apart, and a taller lip stops the last one. Lift each watch a little to pass them. '
-            'With velvet on, the roll is 5.6 in around, and about 6 in around at the end lip. A forum poll of 1,563 men (theslenderwrist.com) gives an average wrist of 7.25 in. That is the loop drawn. '
-            'Loops under about 6 1/4 in are a tight fit: open the clasp for those. Loose loops hang about 3/4 in below the bar. '
-            'Each watch has 55 mm of room. Common cases are 36 to 44 mm wide (bobswatches.com size guide), plus about 3 mm for the crown, which is our estimate. '
-            'The front leans back 15 degrees so the case rests on it. A 100 g watch head against a 35 g clasp stays up if the velvet grips with a friction above 0.33. Those weights, and 0.4 lb for a whole watch, are estimates. '
-            'Cover the rolls with thin velvet before you fit them, then push them over the metal arms and fix each with one screw from behind. Print them standing on the closed end. Plastic share: 35%.',
-            'Do not hang bags or coats on the arms. A knock from below can lift a watch off, so do not put it where people brush past.')
-
-
 def key_clear(s, zs, skip=('bracket', 'frame', 'strip'), r=5.8):
     """A straight 6 in key path, as wide as the bolt head, in front of every bolt touches nothing but the plate it clamps."""
     its = [w for n, w, c in s.pose() if n.split('#')[0] not in skip] + [d['w'].cut(B(-300, 300, -4, 1, -500, 500)) for d in s.p if d['name'] in skip]
     return all(vol(w.intersect(cyl('y', (0, z), r, -160, -4))) < 1e-3 for z in zs for w in its)
 
 
-# ---------- 2 watch winder ----------
+# ---------- watch winder ----------
 def watch_winder():
     slug, A, D, TH = 'watch-winder', 25, 95., A09
     HX, U, L = 56., 54., 104.                                      # head spacing from the middle, shaft height up the plate, plate length
@@ -206,7 +139,7 @@ def watch_winder():
         tests=dict(bolts_reach_slot=front_bolts(br, zs), key_path_clear=key_clear(s, zs), electronics_fit=room < .01, watch_lifts_out=out < .01, turns_in_range=650 <= each * 2 * day <= 900, torque_ok=29.4 > 1.2 * tq))
     (ROOT / 'parts' / slug / f'{slug}.ino').write_text(INO, encoding='utf8')
     catalog(slug, 'Watch winder', 'everyday', 'Two turning cups keep two automatic watches wound, from a 5 V USB supply.', 'Keeps ticking on your days off.',
-            '5052 aluminum, 0.090 in, with printed cups, cushions and cover', 'one laser cut piece, 2 bends, powder coated; the rest printed', {'one': z},
+            '5052 aluminum, 0.090 in, with printed cups, cushions and cover', 'one laser cut piece, 2 bends, spray painted at home; the rest printed', {'one': z},
             NOTE + 'Bolts to the front slot of one post, with both bolts under the shelf where a hex key goes straight in. '
             'Each cup sits on a hub, held by three screws reached from inside the cup. The hub is turned by a 28BYJ-48 geared stepper motor and runs on a 30 x 42 x 7 mm ball bearing, so the small motor shaft does not carry the weight. '
             'Motor sizes used: body 28 mm wide and 20 mm deep, shaft 5 mm with 3 mm flats and 8 mm long (protosupplies.com). The 35 mm hole spacing and 8 mm shaft offset are the usual figures for this motor; we could not read them off a drawing, so measure yours. Torque is 300 gf cm (maker data sheet). '
@@ -270,71 +203,5 @@ void loop() {
 '''
 
 
-# ---------- 3 sunglasses rail ----------
-def sunglasses_rail():
-    slug, N, PIT, L, UP, TW = 'sunglasses-rail', 5, 84., 58., 8, 12.
-    s = Size(slug, posts=[one_post(-90, 460)])
-    ZT = (N - 1) * PIT; zs = [-26, PIT * 2 - 25, ZT + 74]
-    st = B(-25, 25, -A09, 0, zs[0] - 14, zs[-1] + 14).edges('|Y').fillet(12)
-    noses = []
-    tg, fl, _ = fold([(0, -9), (0, 0), (-L * C(UP), L * S(UP))], A09, 'YZ', -TW / 2, TW / 2)
-    for k in range(N):
-        st = st.cut(B(-8.5, 8.5, -5, 1, k * PIT - 7, k * PIT + L + 1).edges('|Y').fillet(2)).union(shift(tg, 0, 0, k * PIT - 0)).union(B(-TW / 2, TW / 2, -A09, 0, k * PIT - 9, k * PIT - 5))
-    for z in zs: st = st.cut(cyl('y', (0, z), 3.56, -8, 2))
-    s.add('strip', st, 'al5052-0.09', BLACK, blank=(50, zs[-1] - zs[0] + 28), bends=N)
-    # soft nose, drawn flat: h = 0 is the top of the metal tongue, y runs out from the post
-    top = 3.; pts = [(-5, top), (5, top), (8.2, -1), (9, -7), (11, -14), (-11, -14), (-9, -7), (-8.2, -1)]
-    n = slab(pts, 'XZ', -62.5, -8).edges('|Y').fillet(1.6)
-    lip = slab([(-5, top - 2), (5, top - 2), (8, 0), (7, top + 6), (4, top + 9), (-4, top + 9), (-7, top + 6), (-8, 0)], 'XZ', -62.5, -58.5).edges('|Y').fillet(1.2)
-    n = n.union(lip).cut(B(-TW / 2 - .2, TW / 2 + .2, -L - .5, 0, -A09 - .2, .2)).cut(cyl('z', (0, -30), 1.3, -20, 0))
-    # room behind for the bend in the metal
-    nose = n.rotate((0, 0, 0), (1, 0, 0), -UP)
-    at = [[0, 0, round(k * PIT / I, 5)] for k in range(N)]
-    s.add('nose', nose, 'print-petg', SOFT, at=at, fill=.5, lay='x')
-    # stand-in: 144 mm wide, 18 mm bridge, folded
-    yb = -(58.5 * C(UP)) + 9 * S(UP) + 2.2; zb = top / C(UP) + -(yb + 4) * S(UP) / C(UP) + .6
-    half = [(9, 0), (10.5, -9), (15, -24), (26, -34), (52, -34), (65, -22), (71, 6), (72, 14), (12, 14), (8, 10)]
-    fr = slab([(x, z) for x, z in half] + [(-x, z) for x, z in reversed(half)], 'XZ', -40, 60)
-    fr = fr.cut(B(-9, 9, -50, 70, -60, 0))
-    fr = fr.cut(slab([(9.01, .0), (-9.01, .0), (-10.5, -9), (-15, -24), (-26, -34.1), (26, -34.1), (15, -24), (10.5, -9)], 'XZ', -50, 70))
-    Rw = 150; shell = cyl('z', (0, Rw), Rw, -40, 20).cut(cyl('z', (0, Rw), Rw - 4, -41, 21))
-    g = fr.intersect(shell).intersect(B(-80, 80, -1, 40, -40, 20))
-    g = g.union(B(66, 72, 15.5, 25, 5, 12)).union(B(-72, -66, 15.5, 31, 5, 12)).union(B(-60, 70, 21.5, 25, 5, 11.5)).union(B(-70, 60, 27.5, 31, 5, 11.5))
-    gl = shift(g, 0, yb, zb)
-    s.add('sunglasses', gl, 'bought', GLASS, at=at)
-    b = bb(gl)
-    # lift up, then forward
-    one = uni([shift(nose, 0, 0, k * PIT) for k in range(2)]).union(shift(gl, 0, 0, PIT)); hit = 0
-    path = [(0, u) for u in (2, 5, 8, 11, 12.5)] + [(-f, 12.5) for f in (6, 15, 30, 50, 80)]
-    for f, u in path: hit = max(hit, vol(shift(gl, 0, f, u).intersect(one)) + vol(shift(gl, 0, f, u).intersect(st)))
-    # open, arms toward the room: front faces the post, arms 145 mm out
-    frame_only = fr.intersect(shell).intersect(B(-80, 80, -1, 40, -40, 20)); f2 = frame_only.rotate((0, 0, 0), (0, 0, 1), 180)
-    fb = bb(f2); f2 = shift(f2, 0, yb + 4 - fb[3] + 0, zb)
-    op = vol(f2.intersect(st)) + vol(f2.intersect(nose))
-    for x in (-1, 1): op += vol(B(*sorted((x * 67, x * 71)), yb - 145, yb, zb + 5, zb + 11).intersect(st))
-    lensgap = -A09 - b[3]
-    hw(s, (B38, 3), ('screw-m3x10-pan', N, 'M3 x 10 mm pan head screw for plastic'), VELVET)
-    z = s.finish(numbers=dict(pairs_held=N, room_up_and_down_for_each_pair_mm=PIT, drawn_width_mm=144, drawn_height_mm=48, drawn_bridge_mm=18, folded_depth_mm=round(b[3] - b[2], 1),
-        deepest_folded_pair_mm=48, narrowest_bridge_mm=14, drawn_pair_to_metal_gap_mm=round(lensgap, 1), lift_to_clear_lip_mm=12.5, lift_room_mm=round(PIT - 48 - 12.5, 1),
-        open_pair_reach_from_wall_in=round(WALL + (145 - yb) / I, 1), one_pair_lb=.1, tongue_with_5_lb_tug=bending(5, 2.1, TW / I, .09), top_bolt_pull_lb=bolt_pull(.1 * N, 2.1, 8),
-        lift_out_overlap_mm3=round(hit, 3), open_pair_overlap_mm3=round(op, 3)),
-        tests=dict(bolts_reach_slot=front_bolts(st, zs), key_path_clear=key_clear2(s, zs), lifts_out=hit < .01, open_pair_fits=op < .01))
-    catalog(slug, 'Sunglasses rail', 'everyday', 'A slim strip with five soft noses, each holding one pair by the bridge.', 'Five noses, no faces.',
-            '5052 aluminum, 0.090 in, with printed noses', 'one laser cut strip, 5 small bends, powder coated; noses printed', {'one': z},
-            NOTE + 'Holds 5 pairs. Bolts to the front slot of one post with three bolts between the noses. Take the glasses off and a hex key goes straight in. '
-            'Each pair rests on its bridge, the same way it sits on your nose, so the lenses hang in the air. Lift about 1/2 in and pull forward to take one. '
-            'Fits folded pairs with the arms behind, or open pairs turned round with the arms pointing into the room. Open arms do not fit toward the wall. '
-            'Sizes from the Revo guide: bridge 14 to 24 mm, one lens up to 63 mm wide, arms 120 to 150 mm. The pair drawn is 144 mm wide, 48 mm tall, with an 18 mm bridge; its height, curve and folded depth are our estimates. '
-            'Pairs up to about 65 mm tall and 48 mm deep when folded should fit. Very wrapped sport shields with no bridge gap will not. '
-            'The metal tongues are cut from the strip and bent out, so there is nothing to weld. Push a printed nose over each, add the screw from below, and stick velvet on the top and sides. Print each nose on its flat underside. Plastic share: 50%.',
-            'The noses stick out about 2.5 in at eye height. Do not put the rail on a post people walk close to. Open glasses reach further, about 9.6 in from the wall.')
-
-
-def key_clear2(s, zs):
-    """Sunglasses off, noses on."""
-    return all(vol(w.intersect(cyl('y', (0, z), 5.8, -160, -4))) < 1e-3 for z in zs for n, w, c in s.pose() if not n.startswith(('sunglasses', 'strip'))) and \
-        all(vol(s.p[0]['w'].intersect(cyl('y', (0, z), 5.8, -160, -4))) < 1e-3 for z in zs)
-
-
-PARTS = {'watch-bar': watch_bar, 'watch-winder': watch_winder, 'sunglasses-rail': sunglasses_rail}
+PARTS = {'watch-winder': watch_winder}
 if __name__ == '__main__': main(PARTS)

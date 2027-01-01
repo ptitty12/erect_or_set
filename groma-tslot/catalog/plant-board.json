@@ -1,0 +1,212 @@
+{
+ "slug": "plant-board",
+ "name": "Plant board",
+ "group": "shelves",
+ "kind": "mount",
+ "line": "A pine board with three big holes that hold plant pots by the rim.",
+ "tag": "Three pots, one hole saw.",
+ "groma": null,
+ "original": true,
+ "fit": "bolt-on",
+ "also_fits": [],
+ "material": "Pine board, 1x12, on bought steel brackets",
+ "process": "one saw cut and three 5 1/2 in holes, cut with a jigsaw or hole saw, sealed",
+ "changes": [
+  "Our own design, not a Groma part."
+ ],
+ "warning": "Use pots with no drain holes, and lift them down to water. A wet board swells and rots.",
+ "notes": "Made from things a hardware store sells, plus T-slot bolts and nuts. Nothing is laser cut. Nothing here has been built or load tested. Open the two holes that go on the post to 9/32 in with a drill, since store brackets are punched for wood screws. We could not read the hole spacing from the store page, so hold the bracket up first. Does the job of the laser-cut pot shelf. Draw round the pot, then cut 1/4 in inside the line, so the hole suits your own pots: 5 1/2 in is a guess for 6 in pots. Seal the wood, edges of the holes too. Costs count the length of board used. You buy whole boards, so a single one costs a few dollars more. ",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/plant-board/plant-board-board-32.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "pine-1x12",
+     "color": "#d9b583",
+     "length_in": 31.94
+    },
+    {
+     "path": "parts/plant-board/plant-board-bracket-32.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#7d838a",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       32,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "path": "parts/plant-board/plant-board-pot-stand-in-32.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "bought",
+     "color": "#b9694a",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       9.25,
+       0,
+       0
+      ],
+      [
+       18.5,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    31.94,
+    11.25,
+    0.75
+   ],
+   "front_from_wall_in": 13.0,
+   "hardware": [
+    {
+     "id": "shelf-bracket-10x12-gray",
+     "qty": 2,
+     "bought_as": "Steel shelf bracket, 10 x 12 in, gray (Everbilt 14819 or like it)"
+    },
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "screw-wood-8x5/8",
+     "qty": 4,
+     "bought_as": "#8 x 5/8 in wood screw"
+    }
+   ],
+   "check": {
+    "pieces": 3,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "hole_in": 5.5,
+    "wood_beside_hole_in": 2.9,
+    "board_at_the_holes": {
+     "load_lb": 30,
+     "stress_psi": 223,
+     "share_of_1000_psi": 0.22,
+     "sag_in": 0.053
+    },
+    "top_bolt_pull_lb": 9.0,
+    "bolts_reach_slot": true,
+    "ok": true
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/plant-board/plant-board-board-37.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "pine-1x12",
+     "color": "#d9b583",
+     "length_in": 36.94
+    },
+    {
+     "path": "parts/plant-board/plant-board-bracket-37.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#7d838a",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       37,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "path": "parts/plant-board/plant-board-pot-stand-in-37.step",
+     "qty": 3,
+     "source": "ours",
+     "material": "bought",
+     "color": "#b9694a",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       11,
+       0,
+       0
+      ],
+      [
+       22,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    36.94,
+    11.25,
+    0.75
+   ],
+   "front_from_wall_in": 13.0,
+   "hardware": [
+    {
+     "id": "shelf-bracket-10x12-gray",
+     "qty": 2,
+     "bought_as": "Steel shelf bracket, 10 x 12 in, gray (Everbilt 14819 or like it)"
+    },
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "screw-wood-8x5/8",
+     "qty": 4,
+     "bought_as": "#8 x 5/8 in wood screw"
+    }
+   ],
+   "check": {
+    "pieces": 3,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "hole_in": 5.5,
+    "wood_beside_hole_in": 2.9,
+    "board_at_the_holes": {
+     "load_lb": 30,
+     "stress_psi": 257,
+     "share_of_1000_psi": 0.26,
+     "sag_in": 0.082
+    },
+    "top_bolt_pull_lb": 9.0,
+    "bolts_reach_slot": true,
+    "ok": true
+   }
+  }
+ },
+ "store": true
+}

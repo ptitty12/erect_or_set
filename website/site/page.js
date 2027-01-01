@@ -26,8 +26,8 @@ const SURE={listed:'Listed price',quoted:'Shop price',estimate:'Estimate'},sure=
 const lineName=(p,w)=>HW[w]??(/do-not-print/.test(w)?'The other printed copies':/-/.test(w)&&!/ /.test(w)?w.replace(/-(\d+)-in$/,', $1 in').replace(/-/g,' ').replace(/^./,c=>c.toUpperCase()):w)
 
 const loose=x=>x?.pieces_in_file>1?`, ${x.pieces_in_file} loose pieces in the file`:''
-const MADE={steel:'steel',al5052:'5052 aluminum',plywood:'plywood',acrylic:'acrylic',rod:'rod',bar:'1 \u00d7 1 in T-slot bar'}
-const madeOf=m=>{const[k,...r]=m.split('-');return m=='bought'?'bought, shown for its size only':k=='print'?r.join(' ').toUpperCase():k=='rod'?`${r.at(-1)} in ${r.slice(0,-1).join(' ')} rod`:k=='bar'?MADE.bar:`${r.join(' ')} in ${MADE[k]??k}`},pretty=n=>n.replace(/\.(step|stp)$/i,'').replace(/-/g,' ')
+const MADE={steel:'steel',al5052:'5052 aluminum',plywood:'plywood',acrylic:'acrylic',rod:'rod',bar:'1 \u00d7 1 in T-slot bar',pine:'pine board'}
+const madeOf=m=>{const[k,...r]=m.split('-');return m=='bought'?'bought, shown for its size only':k=='print'?r.join(' ').toUpperCase():k=='rod'?`${r.at(-1)} in ${r.slice(0,-1).join(' ')} rod`:k=='bar'?MADE.bar:k=='pine'?r.join(' ')+' '+MADE.pine:`${r.join(' ')} in ${MADE[k]??k}`},pretty=n=>n.replace(/\.(step|stp)$/i,'').replace(/-/g,' ')
 /* the sheet beside a part: size, cost, fit, what changed, hardware, files, notes */
 function Sheet(p,k,pick,shut){const s=p.sizes[k],c=s.cost,L=[],head=t=>L.push(el('h3',null,t)),text=(t,cl)=>t&&L.push(el('p',cl,t)),list=(a,cl)=>L.push(el('ul',cl,...a.map(x=>el('li',null,x))))
   const x=el('button','shut','Close');x.type='button';x.onclick=shut;L.push(x)
@@ -39,6 +39,8 @@ function Sheet(p,k,pick,shut){const s=p.sizes[k],c=s.cost,L=[],head=t=>L.push(el
     if(c.lines?.length)L.push(el('details',null,el('summary',null,'What is in it'),el('ul',null,...c.lines.map(l=>el('li',null,`${+(+l.qty).toFixed(2)} \u00d7 ${lineName(p,l.what)}, ${usd(l.each)}`,el('small',null,`${sure(l.confidence)}. ${(l.source??'').replace(/^./,c=>c.toUpperCase())}`))))))}
   else text('Not worked out yet.')
   if(c?.missing)text(`Not complete: ${c.missing} ${c.missing==1?'thing has':'things have'} no price yet, so the real cost is higher.`);if(c?.printed)text(`Prints: ${Math.round(c.printed.grams)} g of filament. ${c.printed.note}`)
+  if(p.store)text('Built from hardware-store parts. Nothing goes to a laser shop.')
+  const ch=p.cheaper;if(ch){head('Cheaper from the hardware store');for(const u of ch.use){const q=P0.find(x=>x.slug==u),z=q&&(q.sizes[k]?k:Object.keys(q.sizes)[0]);if(!q)continue;const a=el('a',null,q.name);a.href=`#part/${u}/${z}`;L.push(el('p',null,a,`, about ${usd(at_n(q.sizes[z].cost?.each,1))}. ${q.line}`))}text(ch.note)}
   head('How it fits');text(`${FIT[p.fit]?.[0]??p.fit}. ${p.slug=='under-desk-drawer'?'It bolts up into two bars under the desk, not to the posts.':FIT[p.fit]?.[1]??''}`);if(p.also_fits?.length)text('Also: '+p.also_fits.map(f=>(FIT[f]?.[0]??f).toLowerCase()).join(', ')+'.')
   head('Size');const d=[];if(s.size)d.push(s.size.map(inches).join(' \u00d7 ')+' in, wide \u00d7 deep \u00d7 high');if(s.front)d.push('Front edge '+inches(s.front)+' in from the wall');if(s.lb)d.push(s.lb+' lb');if(p.material)d.push(p.material);if(p.process)d.push(p.process.replace(/^./,c=>c.toUpperCase()));list(d)
   if(p.changes?.length){head(p.groma?'Changed from Groma':p.original?'How it is built':'What it is');list(p.changes)}
@@ -49,14 +51,15 @@ function Sheet(p,k,pick,shut){const s=p.sizes[k],c=s.cost,L=[],head=t=>L.push(el
   if(p.groma)L.push(el('p',null,link('Groma\u2019s original part',GROMA+p.groma)))
   return L}
 
-PARTS_.then(j=>{Object.assign(HW,j.hardware);PACK_=j.packs;for(const n in j.boxes){const b=j.boxes[n];BOX[n]={lo:b.slice(0,3),hi:b.slice(3,6),pack:b[6]}}for(const[m,a,at]of j.crops){const b=BOX[m];if(b)BOX[m+'~']={lo:b.lo.map((v,i)=>i==a?at:v),hi:b.hi,pack:b.pack}}
+let P0=[]
+PARTS_.then(j=>{P0=j.parts;Object.assign(HW,j.hardware);PACK_=j.packs;for(const n in j.boxes){const b=j.boxes[n];BOX[n]={lo:b.slice(0,3),hi:b.slice(3,6),pack:b[6]}}for(const[m,a,at]of j.crops){const b=BOX[m];if(b)BOX[m+'~']={lo:b.lo.map((v,i)=>i==a?at:v),hi:b.hi,pack:b.pack}}
   for(const p of j.parts)p.lengths=p.slug.startsWith('hook-strip')
   /* ---------- every part and what it costs */
   const box=document.getElementById('table'),rows=j.parts.flatMap(p=>Object.keys(p.sizes).sort(byBay).map(k=>({p,k,s:p.sizes[k],c:p.sizes[k].cost})))
   const COLS=[['Part',r=>r.p.name],['Size',r=>bayOf(r.k)],['Fit',r=>r.p.fit],['1',r=>at_n(r.c?.each,1)??1e9],['2',r=>at_n(r.c?.each,2)??1e9],['10',r=>at_n(r.c?.each,10)??1e9],['Range for 1',r=>r.c?.low??1e9],['How sure',r=>r.c?.confidence??'~']]
   let by=-1,down=1;const draw=()=>{const R=by<0?rows:[...rows].sort((a,b)=>{const x=COLS[by][1](a),y=COLS[by][1](b);return(x<y?-1:x>y?1:0)*down});let g=null
     box.replaceChildren(el('table',null,el('thead',null,el('tr',null,...COLS.map(([t],i)=>{const b=el('button',null,t);b.type='button';b.onclick=()=>{if(by==i)down=-down;else{by=i;down=1}draw()};const h=el('th',i>2&&i<7?'n':null,b);h.scope='col';h.setAttribute('aria-sort',by==i?down>0?'ascending':'descending':'none');return h}))),
-      el('tbody',null,...R.flatMap(r=>{const a=el('a',null,r.p.name),nu=r.p.original?el('small',null,' New'):null;a.href=`#part/${r.p.slug}/${r.k}`;const row=el('tr',null,el('td',null,a,nu),el('td',null,sizeShort(r.p,r.k)+(r.p.lengths?' long':'')),el('td',null,FIT[r.p.fit]?.[0]??r.p.fit),...[1,2,10].map(n=>el('td','n',usd(at_n(r.c?.each,n))+(r.c?.missing?'+':''))),el('td','n',r.c?`${usd(at_n(r.c.low,1))} to ${usd(at_n(r.c.high,1))}`:'\u2013'),el('td',null,r.c?r.c.missing?`Not complete, ${r.c.missing} without a price`:sure(r.c.confidence):'Not worked out'))
+      el('tbody',null,...R.flatMap(r=>{const a=el('a',null,r.p.name),nu=r.p.store?el('small',null,' Store-built'):r.p.original?el('small',null,' New'):null;a.href=`#part/${r.p.slug}/${r.k}`;const row=el('tr',null,el('td',null,a,nu),el('td',null,sizeShort(r.p,r.k)+(r.p.lengths?' long':'')),el('td',null,FIT[r.p.fit]?.[0]??r.p.fit),...[1,2,10].map(n=>el('td','n',usd(at_n(r.c?.each,n))+(r.c?.missing?'+':''))),el('td','n',r.c?`${usd(at_n(r.c.low,1))} to ${usd(at_n(r.c.high,1))}`:'\u2013'),el('td',null,r.c?r.c.missing?`Not complete, ${r.c.missing} without a price`:sure(r.c.confidence):'Not worked out'))
         if(by<0&&g!=r.p.kind+r.p.group){const cell=(t,c)=>{const h=el('th',null,t);h.colSpan=8;h.scope='colgroup';return el('tr',c,h)},top=g?.startsWith(r.p.kind)?[]:[cell(SETS.find(q=>q[0]==r.p.kind)[1],'group set')];g=r.p.kind+r.p.group;return[...top,cell((j.groups.find(q=>q[0]==r.p.group)??[0,r.p.group])[1],'group'),row]}return[row]}))))}
   draw();document.getElementById('asof').textContent=j.asof?new Date(j.asof+'T12:00').toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'}):''
   const no=document.getElementById('notneeded');if(j.not_needed?.length)no.append(el('dl',null,...j.not_needed.map(q=>el('div',null,el('dt',null,q.name),el('dd',null,q.why)))));else no.hidden=true

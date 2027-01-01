@@ -151,6 +151,16 @@ def main():
     for c in cat:
         c["kind"] = c.get("kind") or ("contraption" if c["slug"] in gadgets else "mount")
     left += [f"contraptions.json: no part {g}" for g in sorted(gadgets - {c["slug"] for c in cat})]
+    try:                                                        # the cheaper, hardware-store way to do a part's job
+        cheap = json.loads((a.parts / "hardware-first.json").read_text("utf-8"))["parts"]
+    except Exception as e:
+        cheap = {}
+        left.append(f"hardware-first.json: {e!r}")
+    known = {c["slug"] for c in cat}
+    left += [f"hardware-first.json: no part {s}" for s in sorted({x for k, v in cheap.items() for x in [k, *v["use"]]} - known)]
+    for c in cat:
+        if c["slug"] in cheap:
+            c["cheaper"] = cheap[c["slug"]]
     try:                                                        # Groma parts that posts and adapters replace
         spare = json.loads((a.parts / "catalog/_not-needed.json").read_text("utf-8"))
     except Exception:
@@ -244,7 +254,7 @@ def main():
                 "lb": round(sum(x * f.get("qty", 1) for x, f in zip(w, s["files"])), 1) if w and all(isinstance(x, (int, float)) for x in w) else None,
                 "hw": [[h.get("qty", 1), h["id"]] for h in s.get("hardware") or [] if h.get("id")], "ok": ok, "cost": k}
         if sizes:
-            parts.append({**{k: c.get(k) for k in ("slug", "name", "group", "kind", "line", "groma", "fit", "also_fits", "material", "process", "changes", "warning", "notes", "original", "tag") if c.get(k) is not None}, "sizes": sizes})
+            parts.append({**{k: c.get(k) for k in ("slug", "name", "group", "kind", "line", "groma", "fit", "also_fits", "material", "process", "changes", "warning", "notes", "original", "tag", "store", "cheaper") if c.get(k) is not None}, "sizes": sizes})
     for z in models.glob("*.zip"):
         if z.name not in zips:
             z.unlink()

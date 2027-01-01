@@ -1,0 +1,206 @@
+{
+ "slug": "picture-ledge",
+ "name": "Picture ledge",
+ "group": "shelves",
+ "kind": "mount",
+ "line": "Three pine strips screwed into a ledge that shows records, books and frames face out.",
+ "tag": "The gallery look, at lumber prices.",
+ "groma": null,
+ "original": true,
+ "fit": "bolt-on",
+ "also_fits": [],
+ "material": "Pine boards, 1x4 and 1x2",
+ "process": "three saw cuts, glue and screws, oiled",
+ "changes": [
+  "Our own design, not a Groma part."
+ ],
+ "warning": null,
+ "notes": "Made from things a hardware store sells, plus T-slot bolts and nuts. Nothing is laser cut. Nothing here has been built or load tested. Does the job of the laser-cut display shelf. Things lean back by their own weight, about 10 degrees, against the back strip and the posts. Glue and screw the floor to the back from behind, then the lip to the floor. Drill four 9/32 in holes on the post lines, then a 5/8 in recess in front, 1/5 in deep, so the bolts reach the slot and the heads sit low. The ledge laps both posts, so two ledges in a row need 1/2 in cut off each where they meet. Costs count the length of board used. You buy whole boards, so a single one costs a few dollars more. ",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/picture-ledge/picture-ledge-back-32.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "pine-1x4",
+     "color": "#d9b583",
+     "length_in": 33
+    },
+    {
+     "path": "parts/picture-ledge/picture-ledge-floor-32.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "pine-1x4",
+     "color": "#d9b583",
+     "length_in": 33
+    },
+    {
+     "path": "parts/picture-ledge/picture-ledge-lip-32.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "pine-1x2",
+     "color": "#d9b583",
+     "length_in": 33
+    },
+    {
+     "path": "parts/picture-ledge/picture-ledge-sleeve-stand-in-32.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#55707f",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       16.0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    33.0,
+    5.0,
+    3.5
+   ],
+   "front_from_wall_in": 6.7,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/4+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4",
+     "qty": 4
+    },
+    {
+     "id": "screw-wood-8x1-5/8",
+     "qty": 10,
+     "bought_as": "#8 x 1 5/8 in wood screw"
+    },
+    {
+     "id": "wood-glue",
+     "qty": 1
+    }
+   ],
+   "check": {
+    "pieces": 4,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "room_for_things_deep_in": 3.5,
+    "lip_above_floor_in": 0.75,
+    "load_lb": 15,
+    "back_on_edge": {
+     "load_lb": 15,
+     "stress_psi": 39,
+     "share_of_1000_psi": 0.04,
+     "sag_in": 0.002
+    },
+    "top_bolt_pull_lb": 12.5,
+    "bolts_into_slot_in": 0.135,
+    "bolts_reach_slot": true,
+    "ok": true
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/picture-ledge/picture-ledge-back-37.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "pine-1x4",
+     "color": "#d9b583",
+     "length_in": 38
+    },
+    {
+     "path": "parts/picture-ledge/picture-ledge-floor-37.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "pine-1x4",
+     "color": "#d9b583",
+     "length_in": 38
+    },
+    {
+     "path": "parts/picture-ledge/picture-ledge-lip-37.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "pine-1x2",
+     "color": "#d9b583",
+     "length_in": 38
+    },
+    {
+     "path": "parts/picture-ledge/picture-ledge-sleeve-stand-in-37.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#55707f",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       18.5,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    38.0,
+    5.0,
+    3.5
+   ],
+   "front_from_wall_in": 6.7,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/4+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4",
+     "qty": 4
+    },
+    {
+     "id": "screw-wood-8x1-5/8",
+     "qty": 10,
+     "bought_as": "#8 x 1 5/8 in wood screw"
+    },
+    {
+     "id": "wood-glue",
+     "qty": 1
+    }
+   ],
+   "check": {
+    "pieces": 4,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "room_for_things_deep_in": 3.5,
+    "lip_above_floor_in": 0.75,
+    "load_lb": 15,
+    "back_on_edge": {
+     "load_lb": 15,
+     "stress_psi": 45,
+     "share_of_1000_psi": 0.05,
+     "sag_in": 0.003
+    },
+    "top_bolt_pull_lb": 12.5,
+    "bolts_into_slot_in": 0.135,
+    "bolts_reach_slot": true,
+    "ok": true
+   }
+  }
+ },
+ "store": true
+}

@@ -1,0 +1,282 @@
+{
+ "slug": "conduit-bar",
+ "name": "Conduit bar",
+ "group": "bars",
+ "kind": "mount",
+ "line": "A steel conduit bar on two short T-slot arms, for towels or light clothes.",
+ "tag": "Electrical aisle, meet towel rail.",
+ "groma": null,
+ "original": true,
+ "fit": "bolt-on",
+ "also_fits": [],
+ "material": "1/2 in EMT conduit and T-slot bar",
+ "process": "saw cuts only",
+ "changes": [
+  "Our own design, not a Groma part."
+ ],
+ "warning": "Not for pull-ups or climbing.",
+ "notes": "Made from things a hardware store sells, plus T-slot bolts and nuts. Nothing is laser cut. Nothing here has been built or load tested. Does the job of the long bar with laser-cut ends. Deburr both ends of the conduit with a file. The straps bolt to the top slot of each arm. For more weight or a longer span use 3/4 in conduit and its straps. The sum uses 20 lb. ",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/conduit-bar/conduit-bar-arm-32.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bar-1010",
+     "color": "#c9cdd2",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       32,
+       0,
+       0
+      ]
+     ],
+     "length_in": 4
+    },
+    {
+     "path": "parts/conduit-bar/conduit-bar-bracket-top-32.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#b9bec4",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       32,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "path": "parts/conduit-bar/conduit-bar-bracket-low-32.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#b9bec4",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       32,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "path": "parts/conduit-bar/conduit-bar-conduit-32.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#b9bec4"
+    },
+    {
+     "path": "parts/conduit-bar/conduit-bar-strap-32.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#7d838a",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       32,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    33.0,
+    4.0,
+    1.0
+   ],
+   "front_from_wall_in": 5.4,
+   "hardware": [
+    {
+     "id": "corner-bracket-10s",
+     "qty": 4
+    },
+    {
+     "id": "conduit-1/2-10ft",
+     "qty": 0.28,
+     "bought_as": "1/2 in EMT conduit, a share of a 10 ft stick"
+    },
+    {
+     "id": "conduit-strap-1/2",
+     "qty": 2,
+     "bought_as": "One-hole strap for 1/2 in EMT conduit"
+    },
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 2
+    },
+    {
+     "id": "end-cap-10s",
+     "qty": 2
+    }
+   ],
+   "check": {
+    "pieces": 5,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "bar_from_wall_in": 4.9,
+    "load_lb": 20,
+    "conduit_stress_psi": 5825,
+    "bolts_reach_slot": true,
+    "ok": true
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/conduit-bar/conduit-bar-arm-37.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bar-1010",
+     "color": "#c9cdd2",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       37,
+       0,
+       0
+      ]
+     ],
+     "length_in": 4
+    },
+    {
+     "path": "parts/conduit-bar/conduit-bar-bracket-top-37.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#b9bec4",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       37,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "path": "parts/conduit-bar/conduit-bar-bracket-low-37.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#b9bec4",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       37,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "path": "parts/conduit-bar/conduit-bar-conduit-37.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "bought",
+     "color": "#b9bec4"
+    },
+    {
+     "path": "parts/conduit-bar/conduit-bar-strap-37.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#7d838a",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       37,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    38.0,
+    4.0,
+    1.0
+   ],
+   "front_from_wall_in": 5.4,
+   "hardware": [
+    {
+     "id": "corner-bracket-10s",
+     "qty": 4
+    },
+    {
+     "id": "conduit-1/2-10ft",
+     "qty": 0.32,
+     "bought_as": "1/2 in EMT conduit, a share of a 10 ft stick"
+    },
+    {
+     "id": "conduit-strap-1/2",
+     "qty": 2,
+     "bought_as": "One-hole strap for 1/2 in EMT conduit"
+    },
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 2
+    },
+    {
+     "id": "end-cap-10s",
+     "qty": 2
+    }
+   ],
+   "check": {
+    "pieces": 5,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "bar_from_wall_in": 4.9,
+    "load_lb": 20,
+    "conduit_stress_psi": 6735,
+    "bolts_reach_slot": true,
+    "ok": true
+   }
+  }
+ },
+ "store": true
+}

@@ -708,7 +708,7 @@ def chess():
 def arcade():
     p = Part('arcade-deck', name='Two-player arcade deck', fit='bolt-on', tag='It really takes quarters.',
         line='A sloped control panel for two players, to bolt under a TV or monitor. Holes for standard sticks and buttons, and a coin slot that works.',
-        material='5052 aluminum, 1/8 in, plywood cheeks, 3/4 in, printed coin box', process='laser cut, 4 bends, powder coated; router cut cheeks; 3D printed coin chute and box',
+        material='5052 aluminum, 1/8 in, plywood cheeks, 3/4 in, printed coin box', process='laser cut, 4 bends, spray painted at home; router cut cheeks; 3D printed coin chute and box',
         warning='Not a handrail or a shelf. Keep hands light, and do not lean on it.',
         notes='Two bolts an end hold the plywood cheeks to the posts\' side slots, with a 1/16 in washer between cheek and post. The deck slopes 8 degrees toward the players. Each player gets eight 30 mm holes and one stick. The middle has four 24 mm holes: two start, one select, one pause. '
               'Stick holes: 24 mm for the shaft and four slots for M4 bolts at 84 x 40 mm, the pattern of common Japanese lever plates such as the Sanwa JLF. The slots allow 2 mm either way, but check your own plate first. Snap-in buttons want a panel of 2 to 4 mm: this one is 3.2 mm. '

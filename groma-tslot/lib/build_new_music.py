@@ -686,7 +686,7 @@ def guitar_cradle():
     stress = 6 * 7.5 * 1.6 / (2 * PW * S ** 2)                 # 15 lb guitar, 7.5 lb a prong, 1.6 in out from the palm
     finish('guitar-cradle', dict(name='Guitar cradle', fit='one-post',
         line='A rock horns hand that holds a guitar by its headstock. It turns to suit crooked headstocks.',
-        tag='It would throw the horns, but its hands are full.', material='Mild steel, 3/16 in, inside a printed PETG hand', process='laser cut, bent, powder coated, 3D printed',
+        tag='It would throw the horns, but its hands are full.', material='Mild steel, 3/16 in, inside a printed PETG hand', process='laser cut, bent, spray painted at home, 3D printed',
         warning='Not load tested. Check the bolts, and hang a bag of the same weight for a day, before trusting it with a guitar.',
         notes='Bolts to the side slot of one post, right side as drawn, with two bolts. The bracket is flat stock with one bend, so a left-hand one is the same blank bent the other way. '
         'The steel fork carries the guitar. The printed hand is a cover that clamps on with two small screws. The hand turns 18 degrees each way on its 3/8 in bolt, so both fingers touch a lopsided headstock; a small screw in a curved slot stops it. '

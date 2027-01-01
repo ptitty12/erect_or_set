@@ -1,0 +1,302 @@
+{
+ "slug": "board-shelf",
+ "name": "Board shelf",
+ "group": "shelves",
+ "kind": "mount",
+ "line": "A store-bought pine board on two steel brackets, for about a tenth of the price of a folded steel shelf.",
+ "tag": "One saw cut. Done.",
+ "groma": null,
+ "original": true,
+ "fit": "bolt-on",
+ "also_fits": [],
+ "material": "Pine board, 1x12 or 1x8, on bought steel brackets",
+ "process": "one saw cut, sanded and oiled",
+ "changes": [
+  "Our own design, not a Groma part."
+ ],
+ "warning": "The deep size reaches 13 in from the wall, close to where the front feet stand. Keep heavy things low.",
+ "notes": "Made from things a hardware store sells, plus T-slot bolts and nuts. Nothing is laser cut. Nothing here has been built or load tested. Open the two holes that go on the post to 9/32 in with a drill, since store brackets are punched for wood screws. We could not read the hole spacing from the store page, so hold the bracket up first. A 6 ft 1x12 gives two 36 in shelves, and the store will usually make the cut. The 1x12 is for books, records and a turntable. The slim size is for jars and paperbacks. The board ends on the middle of each post, so the next shelf along can share the bracket, or one long board can run across several bays. For a bookend, screw a 1x6 offcut to the end. The bracket maker gives 200 lb a pair on a wall; that is not a figure for T-slot posts or for this board. The sums use 40 lb (20 lb for the slim one). They are not a rating. Costs count the length of board used. You buy whole boards, so a single one costs a few dollars more. ",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/board-shelf/board-shelf-board-32.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "pine-1x12",
+     "color": "#d9b583",
+     "length_in": 31.94
+    },
+    {
+     "path": "parts/board-shelf/board-shelf-bracket-32.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#7d838a",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       32,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    31.94,
+    11.25,
+    0.75
+   ],
+   "front_from_wall_in": 13.0,
+   "hardware": [
+    {
+     "id": "shelf-bracket-10x12-gray",
+     "qty": 2,
+     "bought_as": "Steel shelf bracket, 10 x 12 in, gray (Everbilt 14819 or like it)"
+    },
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "screw-wood-8x5/8",
+     "qty": 4,
+     "bought_as": "#8 x 5/8 in wood screw"
+    }
+   ],
+   "check": {
+    "pieces": 2,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "board": {
+     "load_lb": 40,
+     "stress_psi": 152,
+     "share_of_1000_psi": 0.15,
+     "sag_in": 0.036
+    },
+    "top_bolt_pull_lb": 11.8,
+    "bolts_apart_in": 9.5,
+    "bolts_reach_slot": true,
+    "ok": true
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/board-shelf/board-shelf-board-37.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "pine-1x12",
+     "color": "#d9b583",
+     "length_in": 36.94
+    },
+    {
+     "path": "parts/board-shelf/board-shelf-bracket-37.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#7d838a",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       37,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    36.94,
+    11.25,
+    0.75
+   ],
+   "front_from_wall_in": 13.0,
+   "hardware": [
+    {
+     "id": "shelf-bracket-10x12-gray",
+     "qty": 2,
+     "bought_as": "Steel shelf bracket, 10 x 12 in, gray (Everbilt 14819 or like it)"
+    },
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "screw-wood-8x5/8",
+     "qty": 4,
+     "bought_as": "#8 x 5/8 in wood screw"
+    }
+   ],
+   "check": {
+    "pieces": 2,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "board": {
+     "load_lb": 40,
+     "stress_psi": 175,
+     "share_of_1000_psi": 0.18,
+     "sag_in": 0.056
+    },
+    "top_bolt_pull_lb": 11.8,
+    "bolts_apart_in": 9.5,
+    "bolts_reach_slot": true,
+    "ok": true
+   }
+  },
+  "32-slim": {
+   "files": [
+    {
+     "path": "parts/board-shelf/board-shelf-board-32-slim.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "pine-1x8",
+     "color": "#d9b583",
+     "length_in": 31.94
+    },
+    {
+     "path": "parts/board-shelf/board-shelf-bracket-32-slim.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#7d838a",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       32,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    31.94,
+    7.25,
+    0.75
+   ],
+   "front_from_wall_in": 9.0,
+   "hardware": [
+    {
+     "id": "shelf-bracket-6x8-gray",
+     "qty": 2,
+     "bought_as": "Steel shelf bracket, 6 x 8 in, gray (Everbilt 14814 or like it)"
+    },
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "screw-wood-8x5/8",
+     "qty": 4,
+     "bought_as": "#8 x 5/8 in wood screw"
+    }
+   ],
+   "check": {
+    "pieces": 2,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "board": {
+     "load_lb": 20,
+     "stress_psi": 118,
+     "share_of_1000_psi": 0.12,
+     "sag_in": 0.028
+    },
+    "top_bolt_pull_lb": 6.3,
+    "bolts_apart_in": 5.75,
+    "bolts_reach_slot": true,
+    "ok": true
+   }
+  },
+  "37-slim": {
+   "files": [
+    {
+     "path": "parts/board-shelf/board-shelf-board-37-slim.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "pine-1x8",
+     "color": "#d9b583",
+     "length_in": 36.94
+    },
+    {
+     "path": "parts/board-shelf/board-shelf-bracket-37-slim.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#7d838a",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       37,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    36.94,
+    7.25,
+    0.75
+   ],
+   "front_from_wall_in": 9.0,
+   "hardware": [
+    {
+     "id": "shelf-bracket-6x8-gray",
+     "qty": 2,
+     "bought_as": "Steel shelf bracket, 6 x 8 in, gray (Everbilt 14814 or like it)"
+    },
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "screw-wood-8x5/8",
+     "qty": 4,
+     "bought_as": "#8 x 5/8 in wood screw"
+    }
+   ],
+   "check": {
+    "pieces": 2,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "board": {
+     "load_lb": 20,
+     "stress_psi": 136,
+     "share_of_1000_psi": 0.14,
+     "sag_in": 0.043
+    },
+    "top_bolt_pull_lb": 6.3,
+    "bolts_apart_in": 5.75,
+    "bolts_reach_slot": true,
+    "ok": true
+   }
+  }
+ },
+ "store": true
+}

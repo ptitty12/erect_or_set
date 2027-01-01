@@ -3,28 +3,28 @@
  "name": "Cap ladder",
  "group": "everyday",
  "kind": "mount",
- "line": "Five small shelves up one post, each holding one baseball cap by its rim.",
+ "line": "Five small pine shelves up one post, each holding one baseball cap by its rim.",
  "tag": "Every cap keeps its shape.",
  "groma": null,
  "original": true,
  "fit": "one-post",
  "also_fits": [],
- "material": "5052 aluminum, 0.09 in, with printed rings",
- "process": "laser cut, 1 bend each, powder coated; rings printed",
+ "material": "Pine offcuts on bought corner braces, with printed rings",
+ "process": "saw cuts, oiled; rings printed",
  "changes": [
   "Our own design, not a Groma part."
  ],
  "warning": "Bills stick out about 13 in from the wall. Mount the shelves where nobody walks into them.",
- "notes": "Nothing here has been built or load tested. Each shelf bolts to the front slot of one post with two bolts 2 in apart, so you can use as many as you like, at any height. Keep them 6 in apart or more. The cap stands on its rim over a low ring, so nothing pushes on the crown. The shelf is narrow at the front, so a curved bill hangs free. To take one cap, lift it about 3/4 in and pull it toward you. The others stay put. Sizes used: 22 to 23 7/8 in around, 6 1/2 in from button to bill seam measured over the curve, and a 2 5/8 in bill, from the New Era NE209 spec sheet at SanMar. A Port Authority washed cap has a 2 7/8 in bill. We worked out the oval (8.2 x 6.9 in) and the greatest crown height (5.0 in) from those. Soft, unstructured crowns may sag, as they do on a table. The bill tip ends about 13 in from the wall, at head height on some walls. The sum assumes 5 lb, a resting hand, not a cap. Undo the cap below to reach a bolt. Plastic share: 50%.",
+ "notes": "Made from things a hardware store sells, plus T-slot bolts and nuts. Nothing is laser cut. Nothing here has been built or load tested. This replaces laser-cut and bent aluminum shelves. All five pads come out of 40 in of 1x6. Use as many as you like, 7 in apart or more. Open two holes in each brace to 9/32 in for the bolts: 4 in braces vary, so check that two holes fall on a straight line. The cap stands on its rim over a low ring, so nothing pushes on the crown. Lift it about 3/4 in and pull it toward you. Sizes used: caps 22 to 23 7/8 in around. The cap in the drawing is a plain stand-in. Plastic share: 50%. Costs count the length of board used. You buy whole boards, so a single one costs a few dollars more. ",
  "sizes": {
   "one": {
    "files": [
     {
-     "path": "parts/cap-ladder/cap-ladder-shelf.step",
+     "path": "parts/cap-ladder/cap-ladder-pad.step",
      "qty": 5,
      "source": "ours",
-     "material": "al5052-0.09",
-     "color": "#2b2f34",
+     "material": "pine-1x6",
+     "color": "#d9b583",
      "at": [
       [
        0,
@@ -34,32 +34,25 @@
       [
        0,
        0,
-       6.0
+       7.0
       ],
       [
        0,
        0,
-       12.0
+       14.0
       ],
       [
        0,
        0,
-       18.0
+       21.0
       ],
       [
        0,
        0,
-       24.0
+       28.0
       ]
      ],
-     "blank_in": [
-      7.1,
-      11.27
-     ],
-     "bends": 1,
-     "holes_tapped": 0,
-     "countersinks": 0,
-     "weight_lb": 0.34
+     "length_in": 7.85
     },
     {
      "path": "parts/cap-ladder/cap-ladder-ring.step",
@@ -76,29 +69,63 @@
       [
        0,
        0,
-       6.0
+       7.0
       ],
       [
        0,
        0,
-       12.0
+       14.0
       ],
       [
        0,
        0,
-       18.0
+       21.0
       ],
       [
        0,
        0,
-       24.0
+       28.0
       ]
      ],
-     "grams": 29.7,
+     "grams": 29.4,
      "print_in": [
-      5.4,
-      6.6,
+      5.2,
+      6.4,
       0.6
+     ]
+    },
+    {
+     "path": "parts/cap-ladder/cap-ladder-brace.step",
+     "qty": 5,
+     "source": "ours",
+     "material": "bought",
+     "color": "#b9bec4",
+     "at": [
+      [
+       0,
+       0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       7.0
+      ],
+      [
+       0,
+       0,
+       14.0
+      ],
+      [
+       0,
+       0,
+       21.0
+      ],
+      [
+       0,
+       0,
+       28.0
+      ]
      ]
     },
     {
@@ -116,83 +143,71 @@
       [
        0,
        0,
-       6.0
+       7.0
       ],
       [
        0,
        0,
-       12.0
+       14.0
       ],
       [
        0,
        0,
-       18.0
+       21.0
       ],
       [
        0,
        0,
-       24.0
+       28.0
       ]
      ]
     }
    ],
    "size_in": [
-    7.01,
-    8.3,
-    27.65
+    5.5,
+    7.85,
+    29.35
    ],
-   "front_from_wall_in": 10.0,
+   "front_from_wall_in": 9.6,
    "hardware": [
     {
-     "id": "bolt-1/4-20x3/8+nut",
+     "id": "corner-brace-4in",
+     "qty": 5,
+     "bought_as": "Steel corner brace, 4 in, zinc plated (Everbilt 24355, two in a pack, or like it)"
+    },
+    {
+     "id": "bolt-1/4-20x1/2+nut",
      "qty": 10
     },
     {
-     "id": "screw-m3x10-pan",
+     "id": "screw-wood-8x5/8",
+     "qty": 10,
+     "bought_as": "#8 x 5/8 in wood screw"
+    },
+    {
+     "id": "screw-wood-6x1",
      "qty": 20,
-     "bought_as": "M3 x 10 mm pan head screw for plastic"
+     "bought_as": "#6 x 1 in wood screw"
     }
    ],
    "check": {
-    "pieces": 3,
+    "pieces": 4,
     "valid": true,
     "one_solid_each": true,
     "post_overlap_in3": 0.0,
     "piece_overlap_in3": 0.0,
     "prints_fit_250_mm": true,
     "caps": 5,
-    "shelf_spacing_in": 6.0,
-    "tallest_crown_in": 5.04,
-    "room_to_lift_in": 0.87,
-    "ring_height_in": 0.6,
-    "cap_oval_outside_in": [
-     8.2,
-     6.9
-    ],
-    "smallest_cap_oval_in": [
-     7.6,
-     6.4
-    ],
-    "ring_oval_in": [
-     6.6,
-     5.4
-    ],
-    "bill_tip_from_wall_in": 13.2,
-    "load_assumed_lb": 5.0,
-    "at_the_bend": {
-     "stress_psi": 5617,
-     "share_of_yield": 0.2
-    },
-    "at_the_lower_width": {
-     "stress_psi": 9798,
-     "share_of_yield": 0.35
-    },
-    "top_bolt_pull_lb": 11.4,
-    "cap_lifts_and_comes_forward": true,
+    "shelf_spacing_in": 7.0,
+    "room_above_cap_in": 1.55,
+    "load_assumed_lb": 5,
+    "top_bolt_pull_lb": 10.8,
     "bolts_reach_slot": true,
-    "ring_shorter_than_lift": true,
+    "lift_clears_ring": true,
+    "ring_under_250_mm": true,
     "ok": true
    }
   }
- }
+ },
+ "store": true
 }

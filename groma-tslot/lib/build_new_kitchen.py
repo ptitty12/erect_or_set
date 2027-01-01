@@ -255,7 +255,7 @@ def pour_over_bar(slug):
         sizes[str(bay)] = B.done(face=-.25)
     write(slug, name='Pour-over bar', tag='A cloud, some rain, a pond.', fit='bolt-on',
         line='A two-station coffee stand. Each cloud-shaped ring holds a dripper and slides up or down over a rippled drip tray.',
-        material='5052 aluminum, 1/8 in, T-slot bar and printed PETG', process='laser cut, bent, powder coated; printed',
+        material='5052 aluminum, 1/8 in, T-slot bar and printed PETG', process='laser cut, bent, spray painted at home; printed',
         warning='Hot water: pour with the cup centered under the ring. Printed grates can soften near 175 F, so keep hot kettles on the metal deck. ' + PRINTED + ' The 37 in size is a longer span and will bend more.',
         notes='The cup stands on a level grate, flush all round, and never on the ring. Loosen the two knobs to set the ring 4.3 to 11.1 in above the grate, enough for a mug or a tall server. '
               'The ring hole is 3.0 in. A size 02 cone (about 4.6 in across the top) sits in it, on its base plate if that is wider than 3.1 in, or on its side. Measure yours. '
@@ -330,7 +330,7 @@ def mug_carousel(slug):
     B.hw = [bolt('bolt-1/4-20x1/2+nut', 4), bolt('washer-1/4-1/16-thick', 4), bolt('bearing-r4-2rs', 2, 'R4-2RS ball bearing, 1/4 x 5/8 x 0.196 in'), bolt('shaft-collar-1/4', 2, '1/4 in bore set-screw shaft collar'), bolt('shim-washer-1/4', 1, 'thin 1/4 in shim washer, 3/8 in outside')]
     write(slug, name='Mug carousel', tag='Roll up, roll up, pick a mug.', fit='one-post',
         line='A turning mug tree under a striped fairground tent. It holds eight mugs by their handles, on one post.',
-        material='5052 aluminum, 1/8 in, 1/4 in steel rod and printed PETG', process='laser cut, bent, powder coated; printed',
+        material='5052 aluminum, 1/8 in, 1/4 in steel rod and printed PETG', process='laser cut, bent, spray painted at home; printed',
         warning='Eight full-size mugs reach 13.5 in from the wall. That is just inside the front feet, so tether the wall. Do not hang mugs with drink in them.',
         notes=f'Bolts to the front slot of one post. Checked with mugs 3.3 in across and 3.75 in tall. Allow {2 * out:.1f} in of width and 21 in of height, clear of shelves on both sides. '
               'Pegs lean up 12 degrees and end in a knob, so a mug must be lifted off. The upright axis means a half-full tree does not swing round by itself. The tree turns on two small ball bearings. '
@@ -396,7 +396,7 @@ def spice_ferris(slug):
     B.hw = [bolt('bolt-1/4-20x1+nut', 2), bolt('bolt-m8x65', 1, 'M8 x 65 hex bolt, one nut, one lock nut, two washers'), bolt('bearing-608', 2, '608-2RS skate bearing'), bolt('bolt-1/4-20x3-hex', 8, '1/4-20 x 3 in hex bolt with 3/4 in of thread, one thin jam nut, one lock nut, one nylon washer'), bolt('screw-m4x20-button', 4, 'M4 x 20 button screw for plastic')]
     write(slug, name='Spice ferris wheel', tag='The cumin will be round shortly.', fit='one-post',
         line='A small ferris wheel for eight spice jars. The cradles hang free, so every jar stays upright as it goes round.',
-        material='5052 aluminum, 1/8 in, and printed PETG', process='laser cut, powder coated; printed',
+        material='5052 aluminum, 1/8 in, and printed PETG', process='laser cut, spray painted at home; printed',
         warning='Fingers can be pinched between a cradle and the wheel. Push the park pin in before taking jars out: with jars missing, the heavy side swings down. Glass jars: keep the lids on.',
         notes='Bolts to the front slot of one post. For round jars up to 2.0 in across and 4.4 in tall with the lid. It sweeps 18 in wide and 21 in tall, and sticks out 7 in from the wall, so leave both bays clear of shelves there. '
               'Each jar\'s weight hangs 3 in below its pivot, so friction can tilt it only about 1 degree. The cradles clear each other all the way round. To turn it, pull the red knob, bring a jar to you, and push the pin into the next of eight holes. '
@@ -537,7 +537,7 @@ def bottle_cascade(slug):
     B.hw = [bolt('bolt-1/4-20x3/8+nut', 8), bolt('bolt-1/4-20x5/8+nut', 2), bolt('pad-cork-1/16', 1, 'self-adhesive cork sheet, 1/16 in thick, one 12 x 12 in sheet')]
     write(slug, name='Bottle cascade', tag='Falls like a stream. Spills nothing.', fit='one-post',
         line='Four wine cradles that zigzag down one post like a mountain stream, into a splash that catches the corks.',
-        material='5052 aluminum, 0.090 in, and printed PETG', process='laser cut, 4 bends, powder coated; printed',
+        material='5052 aluminum, 0.090 in, and printed PETG', process='laser cut, 4 bends, spray painted at home; printed',
         warning='Glass: bolt each cradle tight and check it before you load it. A full bottle weighs about 3 lb, and up to 3.8 lb for champagne. Do not set hot or loose things in the cradles.',
         notes='Bolts to the front slot of one post. Each bottle lies with its balance point within half an inch of the post, tipped 8 degrees toward the neck, which keeps the cork wet. The shoulder stops at the end notch, because the neck fits through and the body cannot. '
               'The wavy front lip is at least 1.05 in high: a bottle would need a sideways push of more than its own weight to climb it. Lift a bottle straight up 1.6 in, then toward you. Line the floors with cork, which also quiets the glass. '
@@ -611,7 +611,7 @@ def cookbook_easel(slug):
             bolt('screw-10-24x1-flat+nut', 4, '10-24 x 1 in flat-head screw and lock nut'), bolt('screw-wood-8x1/2-pan', 3, '#8 x 1/2 in pan-head wood screw'), bolt('screw-m4x25', 2, 'M4 x 25 screw, lock nut'), bolt('us-quarter', 6, 'any six US quarters, for weight')]
     write(slug, name='Cookbook easel', tag='Held open by a spoon and a fork.', fit='one-post',
         line='A chopping-board easel for a cookbook or tablet. A spoon and a fork rest on the pages, and drips run into a gutter that lifts off.',
-        material='1/2 in plywood, 5052 aluminum and printed PETG', process='CNC cut and sealed; laser cut, bent, powder coated; printed',
+        material='1/2 in plywood, 5052 aluminum and printed PETG', process='CNC cut and sealed; laser cut, bent, spray painted at home; printed',
         warning='Pinch point between the two yokes: hold the board when you pull the pin. Keep it away from flames and hot pans. ' + PRINTED,
         notes='Bolts to the front slot of one post. The pin drops into one of four holes, for a lean of 10, 18, 26 or 34 degrees, so the board cannot creep under a heavy book. It takes an open book up to 17 in wide and 1.3 in thick to the page. '
               'The board leans back, so spills run to the back of the ledge, through nine slots and into the red gutter. Lift the gutter 0.25 in and pull it off its screws to empty it. '

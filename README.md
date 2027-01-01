@@ -27,6 +27,12 @@ Design B is the one going forward. It costs about **$1,713**, before sales tax a
 
 Every part, bar length and cost is in [`bom.csv`](designs/B-stands-on-its-own/bom.csv), and the CAD is [`design.step`](designs/B-stands-on-its-own/design.step). The website's room page shows it in 3D.
 
+## Cheaper with standard hardware
+
+Most of Design B is already standard: T-slot bar, bought brackets, steel shelves, conduit, pegboard and plywood. Five custom pieces are not. Swapping all five for hardware-store versions takes the total from about $1,713 to about **$1,226**, and nothing goes to a laser shop. [`hardware-swaps.csv`](designs/B-stands-on-its-own/hardware-swaps.csv) has each swap, its cost and what it loses. **The swaps are not in the CAD, parts list or order list yet.**
+
+The parts catalog follows the same rule now: bought things first, then lumber and T-slot bar, then prints, and a laser shop last. See "Hardware first" in [`NEW-PARTS.md`](groma-tslot/NEW-PARTS.md).
+
 ## Decisions so far
 
 - The wall stands on the floor. Six small screws into studs, through sliding braces, are the only wall fixings.

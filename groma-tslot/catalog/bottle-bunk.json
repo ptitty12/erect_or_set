@@ -3,55 +3,88 @@
  "name": "Bottle bunk",
  "group": "kitchen",
  "kind": "mount",
- "line": "A bay-wide shelf that stands Maker's Mark bottles upright, each in its own opening.",
+ "line": "A pine shelf with a raised front that stands Maker's Mark bottles in a row.",
  "tag": "Everyone gets a bunk. Nobody falls out.",
  "groma": null,
  "original": true,
  "fit": "bolt-on",
  "also_fits": [],
- "material": "5052 aluminum, 1/8 in",
- "process": "laser cut, bent, powder coated",
+ "material": "Pine boards on bought steel brackets",
+ "process": "saw cuts, glue and screws, oiled",
  "changes": [
   "Our own design, not a Groma part."
  ],
  "warning": "Full glass bottles are heavy and break. Check that all four bolts are tight before you load it. Do not put it over a bed, a seat or a doorway, and keep it out of reach of children.",
- "notes": "Nothing here has been built or load tested. Two sizes for two bottles, in 32 and 37 in bays. Small takes the 750 ml bottle: 6 across a 32 in bay, 7 across 37. Large takes the 1.75 l bottle: 4 or 5. Bottle sizes: we found no maker's drawing. Target's shipping sizes are 4 x 4 x 9.3 in and 3 lb for the 750 ml, and 5.92 x 5.17 x 13.73 in and 6.15 lb for the 1.75 l. A bottle can't be bigger than its box, so the openings clear those. The bottles in the drawing (3.4 x 3.2 x 9.2 in and 4.8 x 4.5 x 12.9 in) are our estimate, so expect a loose fit. Measure yours before you order. Line the openings with felt tape for a closer fit. Lower the bottle through the opening until it stands on the floor. The upper deck goes round the glass body, the lips and dividers keep the base in place, and nothing touches the neck or the wax. Lift it straight up to take it out: leave about 12.5 in clear above the shelf floor for small bottles and 17.5 in for large. The laser shop bends the dividers up from the floor; ask if they can do inside tabs. The upper deck sits inside the ends of the tray, and the same two bolts an end go through both. Fit them from behind the shelf, before the bottles go in. Put a 1/16 in washer on each bolt between the part and the post, to fill the 0.06 in gap. Cut non-slip liner for the floor. The sums count the tray alone. They leave out bumps, and they are not a rating.",
+ "notes": "Made from things a hardware store sells, plus T-slot bolts and nuts. Nothing is laser cut. Nothing here has been built or load tested. Open the two holes that go on the post to 9/32 in with a drill, since store brackets are punched for wood screws. We could not read the hole spacing from the store page, so hold the bracket up first. This replaces a folded aluminum version that cost about ten times as much. The bottles now stand side by side behind one front strip, where before each had its own opening. Small takes the 750 ml bottle and large the 1.75 l one. The bottles in the drawing (3.4 x 3.2 x 9.2 in and 4.8 x 4.5 x 12.9 in) are our estimate, so measure yours. Glue and screw the strips to the floor. Line the floor with non-slip liner so the bottles do not slide, and push them back against the back strip. Costs count the length of board used. You buy whole boards, so a single one costs a few dollars more. ",
  "sizes": {
   "32-small": {
    "files": [
     {
-     "path": "parts/bottle-bunk/bottle-bunk-tray-32-small.step",
+     "path": "parts/bottle-bunk/bottle-bunk-floor-32-small.step",
      "qty": 1,
      "source": "ours",
-     "material": "al5052-0.125",
-     "color": "#2e3338",
-     "blank_in": [
-      36.68,
-      8.05
-     ],
-     "bends": 11,
-     "holes_tapped": 0,
-     "countersinks": 0,
-     "weight_lb": 2.61
+     "material": "pine-1x6",
+     "color": "#d9b583",
+     "length_in": 31.94
     },
     {
-     "path": "parts/bottle-bunk/bottle-bunk-gate-32-small.step",
+     "path": "parts/bottle-bunk/bottle-bunk-front-32-small.step",
      "qty": 1,
      "source": "ours",
-     "material": "al5052-0.125",
-     "color": "#b8793f",
-     "blank_in": [
-      35.59,
-      7.65
-     ],
-     "bends": 4,
-     "holes_tapped": 0,
-     "countersinks": 0,
-     "weight_lb": 1.31
+     "material": "pine-1x4",
+     "color": "#d9b583",
+     "length_in": 31.94
     },
     {
-     "path": "parts/bottle-bunk/bottle-bunk-bottle-stand-in-small-32.step",
-     "qty": 6,
+     "path": "parts/bottle-bunk/bottle-bunk-back-32-small.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "pine-1x2",
+     "color": "#d9b583",
+     "length_in": 31.94
+    },
+    {
+     "path": "parts/bottle-bunk/bottle-bunk-end-32-small.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "pine-1x4",
+     "color": "#d9b583",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       31.19,
+       0,
+       0
+      ]
+     ],
+     "length_in": 4.0
+    },
+    {
+     "path": "parts/bottle-bunk/bottle-bunk-bracket-32-small.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#7d838a",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       32,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "path": "parts/bottle-bunk/bottle-bunk-bottle-stand-in-32-small.step",
+     "qty": 8,
      "source": "ours",
      "material": "bought",
      "color": "#cbb996",
@@ -62,27 +95,37 @@
        0
       ],
       [
-       4.7,
+       3.75,
        0,
        0
       ],
       [
-       9.4,
+       7.5,
        0,
        0
       ],
       [
-       14.1,
+       11.25,
        0,
        0
       ],
       [
-       18.8,
+       15.0,
        0,
        0
       ],
       [
-       23.5,
+       18.75,
+       0,
+       0
+      ],
+      [
+       22.5,
+       0,
+       0
+      ],
+      [
+       26.25,
        0,
        0
       ]
@@ -90,19 +133,30 @@
     }
    ],
    "size_in": [
-    30.88,
+    31.94,
     6.25,
-    3.12
+    3.5
    ],
-   "front_from_wall_in": 7.05,
+   "front_from_wall_in": 8.0,
    "hardware": [
     {
-     "id": "bolt-1/4-20x5/8+nut",
+     "id": "shelf-bracket-6x8-gray",
+     "qty": 2,
+     "bought_as": "Steel shelf bracket, 6 x 8 in, gray (Everbilt 14814 or like it)"
+    },
+    {
+     "id": "bolt-1/4-20x1/2+nut",
      "qty": 4
     },
     {
-     "id": "washer-1/4-1/16-thick",
-     "qty": 4
+     "id": "screw-wood-8x1-5/8",
+     "qty": 14,
+     "bought_as": "#8 x 1 5/8 in wood screw"
+    },
+    {
+     "id": "screw-wood-8x5/8",
+     "qty": 4,
+     "bought_as": "#8 x 5/8 in wood screw"
     },
     {
      "id": "mat-non-slip",
@@ -111,382 +165,100 @@
     }
    ],
    "check": {
-    "pieces": 3,
+    "pieces": 6,
     "valid": true,
     "one_solid_each": true,
     "post_overlap_in3": 0.0,
     "piece_overlap_in3": 0.0,
-    "bottles": 6,
-    "opening_in": [
-     4.1,
-     4.1
-    ],
-    "drawn_bottle_in": [
-     3.4,
-     3.2,
-     9.2
-    ],
-    "largest_bottle_checked_in": [
-     4.0,
-     4.0,
-     9.3
-    ],
+    "bottles": 8,
+    "room_front_to_back_in": 4.0,
+    "front_strip_above_floor_in": 2.75,
     "full_bottle_lb": 3.0,
-    "load_lb": 18.0,
-    "tray_as_a_beam": {
-     "stress_psi": 1254,
-     "share_of_yield": 0.045,
-     "sag_in": 0.0169
+    "load_lb": 24.0,
+    "floor": {
+     "load_lb": 24.0,
+     "stress_psi": 186,
+     "share_of_1000_psi": 0.19,
+     "sag_in": 0.044
     },
-    "load_each_end_lb": 9.0,
-    "bolts_apart_in": 2.1,
-    "extra_shear_on_each_bolt_lb": 14.8,
-    "load_center_from_wall_in": 4.65,
-    "bottle_held_up_to_in": 3.1,
-    "front_lip_in": 0.9,
-    "worst_lean_sideways_then_forward_deg": [
-     17.5,
-     20.7
-    ],
-    "would_tip_past_deg": [
-     23.5,
-     22.3
-    ],
-    "headroom_to_lift_out_in": 12.4,
-    "lift_overlap_in3": 0.0,
-    "bolts_into_slot_in": 0.312,
-    "largest_bottle_goes_in": true,
-    "lifts_straight_out": true,
-    "bolts_reach_slot": true,
-    "two_bolts_2_in_apart": true,
-    "hex_key_reaches": true,
+    "top_bolt_pull_lb": 7.4,
+    "lean_forward_deg": 16.2,
+    "would_tip_past_deg": 22.5,
+    "load_center_from_wall_in": 5.25,
+    "stays_behind_front_strip": true,
+    "fits_front_to_back": true,
     "stops_before_tipping": true,
+    "bolts_reach_slot": true,
     "ok": true
    }
   },
   "32-large": {
    "files": [
     {
-     "path": "parts/bottle-bunk/bottle-bunk-tray-32-large.step",
+     "path": "parts/bottle-bunk/bottle-bunk-floor-32-large.step",
      "qty": 1,
      "source": "ours",
-     "material": "al5052-0.125",
-     "color": "#2e3338",
-     "blank_in": [
-      37.88,
-      9.25
-     ],
-     "bends": 9,
-     "holes_tapped": 0,
-     "countersinks": 0,
-     "weight_lb": 3.19
+     "material": "pine-1x8",
+     "color": "#d9b583",
+     "length_in": 31.94
     },
     {
-     "path": "parts/bottle-bunk/bottle-bunk-gate-32-large.step",
+     "path": "parts/bottle-bunk/bottle-bunk-front-32-large.step",
      "qty": 1,
      "source": "ours",
-     "material": "al5052-0.125",
-     "color": "#b8793f",
-     "blank_in": [
-      36.79,
-      8.85
-     ],
-     "bends": 4,
-     "holes_tapped": 0,
-     "countersinks": 0,
-     "weight_lb": 1.61
+     "material": "pine-1x6",
+     "color": "#d9b583",
+     "length_in": 31.94
     },
     {
-     "path": "parts/bottle-bunk/bottle-bunk-bottle-stand-in-large-32.step",
-     "qty": 4,
+     "path": "parts/bottle-bunk/bottle-bunk-back-32-large.step",
+     "qty": 1,
      "source": "ours",
-     "material": "bought",
-     "color": "#cbb996",
+     "material": "pine-1x2",
+     "color": "#d9b583",
+     "length_in": 31.94
+    },
+    {
+     "path": "parts/bottle-bunk/bottle-bunk-end-32-large.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "pine-1x6",
+     "color": "#d9b583",
      "at": [
       [
-       0.0,
+       0,
        0,
        0
       ],
       [
-       6.6,
+       31.19,
+       0,
+       0
+      ]
+     ],
+     "length_in": 5.75
+    },
+    {
+     "path": "parts/bottle-bunk/bottle-bunk-bracket-32-large.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#7d838a",
+     "at": [
+      [
+       0,
        0,
        0
       ],
       [
-       13.2,
-       0,
-       0
-      ],
-      [
-       19.8,
+       32,
        0,
        0
       ]
      ]
-    }
-   ],
-   "size_in": [
-    30.88,
-    7.45,
-    3.72
-   ],
-   "front_from_wall_in": 8.25,
-   "hardware": [
-    {
-     "id": "bolt-1/4-20x5/8+nut",
-     "qty": 4
     },
     {
-     "id": "washer-1/4-1/16-thick",
-     "qty": 4
-    },
-    {
-     "id": "mat-non-slip",
-     "qty": 1,
-     "bought_as": "Thin non-slip rubber drawer liner, cut to fit the floor"
-    }
-   ],
-   "check": {
-    "pieces": 3,
-    "valid": true,
-    "one_solid_each": true,
-    "post_overlap_in3": 0.0,
-    "piece_overlap_in3": 0.0,
-    "bottles": 4,
-    "opening_in": [
-     6.0,
-     5.3
-    ],
-    "drawn_bottle_in": [
-     4.8,
-     4.5,
-     12.9
-    ],
-    "largest_bottle_checked_in": [
-     5.92,
-     5.17,
-     13.73
-    ],
-    "full_bottle_lb": 6.15,
-    "load_lb": 24.6,
-    "tray_as_a_beam": {
-     "stress_psi": 1685,
-     "share_of_yield": 0.06,
-     "sag_in": 0.0222
-    },
-    "load_each_end_lb": 12.3,
-    "bolts_apart_in": 2.7,
-    "extra_shear_on_each_bolt_lb": 18.4,
-    "load_center_from_wall_in": 5.25,
-    "bottle_held_up_to_in": 3.7,
-    "front_lip_in": 0.9,
-    "worst_lean_sideways_then_forward_deg": [
-     21.9,
-     16.0
-    ],
-    "would_tip_past_deg": [
-     22.6,
-     21.3
-    ],
-    "headroom_to_lift_out_in": 17.4,
-    "lift_overlap_in3": 0.0,
-    "bolts_into_slot_in": 0.312,
-    "largest_bottle_goes_in": true,
-    "lifts_straight_out": true,
-    "bolts_reach_slot": true,
-    "two_bolts_2_in_apart": true,
-    "hex_key_reaches": true,
-    "stops_before_tipping": true,
-    "ok": true
-   }
-  },
-  "37-small": {
-   "files": [
-    {
-     "path": "parts/bottle-bunk/bottle-bunk-tray-37-small.step",
-     "qty": 1,
-     "source": "ours",
-     "material": "al5052-0.125",
-     "color": "#2e3338",
-     "blank_in": [
-      41.68,
-      8.05
-     ],
-     "bends": 12,
-     "holes_tapped": 0,
-     "countersinks": 0,
-     "weight_lb": 2.98
-    },
-    {
-     "path": "parts/bottle-bunk/bottle-bunk-gate-37-small.step",
-     "qty": 1,
-     "source": "ours",
-     "material": "al5052-0.125",
-     "color": "#b8793f",
-     "blank_in": [
-      40.59,
-      7.65
-     ],
-     "bends": 4,
-     "holes_tapped": 0,
-     "countersinks": 0,
-     "weight_lb": 1.46
-    },
-    {
-     "path": "parts/bottle-bunk/bottle-bunk-bottle-stand-in-small-37.step",
-     "qty": 7,
-     "source": "ours",
-     "material": "bought",
-     "color": "#cbb996",
-     "at": [
-      [
-       0.0,
-       0,
-       0
-      ],
-      [
-       4.7,
-       0,
-       0
-      ],
-      [
-       9.4,
-       0,
-       0
-      ],
-      [
-       14.1,
-       0,
-       0
-      ],
-      [
-       18.8,
-       0,
-       0
-      ],
-      [
-       23.5,
-       0,
-       0
-      ],
-      [
-       28.2,
-       0,
-       0
-      ]
-     ]
-    }
-   ],
-   "size_in": [
-    35.88,
-    6.25,
-    3.12
-   ],
-   "front_from_wall_in": 7.05,
-   "hardware": [
-    {
-     "id": "bolt-1/4-20x5/8+nut",
-     "qty": 4
-    },
-    {
-     "id": "washer-1/4-1/16-thick",
-     "qty": 4
-    },
-    {
-     "id": "mat-non-slip",
-     "qty": 1,
-     "bought_as": "Thin non-slip rubber drawer liner, cut to fit the floor"
-    }
-   ],
-   "check": {
-    "pieces": 3,
-    "valid": true,
-    "one_solid_each": true,
-    "post_overlap_in3": 0.0,
-    "piece_overlap_in3": 0.0,
-    "bottles": 7,
-    "opening_in": [
-     4.1,
-     4.1
-    ],
-    "drawn_bottle_in": [
-     3.4,
-     3.2,
-     9.2
-    ],
-    "largest_bottle_checked_in": [
-     4.0,
-     4.0,
-     9.3
-    ],
-    "full_bottle_lb": 3.0,
-    "load_lb": 21.0,
-    "tray_as_a_beam": {
-     "stress_psi": 1700,
-     "share_of_yield": 0.061,
-     "sag_in": 0.0308
-    },
-    "load_each_end_lb": 10.5,
-    "bolts_apart_in": 2.1,
-    "extra_shear_on_each_bolt_lb": 17.2,
-    "load_center_from_wall_in": 4.65,
-    "bottle_held_up_to_in": 3.1,
-    "front_lip_in": 0.9,
-    "worst_lean_sideways_then_forward_deg": [
-     17.5,
-     20.7
-    ],
-    "would_tip_past_deg": [
-     23.5,
-     22.3
-    ],
-    "headroom_to_lift_out_in": 12.4,
-    "lift_overlap_in3": 0.0,
-    "bolts_into_slot_in": 0.312,
-    "largest_bottle_goes_in": true,
-    "lifts_straight_out": true,
-    "bolts_reach_slot": true,
-    "two_bolts_2_in_apart": true,
-    "hex_key_reaches": true,
-    "stops_before_tipping": true,
-    "ok": true
-   }
-  },
-  "37-large": {
-   "files": [
-    {
-     "path": "parts/bottle-bunk/bottle-bunk-tray-37-large.step",
-     "qty": 1,
-     "source": "ours",
-     "material": "al5052-0.125",
-     "color": "#2e3338",
-     "blank_in": [
-      42.88,
-      9.25
-     ],
-     "bends": 10,
-     "holes_tapped": 0,
-     "countersinks": 0,
-     "weight_lb": 3.64
-    },
-    {
-     "path": "parts/bottle-bunk/bottle-bunk-gate-37-large.step",
-     "qty": 1,
-     "source": "ours",
-     "material": "al5052-0.125",
-     "color": "#b8793f",
-     "blank_in": [
-      41.79,
-      8.85
-     ],
-     "bends": 4,
-     "holes_tapped": 0,
-     "countersinks": 0,
-     "weight_lb": 1.65
-    },
-    {
-     "path": "parts/bottle-bunk/bottle-bunk-bottle-stand-in-large-37.step",
+     "path": "parts/bottle-bunk/bottle-bunk-bottle-stand-in-32-large.step",
      "qty": 5,
      "source": "ours",
      "material": "bought",
@@ -498,22 +270,22 @@
        0
       ],
       [
-       6.6,
+       5.15,
        0,
        0
       ],
       [
-       13.2,
+       10.3,
        0,
        0
       ],
       [
-       19.8,
+       15.45,
        0,
        0
       ],
       [
-       26.4,
+       20.6,
        0,
        0
       ]
@@ -521,19 +293,30 @@
     }
    ],
    "size_in": [
-    35.88,
-    7.45,
-    3.72
+    31.94,
+    8.0,
+    5.5
    ],
-   "front_from_wall_in": 8.25,
+   "front_from_wall_in": 9.75,
    "hardware": [
     {
-     "id": "bolt-1/4-20x5/8+nut",
+     "id": "shelf-bracket-6x8-gray",
+     "qty": 2,
+     "bought_as": "Steel shelf bracket, 6 x 8 in, gray (Everbilt 14814 or like it)"
+    },
+    {
+     "id": "bolt-1/4-20x1/2+nut",
      "qty": 4
     },
     {
-     "id": "washer-1/4-1/16-thick",
-     "qty": 4
+     "id": "screw-wood-8x1-5/8",
+     "qty": 14,
+     "bought_as": "#8 x 1 5/8 in wood screw"
+    },
+    {
+     "id": "screw-wood-8x5/8",
+     "qty": 4,
+     "bought_as": "#8 x 5/8 in wood screw"
     },
     {
      "id": "mat-non-slip",
@@ -542,58 +325,378 @@
     }
    ],
    "check": {
-    "pieces": 3,
+    "pieces": 6,
     "valid": true,
     "one_solid_each": true,
     "post_overlap_in3": 0.0,
     "piece_overlap_in3": 0.0,
     "bottles": 5,
-    "opening_in": [
-     6.0,
-     5.3
-    ],
-    "drawn_bottle_in": [
-     4.8,
-     4.5,
-     12.9
-    ],
-    "largest_bottle_checked_in": [
-     5.92,
-     5.17,
-     13.73
-    ],
+    "room_front_to_back_in": 5.75,
+    "front_strip_above_floor_in": 4.75,
     "full_bottle_lb": 6.15,
     "load_lb": 30.8,
-    "tray_as_a_beam": {
-     "stress_psi": 2448,
-     "share_of_yield": 0.087,
-     "sag_in": 0.0434
+    "floor": {
+     "load_lb": 30.8,
+     "stress_psi": 181,
+     "share_of_1000_psi": 0.18,
+     "sag_in": 0.043
     },
-    "load_each_end_lb": 15.4,
-    "bolts_apart_in": 2.7,
-    "extra_shear_on_each_bolt_lb": 23.1,
-    "load_center_from_wall_in": 5.25,
-    "bottle_held_up_to_in": 3.7,
-    "front_lip_in": 0.9,
-    "worst_lean_sideways_then_forward_deg": [
-     21.9,
-     16.0
-    ],
-    "would_tip_past_deg": [
-     22.6,
-     21.3
-    ],
-    "headroom_to_lift_out_in": 17.4,
-    "lift_overlap_in3": 0.0,
-    "bolts_into_slot_in": 0.312,
-    "largest_bottle_goes_in": true,
-    "lifts_straight_out": true,
-    "bolts_reach_slot": true,
-    "two_bolts_2_in_apart": true,
-    "hex_key_reaches": true,
+    "top_bolt_pull_lb": 11.8,
+    "lean_forward_deg": 14.7,
+    "would_tip_past_deg": 22.6,
+    "load_center_from_wall_in": 6.12,
+    "stays_behind_front_strip": true,
+    "fits_front_to_back": true,
     "stops_before_tipping": true,
+    "bolts_reach_slot": true,
+    "ok": true
+   }
+  },
+  "37-small": {
+   "files": [
+    {
+     "path": "parts/bottle-bunk/bottle-bunk-floor-37-small.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "pine-1x6",
+     "color": "#d9b583",
+     "length_in": 36.94
+    },
+    {
+     "path": "parts/bottle-bunk/bottle-bunk-front-37-small.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "pine-1x4",
+     "color": "#d9b583",
+     "length_in": 36.94
+    },
+    {
+     "path": "parts/bottle-bunk/bottle-bunk-back-37-small.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "pine-1x2",
+     "color": "#d9b583",
+     "length_in": 36.94
+    },
+    {
+     "path": "parts/bottle-bunk/bottle-bunk-end-37-small.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "pine-1x4",
+     "color": "#d9b583",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       36.19,
+       0,
+       0
+      ]
+     ],
+     "length_in": 4.0
+    },
+    {
+     "path": "parts/bottle-bunk/bottle-bunk-bracket-37-small.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#7d838a",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       37,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "path": "parts/bottle-bunk/bottle-bunk-bottle-stand-in-37-small.step",
+     "qty": 9,
+     "source": "ours",
+     "material": "bought",
+     "color": "#cbb996",
+     "at": [
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       3.75,
+       0,
+       0
+      ],
+      [
+       7.5,
+       0,
+       0
+      ],
+      [
+       11.25,
+       0,
+       0
+      ],
+      [
+       15.0,
+       0,
+       0
+      ],
+      [
+       18.75,
+       0,
+       0
+      ],
+      [
+       22.5,
+       0,
+       0
+      ],
+      [
+       26.25,
+       0,
+       0
+      ],
+      [
+       30.0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    36.94,
+    6.25,
+    3.5
+   ],
+   "front_from_wall_in": 8.0,
+   "hardware": [
+    {
+     "id": "shelf-bracket-6x8-gray",
+     "qty": 2,
+     "bought_as": "Steel shelf bracket, 6 x 8 in, gray (Everbilt 14814 or like it)"
+    },
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "screw-wood-8x1-5/8",
+     "qty": 14,
+     "bought_as": "#8 x 1 5/8 in wood screw"
+    },
+    {
+     "id": "screw-wood-8x5/8",
+     "qty": 4,
+     "bought_as": "#8 x 5/8 in wood screw"
+    },
+    {
+     "id": "mat-non-slip",
+     "qty": 1,
+     "bought_as": "Thin non-slip rubber drawer liner, cut to fit the floor"
+    }
+   ],
+   "check": {
+    "pieces": 6,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "bottles": 9,
+    "room_front_to_back_in": 4.0,
+    "front_strip_above_floor_in": 2.75,
+    "full_bottle_lb": 3.0,
+    "load_lb": 27.0,
+    "floor": {
+     "load_lb": 27.0,
+     "stress_psi": 242,
+     "share_of_1000_psi": 0.24,
+     "sag_in": 0.077
+    },
+    "top_bolt_pull_lb": 8.3,
+    "lean_forward_deg": 16.2,
+    "would_tip_past_deg": 22.5,
+    "load_center_from_wall_in": 5.25,
+    "stays_behind_front_strip": true,
+    "fits_front_to_back": true,
+    "stops_before_tipping": true,
+    "bolts_reach_slot": true,
+    "ok": true
+   }
+  },
+  "37-large": {
+   "files": [
+    {
+     "path": "parts/bottle-bunk/bottle-bunk-floor-37-large.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "pine-1x8",
+     "color": "#d9b583",
+     "length_in": 36.94
+    },
+    {
+     "path": "parts/bottle-bunk/bottle-bunk-front-37-large.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "pine-1x6",
+     "color": "#d9b583",
+     "length_in": 36.94
+    },
+    {
+     "path": "parts/bottle-bunk/bottle-bunk-back-37-large.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "pine-1x2",
+     "color": "#d9b583",
+     "length_in": 36.94
+    },
+    {
+     "path": "parts/bottle-bunk/bottle-bunk-end-37-large.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "pine-1x6",
+     "color": "#d9b583",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       36.19,
+       0,
+       0
+      ]
+     ],
+     "length_in": 5.75
+    },
+    {
+     "path": "parts/bottle-bunk/bottle-bunk-bracket-37-large.step",
+     "qty": 2,
+     "source": "ours",
+     "material": "bought",
+     "color": "#7d838a",
+     "at": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       37,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "path": "parts/bottle-bunk/bottle-bunk-bottle-stand-in-37-large.step",
+     "qty": 6,
+     "source": "ours",
+     "material": "bought",
+     "color": "#cbb996",
+     "at": [
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       5.15,
+       0,
+       0
+      ],
+      [
+       10.3,
+       0,
+       0
+      ],
+      [
+       15.45,
+       0,
+       0
+      ],
+      [
+       20.6,
+       0,
+       0
+      ],
+      [
+       25.75,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    36.94,
+    8.0,
+    5.5
+   ],
+   "front_from_wall_in": 9.75,
+   "hardware": [
+    {
+     "id": "shelf-bracket-6x8-gray",
+     "qty": 2,
+     "bought_as": "Steel shelf bracket, 6 x 8 in, gray (Everbilt 14814 or like it)"
+    },
+    {
+     "id": "bolt-1/4-20x1/2+nut",
+     "qty": 4
+    },
+    {
+     "id": "screw-wood-8x1-5/8",
+     "qty": 14,
+     "bought_as": "#8 x 1 5/8 in wood screw"
+    },
+    {
+     "id": "screw-wood-8x5/8",
+     "qty": 4,
+     "bought_as": "#8 x 5/8 in wood screw"
+    },
+    {
+     "id": "mat-non-slip",
+     "qty": 1,
+     "bought_as": "Thin non-slip rubber drawer liner, cut to fit the floor"
+    }
+   ],
+   "check": {
+    "pieces": 6,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "bottles": 6,
+    "room_front_to_back_in": 5.75,
+    "front_strip_above_floor_in": 4.75,
+    "full_bottle_lb": 6.15,
+    "load_lb": 36.9,
+    "floor": {
+     "load_lb": 36.9,
+     "stress_psi": 251,
+     "share_of_1000_psi": 0.25,
+     "sag_in": 0.08
+    },
+    "top_bolt_pull_lb": 14.2,
+    "lean_forward_deg": 14.7,
+    "would_tip_past_deg": 22.6,
+    "load_center_from_wall_in": 6.12,
+    "stays_behind_front_strip": true,
+    "fits_front_to_back": true,
+    "stops_before_tipping": true,
+    "bolts_reach_slot": true,
     "ok": true
    }
   }
- }
+ },
+ "store": true
 }

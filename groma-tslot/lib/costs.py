@@ -95,6 +95,9 @@ class Pricer:
         if "powder" in text:
             w = f["powder"]
             return max(w["min_each"], area * at_qty(w["per_in2_at"], n)), "Powder coat"
+        if "spray paint" in text and bare != "galv":
+            w = f["spray"]
+            return max(w["min_each"], area * w["per_in2"]), "Spray paint"
         return 0, None
 
     def relative(self, base):
@@ -215,6 +218,14 @@ class Pricer:
                 self.say(where, f"{base}: rod length unknown, left out")
                 return None
             return plain(g["per_in"] * g["waste"] * long, g, f"{long:g} in of rod. {g['source']}", .2)
+        if material.startswith("pine-"):
+            g = self.p["pine"]
+            b = g["boards"].get(material[5:])
+            if not b or not long:
+                self.say(where, f"{base}: no board price for '{material}' or no length_in, left out")
+                return None
+            each = b["board_usd"] / b["board_ft"] / 12 * g["waste"] * long
+            return dict(plain(each, b, f"{long:g} in of {material[5:]} pine. Home Depot, ${b['board_usd']:.2f} for {b['board_ft']} ft" + (", a guess between its neighbors" if b["confidence"] != "listed" else ""), .1), link=b["link"], whole=b["board_usd"], over=.5)
         if material.startswith("print"):
             g, grams = self.p["print"], number(f.get("grams"))
             kind = material.rsplit("-", 1)[-1]
@@ -291,7 +302,7 @@ class Pricer:
                     k = n * int(q)
                     made[q] += n * (r["at"](k) + r["finish"](k))
                 one, coat = r["at"](n), r["finish"](n)
-                lines.append(dict(what=os.path.basename(str(f.get("path"))).rsplit(".", 1)[0], qty=n, each=round(one, 2), source=r["source"], confidence=r["confidence"]))
+                lines.append(dict(what=os.path.basename(str(f.get("path"))).rsplit(".", 1)[0], qty=n, each=round(one, 2), source=r["source"], confidence=r["confidence"], **({"link": r["link"]} if r.get("link") else {})))
                 if coat:
                     fin.setdefault(r["finish_name"], []).append(n * coat)
                 slow = r.get("slow_usd") or (one * self.p["sheet"]["slow_service_factor"]["value"] if r.get("slow") and "steel" in mat else one)
@@ -301,7 +312,7 @@ class Pricer:
                 conf.append(r["confidence"])
                 weak |= r.get("weak", False)
             for name, v in fin.items():
-                src = self.p["finish"]["zinc" if name.startswith("Zinc") else "powder"]
+                src = self.p["finish"][{"Z": "zinc", "P": "powder", "S": "spray"}[name[0]]]
                 lines.append(dict(what=name, qty=1, each=round(sum(v), 2), source=src["source"], confidence=src["confidence"]))
                 conf.append(src["confidence"])
             wanted = []

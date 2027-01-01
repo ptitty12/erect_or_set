@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-29",
+ "asof": "2026-12-31",
  "about": "Estimates in US dollars, before tax and freight. Not quotes. 'each' is one part made, with its bolts and bought items, when you order 1, 2 or 10 of it; low and high are the likely range for one. 'confidence' is the weakest word among lines worth 15 percent or more of the price, for one. Unchanged Groma files use the price OSH Cut asked for that file. The rest come from a model of those prices. Prices for 2 and 10 lean on one SendCutSend quote for steel. Zinc is a guess and assumes everything is plated in one batch: a plating shop's lot minimum, about $125, is not included. Hardware uses the cheaper TNUTZ prices; high uses 80/20's.",
  "fit": {
   "by_group": {
@@ -42,19 +42,19 @@
   "arcade-deck": {
    "32": {
     "made": {
-     "1": 203.64,
-     "2": 162.52,
-     "10": 143.5
+     "1": 149.08,
+     "2": 115.15,
+     "10": 104.4
     },
     "hardware": 73.92,
     "bought": 0.0,
     "each": {
-     "1": 277.56,
-     "2": 236.44,
-     "10": 217.42
+     "1": 223.0,
+     "2": 189.07,
+     "10": 178.32
     },
-    "low": 175.89,
-    "high": 475.27,
+    "low": 143.15,
+    "high": 366.13,
     "confidence": "estimate",
     "lines": [
      {
@@ -93,10 +93,10 @@
       "confidence": "listed"
      },
      {
-      "what": "Powder coat",
+      "what": "Spray paint",
       "qty": 1,
-      "each": 57.55,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "each": 2.99,
+      "source": "Home Depot, Rust-Oleum 2X 12 oz, $5.98 a can. We guess one can covers about 5 sq ft of part, both sides, two coats",
       "confidence": "estimate"
      },
      {
@@ -180,19 +180,19 @@
    },
    "37": {
     "made": {
-     "1": 225.75,
-     "2": 179.88,
-     "10": 159.03
+     "1": 162.2,
+     "2": 124.72,
+     "10": 113.49
     },
     "hardware": 73.92,
     "bought": 0.0,
     "each": {
-     "1": 299.67,
-     "2": 253.8,
-     "10": 232.95
+     "1": 236.12,
+     "2": 198.64,
+     "10": 187.41
     },
-    "low": 189.78,
-    "high": 511.27,
+    "low": 151.65,
+    "high": 384.17,
     "confidence": "estimate",
     "lines": [
      {
@@ -231,10 +231,10 @@
       "confidence": "listed"
      },
      {
-      "what": "Powder coat",
+      "what": "Spray paint",
       "qty": 1,
-      "each": 67.02,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "each": 3.48,
+      "source": "Home Depot, Rust-Oleum 2X 12 oz, $5.98 a can. We guess one can covers about 5 sq ft of part, both sides, two coats",
       "confidence": "estimate"
      },
      {
@@ -410,27 +410,36 @@
   "bat-rack": {
    "one-bat": {
     "made": {
-     "1": 76.6,
-     "2": 60.21,
-     "10": 50.56
+     "1": 1.72,
+     "2": 1.72,
+     "10": 1.72
     },
-    "hardware": 5.24,
-    "bought": 0.6,
+    "hardware": 2.2,
+    "bought": 2.06,
     "each": {
-     "1": 82.44,
-     "2": 66.05,
-     "10": 56.4
+     "1": 5.98,
+     "2": 5.98,
+     "10": 5.98
     },
-    "low": 52.41,
-    "high": 136.85,
+    "low": 4.41,
+    "high": 11.24,
     "confidence": "estimate",
     "lines": [
      {
-      "what": "bat-rack-knob-plate",
+      "what": "bat-rack-knob-board-one-bat",
       "qty": 1,
-      "each": 22.53,
-      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
-      "confidence": "estimate"
+      "each": 0.94,
+      "source": "5.5 in of 1x6 pine. Home Depot, $11.22 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
+     },
+     {
+      "what": "bat-rack-peg-rail-one-bat",
+      "qty": 1,
+      "each": 0.44,
+      "source": "5.5 in of 1x3 pine. Home Depot, $6.98 for 8 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/Common/N-5yc1vZbqmcZ1z20ibc"
      },
      {
       "what": "bat-rack-knob-cup",
@@ -440,42 +449,56 @@
       "confidence": "listed"
      },
      {
-      "what": "bat-rack-barrel-rest",
+      "what": "corner-brace-2in",
       "qty": 1,
-      "each": 23.73,
-      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
-      "confidence": "estimate"
+      "each": 1.25,
+      "source": "Price not read, a guess: one out of a pack of four",
+      "confidence": "estimate",
+      "link": "https://www.homedepot.com/p/Everbilt-2-in-Steel-Zinc-Plated-Corner-Brace-4-Pack-24520/327600254"
      },
      {
-      "what": "Powder coat",
-      "qty": 1,
-      "each": 30,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
-      "confidence": "estimate"
-     },
-     {
-      "what": "bolt-1/4-20x3/8+nut",
-      "qty": 4,
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 2,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price kept in generator/tabs.py",
       "confidence": "listed"
      },
      {
-      "what": "screw-m4x10-button",
-      "qty": 3,
-      "each": 0.2,
-      "source": "pack price split, guess: the shop page would not load",
+      "what": "bolt-1/4-20x3/4+nut",
+      "qty": 2,
+      "each": 0.36,
+      "source": "the 1/2 in price plus 5 cents",
       "confidence": "estimate"
      },
      {
-      "what": "edge-trim-1/8",
-      "qty": 1,
-      "each": 4,
-      "source": "No listing found, a guess: 3 ft of rubber trim",
+      "what": "washer-1/4",
+      "qty": 2,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-wood-6x1",
+      "qty": 3,
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
       "confidence": "guess"
+     },
+     {
+      "what": "screw-wood-8x5/8",
+      "qty": 4,
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
+     },
+     {
+      "what": "dowel-1/2-per-ft",
+      "qty": 0.9,
+      "each": 0.9,
+      "source": "No listing read, a guess: one foot off a 4 ft dowel",
+      "confidence": "estimate"
      }
     ],
-    "weak": true,
     "printed": {
      "grams": 13.5,
      "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
@@ -483,27 +506,36 @@
    },
    "32": {
     "made": {
-     "1": 200.25,
-     "2": 149.54,
-     "10": 124.41
+     "1": 10.5,
+     "2": 10.5,
+     "10": 10.5
     },
-    "hardware": 22.48,
-    "bought": 4.2,
+    "hardware": 4.62,
+    "bought": 8.83,
     "each": {
-     "1": 226.93,
-     "2": 176.22,
-     "10": 151.09
+     "1": 23.95,
+     "2": 23.95,
+     "10": 23.95
     },
-    "low": 145.26,
-    "high": 368.13,
+    "low": 18.03,
+    "high": 39.58,
     "confidence": "estimate",
     "lines": [
      {
-      "what": "bat-rack-knob-shelf-32-in",
+      "what": "bat-rack-knob-board-32",
       "qty": 1,
-      "each": 70.08,
-      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
-      "confidence": "estimate"
+      "each": 5.48,
+      "source": "31.94 in of 1x6 pine. Home Depot, $11.22 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
+     },
+     {
+      "what": "bat-rack-peg-rail-32",
+      "qty": 1,
+      "each": 2.64,
+      "source": "33 in of 1x3 pine. Home Depot, $6.98 for 8 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/Common/N-5yc1vZbqmcZ1z20ibc"
      },
      {
       "what": "bat-rack-knob-cup-row",
@@ -513,42 +545,56 @@
       "confidence": "listed"
      },
      {
-      "what": "bat-rack-barrel-comb-32-in",
-      "qty": 1,
-      "each": 68.15,
-      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
-      "confidence": "estimate"
+      "what": "shelf-bracket-6x8-gray",
+      "qty": 2,
+      "each": 2.75,
+      "source": "Price not read, a guess under the 10 x 12 in one at $3.10",
+      "confidence": "estimate",
+      "link": "https://homedepot.com/collection/shop-the-look/Everbilt-6-in-x-8-in-Gray-Shelf-Bracket-14814/202947669?curationId=1060"
      },
      {
-      "what": "Powder coat",
-      "qty": 1,
-      "each": 59.63,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
-      "confidence": "estimate"
-     },
-     {
-      "what": "bolt-1/4-20x3/8+nut",
-      "qty": 8,
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price kept in generator/tabs.py",
       "confidence": "listed"
      },
      {
-      "what": "screw-m4x10-button",
-      "qty": 21,
-      "each": 0.2,
-      "source": "pack price split, guess: the shop page would not load",
+      "what": "bolt-1/4-20x3/4+nut",
+      "qty": 2,
+      "each": 0.36,
+      "source": "the 1/2 in price plus 5 cents",
       "confidence": "estimate"
      },
      {
-      "what": "edge-trim-1/8",
-      "qty": 5,
-      "each": 4,
-      "source": "No listing found, a guess: 3 ft of rubber trim",
+      "what": "washer-1/4",
+      "qty": 2,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-wood-6x1",
+      "qty": 21,
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
       "confidence": "guess"
+     },
+     {
+      "what": "screw-wood-8x5/8",
+      "qty": 4,
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
+     },
+     {
+      "what": "dowel-1/2-per-ft",
+      "qty": 3.7,
+      "each": 0.9,
+      "source": "No listing read, a guess: one foot off a 4 ft dowel",
+      "confidence": "estimate"
      }
     ],
-    "weak": true,
     "printed": {
      "grams": 94.5,
      "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
@@ -556,27 +602,36 @@
    },
    "37": {
     "made": {
-     "1": 219.11,
-     "2": 164.43,
-     "10": 137.76
+     "1": 12.1,
+     "2": 12.1,
+     "10": 12.1
     },
-    "hardware": 26.48,
-    "bought": 4.8,
+    "hardware": 4.92,
+    "bought": 9.19,
     "each": {
-     "1": 250.39,
-     "2": 195.71,
-     "10": 169.04
+     "1": 26.21,
+     "2": 26.21,
+     "10": 26.21
     },
-    "low": 160.13,
-    "high": 408.58,
+    "low": 19.83,
+    "high": 43.18,
     "confidence": "estimate",
     "lines": [
      {
-      "what": "bat-rack-knob-shelf-37-in",
+      "what": "bat-rack-knob-board-37",
       "qty": 1,
-      "each": 75.5,
-      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
-      "confidence": "estimate"
+      "each": 6.33,
+      "source": "36.94 in of 1x6 pine. Home Depot, $11.22 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
+     },
+     {
+      "what": "bat-rack-peg-rail-37",
+      "qty": 1,
+      "each": 3.04,
+      "source": "38 in of 1x3 pine. Home Depot, $6.98 for 8 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/Common/N-5yc1vZbqmcZ1z20ibc"
      },
      {
       "what": "bat-rack-knob-cup-row",
@@ -586,42 +641,56 @@
       "confidence": "listed"
      },
      {
-      "what": "bat-rack-barrel-comb-37-in",
-      "qty": 1,
-      "each": 73.32,
-      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
-      "confidence": "estimate"
+      "what": "shelf-bracket-6x8-gray",
+      "qty": 2,
+      "each": 2.75,
+      "source": "Price not read, a guess under the 10 x 12 in one at $3.10",
+      "confidence": "estimate",
+      "link": "https://homedepot.com/collection/shop-the-look/Everbilt-6-in-x-8-in-Gray-Shelf-Bracket-14814/202947669?curationId=1060"
      },
      {
-      "what": "Powder coat",
-      "qty": 1,
-      "each": 67.57,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
-      "confidence": "estimate"
-     },
-     {
-      "what": "bolt-1/4-20x3/8+nut",
-      "qty": 8,
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price kept in generator/tabs.py",
       "confidence": "listed"
      },
      {
-      "what": "screw-m4x10-button",
-      "qty": 24,
-      "each": 0.2,
-      "source": "pack price split, guess: the shop page would not load",
+      "what": "bolt-1/4-20x3/4+nut",
+      "qty": 2,
+      "each": 0.36,
+      "source": "the 1/2 in price plus 5 cents",
       "confidence": "estimate"
      },
      {
-      "what": "edge-trim-1/8",
-      "qty": 6,
-      "each": 4,
-      "source": "No listing found, a guess: 3 ft of rubber trim",
+      "what": "washer-1/4",
+      "qty": 2,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-wood-6x1",
+      "qty": 24,
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
       "confidence": "guess"
+     },
+     {
+      "what": "screw-wood-8x5/8",
+      "qty": 4,
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
+     },
+     {
+      "what": "dowel-1/2-per-ft",
+      "qty": 4.1,
+      "each": 0.9,
+      "source": "No listing read, a guess: one foot off a 4 ft dowel",
+      "confidence": "estimate"
      }
     ],
-    "weak": true,
     "printed": {
      "grams": 108.0,
      "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
@@ -764,6 +833,204 @@
       "each": 3,
       "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
       "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "board-shelf": {
+   "32": {
+    "made": {
+     "1": 10.94,
+     "2": 10.94,
+     "10": 10.94
+    },
+    "hardware": 1.64,
+    "bought": 6.2,
+    "each": {
+     "1": 18.78,
+     "2": 18.78,
+     "10": 18.78
+    },
+    "low": 16.8,
+    "high": 27.71,
+    "confidence": "listed",
+    "lines": [
+     {
+      "what": "board-shelf-board-32",
+      "qty": 1,
+      "each": 10.94,
+      "source": "31.94 in of 1x12 pine. Home Depot, $22.42 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
+     },
+     {
+      "what": "shelf-bracket-10x12-gray",
+      "qty": 2,
+      "each": 3.1,
+      "source": "Home Depot, Everbilt 10 x 12 in gray shelf bracket, $3.10",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/p/Everbilt-10-in-x-12-in-Gray-Shelf-Bracket-14819/202947663"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "screw-wood-8x5/8",
+      "qty": 4,
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 12.65,
+     "2": 12.65,
+     "10": 12.65
+    },
+    "hardware": 1.64,
+    "bought": 6.2,
+    "each": {
+     "1": 20.49,
+     "2": 20.49,
+     "10": 20.49
+    },
+    "low": 18.34,
+    "high": 30.28,
+    "confidence": "listed",
+    "lines": [
+     {
+      "what": "board-shelf-board-37",
+      "qty": 1,
+      "each": 12.65,
+      "source": "36.94 in of 1x12 pine. Home Depot, $22.42 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
+     },
+     {
+      "what": "shelf-bracket-10x12-gray",
+      "qty": 2,
+      "each": 3.1,
+      "source": "Home Depot, Everbilt 10 x 12 in gray shelf bracket, $3.10",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/p/Everbilt-10-in-x-12-in-Gray-Shelf-Bracket-14819/202947663"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "screw-wood-8x5/8",
+      "qty": 4,
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
+     }
+    ]
+   },
+   "32-slim": {
+    "made": {
+     "1": 7.08,
+     "2": 7.08,
+     "10": 7.08
+    },
+    "hardware": 1.64,
+    "bought": 5.5,
+    "each": {
+     "1": 14.22,
+     "2": 14.22,
+     "10": 14.22
+    },
+    "low": 11.32,
+    "high": 22.52,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "board-shelf-board-32-slim",
+      "qty": 1,
+      "each": 7.08,
+      "source": "31.94 in of 1x8 pine. Home Depot, $14.50 for 6 ft, a guess between its neighbors",
+      "confidence": "estimate",
+      "link": "https://www.homedepot.com/p/1-in-x-8-in-x-6-ft-Pine-Common-Board-914827/100322327"
+     },
+     {
+      "what": "shelf-bracket-6x8-gray",
+      "qty": 2,
+      "each": 2.75,
+      "source": "Price not read, a guess under the 10 x 12 in one at $3.10",
+      "confidence": "estimate",
+      "link": "https://homedepot.com/collection/shop-the-look/Everbilt-6-in-x-8-in-Gray-Shelf-Bracket-14814/202947669?curationId=1060"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "screw-wood-8x5/8",
+      "qty": 4,
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
+     }
+    ]
+   },
+   "37-slim": {
+    "made": {
+     "1": 8.18,
+     "2": 8.18,
+     "10": 8.18
+    },
+    "hardware": 1.64,
+    "bought": 5.5,
+    "each": {
+     "1": 15.32,
+     "2": 15.32,
+     "10": 15.32
+    },
+    "low": 12.32,
+    "high": 24.18,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "board-shelf-board-37-slim",
+      "qty": 1,
+      "each": 8.18,
+      "source": "36.94 in of 1x8 pine. Home Depot, $14.50 for 6 ft, a guess between its neighbors",
+      "confidence": "estimate",
+      "link": "https://www.homedepot.com/p/1-in-x-8-in-x-6-ft-Pine-Common-Board-914827/100322327"
+     },
+     {
+      "what": "shelf-bracket-6x8-gray",
+      "qty": 2,
+      "each": 2.75,
+      "source": "Price not read, a guess under the 10 x 12 in one at $3.10",
+      "confidence": "estimate",
+      "link": "https://homedepot.com/collection/shop-the-look/Everbilt-6-in-x-8-in-Gray-Shelf-Bracket-14814/202947669?curationId=1060"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "screw-wood-8x5/8",
+      "qty": 4,
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
      }
     ]
    }
@@ -914,55 +1181,81 @@
   "bottle-bunk": {
    "32-small": {
     "made": {
-     "1": 323.03,
-     "2": 239.74,
-     "10": 198.85
+     "1": 11.48,
+     "2": 11.48,
+     "10": 11.48
     },
-    "hardware": 7.64,
-    "bought": 0.0,
+    "hardware": 9.04,
+    "bought": 5.5,
     "each": {
-     "1": 330.67,
-     "2": 247.38,
-     "10": 206.49
+     "1": 26.02,
+     "2": 26.02,
+     "10": 26.02
     },
-    "low": 210.4,
-    "high": 511.55,
-    "confidence": "estimate",
+    "low": 20.1,
+    "high": 44.63,
+    "confidence": "guess",
     "lines": [
      {
-      "what": "bottle-bunk-tray-32-small",
+      "what": "bottle-bunk-floor-32-small",
       "qty": 1,
-      "each": 138.95,
-      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
-      "confidence": "estimate"
+      "each": 5.48,
+      "source": "31.94 in of 1x6 pine. Home Depot, $11.22 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
      },
      {
-      "what": "bottle-bunk-gate-32-small",
+      "what": "bottle-bunk-front-32-small",
       "qty": 1,
-      "each": 93.27,
-      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
-      "confidence": "estimate"
+      "each": 3.41,
+      "source": "31.94 in of 1x4 pine. Home Depot, $6.98 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
      },
      {
-      "what": "Powder coat",
+      "what": "bottle-bunk-back-32-small",
       "qty": 1,
-      "each": 90.81,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
-      "confidence": "estimate"
+      "each": 1.75,
+      "source": "31.94 in of 1x2 pine. Home Depot, $4.78 for 8 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/Common/N-5yc1vZbqmcZ1z20ibc"
      },
      {
-      "what": "bolt-1/4-20x5/8+nut",
+      "what": "bottle-bunk-end-32-small",
+      "qty": 2,
+      "each": 0.43,
+      "source": "4 in of 1x4 pine. Home Depot, $6.98 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
+     },
+     {
+      "what": "shelf-bracket-6x8-gray",
+      "qty": 2,
+      "each": 2.75,
+      "source": "Price not read, a guess under the 10 x 12 in one at $3.10",
+      "confidence": "estimate",
+      "link": "https://homedepot.com/collection/shop-the-look/Everbilt-6-in-x-8-in-Gray-Shelf-Bracket-14814/202947669?curationId=1060"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
-      "each": 0.33,
-      "source": "the 1/2 in price plus 2 cents",
-      "confidence": "estimate"
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
      },
      {
-      "what": "washer-1/4-1/16-thick",
+      "what": "screw-wood-8x1-5/8",
+      "qty": 14,
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
+     },
+     {
+      "what": "screw-wood-8x5/8",
       "qty": 4,
-      "each": 0.08,
-      "source": "guess",
-      "confidence": "estimate"
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
      },
      {
       "what": "mat-non-slip",
@@ -971,60 +1264,85 @@
       "source": "No listing found, a guess: one mat, cut down",
       "confidence": "guess"
      }
-    ],
-    "weak": true
+    ]
    },
    "32-large": {
     "made": {
-     "1": 351.88,
-     "2": 263.68,
-     "10": 221.58
+     "1": 16.27,
+     "2": 16.27,
+     "10": 16.27
     },
-    "hardware": 7.64,
-    "bought": 0.0,
+    "hardware": 9.04,
+    "bought": 5.5,
     "each": {
-     "1": 359.52,
-     "2": 271.32,
-     "10": 229.22
+     "1": 30.81,
+     "2": 30.81,
+     "10": 30.81
     },
-    "low": 228.28,
-    "high": 561.77,
-    "confidence": "estimate",
+    "low": 24.41,
+    "high": 51.81,
+    "confidence": "guess",
     "lines": [
      {
-      "what": "bottle-bunk-tray-32-large",
+      "what": "bottle-bunk-floor-32-large",
       "qty": 1,
-      "each": 139.07,
-      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
-      "confidence": "estimate"
+      "each": 7.08,
+      "source": "31.94 in of 1x8 pine. Home Depot, $14.50 for 6 ft, a guess between its neighbors",
+      "confidence": "estimate",
+      "link": "https://www.homedepot.com/p/1-in-x-8-in-x-6-ft-Pine-Common-Board-914827/100322327"
      },
      {
-      "what": "bottle-bunk-gate-32-large",
+      "what": "bottle-bunk-front-32-large",
       "qty": 1,
-      "each": 104.66,
-      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
-      "confidence": "estimate"
+      "each": 5.48,
+      "source": "31.94 in of 1x6 pine. Home Depot, $11.22 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
      },
      {
-      "what": "Powder coat",
+      "what": "bottle-bunk-back-32-large",
       "qty": 1,
-      "each": 108.16,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
-      "confidence": "estimate"
+      "each": 1.75,
+      "source": "31.94 in of 1x2 pine. Home Depot, $4.78 for 8 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/Common/N-5yc1vZbqmcZ1z20ibc"
      },
      {
-      "what": "bolt-1/4-20x5/8+nut",
+      "what": "bottle-bunk-end-32-large",
+      "qty": 2,
+      "each": 0.99,
+      "source": "5.75 in of 1x6 pine. Home Depot, $11.22 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
+     },
+     {
+      "what": "shelf-bracket-6x8-gray",
+      "qty": 2,
+      "each": 2.75,
+      "source": "Price not read, a guess under the 10 x 12 in one at $3.10",
+      "confidence": "estimate",
+      "link": "https://homedepot.com/collection/shop-the-look/Everbilt-6-in-x-8-in-Gray-Shelf-Bracket-14814/202947669?curationId=1060"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
-      "each": 0.33,
-      "source": "the 1/2 in price plus 2 cents",
-      "confidence": "estimate"
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
      },
      {
-      "what": "washer-1/4-1/16-thick",
+      "what": "screw-wood-8x1-5/8",
+      "qty": 14,
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
+     },
+     {
+      "what": "screw-wood-8x5/8",
       "qty": 4,
-      "each": 0.08,
-      "source": "guess",
-      "confidence": "estimate"
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
      },
      {
       "what": "mat-non-slip",
@@ -1033,60 +1351,85 @@
       "source": "No listing found, a guess: one mat, cut down",
       "confidence": "guess"
      }
-    ],
-    "weak": true
+    ]
    },
    "37-small": {
     "made": {
-     "1": 358.17,
-     "2": 266.71,
-     "10": 222.3
+     "1": 13.15,
+     "2": 13.15,
+     "10": 13.15
     },
-    "hardware": 7.64,
-    "bought": 0.0,
+    "hardware": 9.04,
+    "bought": 5.5,
     "each": {
-     "1": 365.81,
-     "2": 274.35,
-     "10": 229.94
+     "1": 27.69,
+     "2": 27.69,
+     "10": 27.69
     },
-    "low": 232.61,
-    "high": 567.15,
-    "confidence": "estimate",
+    "low": 21.59,
+    "high": 47.13,
+    "confidence": "guess",
     "lines": [
      {
-      "what": "bottle-bunk-tray-37-small",
+      "what": "bottle-bunk-floor-37-small",
       "qty": 1,
-      "each": 153.37,
-      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
-      "confidence": "estimate"
+      "each": 6.33,
+      "source": "36.94 in of 1x6 pine. Home Depot, $11.22 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
      },
      {
-      "what": "bottle-bunk-gate-37-small",
+      "what": "bottle-bunk-front-37-small",
       "qty": 1,
-      "each": 101.44,
-      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
-      "confidence": "estimate"
+      "each": 3.94,
+      "source": "36.94 in of 1x4 pine. Home Depot, $6.98 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
      },
      {
-      "what": "Powder coat",
+      "what": "bottle-bunk-back-37-small",
       "qty": 1,
-      "each": 103.37,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
-      "confidence": "estimate"
+      "each": 2.02,
+      "source": "36.94 in of 1x2 pine. Home Depot, $4.78 for 8 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/Common/N-5yc1vZbqmcZ1z20ibc"
      },
      {
-      "what": "bolt-1/4-20x5/8+nut",
+      "what": "bottle-bunk-end-37-small",
+      "qty": 2,
+      "each": 0.43,
+      "source": "4 in of 1x4 pine. Home Depot, $6.98 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
+     },
+     {
+      "what": "shelf-bracket-6x8-gray",
+      "qty": 2,
+      "each": 2.75,
+      "source": "Price not read, a guess under the 10 x 12 in one at $3.10",
+      "confidence": "estimate",
+      "link": "https://homedepot.com/collection/shop-the-look/Everbilt-6-in-x-8-in-Gray-Shelf-Bracket-14814/202947669?curationId=1060"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
-      "each": 0.33,
-      "source": "the 1/2 in price plus 2 cents",
-      "confidence": "estimate"
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
      },
      {
-      "what": "washer-1/4-1/16-thick",
+      "what": "screw-wood-8x1-5/8",
+      "qty": 14,
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
+     },
+     {
+      "what": "screw-wood-8x5/8",
       "qty": 4,
-      "each": 0.08,
-      "source": "guess",
-      "confidence": "estimate"
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
      },
      {
       "what": "mat-non-slip",
@@ -1095,60 +1438,85 @@
       "source": "No listing found, a guess: one mat, cut down",
       "confidence": "guess"
      }
-    ],
-    "weak": true
+    ]
    },
    "37-large": {
     "made": {
-     "1": 391.5,
-     "2": 294.16,
-     "10": 248.18
+     "1": 18.51,
+     "2": 18.51,
+     "10": 18.51
     },
-    "hardware": 7.64,
-    "bought": 0.0,
+    "hardware": 9.04,
+    "bought": 5.5,
     "each": {
-     "1": 399.14,
-     "2": 301.8,
-     "10": 255.82
+     "1": 33.05,
+     "2": 33.05,
+     "10": 33.05
     },
-    "low": 253.31,
-    "high": 624.67,
-    "confidence": "estimate",
+    "low": 26.42,
+    "high": 55.17,
+    "confidence": "guess",
     "lines": [
      {
-      "what": "bottle-bunk-tray-37-large",
+      "what": "bottle-bunk-floor-37-large",
       "qty": 1,
-      "each": 154.76,
-      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
-      "confidence": "estimate"
+      "each": 8.18,
+      "source": "36.94 in of 1x8 pine. Home Depot, $14.50 for 6 ft, a guess between its neighbors",
+      "confidence": "estimate",
+      "link": "https://www.homedepot.com/p/1-in-x-8-in-x-6-ft-Pine-Common-Board-914827/100322327"
      },
      {
-      "what": "bottle-bunk-gate-37-large",
+      "what": "bottle-bunk-front-37-large",
       "qty": 1,
-      "each": 114.1,
-      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
-      "confidence": "estimate"
+      "each": 6.33,
+      "source": "36.94 in of 1x6 pine. Home Depot, $11.22 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
      },
      {
-      "what": "Powder coat",
+      "what": "bottle-bunk-back-37-large",
       "qty": 1,
-      "each": 122.64,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
-      "confidence": "estimate"
+      "each": 2.02,
+      "source": "36.94 in of 1x2 pine. Home Depot, $4.78 for 8 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/Common/N-5yc1vZbqmcZ1z20ibc"
      },
      {
-      "what": "bolt-1/4-20x5/8+nut",
+      "what": "bottle-bunk-end-37-large",
+      "qty": 2,
+      "each": 0.99,
+      "source": "5.75 in of 1x6 pine. Home Depot, $11.22 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
+     },
+     {
+      "what": "shelf-bracket-6x8-gray",
+      "qty": 2,
+      "each": 2.75,
+      "source": "Price not read, a guess under the 10 x 12 in one at $3.10",
+      "confidence": "estimate",
+      "link": "https://homedepot.com/collection/shop-the-look/Everbilt-6-in-x-8-in-Gray-Shelf-Bracket-14814/202947669?curationId=1060"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
-      "each": 0.33,
-      "source": "the 1/2 in price plus 2 cents",
-      "confidence": "estimate"
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
      },
      {
-      "what": "washer-1/4-1/16-thick",
+      "what": "screw-wood-8x1-5/8",
+      "qty": 14,
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
+     },
+     {
+      "what": "screw-wood-8x5/8",
       "qty": 4,
-      "each": 0.08,
-      "source": "guess",
-      "confidence": "estimate"
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
      },
      {
       "what": "mat-non-slip",
@@ -1157,26 +1525,25 @@
       "source": "No listing found, a guess: one mat, cut down",
       "confidence": "guess"
      }
-    ],
-    "weak": true
+    ]
    }
   },
   "bottle-cascade": {
    "one": {
     "made": {
-     "1": 200.46,
-     "2": 185.86,
-     "10": 166.56
+     "1": 146.46,
+     "2": 131.86,
+     "10": 112.56
     },
     "hardware": 8.14,
     "bought": 0.0,
     "each": {
-     "1": 208.6,
-     "2": 194.0,
-     "10": 174.7
+     "1": 154.6,
+     "2": 140.0,
+     "10": 120.7
     },
-    "low": 160.95,
-    "high": 301.35,
+    "low": 128.55,
+    "high": 193.35,
     "confidence": "estimate",
     "lines": [
      {
@@ -1201,10 +1568,10 @@
       "confidence": "listed"
      },
      {
-      "what": "Powder coat",
+      "what": "Spray paint",
       "qty": 1,
-      "each": 60,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "each": 6.0,
+      "source": "Home Depot, Rust-Oleum 2X 12 oz, $5.98 a can. We guess one can covers about 5 sq ft of part, both sides, two coats",
       "confidence": "estimate"
      },
      {
@@ -2325,41 +2692,34 @@
   "candle-holder": {
    "jar": {
     "made": {
-     "1": 104.67,
-     "2": 75.48,
-     "10": 47.24
+     "1": 3.75,
+     "2": 3.75,
+     "10": 3.75
     },
-    "hardware": 1.5,
-    "bought": 8.09,
+    "hardware": 6.62,
+    "bought": 12.49,
     "each": {
-     "1": 114.26,
-     "2": 85.07,
-     "10": 56.83
+     "1": 22.86,
+     "2": 22.86,
+     "10": 22.86
     },
-    "low": 74.72,
-    "high": 145.61,
+    "low": 19.28,
+    "high": 45.31,
     "confidence": "estimate",
     "lines": [
      {
       "what": "candle-holder-arm",
       "qty": 1,
-      "each": 62.06,
-      "source": "Model from OSH Cut and SendCutSend prices.",
-      "confidence": "estimate"
+      "each": 3.75,
+      "source": "12.5 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
      },
      {
-      "what": "candle-holder-ring-jar",
-      "qty": 1,
-      "each": 35.66,
-      "source": "Model from OSH Cut and SendCutSend prices.",
-      "confidence": "estimate"
-     },
-     {
-      "what": "Zinc plating",
-      "qty": 1,
-      "each": 6.95,
-      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
-      "confidence": "estimate"
+      "what": "corner-bracket-10s",
+      "qty": 2,
+      "each": 2.92,
+      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "confidence": "listed"
      },
      {
       "what": "bolt-1/4-20x1/2+nut",
@@ -2369,19 +2729,11 @@
       "confidence": "listed"
      },
      {
-      "what": "bolt-1/4-20x1/2-button",
+      "what": "washer-1/4",
       "qty": 2,
-      "each": 0.44,
-      "source": "Zoro, stainless 1/4-20 x 3/4 in button head screw, $43.99 for 100",
-      "confidence": "estimate",
-      "link": "https://www.zoro.com/i/G406340370/"
-     },
-     {
-      "what": "locknut-1/4-20-all-metal",
-      "qty": 2,
-      "each": 0.3,
-      "source": "No listing found, a guess: one all-metal 1/4-20 lock nut",
-      "confidence": "guess"
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
      },
      {
       "what": "cake-pan-6x2-round",
@@ -2390,46 +2742,46 @@
       "source": "WebstaurantStore, Fat Daddio's PRD-62 6 x 2 in round anodized aluminum pan, $7.49 each",
       "confidence": "listed",
       "link": "https://www.webstaurantstore.com/fat-daddios-prd-62-proseries-6-x-2-round-anodized-aluminum-straight-sided-cake-deep-dish-pizza-pan/627PRD62.html"
+     },
+     {
+      "what": "sand-play",
+      "qty": 1,
+      "each": 5,
+      "source": "No listing read, a guess: one small bag",
+      "confidence": "estimate"
      }
     ]
    },
    "pillar": {
     "made": {
-     "1": 106.56,
-     "2": 76.98,
-     "10": 48.29
+     "1": 3.75,
+     "2": 3.75,
+     "10": 3.75
     },
-    "hardware": 1.5,
-    "bought": 21.09,
+    "hardware": 6.62,
+    "bought": 12.49,
     "each": {
-     "1": 129.15,
-     "2": 99.57,
-     "10": 70.88
+     "1": 22.86,
+     "2": 22.86,
+     "10": 22.86
     },
-    "low": 84.38,
-    "high": 172.79,
+    "low": 19.28,
+    "high": 45.31,
     "confidence": "estimate",
     "lines": [
      {
       "what": "candle-holder-arm",
       "qty": 1,
-      "each": 62.06,
-      "source": "Model from OSH Cut and SendCutSend prices.",
-      "confidence": "estimate"
+      "each": 3.75,
+      "source": "12.5 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
      },
      {
-      "what": "candle-holder-ring-pillar",
-      "qty": 1,
-      "each": 37.56,
-      "source": "Model from OSH Cut and SendCutSend prices.",
-      "confidence": "estimate"
-     },
-     {
-      "what": "Zinc plating",
-      "qty": 1,
-      "each": 6.95,
-      "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
-      "confidence": "estimate"
+      "what": "corner-bracket-10s",
+      "qty": 2,
+      "each": 2.92,
+      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "confidence": "listed"
      },
      {
       "what": "bolt-1/4-20x1/2+nut",
@@ -2439,19 +2791,11 @@
       "confidence": "listed"
      },
      {
-      "what": "bolt-1/4-20x1/2-button",
+      "what": "washer-1/4",
       "qty": 2,
-      "each": 0.44,
-      "source": "Zoro, stainless 1/4-20 x 3/4 in button head screw, $43.99 for 100",
-      "confidence": "estimate",
-      "link": "https://www.zoro.com/i/G406340370/"
-     },
-     {
-      "what": "locknut-1/4-20-all-metal",
-      "qty": 2,
-      "each": 0.3,
-      "source": "No listing found, a guess: one all-metal 1/4-20 lock nut",
-      "confidence": "guess"
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
      },
      {
       "what": "cake-pan-6x2-round",
@@ -2462,12 +2806,11 @@
       "link": "https://www.webstaurantstore.com/fat-daddios-prd-62-proseries-6-x-2-round-anodized-aluminum-straight-sided-cake-deep-dish-pizza-pan/627PRD62.html"
      },
      {
-      "what": "glass-hurricane-5x8-open",
+      "what": "sand-play",
       "qty": 1,
-      "each": 13,
-      "source": "No price found, a guess: At Home sells a 5 x 8 in open-ended glass hurricane, but its page showed no price",
-      "confidence": "guess",
-      "link": "https://www.athome.com/clear-glass-open-ended-hurricane-8/124368022.html"
+      "each": 5,
+      "source": "No listing read, a guess: one small bag",
+      "confidence": "estimate"
      }
     ]
    }
@@ -2475,60 +2818,68 @@
   "cap-ladder": {
    "one": {
     "made": {
-     "1": 163.62,
-     "2": 152.67,
-     "10": 152.67
+     "1": 10.45,
+     "2": 10.45,
+     "10": 10.45
     },
-    "hardware": 4.3,
-    "bought": 0.0,
+    "hardware": 6.1,
+    "bought": 12.05,
     "each": {
-     "1": 167.92,
-     "2": 156.97,
-     "10": 156.97
+     "1": 28.6,
+     "2": 28.6,
+     "10": 28.6
     },
-    "low": 123.34,
-    "high": 267.16,
-    "confidence": "estimate",
+    "low": 24.24,
+    "high": 44.75,
+    "confidence": "listed",
     "lines": [
      {
-      "what": "cap-ladder-shelf",
+      "what": "cap-ladder-pad",
       "qty": 5,
-      "each": 16.97,
-      "source": "Model from SendCutSend prices.",
-      "confidence": "estimate"
+      "each": 1.35,
+      "source": "7.85 in of 1x6 pine. Home Depot, $11.22 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
      },
      {
       "what": "cap-ladder-ring",
       "qty": 5,
-      "each": 0.75,
-      "source": "29.7 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "each": 0.74,
+      "source": "29.4 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
       "confidence": "listed"
      },
      {
-      "what": "Powder coat",
-      "qty": 1,
-      "each": 75,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
-      "confidence": "estimate"
+      "what": "corner-brace-4in",
+      "qty": 5,
+      "each": 2.41,
+      "source": "Home Depot, Everbilt 4 in corner brace, $4.82 for two",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/p/Everbilt-2-Pack-4-in-Zinc-Plated-Corner-Brace-24355/327599616"
      },
      {
-      "what": "bolt-1/4-20x3/8+nut",
+      "what": "bolt-1/4-20x1/2+nut",
       "qty": 10,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price kept in generator/tabs.py",
       "confidence": "listed"
      },
      {
-      "what": "screw-m3x10-pan",
+      "what": "screw-wood-8x5/8",
+      "qty": 10,
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
+     },
+     {
+      "what": "screw-wood-6x1",
       "qty": 20,
-      "each": 0.06,
-      "source": "Zoro, stainless M3 x 8 mm button screw, $6.15 for 100",
-      "confidence": "estimate",
-      "link": "https://www.zoro.com/i/G614475246/"
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
      }
     ],
     "printed": {
-     "grams": 148.5,
+     "grams": 147.0,
      "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
     }
    }
@@ -3437,6 +3788,130 @@
     "weak": true
    }
   },
+  "conduit-bar": {
+   "32": {
+    "made": {
+     "1": 3.08,
+     "2": 3.08,
+     "10": 3.08
+    },
+    "hardware": 13.0,
+    "bought": 2.68,
+    "each": {
+     "1": 18.76,
+     "2": 18.76,
+     "10": 18.76
+    },
+    "low": 16.21,
+    "high": 43.68,
+    "confidence": "listed",
+    "lines": [
+     {
+      "what": "conduit-bar-arm-32",
+      "qty": 2,
+      "each": 1.54,
+      "source": "4 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "corner-bracket-10s",
+      "qty": 4,
+      "each": 2.92,
+      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "confidence": "listed"
+     },
+     {
+      "what": "conduit-1/2-10ft",
+      "qty": 0.28,
+      "each": 5.99,
+      "source": "the price used in design B for a 10 ft stick of 1/2 in EMT",
+      "confidence": "estimate"
+     },
+     {
+      "what": "conduit-strap-1/2",
+      "qty": 2,
+      "each": 0.5,
+      "source": "No listing read, a guess: one out of a bag",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 2,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "end-cap-10s",
+      "qty": 2,
+      "each": 0.35,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 3.08,
+     "2": 3.08,
+     "10": 3.08
+    },
+    "hardware": 13.0,
+    "bought": 2.92,
+    "each": {
+     "1": 19.0,
+     "2": 19.0,
+     "10": 19.0
+    },
+    "low": 16.37,
+    "high": 44.01,
+    "confidence": "listed",
+    "lines": [
+     {
+      "what": "conduit-bar-arm-37",
+      "qty": 2,
+      "each": 1.54,
+      "source": "4 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "corner-bracket-10s",
+      "qty": 4,
+      "each": 2.92,
+      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "confidence": "listed"
+     },
+     {
+      "what": "conduit-1/2-10ft",
+      "qty": 0.32,
+      "each": 5.99,
+      "source": "the price used in design B for a 10 ft stick of 1/2 in EMT",
+      "confidence": "estimate"
+     },
+     {
+      "what": "conduit-strap-1/2",
+      "qty": 2,
+      "each": 0.5,
+      "source": "No listing read, a guess: one out of a bag",
+      "confidence": "estimate"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 2,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "end-cap-10s",
+      "qty": 2,
+      "each": 0.35,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     }
+    ]
+   }
+  },
   "controller-dock": {
    "one": {
     "made": {
@@ -3500,19 +3975,19 @@
   "cookbook-easel": {
    "one": {
     "made": {
-     "1": 222.83,
-     "2": 176.01,
-     "10": 149.86
+     "1": 168.83,
+     "2": 122.01,
+     "10": 95.86
     },
     "hardware": 10.12,
     "bought": 0.0,
     "each": {
-     "1": 232.95,
-     "2": 186.13,
-     "10": 159.98
+     "1": 178.95,
+     "2": 132.13,
+     "10": 105.98
     },
-    "low": 162.82,
-    "high": 348.13,
+    "low": 130.42,
+    "high": 240.13,
     "confidence": "estimate",
     "lines": [
      {
@@ -3572,10 +4047,10 @@
       "confidence": "listed"
      },
      {
-      "what": "Powder coat",
+      "what": "Spray paint",
       "qty": 1,
-      "each": 60,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "each": 6.0,
+      "source": "Home Depot, Rust-Oleum 2X 12 oz, $5.98 a can. We guess one can covers about 5 sq ft of part, both sides, two coats",
       "confidence": "estimate"
      },
      {
@@ -3676,6 +4151,72 @@
       "each": 3,
       "source": "guess. Plating shops quote by the lot. A 2019 forum post gives $140 a batch. SendCutSend plates flats only up to 23 x 23 in",
       "confidence": "estimate"
+     }
+    ]
+   }
+  },
+  "corner-board": {
+   "one": {
+    "made": {
+     "1": 12.15,
+     "2": 12.15,
+     "10": 12.15
+    },
+    "hardware": 3.26,
+    "bought": 11.25,
+    "each": {
+     "1": 26.66,
+     "2": 26.66,
+     "10": 26.66
+    },
+    "low": 20.84,
+    "high": 42.14,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "corner-board-board-long",
+      "qty": 1,
+      "each": 7.63,
+      "source": "26.8 in of 1x10 pine. Home Depot, $18.64 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
+     },
+     {
+      "what": "corner-board-board-short",
+      "qty": 1,
+      "each": 4.52,
+      "source": "15.88 in of 1x10 pine. Home Depot, $18.64 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
+     },
+     {
+      "what": "shelf-bracket-6x8-gray",
+      "qty": 3,
+      "each": 2.75,
+      "source": "Price not read, a guess under the 10 x 12 in one at $3.10",
+      "confidence": "estimate",
+      "link": "https://homedepot.com/collection/shop-the-look/Everbilt-6-in-x-8-in-Gray-Shelf-Bracket-14814/202947669?curationId=1060"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 6,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "mending-plate-4in",
+      "qty": 2,
+      "each": 1.5,
+      "source": "No listing read, a guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-wood-8x5/8",
+      "qty": 14,
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
      }
     ]
    }
@@ -4548,41 +5089,60 @@
   "dram-rail": {
    "32": {
     "made": {
-     "1": 231.35,
-     "2": 174.24,
-     "10": 143.74
+     "1": 10.54,
+     "2": 10.54,
+     "10": 10.54
     },
-    "hardware": 5.56,
-    "bought": 0.0,
+    "hardware": 7.04,
+    "bought": 5.5,
     "each": {
-     "1": 236.91,
-     "2": 179.8,
-     "10": 149.3
+     "1": 23.08,
+     "2": 23.08,
+     "10": 23.08
     },
-    "low": 180.04,
-    "high": 347.78,
-    "confidence": "estimate",
+    "low": 17.95,
+    "high": 39.21,
+    "confidence": "guess",
     "lines": [
      {
-      "what": "dram-rail-tray-32-in",
+      "what": "dram-rail-floor-32",
       "qty": 1,
-      "each": 78.15,
-      "source": "Model from SendCutSend prices.",
-      "confidence": "estimate"
+      "each": 5.48,
+      "source": "31.94 in of 1x6 pine. Home Depot, $11.22 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
      },
      {
-      "what": "dram-rail-gate-32-in",
+      "what": "dram-rail-front-32",
       "qty": 1,
-      "each": 71.07,
-      "source": "Model from SendCutSend prices.",
-      "confidence": "estimate"
+      "each": 2.55,
+      "source": "31.94 in of 1x3 pine. Home Depot, $6.98 for 8 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/Common/N-5yc1vZbqmcZ1z20ibc"
      },
      {
-      "what": "Powder coat",
+      "what": "dram-rail-back-32",
       "qty": 1,
-      "each": 82.14,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
-      "confidence": "estimate"
+      "each": 1.75,
+      "source": "31.94 in of 1x2 pine. Home Depot, $4.78 for 8 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/Common/N-5yc1vZbqmcZ1z20ibc"
+     },
+     {
+      "what": "dram-rail-end-32",
+      "qty": 2,
+      "each": 0.38,
+      "source": "4.75 in of 1x3 pine. Home Depot, $6.98 for 8 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/Common/N-5yc1vZbqmcZ1z20ibc"
+     },
+     {
+      "what": "shelf-bracket-6x8-gray",
+      "qty": 2,
+      "each": 2.75,
+      "source": "Price not read, a guess under the 10 x 12 in one at $3.10",
+      "confidence": "estimate",
+      "link": "https://homedepot.com/collection/shop-the-look/Everbilt-6-in-x-8-in-Gray-Shelf-Bracket-14814/202947669?curationId=1060"
      },
      {
       "what": "bolt-1/4-20x1/2+nut",
@@ -4592,11 +5152,18 @@
       "confidence": "listed"
      },
      {
-      "what": "washer-1/4-1/16-thick",
+      "what": "screw-wood-8x1-5/8",
+      "qty": 14,
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
+     },
+     {
+      "what": "screw-wood-8x5/8",
       "qty": 4,
-      "each": 0.08,
-      "source": "guess",
-      "confidence": "estimate"
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
      },
      {
       "what": "cork-sheet",
@@ -4609,41 +5176,60 @@
    },
    "37": {
     "made": {
-     "1": 254.57,
-     "2": 192.77,
-     "10": 160.14
+     "1": 12.07,
+     "2": 12.07,
+     "10": 12.07
     },
-    "hardware": 5.56,
-    "bought": 0.0,
+    "hardware": 7.04,
+    "bought": 5.5,
     "each": {
-     "1": 260.13,
-     "2": 198.33,
-     "10": 165.7
+     "1": 24.61,
+     "2": 24.61,
+     "10": 24.61
     },
-    "low": 196.81,
-    "high": 384.54,
-    "confidence": "estimate",
+    "low": 19.32,
+    "high": 41.51,
+    "confidence": "guess",
     "lines": [
      {
-      "what": "dram-rail-tray-37-in",
+      "what": "dram-rail-floor-37",
       "qty": 1,
-      "each": 84.02,
-      "source": "Model from SendCutSend prices.",
-      "confidence": "estimate"
+      "each": 6.33,
+      "source": "36.94 in of 1x6 pine. Home Depot, $11.22 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
      },
      {
-      "what": "dram-rail-gate-37-in",
+      "what": "dram-rail-front-37",
       "qty": 1,
-      "each": 76.57,
-      "source": "Model from SendCutSend prices.",
-      "confidence": "estimate"
+      "each": 2.95,
+      "source": "36.94 in of 1x3 pine. Home Depot, $6.98 for 8 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/Common/N-5yc1vZbqmcZ1z20ibc"
      },
      {
-      "what": "Powder coat",
+      "what": "dram-rail-back-37",
       "qty": 1,
-      "each": 93.98,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
-      "confidence": "estimate"
+      "each": 2.02,
+      "source": "36.94 in of 1x2 pine. Home Depot, $4.78 for 8 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/Common/N-5yc1vZbqmcZ1z20ibc"
+     },
+     {
+      "what": "dram-rail-end-37",
+      "qty": 2,
+      "each": 0.38,
+      "source": "4.75 in of 1x3 pine. Home Depot, $6.98 for 8 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/Common/N-5yc1vZbqmcZ1z20ibc"
+     },
+     {
+      "what": "shelf-bracket-6x8-gray",
+      "qty": 2,
+      "each": 2.75,
+      "source": "Price not read, a guess under the 10 x 12 in one at $3.10",
+      "confidence": "estimate",
+      "link": "https://homedepot.com/collection/shop-the-look/Everbilt-6-in-x-8-in-Gray-Shelf-Bracket-14814/202947669?curationId=1060"
      },
      {
       "what": "bolt-1/4-20x1/2+nut",
@@ -4653,11 +5239,18 @@
       "confidence": "listed"
      },
      {
-      "what": "washer-1/4-1/16-thick",
+      "what": "screw-wood-8x1-5/8",
+      "qty": 14,
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
+     },
+     {
+      "what": "screw-wood-8x5/8",
       "qty": 4,
-      "each": 0.08,
-      "source": "guess",
-      "confidence": "estimate"
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
      },
      {
       "what": "cork-sheet",
@@ -6798,55 +7391,119 @@
   "golf-hook": {
    "bag": {
     "made": {
-     "1": 100.44,
-     "2": 77.44,
-     "10": 56.28
+     "1": 9.89,
+     "2": 9.89,
+     "10": 9.89
     },
-    "hardware": 1.24,
-    "bought": 3.0,
+    "hardware": 33.42,
+    "bought": 2.5,
     "each": {
-     "1": 104.68,
-     "2": 81.68,
-     "10": 60.52
+     "1": 45.81,
+     "2": 45.81,
+     "10": 45.81
     },
-    "low": 60.51,
-    "high": 162.16,
-    "confidence": "estimate",
+    "low": 40.6,
+    "high": 114.18,
+    "confidence": "listed",
     "lines": [
      {
-      "what": "golf-hook-hook",
+      "what": "golf-hook-arm-bag",
       "qty": 1,
-      "each": 30.93,
-      "source": "Model from OSH Cut and SendCutSend prices.",
-      "confidence": "estimate"
-     },
-     {
-      "what": "golf-hook-saddle",
-      "qty": 1,
-      "each": 0.6,
-      "source": "23.8 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "each": 1.41,
+      "source": "3.5 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
-      "what": "golf-hook-rest",
+      "what": "golf-hook-tip-bag",
       "qty": 1,
-      "each": 37.3,
-      "source": "Model from OSH Cut and SendCutSend prices. Weak: no shop price behind this metal and thickness.",
-      "confidence": "estimate"
-     },
-     {
-      "what": "golf-hook-rest-pad",
-      "qty": 1,
-      "each": 1.61,
-      "source": "63.5 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "each": 1.02,
+      "source": "2 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
-      "what": "Powder coat",
+      "what": "golf-hook-rest-arm-bag",
       "qty": 1,
-      "each": 30,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
-      "confidence": "estimate"
+      "each": 1.18,
+      "source": "2.6 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "golf-hook-rest-bar-bag",
+      "qty": 1,
+      "each": 3.72,
+      "source": "12.4 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "golf-hook-horn-bag",
+      "qty": 2,
+      "each": 1.28,
+      "source": "3 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "corner-bracket-10s",
+      "qty": 7,
+      "each": 2.92,
+      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "confidence": "listed"
+     },
+     {
+      "what": "corner-plate-10s",
+      "qty": 2,
+      "each": 5.44,
+      "source": "TNUTZ price kept in generator/tabs.py: JP-010-G at $4.20 with four bolts and nuts",
+      "confidence": "listed"
+     },
+     {
+      "what": "foam-pipe-1in-per-ft",
+      "qty": 2,
+      "each": 1.25,
+      "source": "Price not read, a guess: one foot off a 6 ft tube",
+      "confidence": "estimate",
+      "link": "https://www.homedepot.com/p/Frost-King-1-in-x-3-8-in-Thick-Wall-x-6-ft-Self-Seal-Tubular-Poly-Foam-Pipe-Insulation-S12XB-6/300312898"
+     },
+     {
+      "what": "end-cap-10s",
+      "qty": 6,
+      "each": 0.35,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     }
+    ]
+   },
+   "loose-clubs": {
+    "made": {
+     "1": 1.89,
+     "2": 1.89,
+     "10": 1.89
+    },
+    "hardware": 0.82,
+    "bought": 6.41,
+    "each": {
+     "1": 9.12,
+     "2": 9.12,
+     "10": 9.12
+    },
+    "low": 7.15,
+    "high": 15.72,
+    "confidence": "guess",
+    "lines": [
+     {
+      "what": "golf-hook-rack-loose-clubs",
+      "qty": 1,
+      "each": 1.89,
+      "source": "11 in of 1x6 pine. Home Depot, $11.22 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
+     },
+     {
+      "what": "corner-brace-4in",
+      "qty": 1,
+      "each": 2.41,
+      "source": "Home Depot, Everbilt 4 in corner brace, $4.82 for two",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/p/Everbilt-2-Pack-4-in-Zinc-Plated-Corner-Brace-24355/327599616"
      },
      {
       "what": "bolt-1/4-20x1/2+nut",
@@ -6856,80 +7513,20 @@
       "confidence": "listed"
      },
      {
-      "what": "bolt-1/4-20x3/8+nut",
+      "what": "screw-wood-8x5/8",
       "qty": 2,
-      "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
-      "confidence": "listed"
-     },
-     {
-      "what": "screw-m4x10-button",
-      "qty": 5,
-      "each": 0.2,
-      "source": "pack price split, guess: the shop page would not load",
-      "confidence": "estimate"
-     },
-     {
-      "what": "foam-neoprene-1/8x1-1/4x9",
-      "qty": 1,
-      "each": 2,
-      "source": "No listing found, a guess: 9 in off a roll of sticky-back neoprene strip. The high figure is a whole roll",
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
       "confidence": "guess"
-     }
-    ],
-    "weak": true,
-    "printed": {
-     "grams": 87.3,
-     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
-    }
-   },
-   "loose-clubs": {
-    "made": {
-     "1": 51.72,
-     "2": 39.7,
-     "10": 34.36
-    },
-    "hardware": 8.62,
-    "bought": 0.0,
-    "each": {
-     "1": 60.34,
-     "2": 48.32,
-     "10": 42.98
-    },
-    "low": 38.63,
-    "high": 99.63,
-    "confidence": "estimate",
-    "lines": [
+     },
      {
-      "what": "golf-hook-club-rack",
+      "what": "felt-self-stick-1/8",
       "qty": 1,
-      "each": 36.72,
-      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
-      "confidence": "estimate"
-     },
-     {
-      "what": "Powder coat",
-      "qty": 1,
-      "each": 15,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
-      "confidence": "estimate"
-     },
-     {
-      "what": "bolt-1/4-20x3/8+nut",
-      "qty": 2,
-      "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
-      "confidence": "listed"
-     },
-     {
-      "what": "edge-trim-1/8",
-      "qty": 2,
       "each": 4,
-      "source": "No listing found, a guess: 3 ft of rubber trim",
+      "source": "No listing found, a guess: one small self-stick felt sheet",
       "confidence": "guess"
      }
-    ],
-    "weak": true
+    ]
    }
   },
   "gridfinity-shelf": {
@@ -7174,19 +7771,19 @@
   "grow-canopy": {
    "32": {
     "made": {
-     "1": 245.23,
-     "2": 193.61,
-     "10": 167.87
+     "1": 150.98,
+     "2": 111.78,
+     "10": 100.33
     },
     "hardware": 76.56,
     "bought": 99.75,
     "each": {
-     "1": 421.54,
-     "2": 369.92,
-     "10": 344.18
+     "1": 327.29,
+     "2": 288.09,
+     "10": 276.64
     },
-    "low": 319.48,
-    "high": 649.3,
+    "low": 262.93,
+    "high": 460.79,
     "confidence": "estimate",
     "lines": [
      {
@@ -7218,10 +7815,10 @@
       "confidence": "listed"
      },
      {
-      "what": "Powder coat",
+      "what": "Spray paint",
       "qty": 1,
-      "each": 99.41,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "each": 5.16,
+      "source": "Home Depot, Rust-Oleum 2X 12 oz, $5.98 a can. We guess one can covers about 5 sq ft of part, both sides, two coats",
       "confidence": "estimate"
      },
      {
@@ -7315,19 +7912,19 @@
    },
    "37": {
     "made": {
-     "1": 269.04,
-     "2": 212.71,
-     "10": 184.82
+     "1": 163.48,
+     "2": 121.06,
+     "10": 109.18
     },
     "hardware": 77.32,
     "bought": 99.75,
     "each": {
-     "1": 446.11,
-     "2": 389.78,
-     "10": 361.89
+     "1": 340.55,
+     "2": 298.13,
+     "10": 286.25
     },
-    "low": 337.12,
-    "high": 688.92,
+    "low": 273.79,
+    "high": 477.8,
     "confidence": "estimate",
     "lines": [
      {
@@ -7359,10 +7956,10 @@
       "confidence": "listed"
      },
      {
-      "what": "Powder coat",
+      "what": "Spray paint",
       "qty": 1,
-      "each": 111.33,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "each": 5.78,
+      "source": "Home Depot, Rust-Oleum 2X 12 oz, $5.98 a can. We guess one can covers about 5 sq ft of part, both sides, two coats",
       "confidence": "estimate"
      },
      {
@@ -7456,19 +8053,19 @@
    },
    "24": {
     "made": {
-     "1": 207.14,
-     "2": 163.06,
-     "10": 140.74
+     "1": 130.97,
+     "2": 96.93,
+     "10": 86.16
     },
     "hardware": 76.56,
     "bought": 99.75,
     "each": {
-     "1": 383.45,
-     "2": 339.37,
-     "10": 317.05
+     "1": 307.28,
+     "2": 273.24,
+     "10": 262.47
     },
-    "low": 292.04,
-    "high": 589.1,
+    "low": 246.34,
+    "high": 436.76,
     "confidence": "estimate",
     "lines": [
      {
@@ -7500,10 +8097,10 @@
       "confidence": "listed"
      },
      {
-      "what": "Powder coat",
+      "what": "Spray paint",
       "qty": 1,
-      "each": 80.34,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "each": 4.17,
+      "source": "Home Depot, Rust-Oleum 2X 12 oz, $5.98 a can. We guess one can covers about 5 sq ft of part, both sides, two coats",
       "confidence": "estimate"
      },
      {
@@ -7599,19 +8196,19 @@
   "guitar-cradle": {
    "one": {
     "made": {
-     "1": 99.0,
-     "2": 76.38,
-     "10": 55.64
+     "1": 72.0,
+     "2": 49.38,
+     "10": 28.64
     },
     "hardware": 6.6,
     "bought": 0.0,
     "each": {
-     "1": 105.6,
-     "2": 82.98,
-     "10": 62.24
+     "1": 78.6,
+     "2": 55.98,
+     "10": 35.24
     },
-    "low": 66.59,
-    "high": 153.84,
+    "low": 50.39,
+    "high": 99.84,
     "confidence": "estimate",
     "lines": [
      {
@@ -7643,10 +8240,10 @@
       "confidence": "listed"
      },
      {
-      "what": "Powder coat",
+      "what": "Spray paint",
       "qty": 1,
-      "each": 30,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "each": 3.0,
+      "source": "Home Depot, Rust-Oleum 2X 12 oz, $5.98 a can. We guess one can covers about 5 sq ft of part, both sides, two coats",
       "confidence": "estimate"
      },
      {
@@ -7706,6 +8303,64 @@
      "grams": 99.8,
      "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
     }
+   }
+  },
+  "guitar-hanger": {
+   "one": {
+    "made": {
+     "1": 0.85,
+     "2": 0.85,
+     "10": 0.85
+    },
+    "hardware": 1.08,
+    "bought": 16.99,
+    "each": {
+     "1": 18.92,
+     "2": 18.92,
+     "10": 18.92
+    },
+    "low": 16.76,
+    "high": 22.88,
+    "confidence": "listed",
+    "lines": [
+     {
+      "what": "guitar-hanger-back",
+      "qty": 1,
+      "each": 0.85,
+      "source": "8 in of 1x4 pine. Home Depot, $6.98 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
+     },
+     {
+      "what": "guitar-hanger",
+      "qty": 1,
+      "each": 16.99,
+      "source": "zZounds, String Swing CC01O, $16.99",
+      "confidence": "listed",
+      "link": "https://www.zzounds.com/item--SSWCC01O"
+     },
+     {
+      "what": "bolt-1/4-20x3/4+nut",
+      "qty": 2,
+      "each": 0.36,
+      "source": "the 1/2 in price plus 5 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4",
+      "qty": 2,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-wood-10x1-1/4",
+      "qty": 2,
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
+     }
+    ]
    }
   },
   "headphone-perch": {
@@ -7787,6 +8442,106 @@
      "grams": 124.2,
      "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
     }
+   }
+  },
+  "hook-board": {
+   "32": {
+    "made": {
+     "1": 3.52,
+     "2": 3.52,
+     "10": 3.52
+    },
+    "hardware": 1.76,
+    "bought": 19.65,
+    "each": {
+     "1": 24.93,
+     "2": 24.93,
+     "10": 24.93
+    },
+    "low": 22.0,
+    "high": 31.73,
+    "confidence": "listed",
+    "lines": [
+     {
+      "what": "hook-board-board-32",
+      "qty": 1,
+      "each": 3.52,
+      "source": "33 in of 1x4 pine. Home Depot, $6.98 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
+     },
+     {
+      "what": "bolt-1/4-20x3/4+nut",
+      "qty": 4,
+      "each": 0.36,
+      "source": "the 1/2 in price plus 5 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "coat-hook",
+      "qty": 5,
+      "each": 3.93,
+      "source": "Home Depot, Everbilt white coat and hat hook, $3.93. Others run $2.93 to $5.27",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Bath-Bathroom-Accessories-Bathroom-Hardware/Everbilt/N-5yc1vZcfv8Z402"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 4.05,
+     "2": 4.05,
+     "10": 4.05
+    },
+    "hardware": 1.76,
+    "bought": 23.58,
+    "each": {
+     "1": 29.39,
+     "2": 29.39,
+     "10": 29.39
+    },
+    "low": 26.01,
+    "high": 36.85,
+    "confidence": "listed",
+    "lines": [
+     {
+      "what": "hook-board-board-37",
+      "qty": 1,
+      "each": 4.05,
+      "source": "38 in of 1x4 pine. Home Depot, $6.98 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
+     },
+     {
+      "what": "bolt-1/4-20x3/4+nut",
+      "qty": 4,
+      "each": 0.36,
+      "source": "the 1/2 in price plus 5 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "coat-hook",
+      "qty": 6,
+      "each": 3.93,
+      "source": "Home Depot, Everbilt white coat and hat hook, $3.93. Others run $2.93 to $5.27",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Bath-Bathroom-Accessories-Bathroom-Hardware/Everbilt/N-5yc1vZcfv8Z402"
+     }
+    ]
    }
   },
   "hook-strip-single": {
@@ -8342,19 +9097,19 @@
   "key-maze": {
    "one": {
     "made": {
-     "1": 61.04,
-     "2": 45.86,
-     "10": 38.29
+     "1": 41.76,
+     "2": 29.18,
+     "10": 24.59
     },
     "hardware": 3.16,
     "bought": 0.0,
     "each": {
-     "1": 64.2,
-     "2": 49.02,
-     "10": 41.45
+     "1": 44.92,
+     "2": 32.34,
+     "10": 27.75
     },
-    "low": 40.72,
-    "high": 110.55,
+    "low": 29.15,
+    "high": 71.98,
     "confidence": "estimate",
     "lines": [
      {
@@ -8414,10 +9169,10 @@
       "confidence": "listed"
      },
      {
-      "what": "Powder coat",
+      "what": "Spray paint",
       "qty": 1,
-      "each": 20.78,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "each": 1.5,
+      "source": "Home Depot, Rust-Oleum 2X 12 oz, $5.98 a can. We guess one can covers about 5 sq ft of part, both sides, two coats",
       "confidence": "estimate"
      },
      {
@@ -10017,19 +10772,19 @@
   "mail-slots": {
    "one": {
     "made": {
-     "1": 120.74,
-     "2": 112.75,
-     "10": 106.86
+     "1": 80.24,
+     "2": 72.25,
+     "10": 66.36
     },
     "hardware": 5.46,
     "bought": 1.2,
     "each": {
-     "1": 127.4,
-     "2": 119.41,
-     "10": 113.52
+     "1": 86.9,
+     "2": 78.91,
+     "10": 73.02
     },
-    "low": 95.05,
-    "high": 205.02,
+    "low": 70.75,
+    "high": 124.02,
     "confidence": "estimate",
     "lines": [
      {
@@ -10103,10 +10858,10 @@
       "confidence": "listed"
      },
      {
-      "what": "Powder coat",
+      "what": "Spray paint",
       "qty": 1,
-      "each": 45,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "each": 4.5,
+      "source": "Home Depot, Rust-Oleum 2X 12 oz, $5.98 a can. We guess one can covers about 5 sq ft of part, both sides, two coats",
       "confidence": "estimate"
      },
      {
@@ -10282,34 +11037,44 @@
   "mat-cradle": {
    "one": {
     "made": {
-     "1": 118.86,
-     "2": 109.9,
-     "10": 98.05
+     "1": 7.24,
+     "2": 7.24,
+     "10": 7.24
     },
-    "hardware": 9.56,
-    "bought": 0.0,
+    "hardware": 2.24,
+    "bought": 5.5,
     "each": {
-     "1": 128.42,
-     "2": 119.46,
-     "10": 107.61
+     "1": 14.98,
+     "2": 14.98,
+     "10": 14.98
     },
-    "low": 81.66,
-    "high": 209.96,
+    "low": 11.85,
+    "high": 24.26,
     "confidence": "estimate",
     "lines": [
      {
-      "what": "mat-cradle-cradle",
+      "what": "mat-cradle-floor",
       "qty": 2,
-      "each": 38.21,
-      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
-      "confidence": "estimate"
+      "each": 2.66,
+      "source": "12 in of 1x8 pine. Home Depot, $14.50 for 6 ft, a guess between its neighbors",
+      "confidence": "estimate",
+      "link": "https://www.homedepot.com/p/1-in-x-8-in-x-6-ft-Pine-Common-Board-914827/100322327"
      },
      {
-      "what": "Powder coat",
-      "qty": 1,
-      "each": 42.44,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
-      "confidence": "estimate"
+      "what": "mat-cradle-lip",
+      "qty": 2,
+      "each": 0.96,
+      "source": "12 in of 1x3 pine. Home Depot, $6.98 for 8 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/Common/N-5yc1vZbqmcZ1z20ibc"
+     },
+     {
+      "what": "shelf-bracket-6x8-gray",
+      "qty": 2,
+      "each": 2.75,
+      "source": "Price not read, a guess under the 10 x 12 in one at $3.10",
+      "confidence": "estimate",
+      "link": "https://homedepot.com/collection/shop-the-look/Everbilt-6-in-x-8-in-Gray-Shelf-Bracket-14814/202947669?curationId=1060"
      },
      {
       "what": "bolt-1/4-20x1/2+nut",
@@ -10319,21 +11084,20 @@
       "confidence": "listed"
      },
      {
-      "what": "washer-1/4-1/16-thick",
+      "what": "screw-wood-8x5/8",
       "qty": 4,
-      "each": 0.08,
-      "source": "guess",
-      "confidence": "estimate"
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
      },
      {
-      "what": "edge-trim-1/8",
-      "qty": 2,
-      "each": 4,
-      "source": "No listing found, a guess: 3 ft of rubber trim",
+      "what": "screw-wood-8x1-5/8",
+      "qty": 6,
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
       "confidence": "guess"
      }
-    ],
-    "weak": true
+    ]
    }
   },
   "mini-hoop": {
@@ -10435,19 +11199,19 @@
   "mug-carousel": {
    "one": {
     "made": {
-     "1": 104.74,
-     "2": 98.67,
-     "10": 90.65
+     "1": 77.74,
+     "2": 71.67,
+     "10": 63.65
     },
     "hardware": 9.72,
     "bought": 0.0,
     "each": {
-     "1": 114.46,
-     "2": 108.39,
-     "10": 100.37
+     "1": 87.46,
+     "2": 81.39,
+     "10": 73.37
     },
-    "low": 77.31,
-    "high": 177.68,
+    "low": 61.11,
+    "high": 123.68,
     "confidence": "estimate",
     "lines": [
      {
@@ -10521,10 +11285,10 @@
       "confidence": "listed"
      },
      {
-      "what": "Powder coat",
+      "what": "Spray paint",
       "qty": 1,
-      "each": 30,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "each": 3.0,
+      "source": "Home Depot, Rust-Oleum 2X 12 oz, $5.98 a can. We guess one can covers about 5 sq ft of part, both sides, two coats",
       "confidence": "estimate"
      },
      {
@@ -12167,6 +12931,150 @@
     ]
    }
   },
+  "picture-ledge": {
+   "32": {
+    "made": {
+     "1": 8.85,
+     "2": 8.85,
+     "10": 8.85
+    },
+    "hardware": 7.76,
+    "bought": 0.0,
+    "each": {
+     "1": 16.61,
+     "2": 16.61,
+     "10": 16.61
+    },
+    "low": 13.01,
+    "high": 29.6,
+    "confidence": "guess",
+    "lines": [
+     {
+      "what": "picture-ledge-back-32",
+      "qty": 1,
+      "each": 3.52,
+      "source": "33 in of 1x4 pine. Home Depot, $6.98 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
+     },
+     {
+      "what": "picture-ledge-floor-32",
+      "qty": 1,
+      "each": 3.52,
+      "source": "33 in of 1x4 pine. Home Depot, $6.98 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
+     },
+     {
+      "what": "picture-ledge-lip-32",
+      "qty": 1,
+      "each": 1.81,
+      "source": "33 in of 1x2 pine. Home Depot, $4.78 for 8 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/Common/N-5yc1vZbqmcZ1z20ibc"
+     },
+     {
+      "what": "bolt-1/4-20x3/4+nut",
+      "qty": 4,
+      "each": 0.36,
+      "source": "the 1/2 in price plus 5 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-wood-8x1-5/8",
+      "qty": 10,
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
+     },
+     {
+      "what": "wood-glue",
+      "qty": 1,
+      "each": 5,
+      "source": "No listing found, a guess: one small bottle",
+      "confidence": "guess"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 10.19,
+     "2": 10.19,
+     "10": 10.19
+    },
+    "hardware": 7.76,
+    "bought": 0.0,
+    "each": {
+     "1": 17.95,
+     "2": 17.95,
+     "10": 17.95
+    },
+    "low": 14.21,
+    "high": 31.61,
+    "confidence": "guess",
+    "lines": [
+     {
+      "what": "picture-ledge-back-37",
+      "qty": 1,
+      "each": 4.05,
+      "source": "38 in of 1x4 pine. Home Depot, $6.98 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
+     },
+     {
+      "what": "picture-ledge-floor-37",
+      "qty": 1,
+      "each": 4.05,
+      "source": "38 in of 1x4 pine. Home Depot, $6.98 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
+     },
+     {
+      "what": "picture-ledge-lip-37",
+      "qty": 1,
+      "each": 2.08,
+      "source": "38 in of 1x2 pine. Home Depot, $4.78 for 8 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/Common/N-5yc1vZbqmcZ1z20ibc"
+     },
+     {
+      "what": "bolt-1/4-20x3/4+nut",
+      "qty": 4,
+      "each": 0.36,
+      "source": "the 1/2 in price plus 5 cents",
+      "confidence": "estimate"
+     },
+     {
+      "what": "washer-1/4",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "screw-wood-8x1-5/8",
+      "qty": 10,
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
+     },
+     {
+      "what": "wood-glue",
+      "qty": 1,
+      "each": 5,
+      "source": "No listing found, a guess: one small bottle",
+      "confidence": "guess"
+     }
+    ]
+   }
+  },
   "picture-light": {
    "one": {
     "made": {
@@ -12238,6 +13146,106 @@
       "source": "pack price split, guess: the shop page would not load",
       "confidence": "estimate",
       "link": "https://www.mcmaster.com/8127A51/"
+     }
+    ]
+   }
+  },
+  "plant-board": {
+   "32": {
+    "made": {
+     "1": 10.94,
+     "2": 10.94,
+     "10": 10.94
+    },
+    "hardware": 1.64,
+    "bought": 6.2,
+    "each": {
+     "1": 18.78,
+     "2": 18.78,
+     "10": 18.78
+    },
+    "low": 16.8,
+    "high": 27.71,
+    "confidence": "listed",
+    "lines": [
+     {
+      "what": "plant-board-board-32",
+      "qty": 1,
+      "each": 10.94,
+      "source": "31.94 in of 1x12 pine. Home Depot, $22.42 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
+     },
+     {
+      "what": "shelf-bracket-10x12-gray",
+      "qty": 2,
+      "each": 3.1,
+      "source": "Home Depot, Everbilt 10 x 12 in gray shelf bracket, $3.10",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/p/Everbilt-10-in-x-12-in-Gray-Shelf-Bracket-14819/202947663"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "screw-wood-8x5/8",
+      "qty": 4,
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 12.65,
+     "2": 12.65,
+     "10": 12.65
+    },
+    "hardware": 1.64,
+    "bought": 6.2,
+    "each": {
+     "1": 20.49,
+     "2": 20.49,
+     "10": 20.49
+    },
+    "low": 18.34,
+    "high": 30.28,
+    "confidence": "listed",
+    "lines": [
+     {
+      "what": "plant-board-board-37",
+      "qty": 1,
+      "each": 12.65,
+      "source": "36.94 in of 1x12 pine. Home Depot, $22.42 for 6 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/6-ft/Pine/N-5yc1vZbqmcZ1z1rkkpZ1z1rl6i"
+     },
+     {
+      "what": "shelf-bracket-10x12-gray",
+      "qty": 2,
+      "each": 3.1,
+      "source": "Home Depot, Everbilt 10 x 12 in gray shelf bracket, $3.10",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/p/Everbilt-10-in-x-12-in-Gray-Shelf-Bracket-14819/202947663"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "screw-wood-8x5/8",
+      "qty": 4,
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
      }
     ]
    }
@@ -13005,19 +14013,19 @@
   "pour-over-bar": {
    "32": {
     "made": {
-     "1": 324.56,
-     "2": 265.97,
-     "10": 236.05
+     "1": 218.29,
+     "2": 170.15,
+     "10": 152.24
     },
     "hardware": 10.64,
     "bought": 0.0,
     "each": {
-     "1": 335.2,
-     "2": 276.61,
-     "10": 246.69
+     "1": 228.93,
+     "2": 180.79,
+     "10": 162.88
     },
-    "low": 215.61,
-    "high": 547.6,
+    "low": 151.84,
+    "high": 335.05,
     "confidence": "estimate",
     "lines": [
      {
@@ -13056,10 +14064,10 @@
       "confidence": "estimate"
      },
      {
-      "what": "Powder coat",
+      "what": "Spray paint",
       "qty": 1,
-      "each": 113.61,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "each": 7.34,
+      "source": "Home Depot, Rust-Oleum 2X 12 oz, $5.98 a can. We guess one can covers about 5 sq ft of part, both sides, two coats",
       "confidence": "estimate"
      },
      {
@@ -13093,19 +14101,19 @@
    },
    "37": {
     "made": {
-     "1": 351.07,
-     "2": 286.8,
-     "10": 254.67
+     "1": 234.03,
+     "2": 181.63,
+     "10": 163.15
     },
     "hardware": 10.64,
     "bought": 0.0,
     "each": {
-     "1": 361.71,
-     "2": 297.44,
-     "10": 265.31
+     "1": 244.67,
+     "2": 192.27,
+     "10": 173.79
     },
-    "low": 232.27,
-    "high": 590.77,
+    "low": 162.04,
+    "high": 356.69,
     "confidence": "estimate",
     "lines": [
      {
@@ -13144,10 +14152,10 @@
       "confidence": "estimate"
      },
      {
-      "what": "Powder coat",
+      "what": "Spray paint",
       "qty": 1,
-      "each": 124.97,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "each": 7.93,
+      "source": "Home Depot, Rust-Oleum 2X 12 oz, $5.98 a can. We guess one can covers about 5 sq ft of part, both sides, two coats",
       "confidence": "estimate"
      },
      {
@@ -14016,79 +15024,73 @@
   "rifle-rest": {
    "32": {
     "made": {
-     "1": 108.42,
-     "2": 98.6,
-     "10": 87.35
+     "1": 13.68,
+     "2": 13.68,
+     "10": 13.68
     },
-    "hardware": 15.12,
-    "bought": 8.79,
+    "hardware": 30.68,
+    "bought": 9.24,
     "each": {
-     "1": 132.33,
-     "2": 122.51,
-     "10": 111.26
+     "1": 53.6,
+     "2": 53.6,
+     "10": 53.6
     },
-    "low": 87.8,
-    "high": 241.05,
-    "confidence": "estimate",
+    "low": 46.71,
+    "high": 129.55,
+    "confidence": "listed",
     "lines": [
      {
-      "what": "rifle-rest-bar-32-in",
+      "what": "rifle-rest-bar-32",
       "qty": 1,
       "each": 8.56,
       "source": "31 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
-      "what": "rifle-rest-cradle",
+      "what": "rifle-rest-arm-32",
       "qty": 2,
-      "each": 18.97,
-      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
-      "confidence": "estimate"
-     },
-     {
-      "what": "rifle-rest-saddle",
-      "qty": 2,
-      "each": 0.8,
-      "source": "31.5 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "each": 1.54,
+      "source": "4 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
-      "what": "rifle-rest-lock-plate",
-      "qty": 1,
-      "each": 15.33,
-      "source": "Model from OSH Cut and SendCutSend prices. Weak: no shop price behind this metal and thickness.",
-      "confidence": "estimate"
-     },
-     {
-      "what": "Powder coat",
-      "qty": 1,
-      "each": 45,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
-      "confidence": "estimate"
+      "what": "rifle-rest-tip-32",
+      "qty": 2,
+      "each": 1.02,
+      "source": "2 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
      },
      {
       "what": "corner-bracket-10s",
-      "qty": 4,
+      "qty": 6,
       "each": 2.92,
       "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
       "confidence": "listed"
      },
      {
-      "what": "bolt-1/4-20x1/2+nut",
-      "qty": 4,
-      "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "what": "corner-plate-10s",
+      "qty": 2,
+      "each": 5.44,
+      "source": "TNUTZ price kept in generator/tabs.py: JP-010-G at $4.20 with four bolts and nuts",
       "confidence": "listed"
      },
      {
-      "what": "washer-1/4-1/16-thick",
-      "qty": 6,
-      "each": 0.08,
-      "source": "guess",
+      "what": "foam-pipe-1in-per-ft",
+      "qty": 1,
+      "each": 1.25,
+      "source": "Price not read, a guess: one foot off a 6 ft tube",
+      "confidence": "estimate",
+      "link": "https://www.homedepot.com/p/Frost-King-1-in-x-3-8-in-Thick-Wall-x-6-ft-Self-Seal-Tubular-Poly-Foam-Pipe-Insulation-S12XB-6/300312898"
+     },
+     {
+      "what": "pad-eye-3x1",
+      "qty": 1,
+      "each": 4,
+      "source": "the guess used in design B",
       "confidence": "estimate"
      },
      {
-      "what": "bolt-1/4-20x1/2-pin-hex-button",
+      "what": "bolt-1/4-20x1/2-pin+nut",
       "qty": 2,
       "each": 0.44,
       "source": "Zoro, stainless 1/4-20 x 3/4 in button head screw, $43.99 for 100",
@@ -14096,33 +15098,11 @@
       "link": "https://www.zoro.com/i/G406340370/"
      },
      {
-      "what": "nut-1/4-20-slide-in",
-      "qty": 2,
-      "each": 0.16,
+      "what": "end-cap-10s",
+      "qty": 4,
+      "each": 0.35,
       "source": "TNUTZ price kept in generator/tabs.py",
       "confidence": "listed"
-     },
-     {
-      "what": "screw-m4x12-button",
-      "qty": 4,
-      "each": 0.2,
-      "source": "pack price split, guess: the shop page would not load",
-      "confidence": "estimate"
-     },
-     {
-      "what": "nut-m4-lock",
-      "qty": 4,
-      "each": 0.13,
-      "source": "Zoro, stainless M3 nylon lock nut, $12.65 for 100",
-      "confidence": "estimate",
-      "link": "https://www.zoro.com/midwest-fastener-nylon-insert-lock-nut-m3-050-a2-stainless-steel-not-graded-100-pk-55126/i/G702526973"
-     },
-     {
-      "what": "felt-self-stick-1/8",
-      "qty": 1,
-      "each": 4,
-      "source": "No listing found, a guess: one small self-stick felt sheet",
-      "confidence": "guess"
      },
      {
       "what": "cable-gun-lock-14-in",
@@ -14132,88 +15112,77 @@
       "confidence": "listed",
       "link": "https://www.brownells.com/gear/gun-cases-storage/storage-accessories/cable-gun-lock/"
      }
-    ],
-    "weak": true,
-    "printed": {
-     "grams": 63.0,
-     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
-    }
+    ]
    },
    "37": {
     "made": {
-     "1": 109.72,
-     "2": 99.9,
-     "10": 88.65
+     "1": 14.98,
+     "2": 14.98,
+     "10": 14.98
     },
-    "hardware": 15.12,
-    "bought": 8.79,
+    "hardware": 30.68,
+    "bought": 9.24,
     "each": {
-     "1": 133.63,
-     "2": 123.81,
-     "10": 112.56
+     "1": 54.9,
+     "2": 54.9,
+     "10": 54.9
     },
-    "low": 88.97,
-    "high": 243.3,
-    "confidence": "estimate",
+    "low": 47.88,
+    "high": 131.8,
+    "confidence": "listed",
     "lines": [
      {
-      "what": "rifle-rest-bar-37-in",
+      "what": "rifle-rest-bar-37",
       "qty": 1,
       "each": 9.86,
       "source": "36 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
-      "what": "rifle-rest-cradle",
+      "what": "rifle-rest-arm-37",
       "qty": 2,
-      "each": 18.97,
-      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
-      "confidence": "estimate"
-     },
-     {
-      "what": "rifle-rest-saddle",
-      "qty": 2,
-      "each": 0.8,
-      "source": "31.5 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "each": 1.54,
+      "source": "4 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
-      "what": "rifle-rest-lock-plate",
-      "qty": 1,
-      "each": 15.33,
-      "source": "Model from OSH Cut and SendCutSend prices. Weak: no shop price behind this metal and thickness.",
-      "confidence": "estimate"
-     },
-     {
-      "what": "Powder coat",
-      "qty": 1,
-      "each": 45,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
-      "confidence": "estimate"
+      "what": "rifle-rest-tip-37",
+      "qty": 2,
+      "each": 1.02,
+      "source": "2 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
      },
      {
       "what": "corner-bracket-10s",
-      "qty": 4,
+      "qty": 6,
       "each": 2.92,
       "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
       "confidence": "listed"
      },
      {
-      "what": "bolt-1/4-20x1/2+nut",
-      "qty": 4,
-      "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "what": "corner-plate-10s",
+      "qty": 2,
+      "each": 5.44,
+      "source": "TNUTZ price kept in generator/tabs.py: JP-010-G at $4.20 with four bolts and nuts",
       "confidence": "listed"
      },
      {
-      "what": "washer-1/4-1/16-thick",
-      "qty": 6,
-      "each": 0.08,
-      "source": "guess",
+      "what": "foam-pipe-1in-per-ft",
+      "qty": 1,
+      "each": 1.25,
+      "source": "Price not read, a guess: one foot off a 6 ft tube",
+      "confidence": "estimate",
+      "link": "https://www.homedepot.com/p/Frost-King-1-in-x-3-8-in-Thick-Wall-x-6-ft-Self-Seal-Tubular-Poly-Foam-Pipe-Insulation-S12XB-6/300312898"
+     },
+     {
+      "what": "pad-eye-3x1",
+      "qty": 1,
+      "each": 4,
+      "source": "the guess used in design B",
       "confidence": "estimate"
      },
      {
-      "what": "bolt-1/4-20x1/2-pin-hex-button",
+      "what": "bolt-1/4-20x1/2-pin+nut",
       "qty": 2,
       "each": 0.44,
       "source": "Zoro, stainless 1/4-20 x 3/4 in button head screw, $43.99 for 100",
@@ -14221,33 +15190,11 @@
       "link": "https://www.zoro.com/i/G406340370/"
      },
      {
-      "what": "nut-1/4-20-slide-in",
-      "qty": 2,
-      "each": 0.16,
+      "what": "end-cap-10s",
+      "qty": 4,
+      "each": 0.35,
       "source": "TNUTZ price kept in generator/tabs.py",
       "confidence": "listed"
-     },
-     {
-      "what": "screw-m4x12-button",
-      "qty": 4,
-      "each": 0.2,
-      "source": "pack price split, guess: the shop page would not load",
-      "confidence": "estimate"
-     },
-     {
-      "what": "nut-m4-lock",
-      "qty": 4,
-      "each": 0.13,
-      "source": "Zoro, stainless M3 nylon lock nut, $12.65 for 100",
-      "confidence": "estimate",
-      "link": "https://www.zoro.com/midwest-fastener-nylon-insert-lock-nut-m3-050-a2-stainless-steel-not-graded-100-pk-55126/i/G702526973"
-     },
-     {
-      "what": "felt-self-stick-1/8",
-      "qty": 1,
-      "each": 4,
-      "source": "No listing found, a guess: one small self-stick felt sheet",
-      "confidence": "guess"
      },
      {
       "what": "cable-gun-lock-14-in",
@@ -14257,12 +15204,7 @@
       "confidence": "listed",
       "link": "https://www.brownells.com/gear/gun-cases-storage/storage-accessories/cable-gun-lock/"
      }
-    ],
-    "weak": true,
-    "printed": {
-     "grams": 63.0,
-     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
-    }
+    ]
    }
   },
   "sand-swinger": {
@@ -15354,19 +16296,19 @@
   "shoe-swing": {
    "one": {
     "made": {
-     "1": 177.64,
-     "2": 132.49,
-     "10": 109.24
+     "1": 123.7,
+     "2": 85.7,
+     "10": 70.67
     },
     "hardware": 4.92,
     "bought": 0.0,
     "each": {
-     "1": 182.56,
-     "2": 137.41,
-     "10": 114.16
+     "1": 128.62,
+     "2": 90.62,
+     "10": 75.59
     },
-    "low": 126.53,
-    "high": 280.71,
+    "low": 94.16,
+    "high": 172.83,
     "confidence": "estimate",
     "lines": [
      {
@@ -15384,10 +16326,10 @@
       "confidence": "estimate"
      },
      {
-      "what": "Powder coat",
+      "what": "Spray paint",
       "qty": 1,
-      "each": 57.2,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "each": 3.26,
+      "source": "Home Depot, Rust-Oleum 2X 12 oz, $5.98 a can. We guess one can covers about 5 sq ft of part, both sides, two coats",
       "confidence": "estimate"
      },
      {
@@ -17309,19 +18251,19 @@
   "spice-ferris": {
    "one": {
     "made": {
-     "1": 146.23,
-     "2": 119.38,
-     "10": 107.29
+     "1": 104.42,
+     "2": 83.09,
+     "10": 77.34
     },
     "hardware": 13.48,
     "bought": 0.0,
     "each": {
-     "1": 159.71,
-     "2": 132.86,
-     "10": 120.77
+     "1": 117.9,
+     "2": 96.57,
+     "10": 90.82
     },
-    "low": 103.87,
-    "high": 256.26,
+    "low": 78.79,
+    "high": 172.66,
     "confidence": "estimate",
     "lines": [
      {
@@ -17381,10 +18323,10 @@
       "confidence": "listed"
      },
      {
-      "what": "Powder coat",
+      "what": "Spray paint",
       "qty": 1,
-      "each": 44.09,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "each": 2.29,
+      "source": "Home Depot, Rust-Oleum 2X 12 oz, $5.98 a can. We guess one can covers about 5 sq ft of part, both sides, two coats",
       "confidence": "estimate"
      },
      {
@@ -17435,19 +18377,19 @@
   "split-flap-frame": {
    "32": {
     "made": {
-     "1": 188.24,
-     "2": 148.0,
-     "10": 126.03
+     "1": 134.24,
+     "2": 94.0,
+     "10": 72.03
     },
     "hardware": 21.36,
     "bought": 0.0,
     "each": {
-     "1": 209.6,
-     "2": 169.36,
-     "10": 147.39
+     "1": 155.6,
+     "2": 115.36,
+     "10": 93.39
     },
-    "low": 139.06,
-    "high": 355.0,
+    "low": 106.66,
+    "high": 247.0,
     "confidence": "estimate",
     "lines": [
      {
@@ -17542,10 +18484,10 @@
       "confidence": "listed"
      },
      {
-      "what": "Powder coat",
+      "what": "Spray paint",
       "qty": 1,
-      "each": 60,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "each": 6.0,
+      "source": "Home Depot, Rust-Oleum 2X 12 oz, $5.98 a can. We guess one can covers about 5 sq ft of part, both sides, two coats",
       "confidence": "estimate"
      },
      {
@@ -17632,19 +18574,19 @@
    },
    "37": {
     "made": {
-     "1": 189.54,
-     "2": 149.3,
-     "10": 127.33
+     "1": 135.54,
+     "2": 95.3,
+     "10": 73.33
     },
     "hardware": 21.36,
     "bought": 0.0,
     "each": {
-     "1": 210.9,
-     "2": 170.66,
-     "10": 148.69
+     "1": 156.9,
+     "2": 116.66,
+     "10": 94.69
     },
-    "low": 140.23,
-    "high": 357.25,
+    "low": 107.83,
+    "high": 249.25,
     "confidence": "estimate",
     "lines": [
      {
@@ -17739,10 +18681,10 @@
       "confidence": "listed"
      },
      {
-      "what": "Powder coat",
+      "what": "Spray paint",
       "qty": 1,
-      "each": 60,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "each": 6.0,
+      "source": "Home Depot, Rust-Oleum 2X 12 oz, $5.98 a can. We guess one can covers about 5 sq ft of part, both sides, two coats",
       "confidence": "estimate"
      },
      {
@@ -18021,56 +18963,56 @@
   "sunglasses-rail": {
    "one": {
     "made": {
-     "1": 62.71,
-     "2": 46.95,
-     "10": 37.8
+     "1": 2.54,
+     "2": 2.54,
+     "10": 2.54
     },
-    "hardware": 1.23,
+    "hardware": 1.82,
     "bought": 2.0,
     "each": {
-     "1": 65.94,
-     "2": 50.18,
-     "10": 41.03
+     "1": 6.36,
+     "2": 6.36,
+     "10": 6.36
     },
-    "low": 51.71,
-    "high": 95.26,
-    "confidence": "estimate",
+    "low": 4.55,
+    "high": 14.57,
+    "confidence": "guess",
     "lines": [
      {
       "what": "sunglasses-rail-strip",
       "qty": 1,
-      "each": 46.52,
-      "source": "Model from SendCutSend prices.",
-      "confidence": "estimate"
+      "each": 1.44,
+      "source": "18 in of 1x3 pine. Home Depot, $6.98 for 8 ft",
+      "confidence": "listed",
+      "link": "https://www.homedepot.com/b/Lumber-Composites-Boards-Planks-Wood-Boards/Common/N-5yc1vZbqmcZ1z20ibc"
      },
      {
       "what": "sunglasses-rail-nose",
       "qty": 5,
-      "each": 0.24,
-      "source": "9.4 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "each": 0.22,
+      "source": "8.7 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
       "confidence": "listed"
      },
      {
-      "what": "Powder coat",
-      "qty": 1,
-      "each": 15,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "what": "bolt-1/4-20x3/4+nut",
+      "qty": 3,
+      "each": 0.36,
+      "source": "the 1/2 in price plus 5 cents",
       "confidence": "estimate"
      },
      {
-      "what": "bolt-1/4-20x3/8+nut",
+      "what": "washer-1/4",
       "qty": 3,
-      "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
-      "confidence": "listed"
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
      },
      {
-      "what": "screw-m3x10-pan",
+      "what": "screw-wood-6x1-1/4",
       "qty": 5,
-      "each": 0.06,
-      "source": "Zoro, stainless M3 x 8 mm button screw, $6.15 for 100",
-      "confidence": "estimate",
-      "link": "https://www.zoro.com/i/G614475246/"
+      "each": 0.1,
+      "source": "No listing found, a guess: one small wood screw out of a box of 100",
+      "confidence": "guess"
      },
      {
       "what": "velvet-sheet-adhesive",
@@ -18081,7 +19023,7 @@
      }
     ],
     "printed": {
-     "grams": 47.0,
+     "grams": 43.5,
      "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
     }
    }
@@ -19704,6 +20646,170 @@
     ]
    }
   },
+  "tv-rails": {
+   "32": {
+    "made": {
+     "1": 17.12,
+     "2": 17.12,
+     "10": 17.12
+    },
+    "hardware": 13.24,
+    "bought": 35.0,
+    "each": {
+     "1": 65.36,
+     "2": 65.36,
+     "10": 65.36
+    },
+    "low": 49.99,
+    "high": 113.02,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "tv-rails-rail-32",
+      "qty": 2,
+      "each": 8.56,
+      "source": "31 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "corner-bracket-10s",
+      "qty": 4,
+      "each": 2.92,
+      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "tv-mount-fixed",
+      "qty": 1,
+      "each": 35,
+      "source": "the same allowance as design B in generator/tabs.py",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "37": {
+    "made": {
+     "1": 19.72,
+     "2": 19.72,
+     "10": 19.72
+    },
+    "hardware": 13.24,
+    "bought": 35.0,
+    "each": {
+     "1": 67.96,
+     "2": 67.96,
+     "10": 67.96
+    },
+    "low": 52.33,
+    "high": 117.52,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "tv-rails-rail-37",
+      "qty": 2,
+      "each": 9.86,
+      "source": "36 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "corner-bracket-10s",
+      "qty": 4,
+      "each": 2.92,
+      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 4,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4",
+      "qty": 4,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "tv-mount-fixed",
+      "qty": 1,
+      "each": 35,
+      "source": "the same allowance as design B in generator/tabs.py",
+      "confidence": "estimate"
+     }
+    ]
+   },
+   "32-monitor": {
+    "made": {
+     "1": 8.56,
+     "2": 8.56,
+     "10": 8.56
+    },
+    "hardware": 6.62,
+    "bought": 20.0,
+    "each": {
+     "1": 35.18,
+     "2": 35.18,
+     "10": 35.18
+    },
+    "low": 26.62,
+    "high": 59.89,
+    "confidence": "estimate",
+    "lines": [
+     {
+      "what": "tv-rails-rail-32-monitor",
+      "qty": 1,
+      "each": 8.56,
+      "source": "31 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "confidence": "listed"
+     },
+     {
+      "what": "corner-bracket-10s",
+      "qty": 2,
+      "each": 2.92,
+      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "confidence": "listed"
+     },
+     {
+      "what": "bolt-1/4-20x1/2+nut",
+      "qty": 2,
+      "each": 0.31,
+      "source": "TNUTZ price kept in generator/tabs.py",
+      "confidence": "listed"
+     },
+     {
+      "what": "washer-1/4",
+      "qty": 2,
+      "each": 0.08,
+      "source": "guess",
+      "confidence": "estimate"
+     },
+     {
+      "what": "monitor-mount-vesa",
+      "qty": 1,
+      "each": 20,
+      "source": "No price read, a guess: one basic wall mount",
+      "confidence": "estimate"
+     }
+    ]
+   }
+  },
   "two-way-shelf": {
    "32": {
     "made": {
@@ -20251,19 +21357,19 @@
   "umbrella-drip": {
    "one": {
     "made": {
-     "1": 115.11,
-     "2": 87.44,
-     "10": 74.45
+     "1": 85.43,
+     "2": 59.97,
+     "10": 47.45
     },
     "hardware": 5.24,
     "bought": 0.0,
     "each": {
-     "1": 120.35,
-     "2": 92.68,
-     "10": 79.69
+     "1": 90.67,
+     "2": 65.21,
+     "10": 52.69
     },
-    "low": 92.54,
-    "high": 174.68,
+    "low": 74.73,
+    "high": 115.34,
     "confidence": "estimate",
     "lines": [
      {
@@ -20309,10 +21415,10 @@
       "confidence": "listed"
      },
      {
-      "what": "Powder coat",
+      "what": "Spray paint",
       "qty": 1,
-      "each": 32.67,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "each": 3.0,
+      "source": "Home Depot, Rust-Oleum 2X 12 oz, $5.98 a can. We guess one can covers about 5 sq ft of part, both sides, two coats",
       "confidence": "estimate"
      },
      {
@@ -21331,63 +22437,56 @@
   "watch-bar": {
    "one": {
     "made": {
-     "1": 90.06,
-     "2": 68.44,
-     "10": 57.68
+     "1": 7.11,
+     "2": 7.11,
+     "10": 7.11
     },
-    "hardware": 0.74,
-    "bought": 2.0,
+    "hardware": 12.38,
+    "bought": 3.88,
     "each": {
-     "1": 92.8,
-     "2": 71.18,
-     "10": 60.42
+     "1": 23.36,
+     "2": 23.36,
+     "10": 23.36
     },
-    "low": 59.45,
-    "high": 146.98,
-    "confidence": "estimate",
+    "low": 20.06,
+    "high": 53.84,
+    "confidence": "listed",
     "lines": [
      {
-      "what": "watch-bar-bracket",
+      "what": "watch-bar-arm",
       "qty": 1,
-      "each": 58.36,
-      "source": "Model from SendCutSend prices. Weak: no shop price behind this metal and thickness.",
-      "confidence": "estimate"
-     },
-     {
-      "what": "watch-bar-roll-right",
-      "qty": 1,
-      "each": 2.79,
-      "source": "110.5 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "each": 1.28,
+      "source": "3 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
-      "what": "watch-bar-roll-left",
+      "what": "watch-bar-cross-bar",
       "qty": 1,
-      "each": 2.79,
-      "source": "110.5 g of filament. Bambu Lab filament, $22.99 for 1 kg (Best Buy for PETG HF, Fabbaloo's January 2026 survey for PLA Basic), plus a tenth for waste. Filament only. Printing at home costs no labour. A print shop would charge several times this.",
+      "each": 5.83,
+      "source": "20.5 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
-      "what": "Powder coat",
-      "qty": 1,
-      "each": 26.12,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
-      "confidence": "estimate"
+      "what": "corner-bracket-10s",
+      "qty": 4,
+      "each": 2.92,
+      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "confidence": "listed"
      },
      {
-      "what": "bolt-1/4-20x1/2+nut",
+      "what": "end-cap-10s",
       "qty": 2,
-      "each": 0.31,
+      "each": 0.35,
       "source": "TNUTZ price kept in generator/tabs.py",
       "confidence": "listed"
      },
      {
-      "what": "screw-m3x16-pan",
-      "qty": 2,
-      "each": 0.06,
-      "source": "Zoro, stainless M3 x 8 mm button screw, $6.15 for 100",
+      "what": "foam-pipe-1in-per-ft",
+      "qty": 1.5,
+      "each": 1.25,
+      "source": "Price not read, a guess: one foot off a 6 ft tube",
       "confidence": "estimate",
-      "link": "https://www.zoro.com/i/G614475246/"
+      "link": "https://www.homedepot.com/p/Frost-King-1-in-x-3-8-in-Thick-Wall-x-6-ft-Self-Seal-Tubular-Poly-Foam-Pipe-Insulation-S12XB-6/300312898"
      },
      {
       "what": "velvet-sheet-adhesive",
@@ -21396,30 +22495,25 @@
       "source": "No price read: Walmart and eBay list self-adhesive velvet and felt sheets in packs. A guess: one sheet out of a pack",
       "confidence": "guess"
      }
-    ],
-    "weak": true,
-    "printed": {
-     "grams": 221.0,
-     "note": "Filament only. Printing at home costs no labour. A print shop would charge several times this."
-    }
+    ]
    }
   },
   "watch-winder": {
    "one": {
     "made": {
-     "1": 60.5,
-     "2": 47.45,
-     "10": 41.19
+     "1": 46.65,
+     "2": 33.95,
+     "10": 27.69
     },
     "hardware": 28.02,
     "bought": 13.0,
     "each": {
-     "1": 101.52,
-     "2": 88.47,
-     "10": 82.21
+     "1": 87.67,
+     "2": 74.97,
+     "10": 68.71
     },
-    "low": 77.37,
-    "high": 171.55,
+    "low": 69.06,
+    "high": 143.85,
     "confidence": "estimate",
     "lines": [
      {
@@ -21465,10 +22559,10 @@
       "confidence": "listed"
      },
      {
-      "what": "Powder coat",
+      "what": "Spray paint",
       "qty": 1,
-      "each": 15.35,
-      "source": "SendCutSend: about $68 for a 42.7 x 13.6 in shelf at ten. Prices at one and two are guesses. Its limit is 30 x 36 in flat",
+      "each": 1.5,
+      "source": "Home Depot, Rust-Oleum 2X 12 oz, $5.98 a can. We guess one can covers about 5 sq ft of part, both sides, two coats",
       "confidence": "estimate"
      },
      {

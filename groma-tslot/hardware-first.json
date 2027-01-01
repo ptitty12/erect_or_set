@@ -1,0 +1,243 @@
+{
+ "about": "The cheaper, hardware-store way to do a custom-cut part's job. use = our store-built parts (build_store.py). note = a plain hint; hints without a part are not priced. The website shows both on the part's page. Parts that are not listed are already store-built or printed, or have no good store version yet.",
+ "parts": {
+  "big-hook": {
+   "use": [
+    "hook-board"
+   ]
+  },
+  "bookend-shelf": {
+   "use": [
+    "board-shelf"
+   ]
+  },
+  "cable-cover": {
+   "use": [],
+   "note": "Bought stick-on cord channel does the same job."
+  },
+  "coat-hook": {
+   "use": [
+    "hook-board"
+   ]
+  },
+  "cord-cleat": {
+   "use": [],
+   "note": "A bought cord cleat screwed to a board does the same job."
+  },
+  "corner-shelf-deep": {
+   "use": [
+    "corner-board"
+   ]
+  },
+  "corner-shelf-l": {
+   "use": [
+    "corner-board"
+   ]
+  },
+  "corner-shelf-outside": {
+   "use": [
+    "corner-board"
+   ],
+   "note": "The boards are drawn for an inside corner. An outside corner needs the brackets moved."
+  },
+  "crate-arms": {
+   "use": [
+    "board-shelf"
+   ]
+  },
+  "cross-rail": {
+   "use": [
+    "hook-board"
+   ]
+  },
+  "desk": {
+   "use": [],
+   "note": "A plywood top on a T-slot frame, as in design B, needs no laser-cut ends."
+  },
+  "display-shelf": {
+   "use": [
+    "picture-ledge"
+   ]
+  },
+  "drawer": {
+   "use": [],
+   "note": "A ready-made drawer box standing on a board shelf avoids the folded steel."
+  },
+  "drawer-unit": {
+   "use": [],
+   "note": "A ready-made drawer box standing on a board shelf avoids the folded steel."
+  },
+  "fork": {
+   "use": [
+    "guitar-hanger"
+   ]
+  },
+  "glass-shelf": {
+   "use": [
+    "dram-rail"
+   ],
+   "note": "It stands glasses rim up. A bought under-shelf stemware rack on a board shelf hangs them."
+  },
+  "gridfinity-shelf": {
+   "use": [],
+   "note": "A printed grid on a board shelf does the same job."
+  },
+  "guitar-cradle": {
+   "use": [
+    "guitar-hanger"
+   ]
+  },
+  "key-shelf": {
+   "use": [
+    "picture-ledge"
+   ]
+  },
+  "lamp-shelf": {
+   "use": [
+    "board-shelf"
+   ]
+  },
+  "ledge": {
+   "use": [
+    "picture-ledge"
+   ]
+  },
+  "lit-shelf": {
+   "use": [
+    "board-shelf"
+   ],
+   "note": "Stick an LED strip or bar under the front edge."
+  },
+  "long-bar": {
+   "use": [
+    "conduit-bar"
+   ]
+  },
+  "long-hook": {
+   "use": [
+    "hook-board"
+   ]
+  },
+  "magnet-board": {
+   "use": [],
+   "note": "A sheet of galvanized steel from the store, screwed to two pine strips, does the same job."
+  },
+  "pot-shelf": {
+   "use": [
+    "plant-board"
+   ]
+  },
+  "rail": {
+   "use": [
+    "hook-board"
+   ]
+  },
+  "record-shelf": {
+   "use": [
+    "board-shelf"
+   ]
+  },
+  "ridge-shelf": {
+   "use": [
+    "picture-ledge"
+   ]
+  },
+  "screen-bar": {
+   "use": [
+    "tv-rails"
+   ]
+  },
+  "screen-bar-for-a-cable-cover": {
+   "use": [
+    "tv-rails"
+   ]
+  },
+  "shelf-with-a-rail": {
+   "use": [
+    "board-shelf",
+    "hook-board"
+   ]
+  },
+  "short-bar": {
+   "use": [
+    "conduit-bar"
+   ]
+  },
+  "slide-on-bookend": {
+   "use": [],
+   "note": "Bought steel bookends work on a board shelf."
+  },
+  "slide-on-bookend-tall-grip": {
+   "use": [],
+   "note": "Bought steel bookends work on a board shelf."
+  },
+  "slim-shelf": {
+   "use": [
+    "board-shelf"
+   ]
+  },
+  "slot-bar": {
+   "use": [
+    "hook-board"
+   ]
+  },
+  "small-hook": {
+   "use": [
+    "hook-board"
+   ]
+  },
+  "step-shelf": {
+   "use": [
+    "board-shelf"
+   ]
+  },
+  "thin-screen-bar": {
+   "use": [
+    "tv-rails"
+   ]
+  },
+  "thin-screen-bar-for-a-cable-cover": {
+   "use": [
+    "tv-rails"
+   ]
+  },
+  "tilted-shelf": {
+   "use": [
+    "picture-ledge"
+   ]
+  },
+  "turntable-shelf": {
+   "use": [
+    "board-shelf"
+   ]
+  },
+  "tv-mount": {
+   "use": [
+    "tv-rails"
+   ]
+  },
+  "two-way-shelf": {
+   "use": [
+    "board-shelf"
+   ]
+  },
+  "under-desk-drawer": {
+   "use": [],
+   "note": "A bought under-desk drawer that screws up into the plywood top avoids the folded steel."
+  },
+  "valley-shelf": {
+   "use": [],
+   "note": "A board shelf with bought bookends holds the same books."
+  },
+  "wine-shelf": {
+   "use": [
+    "bottle-bunk"
+   ],
+   "note": "It stands bottles up. Wine with a cork is better stored on its side, so keep the folded cradle for long storage."
+  },
+  "wire-clip": {
+   "use": [],
+   "note": "Bought cable clips do the same job."
+  }
+ }
+}

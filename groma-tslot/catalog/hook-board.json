@@ -1,0 +1,197 @@
+{
+ "slug": "hook-board",
+ "name": "Hook board",
+ "group": "rail",
+ "kind": "mount",
+ "line": "A pine strip across the bay with store-bought coat hooks.",
+ "tag": "Hang it up, cheaply.",
+ "groma": null,
+ "original": true,
+ "fit": "bolt-on",
+ "also_fits": [],
+ "material": "Pine board, 1x4, with bought hooks",
+ "process": "one saw cut, oiled",
+ "changes": [
+  "Our own design, not a Groma part."
+ ],
+ "warning": null,
+ "notes": "Made from things a hardware store sells, plus T-slot bolts and nuts. Nothing is laser cut. Nothing here has been built or load tested. Does the job of the laser-cut rail and its hooks. Any screw-on hook works, so pick the look you like. Drill four 9/32 in holes on the post lines, then a 5/8 in recess in front, 1/5 in deep, so the bolts reach the slot. The sums assume 10 lb a hook. Costs count the length of board used. You buy whole boards, so a single one costs a few dollars more. ",
+ "sizes": {
+  "32": {
+   "files": [
+    {
+     "path": "parts/hook-board/hook-board-board-32.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "pine-1x4",
+     "color": "#d9b583",
+     "length_in": 33
+    },
+    {
+     "path": "parts/hook-board/hook-board-hook-32.step",
+     "qty": 5,
+     "source": "ours",
+     "material": "bought",
+     "color": "#7d838a",
+     "at": [
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       6.75,
+       0,
+       0
+      ],
+      [
+       13.5,
+       0,
+       0
+      ],
+      [
+       20.25,
+       0,
+       0
+      ],
+      [
+       27.0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    33.0,
+    0.75,
+    3.5
+   ],
+   "front_from_wall_in": 2.45,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/4+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4",
+     "qty": 4
+    },
+    {
+     "id": "coat-hook",
+     "qty": 5,
+     "bought_as": "Coat and hat hook with its screws (Everbilt or like it)"
+    }
+   ],
+   "check": {
+    "pieces": 2,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "hooks": 5,
+    "load_lb": 50,
+    "back_on_edge": {
+     "load_lb": 50,
+     "stress_psi": 131,
+     "share_of_1000_psi": 0.13,
+     "sag_in": 0.007
+    },
+    "top_bolt_pull_lb": 41.7,
+    "bolts_reach_slot": true,
+    "ok": true
+   }
+  },
+  "37": {
+   "files": [
+    {
+     "path": "parts/hook-board/hook-board-board-37.step",
+     "qty": 1,
+     "source": "ours",
+     "material": "pine-1x4",
+     "color": "#d9b583",
+     "length_in": 38
+    },
+    {
+     "path": "parts/hook-board/hook-board-hook-37.step",
+     "qty": 6,
+     "source": "ours",
+     "material": "bought",
+     "color": "#7d838a",
+     "at": [
+      [
+       0.0,
+       0,
+       0
+      ],
+      [
+       6.4,
+       0,
+       0
+      ],
+      [
+       12.8,
+       0,
+       0
+      ],
+      [
+       19.2,
+       0,
+       0
+      ],
+      [
+       25.6,
+       0,
+       0
+      ],
+      [
+       32.0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "size_in": [
+    38.0,
+    0.75,
+    3.5
+   ],
+   "front_from_wall_in": 2.45,
+   "hardware": [
+    {
+     "id": "bolt-1/4-20x3/4+nut",
+     "qty": 4
+    },
+    {
+     "id": "washer-1/4",
+     "qty": 4
+    },
+    {
+     "id": "coat-hook",
+     "qty": 6,
+     "bought_as": "Coat and hat hook with its screws (Everbilt or like it)"
+    }
+   ],
+   "check": {
+    "pieces": 2,
+    "valid": true,
+    "one_solid_each": true,
+    "post_overlap_in3": 0.0,
+    "piece_overlap_in3": 0.0,
+    "hooks": 6,
+    "load_lb": 60,
+    "back_on_edge": {
+     "load_lb": 60,
+     "stress_psi": 181,
+     "share_of_1000_psi": 0.18,
+     "sag_in": 0.012
+    },
+    "top_bolt_pull_lb": 50.0,
+    "bolts_reach_slot": true,
+    "ok": true
+   }
+  }
+ },
+ "store": true
+}
