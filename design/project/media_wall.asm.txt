@@ -16,8 +16,8 @@ assembly "Shelves around the TV" {
   param last = 27 inch in 16..37 inch "Last bay"
   // why: the crossbar that carries the TV sits behind the top rail of its mount
   param tv_bar = 53 inch in 44..62 inch "TV crossbar height"
-  // why: two of these posts have a hole at the middle of the guitar rail, for the hex key
-  param guitar = 71 inch in 50..74 inch "Guitar rail"
+  // why: two of these posts have a hole at the middle of the rail right of the TV, for the hex key
+  param guitar = 71 inch in 50..74 inch "Rail right of the TV"
   let foot = 1.75 inch
   let front = off + 1 inch
   use post_1 = part("post.part", length: tall)
@@ -139,7 +139,8 @@ assembly "Shelves around the TV" {
   frame top_4_at = place(origin: [3 * bay + last, -off - 0.5 inch, 1 inch + high], z: [0, 0, 1])
   joint top_4_fix = fixed(top_4_at, top_4.seat, same_way: true)
   // why: a post on its own could fall sideways, so this rail is meant to hold the last one to its neighbor until shelves do that job
-  let tie_at = foot + high - 2.5 inch
+  // why: level with the rail of the bay beside it, so the drawing machine has one straight rail behind its top edge
+  let tie_at = guitar
   use tie_rail = part("bar.part", length: last - 1 inch)
   frame tie_rail_at = place(origin: [3 * bay + 0.5 inch, -off - 0.5 inch, tie_at], z: [1, 0, 0], x: [0, 1, 0])
   joint tie_rail_fix = fixed(tie_rail_at, tie_rail.foot, same_way: true)
@@ -230,18 +231,6 @@ assembly "Shelves around the TV" {
   use arm_1_2_tip = part("end_cap.part")
   frame arm_1_2_tip_at = place(origin: [2 * bay, -front - 12 inch, row_1 - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
   joint arm_1_2_tip_fix = fixed(arm_1_2_tip_at, arm_1_2_tip.seat, same_way: true)
-  use arm_1_3 = part("arm_bar.part", length: 12 inch)
-  frame arm_1_3_at = place(origin: [3 * bay, -front, row_1 - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
-  joint arm_1_3_fix = fixed(arm_1_3_at, arm_1_3.foot, same_way: true)
-  use arm_1_3_anchor = part("anchor.part")
-  frame arm_1_3_anchor_at = place(origin: [3 * bay, -front, row_1 - 0.5 inch], z: [0, -1, 0], x: [0, 0, 1])
-  joint arm_1_3_anchor_fix = fixed(arm_1_3_anchor_at, arm_1_3_anchor.seat, same_way: true)
-  use arm_1_3_under = part("corner_gusset.part")
-  frame arm_1_3_under_at = place(origin: [3 * bay, -front, row_1 - 1 inch], z: [0, 0, -1], x: [1, 0, 0])
-  joint arm_1_3_under_fix = fixed(arm_1_3_under_at, arm_1_3_under.seat, same_way: true)
-  use arm_1_3_tip = part("end_cap.part")
-  frame arm_1_3_tip_at = place(origin: [3 * bay, -front - 12 inch, row_1 - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
-  joint arm_1_3_tip_fix = fixed(arm_1_3_tip_at, arm_1_3_tip.seat, same_way: true)
   use arm_2_0 = part("arm_bar.part", length: 12 inch)
   frame arm_2_0_at = place(origin: [0 inch, -front, row_2 - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
   joint arm_2_0_fix = fixed(arm_2_0_at, arm_2_0.foot, same_way: true)
@@ -278,18 +267,6 @@ assembly "Shelves around the TV" {
   use arm_2_2_tip = part("end_cap.part")
   frame arm_2_2_tip_at = place(origin: [2 * bay, -front - 12 inch, row_2 - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
   joint arm_2_2_tip_fix = fixed(arm_2_2_tip_at, arm_2_2_tip.seat, same_way: true)
-  use arm_2_3 = part("arm_bar.part", length: 12 inch)
-  frame arm_2_3_at = place(origin: [3 * bay, -front, row_2 - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
-  joint arm_2_3_fix = fixed(arm_2_3_at, arm_2_3.foot, same_way: true)
-  use arm_2_3_anchor = part("anchor.part")
-  frame arm_2_3_anchor_at = place(origin: [3 * bay, -front, row_2 - 0.5 inch], z: [0, -1, 0], x: [0, 0, 1])
-  joint arm_2_3_anchor_fix = fixed(arm_2_3_anchor_at, arm_2_3_anchor.seat, same_way: true)
-  use arm_2_3_under = part("corner_gusset.part")
-  frame arm_2_3_under_at = place(origin: [3 * bay, -front, row_2 - 1 inch], z: [0, 0, -1], x: [1, 0, 0])
-  joint arm_2_3_under_fix = fixed(arm_2_3_under_at, arm_2_3_under.seat, same_way: true)
-  use arm_2_3_tip = part("end_cap.part")
-  frame arm_2_3_tip_at = place(origin: [3 * bay, -front - 12 inch, row_2 - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
-  joint arm_2_3_tip_fix = fixed(arm_2_3_tip_at, arm_2_3_tip.seat, same_way: true)
   use low_a = part("steel_shelf.part", width: bay - 1.19 inch)
   frame low_a_at = place(origin: [0.5 * bay, -front - 0.15 inch, row_1], z: [0, 0, 1])
   joint low_a_fix = fixed(low_a_at, low_a.seat, same_way: true)
@@ -302,12 +279,6 @@ assembly "Shelves around the TV" {
   use mid_b = part("steel_shelf.part", width: bay - 1.19 inch)
   frame mid_b_at = place(origin: [1.5 * bay, -front - 0.15 inch, row_2], z: [0, 0, 1])
   joint mid_b_fix = fixed(mid_b_at, mid_b.seat, same_way: true)
-  use low_c = part("steel_shelf.part", width: bay - 1.19 inch)
-  frame low_c_at = place(origin: [2.5 * bay, -front - 0.15 inch, row_1], z: [0, 0, 1])
-  joint low_c_fix = fixed(low_c_at, low_c.seat, same_way: true)
-  use mid_c = part("steel_shelf.part", width: bay - 1.19 inch)
-  frame mid_c_at = place(origin: [2.5 * bay, -front - 0.15 inch, row_2], z: [0, 0, 1])
-  joint mid_c_fix = fixed(mid_c_at, mid_c.seat, same_way: true)
   // Two bolts at each end of a steel shelf, through its bent-down edge into the slot in the side of the arm
   use low_a_left_back = part("bolt.part", long: 0.375 inch, washer: 0.0625 inch, grip: 0.218 inch)
   joint low_a_left_back_fix = fixed(low_a.left_back, low_a_left_back.seat, same_way: true)
@@ -325,14 +296,6 @@ assembly "Shelves around the TV" {
   joint low_b_right_back_fix = fixed(low_b.right_back, low_b_right_back.seat, same_way: true)
   use low_b_right_front = part("bolt.part", long: 0.375 inch, washer: 0.0625 inch, grip: 0.218 inch)
   joint low_b_right_front_fix = fixed(low_b.right_front, low_b_right_front.seat, same_way: true)
-  use low_c_left_back = part("bolt.part", long: 0.375 inch, washer: 0.0625 inch, grip: 0.218 inch)
-  joint low_c_left_back_fix = fixed(low_c.left_back, low_c_left_back.seat, same_way: true)
-  use low_c_left_front = part("bolt.part", long: 0.375 inch, washer: 0.0625 inch, grip: 0.218 inch)
-  joint low_c_left_front_fix = fixed(low_c.left_front, low_c_left_front.seat, same_way: true)
-  use low_c_right_back = part("bolt.part", long: 0.375 inch, washer: 0.0625 inch, grip: 0.218 inch)
-  joint low_c_right_back_fix = fixed(low_c.right_back, low_c_right_back.seat, same_way: true)
-  use low_c_right_front = part("bolt.part", long: 0.375 inch, washer: 0.0625 inch, grip: 0.218 inch)
-  joint low_c_right_front_fix = fixed(low_c.right_front, low_c_right_front.seat, same_way: true)
   use mid_a_left_back = part("bolt.part", long: 0.375 inch, washer: 0.0625 inch, grip: 0.218 inch)
   joint mid_a_left_back_fix = fixed(mid_a.left_back, mid_a_left_back.seat, same_way: true)
   use mid_a_left_front = part("bolt.part", long: 0.375 inch, washer: 0.0625 inch, grip: 0.218 inch)
@@ -349,14 +312,6 @@ assembly "Shelves around the TV" {
   joint mid_b_right_back_fix = fixed(mid_b.right_back, mid_b_right_back.seat, same_way: true)
   use mid_b_right_front = part("bolt.part", long: 0.375 inch, washer: 0.0625 inch, grip: 0.218 inch)
   joint mid_b_right_front_fix = fixed(mid_b.right_front, mid_b_right_front.seat, same_way: true)
-  use mid_c_left_back = part("bolt.part", long: 0.375 inch, washer: 0.0625 inch, grip: 0.218 inch)
-  joint mid_c_left_back_fix = fixed(mid_c.left_back, mid_c_left_back.seat, same_way: true)
-  use mid_c_left_front = part("bolt.part", long: 0.375 inch, washer: 0.0625 inch, grip: 0.218 inch)
-  joint mid_c_left_front_fix = fixed(mid_c.left_front, mid_c_left_front.seat, same_way: true)
-  use mid_c_right_back = part("bolt.part", long: 0.375 inch, washer: 0.0625 inch, grip: 0.218 inch)
-  joint mid_c_right_back_fix = fixed(mid_c.right_back, mid_c_right_back.seat, same_way: true)
-  use mid_c_right_front = part("bolt.part", long: 0.375 inch, washer: 0.0625 inch, grip: 0.218 inch)
-  joint mid_c_right_front_fix = fixed(mid_c.right_front, mid_c_right_front.seat, same_way: true)
   // why: the TV hangs on this bar, which is bolted across three posts with a corner bracket above and below at each
   // why: this bar is the same 77 in as the posts. It starts flush at the desk side, so the spare 2 in all stick out past the post on the right
   use crossbar = part("bar.part", length: 77 inch)

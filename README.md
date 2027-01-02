@@ -8,7 +8,7 @@ A free-standing shelving wall with a corner desk, built from 1 in T-slot aluminu
 
 ## Where it stands (January 2, 2027)
 
-There is one design, in [`design/`](design/). It costs about **$1,737**, before sales tax and most freight.
+There is one design, in [`design/`](design/). It costs about **$1,567**, before sales tax and most freight.
 
 **Bought on January 1, 2027, from TNUTZ:** all 64 bars with their threads and counterbores, 36 end fasteners, 12 hidden anchors, 23 gussets, 22 brackets, 210 economy 1/4-20 nuts, a pack of 25 M6 nuts, and 130 flanged 1/4-20 x 1/2 in bolts.
 
@@ -25,10 +25,10 @@ There is one design, in [`design/`](design/). It costs about **$1,737**, before 
 | Over the desk | 59 in and below | Filament rail with a pegboard under it | 1 |
 | Over the desk | 46 in | Display shelf, 15 degree lean | 2 |
 | Round the corner column | 29.5 to 77.5 in | White pegboards on their own three posts | 3 |
-| Around the TV | 8 and 24 in | Tri-Boro S1236 steel shelf, 36 x 12 in | 6 |
-| Right of the TV | 57 to 77 in | Guitar cradle, headphone perch, mini hoop, padded rest | 1 of each |
+| Below the TV | 8 and 24 in | Tri-Boro S1236 steel shelf, 36 x 12 in | 4 |
+| Right of the TV | 24 to 84 in | Wall drawing machine, a 48 x 60 in sheet, already owned | 1 |
 
-The desk has a main top, an elbow into the room, and a short return under the first window. All bars are 77, 65, 36, 26, 15, 12 or 6 in, cut square.
+The desk has a main top, an elbow into the room, and a short return under the first window. All bars are 77, 65, 36, 26, 15, 12 or 6 in, cut square. Two 12 in arms and two 6 in bars are cut shorter at home, for the drawing machine.
 
 ## Measured in the room
 
@@ -38,17 +38,18 @@ The desk has a main top, an elbow into the room, and a short return under the fi
 | Column to hallway | 206.75 in |
 | Wood studs | about 16 in apart, the first about 5.75 in from the column, give or take 1 in |
 | First window | 31 1/8 in wide, starting 4 in from the corner |
-| Fire alarm | 79.5 in up, about 150 in from the column, 5 in wide |
+| Fire alarm | 79.5 in up, its right edge 51 in from the hallway, 5 in wide |
 | Baseboard | 0.7 in thick, so the posts stand 1 in off the wall |
 | TV | Hisense 55A65H, listed at about 25 lb |
 
-**Still to measure:** how far the column comes out (drawn 18.5 in, and it must be 18.75 or less), the height of the baseboard (under 7.5 in), the true width of one steel shelf (36 in or less), a pot against the 5.5 in hole, and what goes on the display shelves and the padded rest.
+**Still to measure:** how far the column comes out (drawn 18.5 in, and it must be 18.75 or less), the height of the baseboard (under 7.5 in), the true width of one steel shelf (36 in or less), a pot against the 5.5 in hole, what goes on the display shelves, and the weight of the drawing machine (about 62 lb is a guess).
 
 ## Decisions so far
 
 - The wall stands on the floor. Six small screws into studs, through sliding braces, are the only wall fixings.
-- Metal only, apart from the plywood desk tops and the bought pegboard and hoop board.
+- Metal only, apart from the plywood desk tops and the bought pegboard, and the drawing machine's own sheet.
 - Shelves are a mix of types, and can be swapped.
+- The drawing machine takes the place of the two shelves right of the TV. The guitar hanger, headphone perch, hoop and padded rest are out for now, and still in git at commit `8309ffb`.
 - No acrylic over the desk. Its frame stays open until a panel is chosen.
 
 ## Before you build it
@@ -59,8 +60,7 @@ The desk has a main top, an elbow into the room, and a short return under the fi
 - **Bolt length matters.** A bolt that hits the bottom of the slot feels tight while the plate is loose. Add a washer if a plate moves.
 - **Water and plugs.** Use pots with no drain holes, and lift them down to water.
 - **A post can fall sideways** until shelves or a rail join it to the next one.
-- **The padded rest** is an open stand, not a safe, and a child can climb the low shelves to reach it. Where children live or visit, use a locked cabinet.
-- **The hoop** is for a foam ball. Nobody should hang on it.
+- **The drawing machine** is meant to stand on two short arms, held back by three stubs. Nothing may cover the fire alarm beside it: ask the building before hanging it. Its weights drop 18 in below it, so nothing goes underneath.
 
 ## Folders
 

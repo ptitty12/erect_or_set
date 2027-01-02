@@ -1,7 +1,7 @@
 """Carries order-list.csv everywhere else it shows: the 3D project's "What's bought" tab and part names, and the website's room page.
 
 To mark something bought, change its Status in order-list.csv and run:  python -I design/update.py
-Status is one of: To buy, Wait, Bought, Arrived, Print.
+Status is one of: To buy, Wait, Bought, Arrived, Print, Yours.
 
 After a change to the 3D project, export its mesh first (the 3D Builds command: model.export with a .json file) and run:
   python -I design/update.py EXPORT.json
@@ -28,7 +28,7 @@ if len(sys.argv) > 1:   # body name: [part file, longest side in inches, grams]
 model = json.load(open(MODEL, encoding='utf8')); rows = list(csv.DictReader(read(H, 'order-list.csv').splitlines()))
 
 # which bodies each row covers, checked against its count
-SHOW = {'Arrived': '#0b5d2e', 'Bought': '#2e9e4f', 'To buy': '#ff8a00', 'Wait': '#d62839', 'Print': '#1e88e5'}
+SHOW = {'Arrived': '#0b5d2e', 'Bought': '#2e9e4f', 'To buy': '#ff8a00', 'Wait': '#d62839', 'Print': '#1e88e5', 'Yours': '#8a6d3b'}
 left, status = dict(model), {}
 for r in rows:
     assert r['Status'] in SHOW, r; got = []
@@ -37,15 +37,16 @@ for r in rows:
         hit = [n for n, (g, L, _) in left.items() if g == f and (not size or abs(L - float(size)) < .02)][:int(most) if most else None]; assert hit, (r['Item'], t)
         for n in hit: del left[n]; status[n] = r['Status']
         got += hit
+    # the two 6 in bars are cut into three stubs, so that row's count differs
     each = {'M6 econ': 1, '1/4-20 x': 0}.get(r['Item'][:8], 1)
-    if got and r['Need'] and each and not r['Item'].startswith(('1/4-20', 'Bracket CB', 'Steel angle', 'Sanded', 'M6')): assert len(got) == int(r['Need']), (r['Item'], r['Length (in)'], len(got), r['Need'])
+    if got and r['Need'] and each and not r['Item'].startswith(('1/4-20', 'Bracket CB', 'Steel angle', 'Sanded', 'M6', 'Wall drawing')) and r['Length (in)'] != '6': assert len(got) == int(r['Need']), (r['Item'], r['Length (in)'], len(got), r['Need'])
 assert not left, sorted({v[0] for v in left.values()})
 
-count = collections.Counter(r['Status'] for r in rows); bars = sum(int(r['Need']) for r in rows if r['Group'] == 'Bars')
+count = collections.Counter(r['Status'] for r in rows); bars = sum(int(r['Order']) for r in rows if r['Group'] == 'Bars')
 SAY = {'Arrived': 'Here, ready to build with.', 'Bought': 'Ordered and paid for, on the way. The 64 bars cannot be changed or returned, so every bar length, thread and counterbore is fixed now.',
-       'To buy': 'Nothing holds these up. Shops and counts are on the order list.', 'Wait': 'Each waits for a measurement or a choice. The reason is on the order list.', 'Print': 'Printed at home.'}
+       'To buy': 'Nothing holds these up. Shops and counts are on the order list.', 'Wait': 'Each waits for a measurement or a choice. The reason is on the order list.', 'Print': 'Printed at home.', 'Yours': 'The drawing machine, which you have already. Drawn from your sizes, with a guess at its motors, belts and weights.'}
 tab = {'title': "What's bought", 'about': 'Which parts are bought, still to buy, or waiting', 'show': 'model', 'format': '4.162',
-       'headline': f"{count['Bought'] + count['Arrived']} of {sum(v for k, v in count.items() if k != 'Print')} lines bought", 'note': 'Click a row to see those parts. Nuts, washers and screws that are not drawn are on the order list only.', 'look': 'home', 'faint': 'rest',
+       'headline': f"{count['Bought'] + count['Arrived']} of {sum(v for k, v in count.items() if k not in ('Print', 'Yours'))} lines bought", 'note': 'Click a row to see those parts. Nuts, washers and screws that are not drawn are on the order list only.', 'look': 'home', 'faint': 'rest',
        'rows': [{'name': {'Print': 'Print at home'}.get(s, s), 'value': '{parts.count} parts', 'parts': [n for n in model if status[n] == s], 'color': c, 'note': SAY[s]} for s, c in SHOW.items() if s in status.values()]}
 write(json.dumps(tab, indent=1, ensure_ascii=False), P, 'bought.tab.txt')
 
@@ -57,8 +58,6 @@ for f in sorted({v[0] for v in model.values()}):
 
 # the website's room page
 cost = json.loads(read(P, 'costs.tab.txt')); v = {'jut': 1.0}; grams = {f: g for f, _, g in model.values()}; todo = dict(cost['let'])
-# grams of filament in each hung piece, as the 3D Builds kernel weighs them with their walls and infill
-grams |= dict(cradle_hand_top=84.5, cradle_hand_palm=61.1, perch_head=141, perch_face=35.9, perch_glasses=2.91, perch_bow_tie=15.7, perch_knot=2.75, hoop_mount=74.5, hoop_rim=138, rest_ledge=99, rest_hook=134, rest_ledge_pad=55, rest_hook_pad=17.5)
 while todo:
     for k, e in list(todo.items()):
         e = re.sub(r'(\w+)\.mass', lambda m: repr(grams[m[1]] / 1000), e).replace(' kg', ''); assert re.fullmatch(r'[\w\s.+*/()]+', e), e

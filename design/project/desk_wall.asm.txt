@@ -224,7 +224,7 @@ assembly "Shelves over the desk" {
   use mid_3_nose = part("arm_nose.part")
   frame mid_3_nose_at = place(origin: [2 * bay, -front - 12 inch, row_2 - 0.5 inch], z: [0, -1, 0], x: [1, 0, 0])
   joint mid_3_nose_fix = fixed(mid_3_nose_at, mid_3_nose.seat, same_way: true)
-  // why: two rails lie across the first two arms, one at the back and one flush with the tips. They run past the arms, so they can be the same 36 in bar as the guitar rail, and a bracket at each crossing holds them. Nothing here needs a hidden fastener
+  // why: two rails lie across the first two arms, one at the back and one flush with the tips. They run past the arms, so they can be the same 36 in bar as the rail right of the TV, and a bracket at each crossing holds them. Nothing here needs a hidden fastener
   // why: they sit 1 in toward the right, clear of the corner column
   let across = -1 inch
   let on_top = row_2 + 0.5 inch

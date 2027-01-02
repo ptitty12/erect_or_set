@@ -3,7 +3,7 @@
  "about": "Which parts come from a maker's drawing",
  "show": "model",
  "format": "4.162",
- "headline": "6 kinds are NOT confirmed",
+ "headline": "5 kinds are NOT confirmed",
  "note": "Click a row to see the part and what to check. Green: from the maker's own page or drawing, or one the seller calls 100% equivalent. Yellow: common trade sizes, so check yours in hand. Red: not confirmed, settle it before you buy or build. Gray: our own parts.",
  "look": "home",
  "faint": "rest",
@@ -51,9 +51,6 @@
     "desk.return_back_leg",
     "desk.return_front_leg",
     "extras.rail_bar",
-    "extras.guitar_bar",
-    "extras.hoop_bar",
-    "extras.ledge_arm",
     "column_boards.floor_side",
     "column_boards.floor_left",
     "column_boards.back_post",
@@ -64,7 +61,10 @@
     "column_boards.left_high",
     "column_boards.side_low",
     "column_boards.side_mid",
-    "column_boards.side_high"
+    "column_boards.side_high",
+    "extras.stub_a",
+    "extras.stub_b",
+    "extras.stub_c"
    ],
    "color": "#0b7d3e",
    "note": "Slots are from 80/20's drawing of its 1010-S bar. TNUTZ says EX-1010 fits everything made for 1010-S. Lengths, holes and threads are this design's own. Check: slide a nut into the first bar."
@@ -79,11 +79,11 @@
     "media.arm_1_0",
     "media.arm_1_1",
     "media.arm_1_2",
-    "media.arm_1_3",
     "media.arm_2_0",
     "media.arm_2_1",
     "media.arm_2_2",
-    "media.arm_2_3"
+    "extras.ledge_a",
+    "extras.ledge_b"
    ],
    "color": "#0b7d3e",
    "note": "Bought with the bars: 9/16 in (0.563) counterbore, 0.425 in deep, center 0.406 in from one end. TNUTZ gives these numbers for its AF-010, the same as 80/20. The pocket weakens the low arms: keep each shelf to 110 lb, not 130."
@@ -98,11 +98,11 @@
     "media.arm_1_0_anchor",
     "media.arm_1_1_anchor",
     "media.arm_1_2_anchor",
-    "media.arm_1_3_anchor",
     "media.arm_2_0_anchor",
     "media.arm_2_1_anchor",
     "media.arm_2_2_anchor",
-    "media.arm_2_3_anchor"
+    "extras.ledge_a_anchor",
+    "extras.ledge_b_anchor"
    ],
    "color": "#0b7d3e",
    "note": "TNUTZ says its AF-010, $1.95, is 100% equivalent to 80/20 3395, which is what is drawn. The 10-32 x 3/4 in screw and slot nut are included."
@@ -161,22 +161,23 @@
     "media.cross_under_2",
     "media.tv_spacer_under",
     "desk.arm_3_tip",
-    "extras.guitar_bar_left",
-    "extras.guitar_bar_right",
-    "extras.ledge_under",
-    "extras.ledge_over",
     "column_boards.side_low_a",
     "column_boards.side_low_b",
-    "column_boards.side_mid_a",
-    "column_boards.side_mid_b",
     "column_boards.side_high_a",
     "column_boards.side_high_b",
     "column_boards.tie_desk_back",
     "column_boards.tie_desk_front",
-    "column_boards.tie_arm"
+    "column_boards.tie_arm",
+    "extras.stub_a_post",
+    "extras.stub_b_post",
+    "extras.stub_a_hold",
+    "extras.stub_b_hold",
+    "extras.stub_c_hold",
+    "extras.ledge_a_hold",
+    "extras.ledge_b_hold"
    ],
    "color": "#0b7d3e",
-   "note": "TNUTZ gives CB-010-B, $2.30, as 0.875 x 1 x 1 in, 0.188 thick, 0.281 holes, equal to 80/20 4119. The place of the holes, 1/2 in from the corner, is from 80/20's drawing."
+   "note": "TNUTZ gives CB-010-B, $2.30, as 0.875 x 1 x 1 in, 0.188 thick, 0.281 holes, equal to 80/20 4119. The place of the holes, 1/2 in from the corner, is from 80/20's drawing. No load rating is given by either maker."
   },
   {
    "name": "TNUTZ gusset",
@@ -191,11 +192,9 @@
     "media.arm_1_0_under",
     "media.arm_1_1_under",
     "media.arm_1_2_under",
-    "media.arm_1_3_under",
     "media.arm_2_0_under",
     "media.arm_2_1_under",
     "media.arm_2_2_under",
-    "media.arm_2_3_under",
     "desk.return_wall_far",
     "desk.return_knee_near",
     "desk.return_knee_far",
@@ -203,7 +202,10 @@
     "column_boards.left_gusset",
     "over_desk.mid_1_under",
     "over_desk.mid_2_under",
-    "over_desk.mid_3_under"
+    "over_desk.mid_3_under",
+    "extras.ledge_a_under",
+    "extras.ledge_b_under",
+    "extras.stub_c_rail"
    ],
    "color": "#0b7d3e",
    "note": "TNUTZ gives the black CB-010-A as 0.875 x 1 x 1 in, 0.188 thick, 0.281 holes, equal to 80/20 4132. The design uses the plain one, seen only by name and price, $3.15. Hole places are from the equal part's drawing. Check a 5/32 key reaches both bolts."
@@ -248,10 +250,6 @@
     "media.low_b_left_front",
     "media.low_b_right_back",
     "media.low_b_right_front",
-    "media.low_c_left_back",
-    "media.low_c_left_front",
-    "media.low_c_right_back",
-    "media.low_c_right_front",
     "media.mid_a_left_back",
     "media.mid_a_left_front",
     "media.mid_a_right_back",
@@ -260,10 +258,6 @@
     "media.mid_b_left_front",
     "media.mid_b_right_back",
     "media.mid_b_right_front",
-    "media.mid_c_left_back",
-    "media.mid_c_left_front",
-    "media.mid_c_right_back",
-    "media.mid_c_right_front",
     "desk.tie_1_bolt",
     "desk.tie_2_bolt",
     "desk.tie_3_bolt",
@@ -276,11 +270,6 @@
     "desk.tie_10_bolt",
     "desk.tie_11_bolt",
     "desk.tie_12_bolt",
-    "extras.cradle_bolt_low",
-    "extras.cradle_bolt_high",
-    "extras.rest_ledge_bolts",
-    "extras.rest_hook_bolt_high",
-    "extras.rest_hook_bolt_low",
     "column_boards.foot_1_nut",
     "column_boards.foot_2_nut",
     "column_boards.foot_3_nut",
@@ -393,8 +382,8 @@
     "media.low_left_over",
     "media.low_right_under",
     "media.low_right_over",
-    "extras.hoop_bar_left",
-    "extras.hoop_bar_right"
+    "column_boards.side_mid_a",
+    "column_boards.side_mid_b"
    ],
    "color": "#c62828",
    "note": "Amazon B0DB2RCV1M, brand BLCCLOY. Its page says 20 aluminum 10 series brackets with M6 screws and slide nuts. No size or load rating seen. Drawn as an 80/20 4119. Check: nuts slide in, bolts pull tight, holes about 1/2 in from the corner."
@@ -406,12 +395,10 @@
     "media.low_a",
     "media.mid_a",
     "media.low_b",
-    "media.mid_b",
-    "media.low_c",
-    "media.mid_c"
+    "media.mid_b"
    ],
    "color": "#c62828",
-   "note": "Tri-Boro lists 36 x 12 in, 20 gauge, 300 lb. It gives no true width, edge height or holes. Drawn 35.81 in wide. Buy one and measure it before the other five."
+   "note": "Tri-Boro lists 36 x 12 in, 20 gauge, 300 lb. It gives no true width, edge height or holes. Drawn 35.81 in wide. Buy one and measure it before the other three."
   },
   {
    "name": "Wall braces",
@@ -435,15 +422,6 @@
    ],
    "color": "#c62828",
    "note": "Mounting Dream MD2361-K fits the TV's 200 x 300 mm holes and is listed at 100 lb, for a 25 lb TV. A store lists its plate at 17.44 x 9.49 in, for bolts 12 or 16 in apart. Not seen: a drawing of its slots. Hold the plate up to the two bars first."
-  },
-  {
-   "name": "Steel eye",
-   "value": "NOT CONFIRMED",
-   "parts": [
-    "extras.lock_eye"
-   ],
-   "color": "#c62828",
-   "note": "Not chosen yet. Schaefer 78-01 is close, 3 x 1 in with a 1/4 in loop, but costs $47.99, not the $4 guess, and its hole spacing was not found."
   },
   {
    "name": "Column size",
@@ -521,11 +499,9 @@
     "media.arm_1_0_tip",
     "media.arm_1_1_tip",
     "media.arm_1_2_tip",
-    "media.arm_1_3_tip",
     "media.arm_2_0_tip",
     "media.arm_2_1_tip",
     "media.arm_2_2_tip",
-    "media.arm_2_3_tip",
     "media.crossbar_right_cap",
     "desk.end_rail_left_cap",
     "desk.end_rail_right_cap",
@@ -543,34 +519,27 @@
     "desk.tie_10",
     "desk.tie_11",
     "desk.tie_12",
-    "extras.guitar_bar_cap",
-    "extras.cradle_bracket",
-    "extras.cradle_fork",
-    "extras.cradle_hand_top",
-    "extras.cradle_hand_palm",
-    "extras.perch_head",
-    "extras.perch_face",
-    "extras.perch_glasses",
-    "extras.perch_bow_tie",
-    "extras.perch_knot",
-    "extras.hoop_bar_cap",
-    "extras.hoop_board",
-    "extras.hoop_mount",
-    "extras.hoop_rim",
-    "extras.ledge_tip",
-    "extras.rest_ledge",
-    "extras.rest_ledge_pad",
-    "extras.rest_hook",
-    "extras.rest_hook_pad",
     "column_boards.back_post_cap",
     "column_boards.corner_post_cap",
     "column_boards.left_post_cap",
     "column_boards.floor_side_tip",
     "column_boards.floor_left_tip",
-    "column_boards.bumper"
+    "column_boards.bumper",
+    "extras.ledge_a_tip",
+    "extras.ledge_b_tip"
    ],
    "color": "#5b6b7a",
-   "note": "The files are the definition. Still guesses: pot hole 5 1/2 in, display shelf sizes, and the sizes of the padded rest. Measure what each will hold before you make it."
+   "note": "The files are the definition. Still guesses: pot hole 5 1/2 in, and display shelf sizes. Measure what each will hold before you make it."
+  },
+  {
+   "name": "Drawing machine",
+   "value": "MEASURE IT",
+   "parts": [
+    "extras.machine",
+    "extras.workings"
+   ],
+   "color": "#e0a100",
+   "note": "Yours already. By your numbers: one 3/4 in sheet, 48 x 60 in, 3 to 4 in deep with its motors, weights to 18 in below. Guessed: about 62 lb in all, and where the motors, belts and weights sit. Weigh it, and check that the weights hang in front of the sheet."
   }
  ]
 }

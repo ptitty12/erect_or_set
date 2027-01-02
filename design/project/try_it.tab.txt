@@ -1,6 +1,6 @@
 {
  "title": "Try it",
- "about": "Your measured room, with the desk return and the hung pieces in it",
+ "about": "Your measured room, with the desk return and the drawing machine in it",
  "show": "world",
  "format": "4.163",
  "physics": 8,
@@ -84,10 +84,7 @@
      ]
     }
    ]
-  },
-  "hollow": [
-   "extras.hoop_rim"
-  ]
+  }
  },
  "sounds": {
   "flaps": [
@@ -1477,7 +1474,7 @@
      ],
      "round": "0.4 in",
      "at": [
-      "169.5 in",
+      "170.4 in",
       "-0.9 in",
       "79.5 in"
      ],
@@ -1494,7 +1491,7 @@
       0
      ],
      "at": [
-      "169.5 in",
+      "170.4 in",
       "-1.95 in",
       "80.1 in"
      ],
@@ -1507,7 +1504,7 @@
       "1 in"
      ],
      "at": [
-      "169.5 in",
+      "170.4 in",
       "-1.95 in",
       "77.5 in"
      ],
@@ -4010,13 +4007,6 @@
       "-8.15 in",
       "8.03 in"
      ]
-    },
-    {
-     "at": [
-      "163 in",
-      "-8.15 in",
-      "24.03 in"
-     ]
     }
    ]
   },
@@ -4543,20 +4533,6 @@
     }
    ]
   },
-  "photo": {
-   "fixed": true,
-   "model": "photo_frame",
-   "size": 0.9,
-   "copies": [
-    {
-     "at": [
-      "171 in",
-      "-8.15 in",
-      "24.03 in"
-     ]
-    }
-   ]
-  },
   "console": {
    "fixed": true,
    "shapes": [
@@ -4646,20 +4622,6 @@
       "-8.45 in",
       "8.03 in"
      ]
-    },
-    {
-     "at": [
-      "164.5 in",
-      "-8.45 in",
-      "8.03 in"
-     ]
-    },
-    {
-     "at": [
-      "178.4 in",
-      "-8.45 in",
-      "8.03 in"
-     ]
     }
    ],
    "color": "#e4dfd2"
@@ -4720,92 +4682,6 @@
     "146.5 in",
     "-8.35 in",
     "24.02 in"
-   ]
-  },
-  "turntable": {
-   "fixed": true,
-   "shapes": [
-    {
-     "box": [
-      "17 in",
-      "11.6 in",
-      "3 in"
-     ],
-     "round": "0.3 in",
-     "at": [
-      0,
-      0,
-      "2 in"
-     ],
-     "color": "#7d5a43"
-    },
-    {
-     "cylinder": [
-      "11.2 in",
-      "0.5 in"
-     ],
-     "at": [
-      "-1.8 in",
-      0,
-      "3.8 in"
-     ],
-     "color": "#141516",
-     "finish": "gloss"
-    },
-    {
-     "cylinder": [
-      "3.8 in",
-      "0.04 in"
-     ],
-     "at": [
-      "-1.8 in",
-      0,
-      "4.08 in"
-     ],
-     "color": "#d9532c"
-    },
-    {
-     "tube": [
-      [
-       "6.8 in",
-       "4.4 in",
-       "4.6 in"
-      ],
-      [
-       "6.6 in",
-       "-0.6 in",
-       "4.5 in"
-      ],
-      [
-       "3.2 in",
-       "-3.6 in",
-       "4.3 in"
-      ]
-     ],
-     "d": "0.3 in",
-     "color": "#d5d8da",
-     "finish": "metal"
-    }
-   ],
-   "material": "mdf",
-   "at": [
-    "185.5 in",
-    "-8.35 in",
-    "24.02 in"
-   ]
-  },
-  "speaker": {
-   "fixed": true,
-   "model": "speaker",
-   "size": 1.35,
-   "copies": [
-    {
-     "at": [
-      "190.3 in",
-      "-8.55 in",
-      "8.03 in"
-     ]
-    }
    ]
   },
   "face_out": {
@@ -6279,485 +6155,6 @@
     "70 deg"
    ]
   },
-  "guitar": {
-   "fixed": true,
-   "at": [
-    "(extras.cradle_fork.xmin + extras.cradle_fork.xmax) / 2",
-    "extras.cradle_fork.ymin + 1.35 in",
-    "extras.cradle_fork.zmin - 29.6 in"
-   ],
-   "shapes": [
-    {
-     "prism": [
-      [
-       "5.2 in",
-       "0 in"
-      ],
-      [
-       "6.6 in",
-       "1.2 in"
-      ],
-      [
-       "7.2 in",
-       "3.2 in"
-      ],
-      [
-       "6.9 in",
-       "5.6 in"
-      ],
-      [
-       "5.6 in",
-       "8 in"
-      ],
-      [
-       "4.9 in",
-       "9.6 in"
-      ],
-      [
-       "5 in",
-       "11.4 in"
-      ],
-      [
-       "5.5 in",
-       "13.4 in"
-      ],
-      [
-       "5.3 in",
-       "15.2 in"
-      ],
-      [
-       "4 in",
-       "16.6 in"
-      ],
-      [
-       "2 in",
-       "17.2 in"
-      ],
-      [
-       "-2 in",
-       "17.2 in"
-      ],
-      [
-       "-4 in",
-       "16.6 in"
-      ],
-      [
-       "-5.3 in",
-       "15.2 in"
-      ],
-      [
-       "-5.5 in",
-       "13.4 in"
-      ],
-      [
-       "-5 in",
-       "11.4 in"
-      ],
-      [
-       "-4.9 in",
-       "9.6 in"
-      ],
-      [
-       "-5.6 in",
-       "8 in"
-      ],
-      [
-       "-6.9 in",
-       "5.6 in"
-      ],
-      [
-       "-7.2 in",
-       "3.2 in"
-      ],
-      [
-       "-6.6 in",
-       "1.2 in"
-      ],
-      [
-       "-5.2 in",
-       "0 in"
-      ]
-     ],
-     "width": "4 in",
-     "color": "#c98f4e",
-     "finish": "gloss"
-    },
-    {
-     "cylinder": [
-      "3.7 in",
-      "0.06 in"
-     ],
-     "turn": [
-      "90 deg",
-      0,
-      0
-     ],
-     "at": [
-      0,
-      "-2.02 in",
-      "11 in"
-     ],
-     "color": "#2a1d14",
-     "ghost": true
-    },
-    {
-     "box": [
-      "5.4 in",
-      "0.35 in",
-      "1 in"
-     ],
-     "at": [
-      0,
-      "-2.15 in",
-      "5 in"
-     ],
-     "color": "#3a261a",
-     "ghost": true
-    },
-    {
-     "box": [
-      "1.8 in",
-      "0.9 in",
-      "15 in"
-     ],
-     "at": [
-      0,
-      "-1.75 in",
-      "23.2 in"
-     ],
-     "color": "#4a3122"
-    },
-    {
-     "box": [
-      "2.7 in",
-      "0.6 in",
-      "5.6 in"
-     ],
-     "round": "0.15 in",
-     "at": [
-      0,
-      "-1.6 in",
-      "33.9 in"
-     ],
-     "color": "#3a261a"
-    },
-    {
-     "box": [
-      "0.03 in",
-      "0.03 in",
-      "26 in"
-     ],
-     "at": [
-      "-0.75 in",
-      "-2.35 in",
-      "18 in"
-     ],
-     "color": "#d9d5c8",
-     "ghost": true
-    },
-    {
-     "box": [
-      "0.03 in",
-      "0.03 in",
-      "26 in"
-     ],
-     "at": [
-      "-0.45 in",
-      "-2.35 in",
-      "18 in"
-     ],
-     "color": "#d9d5c8",
-     "ghost": true
-    },
-    {
-     "box": [
-      "0.03 in",
-      "0.03 in",
-      "26 in"
-     ],
-     "at": [
-      "-0.15 in",
-      "-2.35 in",
-      "18 in"
-     ],
-     "color": "#d9d5c8",
-     "ghost": true
-    },
-    {
-     "box": [
-      "0.03 in",
-      "0.03 in",
-      "26 in"
-     ],
-     "at": [
-      "0.15 in",
-      "-2.35 in",
-      "18 in"
-     ],
-     "color": "#d9d5c8",
-     "ghost": true
-    },
-    {
-     "box": [
-      "0.03 in",
-      "0.03 in",
-      "26 in"
-     ],
-     "at": [
-      "0.45 in",
-      "-2.35 in",
-      "18 in"
-     ],
-     "color": "#d9d5c8",
-     "ghost": true
-    },
-    {
-     "box": [
-      "0.03 in",
-      "0.03 in",
-      "26 in"
-     ],
-     "at": [
-      "0.75 in",
-      "-2.35 in",
-      "18 in"
-     ],
-     "color": "#d9d5c8",
-     "ghost": true
-    },
-    {
-     "cylinder": [
-      "0.5 in",
-      "0.9 in"
-     ],
-     "turn": [
-      0,
-      "90 deg",
-      0
-     ],
-     "at": [
-      "-1.7 in",
-      "-1.6 in",
-      "32.6 in"
-     ],
-     "color": "#c9ccd0",
-     "finish": "metal",
-     "ghost": true
-    },
-    {
-     "cylinder": [
-      "0.5 in",
-      "0.9 in"
-     ],
-     "turn": [
-      0,
-      "90 deg",
-      0
-     ],
-     "at": [
-      "-1.7 in",
-      "-1.6 in",
-      "34 in"
-     ],
-     "color": "#c9ccd0",
-     "finish": "metal",
-     "ghost": true
-    },
-    {
-     "cylinder": [
-      "0.5 in",
-      "0.9 in"
-     ],
-     "turn": [
-      0,
-      "90 deg",
-      0
-     ],
-     "at": [
-      "-1.7 in",
-      "-1.6 in",
-      "35.4 in"
-     ],
-     "color": "#c9ccd0",
-     "finish": "metal",
-     "ghost": true
-    },
-    {
-     "cylinder": [
-      "0.5 in",
-      "0.9 in"
-     ],
-     "turn": [
-      0,
-      "90 deg",
-      0
-     ],
-     "at": [
-      "1.7 in",
-      "-1.6 in",
-      "32.6 in"
-     ],
-     "color": "#c9ccd0",
-     "finish": "metal",
-     "ghost": true
-    },
-    {
-     "cylinder": [
-      "0.5 in",
-      "0.9 in"
-     ],
-     "turn": [
-      0,
-      "90 deg",
-      0
-     ],
-     "at": [
-      "1.7 in",
-      "-1.6 in",
-      "34 in"
-     ],
-     "color": "#c9ccd0",
-     "finish": "metal",
-     "ghost": true
-    },
-    {
-     "cylinder": [
-      "0.5 in",
-      "0.9 in"
-     ],
-     "turn": [
-      0,
-      "90 deg",
-      0
-     ],
-     "at": [
-      "1.7 in",
-      "-1.6 in",
-      "35.4 in"
-     ],
-     "color": "#c9ccd0",
-     "finish": "metal",
-     "ghost": true
-    }
-   ],
-   "material": "spruce"
-  },
-  "cans": {
-   "fixed": true,
-   "at": [
-    "extras.perch_head.xmin / 2 + extras.perch_head.xmax / 2",
-    "(extras.perch_head.ymin + extras.perch_head.ymax) / 2 - 0.1 in",
-    "extras.perch_head.zmax"
-   ],
-   "shapes": [
-    {
-     "tube": [
-      [
-       "-3.05 in",
-       0,
-       "-3 in"
-      ],
-      [
-       "-2.95 in",
-       0,
-       "-0.9 in"
-      ],
-      [
-       "-1.8 in",
-       0,
-       "0.35 in"
-      ],
-      [
-       0,
-       0,
-       "0.62 in"
-      ],
-      [
-       "1.8 in",
-       0,
-       "0.35 in"
-      ],
-      [
-       "2.95 in",
-       0,
-       "-0.9 in"
-      ],
-      [
-       "3.05 in",
-       0,
-       "-3 in"
-      ]
-     ],
-     "d": "0.5 in",
-     "color": "#24262a"
-    },
-    {
-     "cylinder": [
-      "3 in",
-      "1 in"
-     ],
-     "turn": [
-      0,
-      "90 deg",
-      0
-     ],
-     "at": [
-      "-3.05 in",
-      0,
-      "-3.6 in"
-     ],
-     "color": "#2f3237"
-    },
-    {
-     "cylinder": [
-      "3 in",
-      "1 in"
-     ],
-     "turn": [
-      0,
-      "90 deg",
-      0
-     ],
-     "at": [
-      "3.05 in",
-      0,
-      "-3.6 in"
-     ],
-     "color": "#2f3237"
-    }
-   ],
-   "material": "plastic"
-  },
-  "ball": {
-   "shapes": [
-    {
-     "ball": "4 in",
-     "color": "#e07b39"
-    }
-   ],
-   "material": "foam",
-   "mass": "30 g",
-   "at": [
-    "(extras.hoop_rim.xmin + extras.hoop_rim.xmax) / 2",
-    "extras.hoop_rim.ymin + 4.3 in",
-    "extras.hoop_rim.zmax + 3.2 in"
-   ]
-  },
-  "ball_basket": {
-   "fixed": true,
-   "model": "basket",
-   "size": [
-    "16 in",
-    "15 in",
-    "13 in"
-   ],
-   "at": [
-    "(extras.hoop_rim.xmin + extras.hoop_rim.xmax) / 2",
-    "-9 in",
-    0
-   ],
-   "color": "#e4dfd2"
-  },
   "column_tools": {
    "fixed": true,
    "shapes": [
@@ -8192,8 +7589,6 @@
     "desk.turn <= 45 in",
     "desk.side <= 4 in",
     "extras.rail = 71 in",
-    "extras.perch = 58 in",
-    "extras.tie = 76.25 in",
     "main.column_deep = 18.5 in",
     "main.off = 1 in"
    ],
@@ -8224,16 +7619,7 @@
      "opacity": 1,
      "button": "Switch the TV on"
     }
-   ],
-   "props": {
-    "ball": {
-     "at": [
-      "(extras.hoop_rim.xmin + extras.hoop_rim.xmax) / 2",
-      "-9 in",
-      "4 in"
-     ]
-    }
-   }
+   ]
   },
   {
    "title": "Desk and return",
@@ -8260,8 +7646,6 @@
     "desk.turn <= 45 in",
     "desk.side <= 4 in",
     "extras.rail = 71 in",
-    "extras.perch = 58 in",
-    "extras.tie = 76.25 in",
     "main.column_deep = 18.5 in",
     "main.off = 1 in"
    ],
@@ -8296,14 +7680,7 @@
     },
     "sofa_1": null,
     "pillow": null,
-    "coffee_table": null,
-    "ball": {
-     "at": [
-      "(extras.hoop_rim.xmin + extras.hoop_rim.xmax) / 2",
-      "-9 in",
-      "4 in"
-     ]
-    }
+    "coffee_table": null
    },
    "steps": [
     {
@@ -8512,8 +7889,6 @@
     "desk.turn <= 45 in",
     "desk.side <= 4 in",
     "extras.rail = 71 in",
-    "extras.perch = 58 in",
-    "extras.tie = 76.25 in",
     "main.column_deep = 18.5 in",
     "main.off = 1 in"
    ],
@@ -8548,19 +7923,12 @@
     },
     "sofa_1": null,
     "pillow": null,
-    "coffee_table": null,
-    "ball": {
-     "at": [
-      "(extras.hoop_rim.xmin + extras.hoop_rim.xmax) / 2",
-      "-9 in",
-      "4 in"
-     ]
-    }
+    "coffee_table": null
    },
    "steps": []
   },
   {
-   "title": "Hung pieces",
+   "title": "Drawing machine",
    "duration": "5 s",
    "expect": [
     "typewriter on desk.main_top",
@@ -8584,22 +7952,20 @@
     "desk.turn <= 45 in",
     "desk.side <= 4 in",
     "extras.rail = 71 in",
-    "extras.perch = 58 in",
-    "extras.tie = 76.25 in",
     "main.column_deep = 18.5 in",
     "main.off = 1 in"
    ],
    "camera": {
     "from": [
-     "-14 deg",
+     "-20 deg",
      "6 deg"
     ],
     "at": [
-     "190 in",
-     "-8 in",
-     "54 in"
+     "197 in",
+     "-4 in",
+     "50 in"
     ],
-    "span": "92 in"
+    "span": "100 in"
    },
    "props": {
     "sofa_1": null,
@@ -8612,29 +7978,7 @@
     "pouf": null,
     "golf_bag": null
    },
-   "steps": [
-    {
-     "t": 0,
-     "button": "Drop the ball",
-     "restarts": true
-    },
-    {
-     "t": "3 s",
-     "for": "0.5 s",
-     "push": [
-      "extras.hoop_rim",
-      0,
-      "-9.5 in",
-      "-0.1 in"
-     ],
-     "force": [
-      0,
-      0,
-      "-2.5 lbf"
-     ],
-     "button": "Pull the rim"
-    }
-   ]
+   "steps": []
   },
   {
    "title": "Main wall",
@@ -8661,8 +8005,6 @@
     "desk.turn <= 45 in",
     "desk.side <= 4 in",
     "extras.rail = 71 in",
-    "extras.perch = 58 in",
-    "extras.tie = 76.25 in",
     "main.column_deep = 18.5 in",
     "main.off = 1 in"
    ],
@@ -8685,14 +8027,7 @@
     "blanket": null,
     "coffee_table": null,
     "chairs": null,
-    "rug": null,
-    "ball": {
-     "at": [
-      "(extras.hoop_rim.xmin + extras.hoop_rim.xmax) / 2",
-      "-9 in",
-      "4 in"
-     ]
-    }
+    "rug": null
    },
    "steps": [
     {
@@ -8711,12 +8046,5 @@
     }
    ]
   }
- ],
- "joints": {
-  "extras.hoop_tip": {
-   "spring": "0.11 N·m/deg",
-   "damping": "0.004 N·m·s/deg",
-   "rest": "-6 deg"
-  }
- }
+ ]
 }

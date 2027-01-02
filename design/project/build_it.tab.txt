@@ -6,19 +6,19 @@
  "before": [
   {
    "title": "Measure the wall",
-   "note": "Most of this was taped in January 2027. Two sizes are still open.\nCorner column: taped at {main.column as length} along the main wall. STILL OPEN: how far it comes out from that wall, drawn {main.column_deep as length}. The pegboard posts and trim need it no more than 18 3/4 in. No bar length changes with it, only where the posts stand.\nThat column to the hallway: taped at 206 3/4 in. The last post needs at least 206.\nFire alarm: 5 in wide, drawn 169 1/2 in from the window wall, 79.5 in up.\nFirst window: starts 4 in past the column and is 31 1/8 in wide.\nBaseboard: 0.7 in thick. The posts stand {main.off as length} off the wall to clear it. STILL OPEN: its height. It must be under 7 1/2 in, so the low brace by the hallway sits on flat wall."
+   "note": "Most of this was taped in January 2027. Two sizes are still open.\nCorner column: taped at {main.column as length} along the main wall. STILL OPEN: how far it comes out from that wall, drawn {main.column_deep as length}. The pegboard posts and trim need it no more than 18 3/4 in. No bar length changes with it, only where the posts stand.\nThat column to the hallway: taped at 206 3/4 in. The last post needs at least 206.\nFire alarm: 5 in wide, 79.5 in up, its right edge 51 in from the hallway. The drawing machine is drawn 2 1/2 in from it. Ask your building about a board that close to an alarm before you hang it. Never cover the alarm.\nFirst window: starts 4 in past the column and is 31 1/8 in wide.\nBaseboard: 0.7 in thick. The posts stand {main.off as length} off the wall to clear it. STILL OPEN: its height. It must be under 7 1/2 in, so the low brace by the hallway sits on flat wall."
   },
   {
    "title": "Mark the studs",
-   "note": "Run a stud finder along the main wall, and tape the middle of each stud about 80, 77, 72 and 9 in up.\nThey are wood, about 16 in apart. The braces are drawn on the ones about 21 3/4, 53 3/4, 149 3/4, 165 3/4 and 197 3/4 in from the corner column. Nails are not stud centers: poke a thin nail either side to find the edges.\nThe posts do not have to line up with them. The six braces slide along their rails to meet a stud, one small screw each.\nThese screws are for wood studs."
+   "note": "Run a stud finder along the main wall, and tape the middle of each stud about 80, 72 and 9 in up.\nThey are wood, about 16 in apart. The braces are drawn on the ones about 21 3/4, 53 3/4, 149 3/4, 165 3/4 and 197 3/4 in from the corner column. Nails are not stud centers: poke a thin nail either side to find the edges.\nThe posts do not have to line up with them. The six braces slide along their rails to meet a stud, one small screw each.\nThese screws are for wood studs."
   },
   {
    "title": "Check these before you buy the rest",
-   "note": "The tab What's bought shows what is paid for. The tab What is confirmed shows what is known about each part.\n1. The steel shelf sets the 37 in between the wide posts. Order one shelf and measure it before you buy the other five: it must be no more than 36 in wide. If it is wider, only one bar is the wrong length, the 36 in guitar rail.\n2. Buy the bracket kit and try one on a bar: the nuts must slide in, and the bolts must pull up tight.\n3. Hold the TV mount's plate up to the two bars before you bolt it: it needs slots 16 in apart."
+   "note": "The tab What's bought shows what is paid for. The tab What is confirmed shows what is known about each part.\n1. The steel shelf sets the 37 in between the wide posts. Order one shelf and measure it before you buy the other three: it must be no more than 36 in wide. If it is wider, only one bar is the wrong length, the 36 in rail right of the TV.\n2. Buy the bracket kit and try one on a bar: the nuts must slide in, and the bolts must pull up tight.\n3. Hold the TV mount's plate up to the two bars before you bolt it: it needs slots 16 in apart."
   },
   {
    "title": "Check the bars, then order the rest",
-   "note": "Bought January 1, 2027: all 64 bars with their threads and counterbores, the end fasteners, hidden anchors, TNUTZ brackets and gussets, the economy slide-in nuts, and the 1/2 in bolts. The seller does not change or take back bars, so their lengths are fixed.\nWhen the bars come, count them against the order list before you cut or drill anything.\nStill to buy now: one kit of 20 cheap brackets, feet, the 3/8 and 5/8 in bolts, the short standard nuts, steel angle, one steel shelf, plywood, both kinds of pegboard, conduit and TV mount. Once that shelf is measured: the other five shelves.\nLater, from the laser shop: the two pot shelves, two display shelves, the two steel cradle pieces and the hoop's backboard.\nThe frame is worked out to stand and carry the TV without the later parts.\nOpen the tab Which joint is which to see all four kinds in color. The real parts are plain metal."
+   "note": "Bought January 1, 2027: all 64 bars with their threads and counterbores, the end fasteners, hidden anchors, TNUTZ brackets and gussets, the economy slide-in nuts, and the 1/2 in bolts. The seller does not change or take back bars, so their lengths are fixed.\nWhen the bars come, count them against the order list before you cut or drill anything.\nStill to buy now: one kit of 20 cheap brackets, feet, the 3/8 and 5/8 in bolts, the short standard nuts, steel angle, one steel shelf, plywood, both kinds of pegboard, conduit, TV mount and wood screws. Once that shelf is measured: the other three shelves.\nLater, from the laser shop: the two pot shelves and two display shelves.\nThe frame is worked out to stand and carry the TV without the later parts.\nOpen the tab Which joint is which to see all four kinds in color. The real parts are plain metal."
   }
  ],
  "buy": [
@@ -50,14 +50,6 @@
    }
   },
   {
-   "name": "Birch plywood, 1/2 in, 12 × 15 in or larger",
-   "parts": [
-    "hoop_board.part"
-   ],
-   "note": "For the hoop's backboard, if a laser shop does not supply it",
-   "count": 1
-  },
-  {
    "name": "{material} filament",
    "parts": [
     "bumper.part",
@@ -65,19 +57,6 @@
     "arm_nose.part",
     "saddle.part",
     "rail_cap.part",
-    "cradle_hand_top.part",
-    "cradle_hand_palm.part",
-    "perch_head.part",
-    "perch_face.part",
-    "perch_glasses.part",
-    "perch_bow_tie.part",
-    "perch_knot.part",
-    "hoop_mount.part",
-    "hoop_rim.part",
-    "rest_ledge.part",
-    "rest_ledge_pad.part",
-    "rest_hook.part",
-    "rest_hook_pad.part",
     "small_bracket.part"
    ],
    "note": "About {parts.mass as mass}, for: {parts}",
@@ -86,77 +65,14 @@
    ]
   },
   {
-   "name": "BOUGHT: 1/4-20 x 1/2 in button head bolt with slide-in nut",
-   "count": 3,
-   "note": "For the headphone perch, with three 1/4 in washers"
-  },
-  {
-   "name": "1/4-20 x 1 1/4 in button head bolt with slide-in nut",
-   "count": 2,
-   "note": "For the hoop, with 1/4 in washers"
-  },
-  {
-   "name": "1/4-20 x 1 3/4 in button head bolt with hex nut",
-   "count": 1,
-   "note": "For the hoop's spring"
-  },
-  {
-   "name": "Compression spring, 1/2 in outside, 1 in long, 30 to 40 lb/in",
-   "count": 1,
-   "note": "For the hoop. It should squash to 0.3 in or less"
-  },
-  {
-   "name": "M5 x 60 mm bolt with lock nut",
-   "count": 1,
-   "note": "The hoop's hinge"
-  },
-  {
-   "name": "Mini hoop net, 12 loops",
-   "count": 1
-  },
-  {
-   "name": "Foam ball, 4 in",
-   "count": 1
-  },
-  {
-   "name": "3/8-16 x 1 in hex bolt with nylon lock nut",
-   "count": 1,
-   "note": "The guitar cradle's pivot, with a 1/16 in nylon washer"
-  },
-  {
-   "name": "10-32 x 5/8 in button head screw with lock nut",
-   "count": 1,
-   "note": "Limits the cradle's turn"
-  },
-  {
-   "name": "M3 x 16 mm self-tapping screw for plastic",
-   "count": 2,
-   "note": "For the cradle's printed hand"
-  },
-  {
-   "name": "Self-stick cork sheet, 1/16 in",
-   "count": 1,
-   "note": "For the cradle's fingers. Some guitar finishes react with rubber and plastic"
-  },
-  {
    "name": "BOUGHT: 1/4-20 x 1/2 in button head bolt with slide-in nut, for the TV mount",
    "count": 5,
    "note": "Four, and a spare. Two washers under each head. Not 3/4 in: that hits the bottom of the slot"
   },
   {
    "name": "1/4 in flat washer, about 1/16 in thick",
-   "count": 125,
-   "note": "24 for the steel shelves, 12 for the wall braces, 8 for the TV mount, 2 for the steel eye, 3 for the perch, 2 for the hoop, 16 for the cut feet, 18 for the column pegboards, 6 for the desk pegboard, 4 for the padded rest, 2 for the guitar cradle, and spares"
-  },
-  {
-   "name": "Hook-and-loop strap, 3/4 x 12 in",
-   "count": 1,
-   "note": "Closes the front of the padded rest"
-  },
-  {
-   "name": "Keyed cable lock",
-   "count": 1,
-   "note": "For the padded rest. Not in the price tab"
+   "count": 100,
+   "note": "16 for the steel shelves, 12 for the wall braces, 8 for the TV mount, 16 for the cut feet, 18 for the column pegboards, 6 for the desk pegboard, and spares"
   },
   {
    "name": "BOUGHT: Spare M6 slide-in nut, 10 series (80/20 3859 or equal)",
@@ -169,11 +85,6 @@
    "note": "It is easy to miss one before a joint closes"
   },
   {
-   "name": "Spray paint for metal",
-   "count": 1,
-   "note": "For the two steel cradle pieces"
-  },
-  {
    "name": "Water-based wood finish, 1 qt",
    "count": 1,
    "note": "Not in the price tab"
@@ -184,8 +95,8 @@
   },
   {
    "name": "#10 x 5/8 in wood screw",
-   "count": 12,
-   "note": "For the printed brackets under the desk tops"
+   "count": 17,
+   "note": "12 for the printed brackets under the desk tops, and 5 for the drawing machine. Not longer: they must stop inside a 3/4 in sheet"
   },
   {
    "name": "Threadlocker, blue, removable",
@@ -213,15 +124,12 @@
   "Clamps for metal bar",
   "5/32 in hex key",
   "Torque driver or wrench, 4 to 6 ft-lb, with a 5/32 in hex bit",
-  "Pin-in hex key for the steel eye",
   "Tape measure",
   "Square",
   "Level",
   "Stud finder",
   "Drill with 1/8, 1/4 and 9/32 in bits",
   "#2 screwdriver",
-  "9/16 in wrench",
-  "8 mm wrench",
   "Jigsaw and clamps",
   "Sanding block",
   "Paint brush",
@@ -287,38 +195,6 @@
        "tool": "bending_machine"
       }
      ]
-    }
-   ]
-  },
-  {
-   "parts": [
-    "cradle_bracket.part",
-    "cradle_fork.part"
-   ],
-   "inputs": [
-    "method = Laser and bend"
-   ],
-   "steps": [
-    {
-     "title": "Order the two steel pieces",
-     "note": "Send the shop the STEP files. 3/16 in mild steel, cut, deburred and bent.",
-     "outsourced": true,
-     "do": [
-      {
-       "tool": "laser_cutter"
-      },
-      {
-       "tool": "bending_machine"
-      }
-     ]
-    },
-    {
-     "title": "Paint them",
-     "note": "Paint fumes can make you ill, so work outside.\nWipe off the oil, then two thin coats. Let them dry overnight.",
-     "do": {
-      "tool": "spray_can",
-      "on": "all"
-     }
     }
    ]
   },
@@ -401,7 +277,7 @@
  "steps": [
   {
    "title": "Drill the key holes",
-   "note": "Metal chips are sharp: wear eye protection, clamp the bar and brush them off, not with your hand.\nThese are for the end fasteners (orange) only.\nDrill 34 holes, 1/4 in, right through the middle of the bar, down the bottom of a slot. All sizes are from one end.\nEight 15 in bars: 1/2 in. The other six 15 in bars get none.\nDesk front rail, 65 in: 2 1/2, 40 1/2 and 62 1/2 in up and down. Turn it a quarter: 1/2, 32 1/2, 43 1/2 and 64 1/2 in.\nElbow end rail, 26 in: 3 3/4 and 20 3/4 in up and down, 1 3/4 and 22 3/4 in sideways.\nReturn end rail, 26 in: 1 1/2 and 25 1/2 in.\nThree desk posts, 77 in: 25 3/4 in from the bottom, front to back.\nThe two posts for the guitar rail, 77 in: 69 1/4 in from the bottom, side to side.\nColumn floor bar, 26 in: 2 13/16 and 18 13/16 in.\nTwo of the column posts, 77 in: 27 1/8, 57 1/8 and 76 3/8 in from the bottom, side to side.\nIf you move a joint later, drill a new hole there.",
+   "note": "Metal chips are sharp: wear eye protection, clamp the bar and brush them off, not with your hand.\nThese are for the end fasteners (orange) only.\nDrill 34 holes, 1/4 in, right through the middle of the bar, down the bottom of a slot. All sizes are from one end.\nEight 15 in bars: 1/2 in. The other six 15 in bars get none.\nDesk front rail, 65 in: 2 1/2, 40 1/2 and 62 1/2 in up and down. Turn it a quarter: 1/2, 32 1/2, 43 1/2 and 64 1/2 in.\nElbow end rail, 26 in: 3 3/4 and 20 3/4 in up and down, 1 3/4 and 22 3/4 in sideways.\nReturn end rail, 26 in: 1 1/2 and 25 1/2 in.\nThree desk posts, 77 in: 25 3/4 in from the bottom, front to back.\nThe two posts right of the TV, 77 in: 69 1/4 in from the bottom, side to side.\nColumn floor bar, 26 in: 2 13/16 and 18 13/16 in.\nTwo of the column posts, 77 in: 27 1/8, 57 1/8 and 76 3/8 in from the bottom, side to side.\nIf you move a joint later, drill a new hole there.",
    "show": [
     "desk.front_rail",
     "desk.end_rail",
@@ -426,7 +302,7 @@
   },
   {
    "title": "Check the 34 threaded ends",
-   "note": "TNUTZ cut these for you, 1/4-20 and 1 in deep, for the end fasteners (orange). Try a screw in each by hand, and brush out any chips.\nBottom ends of the nine posts on floor bars.\nThe plain ends of the eight legs: the other end is M6, for the foot.\nThree 26 in desk arms: one end of each, and the far end of two.\nBoth ends of three 36 in bars: two elbow rails and the guitar rail.\nBoth ends of three 15 in bars, for the column pegboards.",
+   "note": "TNUTZ cut these for you, 1/4-20 and 1 in deep, for the end fasteners (orange). Try a screw in each by hand, and brush out any chips.\nBottom ends of the nine posts on floor bars.\nThe plain ends of the eight legs: the other end is M6, for the foot.\nThree 26 in desk arms: one end of each, and the far end of two.\nBoth ends of three 36 in bars: two elbow rails and the rail right of the TV.\nBoth ends of three 15 in bars, for the column pegboards.",
    "show": [
     "over_desk.post_1",
     "desk.arm_1",
@@ -581,7 +457,7 @@
   },
   {
    "title": "Load the slots before their ends close",
-   "note": "Slot nuts only slide in at an open end of a bar. Count them in now, and hold them with bits of tape.\nThird desk post, by the TV, front slot, in this order: two for the bottom arm (its gusset, then its anchor), two for the arm above it, then the desk arm goes on in the next step. After the arm: three for the pegboard, two for the TV crossbar, two for the top arm (its gusset, then its anchor).\nSecond desk post, front slot, after its desk arm: three for the pegboard, then the same two for its top arm.\nFirst desk post, front slot, after its desk arm: two for its top arm.\nDesk posts, side slots: four on each side that faces a shelf, for the folded shelves, then one for the top rail's bracket.\nLeft desk arm: one in the side slot that faces in, and two in the slot that faces the window, for the column frame. Right desk arm: two in the side slot that faces in.\nPost just right of the TV, side slot that faces the hallway: two, for the steel eye. The guitar rail shuts that slot. Each 36 in elbow rail: two in the side slot that faces the other rail.\nAn anchor's nut comes off its screw, so slide it in alone.",
+   "note": "Slot nuts only slide in at an open end of a bar. Count them in now, and hold them with bits of tape.\nThird desk post, by the TV, front slot, in this order: two for the bottom arm (its gusset, then its anchor), two for the arm above it, then the desk arm goes on in the next step. After the arm: three for the pegboard, two for the TV crossbar, two for the top arm (its gusset, then its anchor).\nSecond desk post, front slot, after its desk arm: three for the pegboard, then the same two for its top arm.\nFirst desk post, front slot, after its desk arm: two for its top arm.\nDesk posts, side slots: four on each side that faces a shelf, for the folded shelves, then one for the top rail's bracket.\nLeft desk arm: one in the side slot that faces in, and two in the slot that faces the window, for the column frame. Right desk arm: two in the side slot that faces in.\nEach 36 in elbow rail: two in the side slot that faces the other rail.\nAn anchor's nut comes off its screw, so slide it in alone.",
    "show": [
     "over_desk.post_1",
     "over_desk.post_2",
@@ -1081,7 +957,7 @@
   },
   {
    "title": "Set the low shelves",
-   "note": "Stand the next three posts {main.wide as length} apart, center to center, with a helper.\nPut eight arms on: tops 8 in and 24 in up. Each has a hidden anchor (pink), pocket up, and a TNUTZ gusset (green) under it. Slide the nuts down from the top of the post, lowest first. Tighten the anchor with a long 5/32 in ball-end key laid in the slot on top of the arm, then the gusset.\nBefore you cap an arm, slide two nuts into each side slot that faces a shelf.\nThe steel shelves drop between the arms, four bolts each, with a washer under every head. If a bolt will not pass a shelf's hole, drill it to 9/32 in.\nPlan on no more than 110 lb a shelf, and stick a label on it that says so. A full row of records can weigh 105 to 135 lb, so leave a gap or mix in lighter things. With its real pocket cut in it, the arm no longer has the margin this design asks for at 130 lb: the tab Record shelf arm shows that. That is from a calculation, not a load test. The maker lists the shelf itself at 300 lb.\nRecords go on the bottom row, or right of the TV: on the second row behind the TV, a 12 in sleeve meets the bottom of a 55 in TV.\nNobody climbs or stands on them: a grown person at the end of an arm could pull it loose.\nLevel the feet as you go.",
+   "note": "Stand the next three posts {main.wide as length} apart, center to center, with a helper.\nPut six arms on, none on the post by the hallway end: tops 8 in and 24 in up. Each has a hidden anchor (pink), pocket up, and a TNUTZ gusset (green) under it. Slide the nuts down from the top of the post, lowest first. Tighten the anchor with a long 5/32 in ball-end key laid in the slot on top of the arm, then the gusset.\nBefore you cap an arm, slide two nuts into each side slot that faces a shelf.\nThe steel shelves drop between the arms, four bolts each, with a washer under every head. If a bolt will not pass a shelf's hole, drill it to 9/32 in.\nPlan on no more than 110 lb a shelf, and stick a label on it that says so. A full row of records can weigh 105 to 135 lb, so leave a gap or mix in lighter things. With its real pocket cut in it, the arm no longer has the margin this design asks for at 130 lb: the tab Record shelf arm shows that. That is from a calculation, not a load test. The maker lists the shelf itself at 300 lb.\nRecords go on the bottom row: on the second row behind the TV, a 12 in sleeve meets the bottom of a 55 in TV.\nNobody climbs or stands on them: a grown person at the end of an arm could pull it loose.\nLevel the feet as you go.",
    "moves": [
     {
      "add": "media.arm_1_0_anchor",
@@ -1157,32 +1033,6 @@
     {
      "add": "media.arm_1_2_tip",
      "on": "media.arm_1_2",
-     "from": "-y",
-     "by": "press",
-     "with": "hand"
-    },
-    {
-     "add": "media.arm_1_3_anchor",
-     "on": "media.post_3",
-     "from": "+z"
-    },
-    {
-     "add": "media.arm_1_3",
-     "on": "media.post_3",
-     "from": "-y",
-     "by": "screw",
-     "with": "hex_key"
-    },
-    {
-     "add": "media.arm_1_3_under",
-     "on": "media.arm_1_3",
-     "from": "-y",
-     "by": "screw",
-     "with": "hex_key"
-    },
-    {
-     "add": "media.arm_1_3_tip",
-     "on": "media.arm_1_3",
      "from": "-y",
      "by": "press",
      "with": "hand"
@@ -1266,32 +1116,6 @@
      "with": "hand"
     },
     {
-     "add": "media.arm_2_3_anchor",
-     "on": "media.post_3",
-     "from": "+z"
-    },
-    {
-     "add": "media.arm_2_3",
-     "on": "media.post_3",
-     "from": "-y",
-     "by": "screw",
-     "with": "hex_key"
-    },
-    {
-     "add": "media.arm_2_3_under",
-     "on": "media.arm_2_3",
-     "from": "-y",
-     "by": "screw",
-     "with": "hex_key"
-    },
-    {
-     "add": "media.arm_2_3_tip",
-     "on": "media.arm_2_3",
-     "from": "-y",
-     "by": "press",
-     "with": "hand"
-    },
-    {
      "add": "media.low_a",
      "on": "media.arm_1_0",
      "from": "-y"
@@ -1321,23 +1145,6 @@
       "media.low_b_right_front"
      ],
      "on": "media.low_b",
-     "from": "-y",
-     "by": "screw",
-     "with": "hex_key"
-    },
-    {
-     "add": "media.low_c",
-     "on": "media.arm_1_2",
-     "from": "-y"
-    },
-    {
-     "add": [
-      "media.low_c_left_back",
-      "media.low_c_left_front",
-      "media.low_c_right_back",
-      "media.low_c_right_front"
-     ],
-     "on": "media.low_c",
      "from": "-y",
      "by": "screw",
      "with": "hex_key"
@@ -1375,29 +1182,12 @@
      "from": "-y",
      "by": "screw",
      "with": "hex_key"
-    },
-    {
-     "add": "media.mid_c",
-     "on": "media.arm_2_2",
-     "from": "+z"
-    },
-    {
-     "add": [
-      "media.mid_c_left_back",
-      "media.mid_c_left_front",
-      "media.mid_c_right_back",
-      "media.mid_c_right_front"
-     ],
-     "on": "media.mid_c",
-     "from": "-y",
-     "by": "screw",
-     "with": "hex_key"
     }
    ]
   },
   {
-   "title": "Add the guitar rail and tether it",
-   "note": "The 36 in rail goes between the two posts right of the TV, {extras.rail as length} up to its middle. Put it in now, even without the guitar: it ties the TV's side to the wall.\nFirst slide two nuts into its top slot for the braces and two into the bottom one for the guitar's bar. Start an end fastener (orange) in each end, and slide the rail down between the posts, with the clips in their slots. Tighten each through the post.\nSlide its two braces to two studs, then drill, screw and bolt as before.\nThe fire alarm is above this rail. Keep screws clear of it and its wiring, leave it uncovered, and keep dust off it while you drill.",
+   "title": "Add the rail right of the TV and tether it",
+   "note": "The 36 in rail goes between the two posts right of the TV, {extras.rail as length} up to its middle. It ties the TV's side to the wall.\nFirst slide two nuts into its top slot for the braces and one into its front slot for the drawing machine. Start an end fastener (orange) in each end, and slide the rail down between the posts, with the clips in their slots. Tighten each through the post.\nSlide its two braces to two studs, then drill, screw and bolt as before.\nThe fire alarm is above this rail. Keep screws clear of it and its wiring, leave it uncovered, and keep dust off it while you drill.",
    "moves": [
     {
      "add": [
@@ -1428,7 +1218,7 @@
   },
   {
    "title": "Add the last post",
-   "note": "Measure the wall first: this post should end about 1 1/2 in short of the hallway.\nIt stands on one foot, so nothing sticks out to trip on by the opening. That also means it falls on its own, so have a helper hold it.\nTwo 26 in rails join it to its neighbor, one near the top and one level with the low shelves. Each end gets two kit brackets (cheap kit, blue), one over and one under: eight in all. Load the nuts first, since both ends close: top rail, three on top and four below, two of them for the hoop. Low rail, three on top and two below. Then cap the post.\nPut a brace on each rail, into the same stud. Use the stud about 9 in from the hallway, not the one close to the other post. Keep the low one clear of outlets.\nIts top ends 3/4 in lower than the others.\nThis post counts on both braces. If no stud falls between the two posts, stop and change the last bay first.\nNeither rail is a pull-up bar.",
+   "note": "Measure the wall first: this post should end about 1 1/2 in short of the hallway.\nIt stands on one foot, so nothing sticks out to trip on by the opening. That also means it falls on its own, so have a helper hold it.\nTwo 26 in rails join it to its neighbor, one level with the rail you just added, {extras.rail as length} up, and one level with the low shelves. Each end gets two kit brackets (cheap kit, blue), one over and one under: eight in all. Load the nuts first, since both ends close: top rail, three on top and two below. Low rail, three on top and two below. Leave the post's top open: the drawing machine needs its front slot.\nPut a brace on each rail, into the same stud. Use the stud about 9 in from the hallway, not the one close to the other post. Keep the low one clear of outlets.\nIts top ends 3/4 in lower than the others.\nThis post counts on both braces. If no stud falls between the two posts, stop and change the last bay first.\nNeither rail is a pull-up bar.",
    "moves": [
     {
      "add": "media.post_4",
@@ -1502,13 +1292,6 @@
      "from": "-y",
      "by": "screw",
      "with": "hex_key"
-    },
-    {
-     "add": "media.top_4",
-     "on": "media.post_4",
-     "from": "+z",
-     "by": "press",
-     "with": "hand"
     },
     {
      "add": "media.tether_tie",
@@ -1890,7 +1673,7 @@
       "column_boards.corner_post_hold"
      ],
      "on": "column_boards.corner_post",
-     "from": "-z",
+     "from": "-y",
      "by": "screw",
      "with": "hex_key"
     },
@@ -2309,169 +2092,13 @@
    ]
   },
   {
-   "title": "Bolt on the headphone perch",
-   "note": "Two bolts hold the head, and one holds the bow tie below it.\nThen push on the face, the glasses and the knot.\nWind the cord behind the bow tie.",
-   "moves": [
-    {
-     "add": "extras.perch_head",
-     "on": "media.post_3",
-     "from": "-y",
-     "by": "screw",
-     "with": "hex_key"
-    },
-    {
-     "add": "extras.perch_bow_tie",
-     "on": "media.post_3",
-     "from": "-y",
-     "by": "screw",
-     "with": "hex_key"
-    },
-    {
-     "add": "extras.perch_face",
-     "on": "extras.perch_head",
-     "from": "-y",
-     "by": "press",
-     "with": "hand"
-    },
-    {
-     "add": "extras.perch_glasses",
-     "on": "extras.perch_face",
-     "from": "-y",
-     "by": "press",
-     "with": "hand"
-    },
-    {
-     "add": "extras.perch_knot",
-     "on": "extras.perch_bow_tie",
-     "from": "-y",
-     "by": "press",
-     "with": "hand"
-    }
-   ]
+   "title": "Cut two arms and three stubs for the drawing machine",
+   "note": "Wear eye protection, and clamp the bar. These come out of bars you already have.\nTwo of the 12 in arms with a round pocket: cut each {extras.ledge_a.ysize as length} long, measured from the pocket end. Keep the pocket end.\nThe two 6 in bars: cut three stubs, {extras.gap as length} each. Cut them square and all the same: they set how far the sheet stands off the posts.\nFile every cut edge smooth, and check that a slot nut still slides in."
   },
   {
-   "title": "Hang the hoop",
-   "note": "The spring side of the rim can pinch: keep fingers out while it moves.\nHang the 12 in bar from the last rail on two kit brackets (cheap kit, blue), then put two 1 1/4 in bolts through the mount and board into its slot.\nHinge the rim on the M5 bolt. Spring and 1 3/4 in bolt go through the slot above it.\nTie the net through the twelve holes.\nFoam balls only, and nobody hangs on the rim.\nThe rim is about 68 in up and sticks out 12 in, so a tall person can walk into it. Keep something on the floor below it.",
+   "title": "Fit the arms and stubs",
+   "note": "Wait until all six tethers hold.\nThe last two posts, front slot, from the top: a nut for the gusset, then the anchor's nut, then a nut for the stub's bracket. Then cap the posts.\nThe two short arms go on like the shelf arms: a hidden anchor, pocket up, and a TNUTZ gusset (green) under each. Tops level, {extras.low as length} up.\nTwo stubs go on the same posts, {extras.rail as length} up to the middle, each with a TNUTZ bracket under it. The third goes on the rail, 2 in in from the sheet's left edge, with a TNUTZ gusset on its left side.\nUse only TNUTZ parts here, not the cheap kit. Neither has a published load rating, but the TNUTZ metal, size and holes are known.\nTighten everything, then pull on each arm: none should move.",
    "moves": [
-    {
-     "add": "extras.hoop_bar",
-     "on": "media.tie_rail",
-     "from": "-z"
-    },
-    {
-     "add": [
-      "extras.hoop_bar_left",
-      "extras.hoop_bar_right"
-     ],
-     "on": "extras.hoop_bar",
-     "from": "-y",
-     "by": "screw",
-     "with": "hex_key"
-    },
-    {
-     "add": "extras.hoop_bar_cap",
-     "on": "extras.hoop_bar",
-     "from": "-z",
-     "by": "press",
-     "with": "hand"
-    },
-    {
-     "add": "extras.hoop_board",
-     "on": "extras.hoop_bar",
-     "from": "-y"
-    },
-    {
-     "add": "extras.hoop_mount",
-     "on": "extras.hoop_board",
-     "from": "-y",
-     "by": "screw",
-     "with": "hex_key"
-    },
-    {
-     "add": "extras.hoop_rim",
-     "on": "extras.hoop_mount",
-     "from": "-y",
-     "by": "screw",
-     "with": "wrench"
-    }
-   ]
-  },
-  {
-   "title": "Fit the padded rest",
-   "note": "This is an open stand for one unloaded, locked rifle, or anything else tall. It is not a safe: a hex key takes the rest apart, and a child can climb the low shelves to reach it. Where children live or visit, use a locked cabinet in its place.\nWait until all six tethers hold.\nMeasure first: overall length, width and depth at the bottom, width where the hook goes, and weight. Set the tray, the hook gap and the heights to suit, then print.\nBolt the ledge bar on with a TNUTZ bracket (green) over and under it. Bolt the tray down, then lay the pad over the bolts.\nSlide the hook to height, tighten its two bolts, and press the liner in.\nBolt the steel eye beside the hook with its two pin-in bolts and a washer under each, which an ordinary hex key does not fit. Run a cable lock through it, and close the hook with the strap.\nKeep ammunition locked up somewhere else.\nWhen nothing more has to slide into the two posts right of the TV, cap them.",
-   "moves": [
-    {
-     "add": "extras.ledge_arm",
-     "on": "media.post_2",
-     "from": "-y"
-    },
-    {
-     "add": "extras.ledge_under",
-     "on": "extras.ledge_arm",
-     "from": "-y",
-     "by": "screw",
-     "with": "hex_key"
-    },
-    {
-     "add": "extras.ledge_over",
-     "on": "extras.ledge_arm",
-     "from": "+z",
-     "by": "screw",
-     "with": "hex_key"
-    },
-    {
-     "add": "extras.ledge_tip",
-     "on": "extras.ledge_arm",
-     "from": "-y",
-     "by": "press",
-     "with": "hand"
-    },
-    {
-     "add": "extras.rest_ledge",
-     "on": "extras.ledge_arm",
-     "from": "+z"
-    },
-    {
-     "add": "extras.rest_ledge_bolts",
-     "on": "extras.rest_ledge",
-     "from": "+z",
-     "by": "screw",
-     "with": "hex_key"
-    },
-    {
-     "add": "extras.rest_ledge_pad",
-     "on": "extras.rest_ledge",
-     "from": "+z"
-    },
-    {
-     "add": "extras.rest_hook",
-     "on": "media.post_2",
-     "from": "-y"
-    },
-    {
-     "add": [
-      "extras.rest_hook_bolt_high",
-      "extras.rest_hook_bolt_low"
-     ],
-     "on": "extras.rest_hook",
-     "from": "-y",
-     "by": "screw",
-     "with": "hex_key"
-    },
-    {
-     "add": "extras.rest_hook_pad",
-     "on": "extras.rest_hook",
-     "from": "-y",
-     "by": "press",
-     "with": "hand"
-    },
-    {
-     "add": "extras.lock_eye",
-     "on": "media.post_2",
-     "from": "+x",
-     "by": "screw",
-     "with": "hex_key"
-    },
     {
      "add": "media.top_2",
      "on": "media.post_2",
@@ -2480,9 +2107,130 @@
      "with": "hand"
     },
     {
+     "add": "extras.ledge_a_anchor",
+     "on": "media.post_3",
+     "from": "+z"
+    },
+    {
+     "add": "extras.ledge_a",
+     "on": "media.post_3",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "extras.ledge_a_under",
+     "on": "extras.ledge_a",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "extras.ledge_b_anchor",
+     "on": "media.post_4",
+     "from": "+z"
+    },
+    {
+     "add": "extras.ledge_b",
+     "on": "media.post_4",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "extras.ledge_b_under",
+     "on": "extras.ledge_b",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "extras.stub_a",
+     "on": "media.post_3",
+     "from": "-y"
+    },
+    {
+     "add": "extras.stub_a_post",
+     "on": "extras.stub_a",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "extras.stub_b",
+     "on": "media.post_4",
+     "from": "-y"
+    },
+    {
+     "add": "extras.stub_b_post",
+     "on": "extras.stub_b",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "extras.stub_c",
+     "on": "extras.rail_bar",
+     "from": "-y"
+    },
+    {
+     "add": "extras.stub_c_rail",
+     "on": "extras.stub_c",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
      "add": "media.top_3",
      "on": "media.post_3",
      "from": "+z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "media.top_4",
+     "on": "media.post_4",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    }
+   ]
+  },
+  {
+   "title": "Hang the drawing machine",
+   "note": "Do not hang this until your building has agreed to a board this close to the fire alarm. It stands further out than the alarm and hides it from the hallway side.\nWeigh the machine first: 55 to 65 lb is a guess. Three people.\nLay the sheet face down. Mark five places on its back, from the edge that will be by the hallway: 1 3/8, 28 3/8 and 46 in over at 48 in up, and 1 3/8 and 28 3/8 in over at 1/2 in up. Hold the marks against the posts first and shift them to match yours.\nMark the posts and rails on the back too. Only 2 in is free in front of them: keep electronics off those strips and in a closed plastic box. Power them from a listed plug-in low-voltage supply, and tie cables clear of the belts and weights.\nScrew a TNUTZ bracket (green) at each mark with a #10 x 5/8 in wood screw. Drill 1/8 in pilot holes only 3/8 in deep: put tape on the bit. Hang a bolt and slot nut loose on each bracket's free leg.\nTake the weights off. Set the sheet on firm supports 24 in high, just in front of the arms, and have two people steady it. Guide the five nuts into the slots on top of the arms and stubs, then slide the sheet back until it meets the stubs.\nHold it until all five bolts are tight. Reach the arm bolts from underneath, and the stub bolts from above with the long 5/32 in key. Only then take the supports away.\nPress the caps on the arms. Pull the top gently toward you: it should not move. Recheck the blue brackets on the last post.\nRound the sheet's hallway edge, or put foam on it. Mark the floor bar below the machine so nobody trips on it.\nPut the weights back, in front of the sheet. The right one passes only about 1/4 in in front of the arm's cap, so run it slowly by hand first. Keep 18 in free below, and people and pets out from under. Unplug it before you reach in.",
+   "moves": [
+    {
+     "add": [
+      "extras.ledge_a_hold",
+      "extras.ledge_b_hold",
+      "extras.stub_a_hold",
+      "extras.stub_b_hold",
+      "extras.stub_c_hold"
+     ],
+     "on": "extras.ledge_a",
+     "from": "-y"
+    },
+    {
+     "add": "extras.machine",
+     "on": "extras.ledge_a",
+     "from": "-y",
+     "by": "screw",
+     "with": "screwdriver"
+    },
+    {
+     "add": "extras.workings",
+     "on": "extras.machine",
+     "from": "+z",
+     "by": "press"
+    },
+    {
+     "add": [
+      "extras.ledge_a_tip",
+      "extras.ledge_b_tip"
+     ],
+     "on": "extras.ledge_a",
+     "from": "-y",
      "by": "press",
      "with": "hand"
     }
@@ -2637,68 +2385,6 @@
      "from": "-y",
      "by": "screw",
      "with": "hex_key"
-    }
-   ]
-  },
-  {
-   "title": "Later: hang the guitar cradle",
-   "note": "Hang the short bar from the middle of the guitar rail on two TNUTZ brackets (green), then bolt the steel bracket to its right side.\nBolt the fork to the bracket with the 3/8 in bolt, nylon washer and lock nut. The small screw limits its turn.\nClamp the printed hand over the fork and stick cork on the fingers.\nNobody has load tested it. Hang a bag of the same weight for a day before the guitar.",
-   "moves": [
-    {
-     "add": "extras.guitar_bar",
-     "on": "extras.rail_bar",
-     "from": "-z"
-    },
-    {
-     "add": [
-      "extras.guitar_bar_left",
-      "extras.guitar_bar_right"
-     ],
-     "on": "extras.guitar_bar",
-     "from": "-z",
-     "by": "screw",
-     "with": "hex_key"
-    },
-    {
-     "add": "extras.guitar_bar_cap",
-     "on": "extras.guitar_bar",
-     "from": "-z",
-     "by": "press",
-     "with": "hand"
-    },
-    {
-     "add": "extras.cradle_bracket",
-     "on": "extras.guitar_bar",
-     "from": "-y"
-    },
-    {
-     "add": [
-      "extras.cradle_bolt_low",
-      "extras.cradle_bolt_high"
-     ],
-     "on": "extras.cradle_bracket",
-     "from": "+x",
-     "by": "screw",
-     "with": "hex_key"
-    },
-    {
-     "add": "extras.cradle_fork",
-     "on": "extras.cradle_bracket",
-     "from": "-y",
-     "by": "screw",
-     "with": "wrench"
-    },
-    {
-     "add": "extras.cradle_hand_top",
-     "on": "extras.cradle_fork",
-     "from": "+z"
-    },
-    {
-     "add": "extras.cradle_hand_palm",
-     "on": "extras.cradle_fork",
-     "from": "-z",
-     "by": "screw",
-     "with": "screwdriver"
     }
    ]
   },

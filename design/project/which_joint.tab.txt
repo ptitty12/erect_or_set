@@ -101,7 +101,7 @@
       "extras.rail_left.y",
       "extras.rail_left.z"
      ],
-     "text": "2 guitar rail ends",
+     "text": "2 ends, rail by the TV",
      "color": "#ff8a00"
     },
     {
@@ -136,8 +136,8 @@
     "over_desk.rail_back_2",
     "over_desk.rail_front_1",
     "over_desk.rail_front_2",
-    "extras.hoop_bar_left",
-    "extras.hoop_bar_right"
+    "column_boards.side_mid_a",
+    "column_boards.side_mid_b"
    ],
    "color": "#1e88e5",
    "label": "Kit bracket",
@@ -177,15 +177,6 @@
      ],
      "text": "4 on the open frame",
      "color": "#1e88e5"
-    },
-    {
-     "at": [
-      "extras.hoop_bar_left.x",
-      "extras.hoop_bar_left.y",
-      "extras.hoop_bar_left.z"
-     ],
-     "text": "2 on the hoop",
-     "color": "#1e88e5"
     }
    ],
    "note": "Size and strength NOT CONFIRMED: no drawing or load rating found, so it is drawn at the size of an 80/20 bracket. From a cheap kit of 20, about $1 each. Nothing to drill or thread. It goes where loads are lighter. Its bolts are M6: keep them apart. To swap: unbolt it."
@@ -202,18 +193,12 @@
     "media.cross_under_2",
     "media.tv_spacer_under",
     "desk.arm_3_tip",
-    "extras.guitar_bar_left",
-    "extras.guitar_bar_right",
-    "extras.ledge_under",
-    "extras.ledge_over",
     "media.arm_1_0_under",
     "media.arm_1_1_under",
     "media.arm_1_2_under",
-    "media.arm_1_3_under",
     "media.arm_2_0_under",
     "media.arm_2_1_under",
     "media.arm_2_2_under",
-    "media.arm_2_3_under",
     "over_desk.foot_gusset_1",
     "over_desk.foot_gusset_2",
     "over_desk.foot_gusset_3",
@@ -225,8 +210,6 @@
     "desk.return_wall_far",
     "column_boards.side_low_a",
     "column_boards.side_low_b",
-    "column_boards.side_mid_a",
-    "column_boards.side_mid_b",
     "column_boards.side_high_a",
     "column_boards.side_high_b",
     "column_boards.tie_desk_back",
@@ -236,7 +219,17 @@
     "column_boards.left_gusset",
     "over_desk.mid_1_under",
     "over_desk.mid_2_under",
-    "over_desk.mid_3_under"
+    "over_desk.mid_3_under",
+    "extras.stub_a_post",
+    "extras.stub_b_post",
+    "extras.stub_a_hold",
+    "extras.stub_b_hold",
+    "extras.stub_c_hold",
+    "extras.ledge_a_hold",
+    "extras.ledge_b_hold",
+    "extras.ledge_a_under",
+    "extras.ledge_b_under",
+    "extras.stub_c_rail"
    ],
    "color": "#0b7d3e",
    "label": "TNUTZ bracket",
@@ -288,24 +281,6 @@
     },
     {
      "at": [
-      "extras.guitar_bar_left.x",
-      "extras.guitar_bar_left.y",
-      "extras.guitar_bar_left.z"
-     ],
-     "text": "2 brackets, guitar",
-     "color": "#0b7d3e"
-    },
-    {
-     "at": [
-      "extras.ledge_over.x",
-      "extras.ledge_over.y",
-      "extras.ledge_over.z"
-     ],
-     "text": "2 brackets, padded rest",
-     "color": "#0b7d3e"
-    },
-    {
-     "at": [
       "column_boards.side_high_b.x",
       "column_boards.side_high_b.y",
       "column_boards.side_high_b.z"
@@ -321,9 +296,18 @@
      ],
      "text": "3 gussets, arms over the desk",
      "color": "#0b7d3e"
+    },
+    {
+     "at": [
+      "extras.stub_a_hold.x",
+      "extras.stub_a_hold.y",
+      "extras.stub_a_hold.z"
+     ],
+     "text": "7 brackets, machine",
+     "color": "#0b7d3e"
     }
    ],
-   "note": "21 brackets at $2.30 and 22 hollow gussets at $3.15, plus bolts and nuts. Nothing to drill or thread. Used where a slip matters most: the TV, the shelves and the post bottoms. The eight at post bottoms need short nuts. Leave these as they are until you have tried the other kinds."
+   "note": "22 brackets at $2.30 and 23 hollow gussets at $3.15, plus bolts and nuts. Nothing to drill or thread. Used where a slip matters most: TV, shelves, drawing machine, post bottoms. The eight at post bottoms need short nuts."
   },
   {
    "name": "Hidden anchor",
@@ -332,14 +316,14 @@
     "media.arm_2_2_anchor",
     "media.arm_2_1_anchor",
     "media.arm_2_0_anchor",
-    "media.arm_2_3_anchor",
     "media.arm_1_2_anchor",
     "media.arm_1_1_anchor",
     "media.arm_1_0_anchor",
-    "media.arm_1_3_anchor",
     "over_desk.mid_1_anchor",
     "over_desk.mid_2_anchor",
-    "over_desk.mid_3_anchor"
+    "over_desk.mid_3_anchor",
+    "extras.ledge_a_anchor",
+    "extras.ledge_b_anchor"
    ],
    "color": "#e0189a",
    "label": "Hidden anchor",
@@ -449,14 +433,6 @@
   },
   {
    "at": [
-    "extras.hoop_bar_left.x",
-    "extras.hoop_bar_left.y",
-    "extras.hoop_bar_left.z"
-   ],
-   "color": "#1e88e5"
-  },
-  {
-   "at": [
     "media.cross_over_1.x",
     "media.cross_over_1.y",
     "media.cross_over_1.z"
@@ -497,22 +473,6 @@
   },
   {
    "at": [
-    "extras.guitar_bar_left.x",
-    "extras.guitar_bar_left.y",
-    "extras.guitar_bar_left.z"
-   ],
-   "color": "#0b7d3e"
-  },
-  {
-   "at": [
-    "extras.ledge_over.x",
-    "extras.ledge_over.y",
-    "extras.ledge_over.z"
-   ],
-   "color": "#0b7d3e"
-  },
-  {
-   "at": [
     "media.arm_2_2_anchor.x",
     "media.arm_2_2_anchor.y",
     "media.arm_2_2_anchor.z"
@@ -540,6 +500,22 @@
     "column_boards.side_high_b.x",
     "column_boards.side_high_b.y",
     "column_boards.side_high_b.z"
+   ],
+   "color": "#0b7d3e"
+  },
+  {
+   "at": [
+    "extras.stub_a_hold.x",
+    "extras.stub_a_hold.y",
+    "extras.stub_a_hold.z"
+   ],
+   "color": "#0b7d3e"
+  },
+  {
+   "at": [
+    "extras.ledge_b_under.x",
+    "extras.ledge_b_under.y",
+    "extras.ledge_b_under.z"
    ],
    "color": "#0b7d3e"
   }

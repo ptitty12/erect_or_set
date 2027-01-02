@@ -9,7 +9,7 @@ GLB = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'site', 'ro
 SHELVES = set('display_shelf pot_shelf arm_nose saddle conduit rail_cap pegboard poly_pegboard steel_shelf'.split()); TOPS = set('desk_top desk_return tv_mount'.split())
 METAL = ('#bfc4c8', '#9fa5aa', '#55595d')
 # The 3D project colors joints by kind. In the room they are plain metal
-PLAIN = {'kit_bracket': '#aeb4b9', 'corner_bracket': '#aeb4b9', 'corner_gusset': '#aeb4b9', 'post_gusset': '#aeb4b9'}
+PLAIN = {'kit_bracket': '#aeb4b9', 'corner_bracket': '#aeb4b9', 'corner_gusset': '#aeb4b9', 'post_gusset': '#aeb4b9', 'machine_bracket': '#aeb4b9'}
 # Left out, as nobody can see them in the room: bolts, what sits inside the slots, and threads inside the bars
 HIDDEN = {'bolt', 'end_fastener', 'anchor', 'foot_nut'}
 TV = (48.54, 2.91, 27.99)   # Hisense 55A65H, in

@@ -113,10 +113,11 @@ assembly "Pegboards on the corner column" {
   use side_mid = part("bar.part", length: 15 inch)
   frame side_mid_at = place(origin: [side, -back - 0.5 inch, between], z: [0, -1, 0], x: [1, 0, 0])
   joint side_mid_fix = fixed(side_mid_at, side_mid.foot, same_way: true)
-  use side_mid_a = part("corner_bracket.part")
+  // why: these two do the least work in this frame, so they can be from the cheap kit. That frees two TNUTZ brackets for the drawing machine
+  use side_mid_a = part("kit_bracket.part")
   frame side_mid_a_at = place(origin: [side, -back - 0.5 inch, between - 0.5 inch], z: [0, 0, -1], x: [1, 0, 0])
   joint side_mid_a_fix = fixed(side_mid_a_at, side_mid_a.seat, same_way: true)
-  use side_mid_b = part("corner_bracket.part")
+  use side_mid_b = part("kit_bracket.part")
   frame side_mid_b_at = place(origin: [side, -front + 0.5 inch, between - 0.5 inch], z: [0, 0, -1], x: [-1, 0, 0])
   joint side_mid_b_fix = fixed(side_mid_b_at, side_mid_b.seat, same_way: true)
   use side_high = part("bar.part", length: 15 inch)
