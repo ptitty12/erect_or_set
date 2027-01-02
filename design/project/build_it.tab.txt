@@ -1,0 +1,2714 @@
+{
+ "title": "Build it",
+ "about": "What to buy, what to cut, and how it goes together",
+ "show": "build",
+ "format": "4.163",
+ "before": [
+  {
+   "title": "Measure the wall",
+   "note": "Most of this was taped in January 2027. Two sizes are still open.\nCorner column: taped at {main.column as length} along the main wall. STILL OPEN: how far it comes out from that wall, drawn {main.column_deep as length}. The pegboard posts and trim need it no more than 18 3/4 in. No bar length changes with it, only where the posts stand.\nThat column to the hallway: taped at 206 3/4 in. The last post needs at least 206.\nFire alarm: 5 in wide, drawn 169 1/2 in from the window wall, 79.5 in up.\nFirst window: starts 4 in past the column and is 31 1/8 in wide.\nBaseboard: 0.7 in thick. The posts stand {main.off as length} off the wall to clear it. STILL OPEN: its height. It must be under 7 1/2 in, so the low brace by the hallway sits on flat wall."
+  },
+  {
+   "title": "Mark the studs",
+   "note": "Run a stud finder along the main wall, and tape the middle of each stud about 80, 77, 72 and 9 in up.\nThey are wood, about 16 in apart. The braces are drawn on the ones about 21 3/4, 53 3/4, 149 3/4, 165 3/4 and 197 3/4 in from the corner column. Nails are not stud centers: poke a thin nail either side to find the edges.\nThe posts do not have to line up with them. The six braces slide along their rails to meet a stud, one small screw each.\nThese screws are for wood studs."
+  },
+  {
+   "title": "Check these before you buy the rest",
+   "note": "The tab What's bought shows what is paid for. The tab What is confirmed shows what is known about each part.\n1. The steel shelf sets the 37 in between the wide posts. Order one shelf and measure it before you buy the other five: it must be no more than 36 in wide. If it is wider, only one bar is the wrong length, the 36 in guitar rail.\n2. Buy the bracket kit and try one on a bar: the nuts must slide in, and the bolts must pull up tight.\n3. Hold the TV mount's plate up to the two bars before you bolt it: it needs slots 16 in apart."
+  },
+  {
+   "title": "Check the bars, then order the rest",
+   "note": "Bought January 1, 2027: all 64 bars with their threads and counterbores, the end fasteners, hidden anchors, TNUTZ brackets and gussets, the economy slide-in nuts, and the 1/2 in bolts. The seller does not change or take back bars, so their lengths are fixed.\nWhen the bars come, count them against the order list before you cut or drill anything.\nStill to buy now: one kit of 20 cheap brackets, feet, the 3/8 and 5/8 in bolts, the short standard nuts, steel angle, one steel shelf, plywood, both kinds of pegboard, conduit and TV mount. Once that shelf is measured: the other five shelves.\nLater, from the laser shop: the two pot shelves, two display shelves, the two steel cradle pieces and the hoop's backboard.\nThe frame is worked out to stand and carry the TV without the later parts.\nOpen the tab Which joint is which to see all four kinds in color. The real parts are plain metal."
+  }
+ ],
+ "buy": [
+  {
+   "name": "{material} sheet, 4 × 8 ft, 3/4 in",
+   "size": [
+    "96 in",
+    "48 in",
+    "0.75 in"
+   ],
+   "color": "#dcc29a",
+   "turn": true,
+   "holdable": [
+    "12 in",
+    "6 in"
+   ],
+   "pieces": [
+    "desk_top.part",
+    "desk_return.part"
+   ],
+   "step": {
+    "mark": false,
+    "title": "Have the store cut the sheet",
+    "note": "Give them the three sizes and this layout. All three tops come out of one sheet, with about 1 1/2 in to spare along its length, so ask for the cuts in this order and measure each board before you leave.",
+    "outsourced": true,
+    "do": {
+     "tool": "table_saw"
+    }
+   }
+  },
+  {
+   "name": "Birch plywood, 1/2 in, 12 × 15 in or larger",
+   "parts": [
+    "hoop_board.part"
+   ],
+   "note": "For the hoop's backboard, if a laser shop does not supply it",
+   "count": 1
+  },
+  {
+   "name": "{material} filament",
+   "parts": [
+    "bumper.part",
+    "end_cap.part",
+    "arm_nose.part",
+    "saddle.part",
+    "rail_cap.part",
+    "cradle_hand_top.part",
+    "cradle_hand_palm.part",
+    "perch_head.part",
+    "perch_face.part",
+    "perch_glasses.part",
+    "perch_bow_tie.part",
+    "perch_knot.part",
+    "hoop_mount.part",
+    "hoop_rim.part",
+    "rest_ledge.part",
+    "rest_ledge_pad.part",
+    "rest_hook.part",
+    "rest_hook_pad.part",
+    "small_bracket.part"
+   ],
+   "note": "About {parts.mass as mass}, for: {parts}",
+   "inputs": [
+    "material = PLA or PETG or TPU or ABS"
+   ]
+  },
+  {
+   "name": "BOUGHT: 1/4-20 x 1/2 in button head bolt with slide-in nut",
+   "count": 3,
+   "note": "For the headphone perch, with three 1/4 in washers"
+  },
+  {
+   "name": "1/4-20 x 1 1/4 in button head bolt with slide-in nut",
+   "count": 2,
+   "note": "For the hoop, with 1/4 in washers"
+  },
+  {
+   "name": "1/4-20 x 1 3/4 in button head bolt with hex nut",
+   "count": 1,
+   "note": "For the hoop's spring"
+  },
+  {
+   "name": "Compression spring, 1/2 in outside, 1 in long, 30 to 40 lb/in",
+   "count": 1,
+   "note": "For the hoop. It should squash to 0.3 in or less"
+  },
+  {
+   "name": "M5 x 60 mm bolt with lock nut",
+   "count": 1,
+   "note": "The hoop's hinge"
+  },
+  {
+   "name": "Mini hoop net, 12 loops",
+   "count": 1
+  },
+  {
+   "name": "Foam ball, 4 in",
+   "count": 1
+  },
+  {
+   "name": "3/8-16 x 1 in hex bolt with nylon lock nut",
+   "count": 1,
+   "note": "The guitar cradle's pivot, with a 1/16 in nylon washer"
+  },
+  {
+   "name": "10-32 x 5/8 in button head screw with lock nut",
+   "count": 1,
+   "note": "Limits the cradle's turn"
+  },
+  {
+   "name": "M3 x 16 mm self-tapping screw for plastic",
+   "count": 2,
+   "note": "For the cradle's printed hand"
+  },
+  {
+   "name": "Self-stick cork sheet, 1/16 in",
+   "count": 1,
+   "note": "For the cradle's fingers. Some guitar finishes react with rubber and plastic"
+  },
+  {
+   "name": "BOUGHT: 1/4-20 x 1/2 in button head bolt with slide-in nut, for the TV mount",
+   "count": 5,
+   "note": "Four, and a spare. Two washers under each head. Not 3/4 in: that hits the bottom of the slot"
+  },
+  {
+   "name": "1/4 in flat washer, about 1/16 in thick",
+   "count": 125,
+   "note": "24 for the steel shelves, 12 for the wall braces, 8 for the TV mount, 2 for the steel eye, 3 for the perch, 2 for the hoop, 16 for the cut feet, 18 for the column pegboards, 6 for the desk pegboard, 4 for the padded rest, 2 for the guitar cradle, and spares"
+  },
+  {
+   "name": "Hook-and-loop strap, 3/4 x 12 in",
+   "count": 1,
+   "note": "Closes the front of the padded rest"
+  },
+  {
+   "name": "Keyed cable lock",
+   "count": 1,
+   "note": "For the padded rest. Not in the price tab"
+  },
+  {
+   "name": "BOUGHT: Spare M6 slide-in nut, 10 series (80/20 3859 or equal)",
+   "count": 2,
+   "note": "The 16 in use are listed above. Sellers also list 80/20 14124 for 10 series, but its drawing was not found"
+  },
+  {
+   "name": "BOUGHT: Spare 1/4-20 slide-in nuts",
+   "count": 10,
+   "note": "It is easy to miss one before a joint closes"
+  },
+  {
+   "name": "Spray paint for metal",
+   "count": 1,
+   "note": "For the two steel cradle pieces"
+  },
+  {
+   "name": "Water-based wood finish, 1 qt",
+   "count": 1,
+   "note": "Not in the price tab"
+  },
+  {
+   "name": "Sandpaper, 120 and 220 grit",
+   "note": "Not in the price tab"
+  },
+  {
+   "name": "#10 x 5/8 in wood screw",
+   "count": 12,
+   "note": "For the printed brackets under the desk tops"
+  },
+  {
+   "name": "Threadlocker, blue, removable",
+   "count": 1,
+   "note": "For the twelve screws you cannot reach later, and the six in the column frame"
+  },
+  {
+   "name": "BOUGHT: Spare end fastener, 10 series",
+   "count": 2,
+   "note": "Spares for the orange joints"
+  },
+  {
+   "name": "BOUGHT: Spare 1/4-20 slide-in nuts for later swaps",
+   "count": 20,
+   "note": "Leave a few in the slots before a joint closes them. You cannot add a slide-in nut once both ends are blocked"
+  },
+  {
+   "name": "Spare leveling foot, M6 x 30 mm (80/20 25-2193)",
+   "count": 2,
+   "note": "The 25 in use are listed above"
+  }
+ ],
+ "tools": [
+  "Center punch and hammer",
+  "Clamps for metal bar",
+  "5/32 in hex key",
+  "Torque driver or wrench, 4 to 6 ft-lb, with a 5/32 in hex bit",
+  "Pin-in hex key for the steel eye",
+  "Tape measure",
+  "Square",
+  "Level",
+  "Stud finder",
+  "Drill with 1/8, 1/4 and 9/32 in bits",
+  "#2 screwdriver",
+  "9/16 in wrench",
+  "8 mm wrench",
+  "Jigsaw and clamps",
+  "Sanding block",
+  "Paint brush",
+  "Step ladder",
+  "Eye protection",
+  "A helper for the tall pieces",
+  "Hex key that fits the bracket kit",
+  "A scrap of bar to practice on",
+  "5/32 in ball-end hex key with a long arm, for the hidden anchors",
+  "Hacksaw and file, for sixteen feet"
+ ],
+ "inputs": [
+  "16.5 in <= main.column <= 17.8 in",
+  "main.first = 20 in",
+  "main.bay = 32 in",
+  "main.wide = 37 in",
+  "26 in <= main.last <= 28 in",
+  "desk.high = 28 in",
+  "17.5 in <= main.column_deep <= 18.75 in",
+  "main.off = 1 in"
+ ],
+ "making": [
+  {
+   "parts": [
+    "pot_shelf.part"
+   ],
+   "inputs": [
+    "method = Laser and bend"
+   ],
+   "steps": [
+    {
+     "title": "Order the pot shelves cut and bent",
+     "note": "Send the shop the STEP file. 0.090 in 5052 aluminum, cut, deburred and bent four times.\nCheck a pot of yours against the {pot_shelf.pot as length} hole first.",
+     "outsourced": true,
+     "do": [
+      {
+       "tool": "laser_cutter"
+      },
+      {
+       "tool": "bending_machine"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "parts": [
+    "display_shelf.part"
+   ],
+   "inputs": [
+    "method = Laser and bend"
+   ],
+   "steps": [
+    {
+     "title": "Order the display shelves cut and bent",
+     "note": "Same shop, same metal. Send the STEP file.",
+     "outsourced": true,
+     "do": [
+      {
+       "tool": "laser_cutter"
+      },
+      {
+       "tool": "bending_machine"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "parts": [
+    "cradle_bracket.part",
+    "cradle_fork.part"
+   ],
+   "inputs": [
+    "method = Laser and bend"
+   ],
+   "steps": [
+    {
+     "title": "Order the two steel pieces",
+     "note": "Send the shop the STEP files. 3/16 in mild steel, cut, deburred and bent.",
+     "outsourced": true,
+     "do": [
+      {
+       "tool": "laser_cutter"
+      },
+      {
+       "tool": "bending_machine"
+      }
+     ]
+    },
+    {
+     "title": "Paint them",
+     "note": "Paint fumes can make you ill, so work outside.\nWipe off the oil, then two thin coats. Let them dry overnight.",
+     "do": {
+      "tool": "spray_can",
+      "on": "all"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "desk_return.part"
+   ],
+   "inputs": [
+    "method = Saw"
+   ],
+   "steps": [
+    {
+     "title": "Mark the notch in the return",
+     "note": "One corner comes off so it fits round the main top.\nMeasure on the real desk if you can: the main top comes first.",
+     "do": {
+      "tool": "ruler",
+      "on": [
+       "board.side(edge[2])",
+       "board.side(edge[3])"
+      ]
+     }
+    },
+    {
+     "title": "Cut the notch",
+     "note": "Clamp the board with the notch hanging clear of the bench, and wear eye protection.\nCut both lines from the edges in to the corner.",
+     "do": {
+      "tool": "jigsaw",
+      "on": [
+       "board.side(edge[2])",
+       "board.side(edge[3])"
+      ],
+      "in": "clamps"
+     }
+    },
+    {
+     "title": "Sand it",
+     "note": "Round every edge a little with 120 grit, then smooth the top with 220.",
+     "do": {
+      "tool": "sanding_block",
+      "on": "all"
+     }
+    },
+    {
+     "title": "Seal it",
+     "note": "Two thin coats of water-based finish, on both faces so the board stays flat.",
+     "do": {
+      "tool": "brush",
+      "on": "all"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "desk_top.part"
+   ],
+   "inputs": [
+    "method = Saw"
+   ],
+   "steps": [
+    {
+     "title": "Sand the two big tops",
+     "note": "Round every edge a little with 120 grit, then smooth the top with 220.",
+     "do": {
+      "tool": "sanding_block",
+      "on": "all"
+     }
+    },
+    {
+     "title": "Seal them",
+     "note": "Two thin coats of water-based finish, on both faces so the boards stay flat.",
+     "do": {
+      "tool": "brush",
+      "on": "all"
+     }
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Drill the key holes",
+   "note": "Metal chips are sharp: wear eye protection, clamp the bar and brush them off, not with your hand.\nThese are for the end fasteners (orange) only.\nDrill 34 holes, 1/4 in, right through the middle of the bar, down the bottom of a slot. All sizes are from one end.\nEight 15 in bars: 1/2 in. The other six 15 in bars get none.\nDesk front rail, 65 in: 2 1/2, 40 1/2 and 62 1/2 in up and down. Turn it a quarter: 1/2, 32 1/2, 43 1/2 and 64 1/2 in.\nElbow end rail, 26 in: 3 3/4 and 20 3/4 in up and down, 1 3/4 and 22 3/4 in sideways.\nReturn end rail, 26 in: 1 1/2 and 25 1/2 in.\nThree desk posts, 77 in: 25 3/4 in from the bottom, front to back.\nThe two posts for the guitar rail, 77 in: 69 1/4 in from the bottom, side to side.\nColumn floor bar, 26 in: 2 13/16 and 18 13/16 in.\nTwo of the column posts, 77 in: 27 1/8, 57 1/8 and 76 3/8 in from the bottom, side to side.\nIf you move a joint later, drill a new hole there.",
+   "show": [
+    "desk.front_rail",
+    "desk.end_rail",
+    "desk.return_end",
+    "desk.return_wall",
+    "column_boards.floor_side",
+    "column_boards.corner_post"
+   ],
+   "do": {
+    "tool": "drill",
+    "on": [
+     "desk.front_rail.leg_keys",
+     "desk.front_rail.side_keys",
+     "desk.end_rail.leg_keys",
+     "desk.end_rail.side_keys",
+     "desk.return_end.keys",
+     "desk.return_wall.keys",
+     "column_boards.floor_side.keys",
+     "column_boards.corner_post.keys"
+    ]
+   }
+  },
+  {
+   "title": "Check the 34 threaded ends",
+   "note": "TNUTZ cut these for you, 1/4-20 and 1 in deep, for the end fasteners (orange). Try a screw in each by hand, and brush out any chips.\nBottom ends of the nine posts on floor bars.\nThe plain ends of the eight legs: the other end is M6, for the foot.\nThree 26 in desk arms: one end of each, and the far end of two.\nBoth ends of three 36 in bars: two elbow rails and the guitar rail.\nBoth ends of three 15 in bars, for the column pegboards.",
+   "show": [
+    "over_desk.post_1",
+    "desk.arm_1",
+    "desk.front_left_leg",
+    "desk.jut_left_rail"
+   ]
+  },
+  {
+   "title": "Bolt a floor bar to six posts",
+   "note": "Work flat on the floor. The 65 in post goes behind the TV, and the other five are 77 in. The 77 in post with an M6 thread waits: it gets no floor bar.\nSlide an end fastener (orange) into the top slot of a floor bar, clip first, over the key hole.\nPut a drop of threadlocker on the screw. Set the post's threaded end on it, and turn the screw in with a hex key through the hole from below.\nBolt a TNUTZ gusset (green) into the front corner. Use the short standard nuts here, about 1/2 in long: a 1 in nut hits the end of the clip. Check with a square, then tighten.\nHere and in every step, tighten the 1/4 in bolts to 4 to 6 ft-lb. A loose bolt lets a joint slip.\nA bolt that is too long hits the bottom of the slot and feels tight while the part is still loose. If it moves or there is a gap under the head, add a washer.",
+   "moves": [
+    {
+     "add": "over_desk.foot_hold_1",
+     "on": "over_desk.foot_bar_1",
+     "from": "+y"
+    },
+    {
+     "add": "over_desk.post_1",
+     "on": "over_desk.foot_bar_1",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.foot_gusset_1",
+     "on": "over_desk.post_1",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.foot_bar_2",
+     "on": "over_desk.foot_bar_1",
+     "from": "-y"
+    },
+    {
+     "add": "over_desk.foot_hold_2",
+     "on": "over_desk.foot_bar_2",
+     "from": "+y"
+    },
+    {
+     "add": "over_desk.post_2",
+     "on": "over_desk.foot_bar_2",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.foot_gusset_2",
+     "on": "over_desk.post_2",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.foot_bar_3",
+     "on": "over_desk.foot_bar_2",
+     "from": "-y"
+    },
+    {
+     "add": "over_desk.foot_hold_3",
+     "on": "over_desk.foot_bar_3",
+     "from": "+y"
+    },
+    {
+     "add": "over_desk.post_3",
+     "on": "over_desk.foot_bar_3",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.foot_gusset_3",
+     "on": "over_desk.post_3",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.foot_bar_1",
+     "on": "over_desk.foot_bar_3",
+     "from": "-y"
+    },
+    {
+     "add": "media.foot_hold_1",
+     "on": "media.foot_bar_1",
+     "from": "+y"
+    },
+    {
+     "add": "media.post_1",
+     "on": "media.foot_bar_1",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.foot_gusset_1",
+     "on": "media.post_1",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.foot_bar_2",
+     "on": "media.foot_bar_1",
+     "from": "-y"
+    },
+    {
+     "add": "media.foot_hold_2",
+     "on": "media.foot_bar_2",
+     "from": "+y"
+    },
+    {
+     "add": "media.post_2",
+     "on": "media.foot_bar_2",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.foot_gusset_2",
+     "on": "media.post_2",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.foot_bar_3",
+     "on": "media.foot_bar_2",
+     "from": "-y"
+    },
+    {
+     "add": "media.foot_hold_3",
+     "on": "media.foot_bar_3",
+     "from": "+y"
+    },
+    {
+     "add": "media.post_3",
+     "on": "media.foot_bar_3",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.foot_gusset_3",
+     "on": "media.post_3",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "Load the slots before their ends close",
+   "note": "Slot nuts only slide in at an open end of a bar. Count them in now, and hold them with bits of tape.\nThird desk post, by the TV, front slot, in this order: two for the bottom arm (its gusset, then its anchor), two for the arm above it, then the desk arm goes on in the next step. After the arm: three for the pegboard, two for the TV crossbar, two for the top arm (its gusset, then its anchor).\nSecond desk post, front slot, after its desk arm: three for the pegboard, then the same two for its top arm.\nFirst desk post, front slot, after its desk arm: two for its top arm.\nDesk posts, side slots: four on each side that faces a shelf, for the folded shelves, then one for the top rail's bracket.\nLeft desk arm: one in the side slot that faces in, and two in the slot that faces the window, for the column frame. Right desk arm: two in the side slot that faces in.\nPost just right of the TV, side slot that faces the hallway: two, for the steel eye. The guitar rail shuts that slot. Each 36 in elbow rail: two in the side slot that faces the other rail.\nAn anchor's nut comes off its screw, so slide it in alone.",
+   "show": [
+    "over_desk.post_1",
+    "over_desk.post_2",
+    "over_desk.post_3"
+   ]
+  },
+  {
+   "title": "Bolt the desk arms to three posts",
+   "note": "Do this while the posts lie down. Once they stand by the wall, a key cannot get behind them.\nTake the three posts with a key hole front to back. Slide an end fastener (orange) into each front slot, down to the hole.\nPut a drop of threadlocker on the screw. Hold the arm's threaded end to it and turn it in from the back of the post. The arm with one threaded end goes on the post by the TV.\nThe tops of the arms are {desk.high as length} up.",
+   "moves": [
+    {
+     "add": "desk.arm_1_hold",
+     "on": "over_desk.post_1",
+     "from": "+z"
+    },
+    {
+     "add": "desk.arm_1",
+     "on": "over_desk.post_1",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "desk.arm_2_hold",
+     "on": "over_desk.post_2",
+     "from": "+z"
+    },
+    {
+     "add": "desk.arm_2",
+     "on": "over_desk.post_2",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "desk.arm_3_hold",
+     "on": "over_desk.post_3",
+     "from": "+z"
+    },
+    {
+     "add": "desk.arm_3",
+     "on": "over_desk.post_3",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "Add the feet, bumpers and caps",
+   "note": "Two leveling feet under each floor bar, on M6 slot nuts. The slot is only 5/16 in deep, so saw each of these twelve studs, and four more for the column pegboards, to 3/4 in, measured from the hex head, and file the end. Put the jam nut on, then a 1/4 in washer. Screw the stud into the slot nut until 1/4 in shows inside, and tighten the jam nut against the washer. Do not leave the washer out: the nut alone could bend the lips of the slot. Under each foot goes a steel fender washer on a rubber pad, washer up. The eight desk feet and the last post's foot stay whole.\nPress a cap into the front of each bar.\nBumpers go on the wall side, near the top.\nLeave the tops of the three posts by the TV open for now: more nuts slide in there. A rail covers the other three.",
+   "moves": [
+    {
+     "add": [
+      "over_desk.foot_1_back_nut",
+      "over_desk.foot_1_front_nut"
+     ],
+     "on": "over_desk.foot_bar_1",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "over_desk.foot_1_back",
+      "over_desk.foot_1_front"
+     ],
+     "on": "over_desk.foot_bar_1",
+     "from": "-z",
+     "by": "screw",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "over_desk.foot_1_back_pad",
+      "over_desk.foot_1_front_pad"
+     ],
+     "on": "over_desk.foot_1_back",
+     "from": "-z"
+    },
+    {
+     "add": "over_desk.foot_bar_1_tip",
+     "on": "over_desk.foot_bar_1",
+     "from": "-y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "over_desk.bumper_1",
+     "on": "over_desk.post_1",
+     "from": "+y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "over_desk.foot_2_back_nut",
+      "over_desk.foot_2_front_nut"
+     ],
+     "on": "over_desk.foot_bar_2",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "over_desk.foot_2_back",
+      "over_desk.foot_2_front"
+     ],
+     "on": "over_desk.foot_bar_2",
+     "from": "-z",
+     "by": "screw",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "over_desk.foot_2_back_pad",
+      "over_desk.foot_2_front_pad"
+     ],
+     "on": "over_desk.foot_2_back",
+     "from": "-z"
+    },
+    {
+     "add": "over_desk.foot_bar_2_tip",
+     "on": "over_desk.foot_bar_2",
+     "from": "-y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "over_desk.bumper_2",
+     "on": "over_desk.post_2",
+     "from": "+y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "over_desk.foot_3_back_nut",
+      "over_desk.foot_3_front_nut"
+     ],
+     "on": "over_desk.foot_bar_3",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "over_desk.foot_3_back",
+      "over_desk.foot_3_front"
+     ],
+     "on": "over_desk.foot_bar_3",
+     "from": "-z",
+     "by": "screw",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "over_desk.foot_3_back_pad",
+      "over_desk.foot_3_front_pad"
+     ],
+     "on": "over_desk.foot_3_back",
+     "from": "-z"
+    },
+    {
+     "add": "over_desk.foot_bar_3_tip",
+     "on": "over_desk.foot_bar_3",
+     "from": "-y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "over_desk.bumper_3",
+     "on": "over_desk.post_3",
+     "from": "+y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "media.foot_1_back_nut",
+      "media.foot_1_front_nut"
+     ],
+     "on": "media.foot_bar_1",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "media.foot_1_back",
+      "media.foot_1_front"
+     ],
+     "on": "media.foot_bar_1",
+     "from": "-z",
+     "by": "screw",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "media.foot_1_back_pad",
+      "media.foot_1_front_pad"
+     ],
+     "on": "media.foot_1_back",
+     "from": "-z"
+    },
+    {
+     "add": "media.foot_bar_1_tip",
+     "on": "media.foot_bar_1",
+     "from": "-y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "media.bumper_1",
+     "on": "media.post_1",
+     "from": "+y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "media.foot_2_back_nut",
+      "media.foot_2_front_nut"
+     ],
+     "on": "media.foot_bar_2",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "media.foot_2_back",
+      "media.foot_2_front"
+     ],
+     "on": "media.foot_bar_2",
+     "from": "-z",
+     "by": "screw",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "media.foot_2_back_pad",
+      "media.foot_2_front_pad"
+     ],
+     "on": "media.foot_2_back",
+     "from": "-z"
+    },
+    {
+     "add": "media.foot_bar_2_tip",
+     "on": "media.foot_bar_2",
+     "from": "-y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "media.bumper_2",
+     "on": "media.post_2",
+     "from": "+y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "media.foot_3_back_nut",
+      "media.foot_3_front_nut"
+     ],
+     "on": "media.foot_bar_3",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "media.foot_3_back",
+      "media.foot_3_front"
+     ],
+     "on": "media.foot_bar_3",
+     "from": "-z",
+     "by": "screw",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "media.foot_3_back_pad",
+      "media.foot_3_front_pad"
+     ],
+     "on": "media.foot_3_back",
+     "from": "-z"
+    },
+    {
+     "add": "media.foot_bar_3_tip",
+     "on": "media.foot_bar_3",
+     "from": "-y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "media.bumper_3",
+     "on": "media.post_3",
+     "from": "+y",
+     "by": "press",
+     "with": "hand"
+    }
+   ]
+  },
+  {
+   "title": "Join the desk posts with the top rail",
+   "note": "A post can fall sideways on its own, so have a helper hold them until the rail is on.\nStand the first post {main.first as length} from the window wall, and the next two {main.bay as length} apart, center to center.\nSlide the kit's own nuts for the brackets into the bottom slot first. Into the top slot go two 1/4-20 nuts for the wall braces, and two spare ones. Lay the 65 in rail across the tops, and bolt four kit brackets (cheap kit, blue) under it.\nThe kit has its own bolts and nuts. Do not mix them with the TNUTZ ones, and use the key that fits them.",
+   "moves": [
+    {
+     "add": "over_desk.top_rail",
+     "on": "over_desk.post_1",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "over_desk.top_rail_1",
+      "over_desk.top_rail_2a",
+      "over_desk.top_rail_2b",
+      "over_desk.top_rail_3"
+     ],
+     "on": "over_desk.top_rail",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.top_rail_left_cap",
+     "on": "over_desk.top_rail",
+     "from": "-x",
+     "by": "press"
+    },
+    {
+     "add": "over_desk.top_rail_right_cap",
+     "on": "over_desk.top_rail",
+     "from": "+x",
+     "by": "press"
+    }
+   ]
+  },
+  {
+   "title": "Tether the desk posts",
+   "note": "Until these are in, the wall can tip forward if it is pulled. Hang nothing on it yet.\nThe braces are 2 in ones, so the bolt reaches the middle of the rail, 1 1/2 in from the wall. If yours has no hole there, drill one, 9/32 in.\nSlide the two braces along the rail, each to the middle of a stud, as far apart as you can.\nPut tape on a 1/8 in bit 1 7/8 in from its tip, and drill no deeper: wires can run behind that. Wood dust is right. If you meet metal, stop: it may guard a wire or pipe, or be a steel stud, which needs a different fixing.\nDrive the 2 in screw into the stud, then bolt the brace to the rail with two washers under the head: with fewer, the bolt can hit the bottom of the slot.",
+   "moves": [
+    {
+     "add": "over_desk.tether_1",
+     "on": "over_desk.top_rail",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.tether_3",
+     "on": "over_desk.top_rail",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "Add the middle arms, filament rail and pegboard",
+   "note": "Three 12 in arms go on like the low shelf arms: a hidden anchor (pink) with its round pocket up, and a TNUTZ gusset (green) below. Slide the gusset's nut into the arm's bottom slot first. To tighten an anchor, lay a long 5/32 in ball-end key in the slot on top of the arm. Do it now: the back rail covers the pocket later.\nThen load the top slots from the tip. Left arm: two nuts from the bracket kit, for the open frame. Middle arm: one kit nut, one 1/4-20 nut for the saddle, one kit nut. Right arm: one 1/4-20 nut for its saddle. The left arm also takes one 1/4-20 nut in the side that faces the window, for the column frame.\nPress the soft noses on now: the tips are at eye height over the desk. Light things only, and do not pull or hang on these arms.\nA saddle sits on the middle arm and one on the right arm. Lay the conduit in them and push in its two end caps.\nThe pegboard goes on last, three bolts with washers down each side.",
+   "moves": [
+    {
+     "add": [
+      "over_desk.mid_1",
+      "over_desk.mid_1_anchor"
+     ],
+     "on": "over_desk.post_1",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.mid_1_under",
+     "on": "over_desk.mid_1",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": [
+      "over_desk.mid_2",
+      "over_desk.mid_2_anchor"
+     ],
+     "on": "over_desk.post_2",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.mid_2_under",
+     "on": "over_desk.mid_2",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.mid_1_nose",
+     "on": "over_desk.mid_1",
+     "from": "-y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "over_desk.mid_2_nose",
+     "on": "over_desk.mid_2",
+     "from": "-y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "over_desk.mid_3",
+      "over_desk.mid_3_anchor"
+     ],
+     "on": "over_desk.post_3",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.mid_3_under",
+     "on": "over_desk.mid_3",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.mid_3_nose",
+     "on": "over_desk.mid_3",
+     "from": "-y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "over_desk.saddle_1",
+     "on": "over_desk.mid_2",
+     "from": "+z"
+    },
+    {
+     "add": "over_desk.saddle_2",
+     "on": "over_desk.mid_3",
+     "from": "+z"
+    },
+    {
+     "add": "over_desk.saddle_1_bolt",
+     "on": "over_desk.saddle_1",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.saddle_2_bolt",
+     "on": "over_desk.saddle_2",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.spool_rail",
+     "on": "over_desk.saddle_1",
+     "from": "+z"
+    },
+    {
+     "add": "over_desk.spool_rail_left_end",
+     "on": "over_desk.spool_rail",
+     "from": "-x",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "over_desk.spool_rail_right_end",
+     "on": "over_desk.spool_rail",
+     "from": "+x",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "over_desk.pegboard",
+     "on": "over_desk.post_2",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "over_desk.peg_screw_left_1",
+      "over_desk.peg_screw_left_2",
+      "over_desk.peg_screw_left_3"
+     ],
+     "on": "over_desk.pegboard",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": [
+      "over_desk.peg_screw_right_1",
+      "over_desk.peg_screw_right_2",
+      "over_desk.peg_screw_right_3"
+     ],
+     "on": "over_desk.pegboard",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "Set the low shelves",
+   "note": "Stand the next three posts {main.wide as length} apart, center to center, with a helper.\nPut eight arms on: tops 8 in and 24 in up. Each has a hidden anchor (pink), pocket up, and a TNUTZ gusset (green) under it. Slide the nuts down from the top of the post, lowest first. Tighten the anchor with a long 5/32 in ball-end key laid in the slot on top of the arm, then the gusset.\nBefore you cap an arm, slide two nuts into each side slot that faces a shelf.\nThe steel shelves drop between the arms, four bolts each, with a washer under every head. If a bolt will not pass a shelf's hole, drill it to 9/32 in.\nPlan on no more than 110 lb a shelf, and stick a label on it that says so. A full row of records can weigh 105 to 135 lb, so leave a gap or mix in lighter things. With its real pocket cut in it, the arm no longer has the margin this design asks for at 130 lb: the tab Record shelf arm shows that. That is from a calculation, not a load test. The maker lists the shelf itself at 300 lb.\nRecords go on the bottom row, or right of the TV: on the second row behind the TV, a 12 in sleeve meets the bottom of a 55 in TV.\nNobody climbs or stands on them: a grown person at the end of an arm could pull it loose.\nLevel the feet as you go.",
+   "moves": [
+    {
+     "add": "media.arm_1_0_anchor",
+     "on": "over_desk.post_3",
+     "from": "+z"
+    },
+    {
+     "add": "media.arm_1_0",
+     "on": "over_desk.post_3",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.arm_1_0_under",
+     "on": "media.arm_1_0",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.arm_1_0_tip",
+     "on": "media.arm_1_0",
+     "from": "-y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "media.arm_1_1_anchor",
+     "on": "media.post_1",
+     "from": "+z"
+    },
+    {
+     "add": "media.arm_1_1",
+     "on": "media.post_1",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.arm_1_1_under",
+     "on": "media.arm_1_1",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.arm_1_1_tip",
+     "on": "media.arm_1_1",
+     "from": "-y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "media.arm_1_2_anchor",
+     "on": "media.post_2",
+     "from": "+z"
+    },
+    {
+     "add": "media.arm_1_2",
+     "on": "media.post_2",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.arm_1_2_under",
+     "on": "media.arm_1_2",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.arm_1_2_tip",
+     "on": "media.arm_1_2",
+     "from": "-y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "media.arm_1_3_anchor",
+     "on": "media.post_3",
+     "from": "+z"
+    },
+    {
+     "add": "media.arm_1_3",
+     "on": "media.post_3",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.arm_1_3_under",
+     "on": "media.arm_1_3",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.arm_1_3_tip",
+     "on": "media.arm_1_3",
+     "from": "-y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "media.arm_2_0_anchor",
+     "on": "over_desk.post_3",
+     "from": "+z"
+    },
+    {
+     "add": "media.arm_2_0",
+     "on": "over_desk.post_3",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.arm_2_0_under",
+     "on": "media.arm_2_0",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.arm_2_0_tip",
+     "on": "media.arm_2_0",
+     "from": "-y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "media.arm_2_1_anchor",
+     "on": "media.post_1",
+     "from": "+z"
+    },
+    {
+     "add": "media.arm_2_1",
+     "on": "media.post_1",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.arm_2_1_under",
+     "on": "media.arm_2_1",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.arm_2_1_tip",
+     "on": "media.arm_2_1",
+     "from": "-y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "media.arm_2_2_anchor",
+     "on": "media.post_2",
+     "from": "+z"
+    },
+    {
+     "add": "media.arm_2_2",
+     "on": "media.post_2",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.arm_2_2_under",
+     "on": "media.arm_2_2",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.arm_2_2_tip",
+     "on": "media.arm_2_2",
+     "from": "-y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "media.arm_2_3_anchor",
+     "on": "media.post_3",
+     "from": "+z"
+    },
+    {
+     "add": "media.arm_2_3",
+     "on": "media.post_3",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.arm_2_3_under",
+     "on": "media.arm_2_3",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.arm_2_3_tip",
+     "on": "media.arm_2_3",
+     "from": "-y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "media.low_a",
+     "on": "media.arm_1_0",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "media.low_a_left_back",
+      "media.low_a_left_front",
+      "media.low_a_right_back",
+      "media.low_a_right_front"
+     ],
+     "on": "media.low_a",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.low_b",
+     "on": "media.arm_1_1",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "media.low_b_left_back",
+      "media.low_b_left_front",
+      "media.low_b_right_back",
+      "media.low_b_right_front"
+     ],
+     "on": "media.low_b",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.low_c",
+     "on": "media.arm_1_2",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "media.low_c_left_back",
+      "media.low_c_left_front",
+      "media.low_c_right_back",
+      "media.low_c_right_front"
+     ],
+     "on": "media.low_c",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.mid_a",
+     "on": "media.arm_2_0",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "media.mid_a_left_back",
+      "media.mid_a_left_front",
+      "media.mid_a_right_back",
+      "media.mid_a_right_front"
+     ],
+     "on": "media.mid_a",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.mid_b",
+     "on": "media.arm_2_1",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "media.mid_b_left_back",
+      "media.mid_b_left_front",
+      "media.mid_b_right_back",
+      "media.mid_b_right_front"
+     ],
+     "on": "media.mid_b",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.mid_c",
+     "on": "media.arm_2_2",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "media.mid_c_left_back",
+      "media.mid_c_left_front",
+      "media.mid_c_right_back",
+      "media.mid_c_right_front"
+     ],
+     "on": "media.mid_c",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "Add the guitar rail and tether it",
+   "note": "The 36 in rail goes between the two posts right of the TV, {extras.rail as length} up to its middle. Put it in now, even without the guitar: it ties the TV's side to the wall.\nFirst slide two nuts into its top slot for the braces and two into the bottom one for the guitar's bar. Start an end fastener (orange) in each end, and slide the rail down between the posts, with the clips in their slots. Tighten each through the post.\nSlide its two braces to two studs, then drill, screw and bolt as before.\nThe fire alarm is above this rail. Keep screws clear of it and its wiring, leave it uncovered, and keep dust off it while you drill.",
+   "moves": [
+    {
+     "add": [
+      "extras.rail_bar",
+      "extras.rail_left",
+      "extras.rail_right"
+     ],
+     "on": "media.post_2",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "extras.rail_tether_a",
+     "on": "extras.rail_bar",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "extras.rail_tether_b",
+     "on": "extras.rail_bar",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "Add the last post",
+   "note": "Measure the wall first: this post should end about 1 1/2 in short of the hallway.\nIt stands on one foot, so nothing sticks out to trip on by the opening. That also means it falls on its own, so have a helper hold it.\nTwo 26 in rails join it to its neighbor, one near the top and one level with the low shelves. Each end gets two kit brackets (cheap kit, blue), one over and one under: eight in all. Load the nuts first, since both ends close: top rail, three on top and four below, two of them for the hoop. Low rail, three on top and two below. Then cap the post.\nPut a brace on each rail, into the same stud. Use the stud about 9 in from the hallway, not the one close to the other post. Keep the low one clear of outlets.\nIts top ends 3/4 in lower than the others.\nThis post counts on both braces. If no stud falls between the two posts, stop and change the last bay first.\nNeither rail is a pull-up bar.",
+   "moves": [
+    {
+     "add": "media.post_4",
+     "on": "media.post_3",
+     "from": "-y"
+    },
+    {
+     "add": "media.foot_4",
+     "on": "media.post_4",
+     "from": "-z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.foot_4_pad",
+     "on": "media.foot_4",
+     "from": "-z"
+    },
+    {
+     "add": "media.bumper_4",
+     "on": "media.post_4",
+     "from": "+y",
+     "by": "press"
+    },
+    {
+     "add": "media.tie_rail",
+     "on": "media.post_3",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "media.tie_left_under",
+      "media.tie_right_under"
+     ],
+     "on": "media.tie_rail",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": [
+      "media.tie_left_over",
+      "media.tie_right_over"
+     ],
+     "on": "media.tie_rail",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.low_rail",
+     "on": "media.post_3",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "media.low_left_under",
+      "media.low_right_under"
+     ],
+     "on": "media.low_rail",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": [
+      "media.low_left_over",
+      "media.low_right_over"
+     ],
+     "on": "media.low_rail",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.top_4",
+     "on": "media.post_4",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "media.tether_tie",
+     "on": "media.tie_rail",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.tether_low",
+     "on": "media.low_rail",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "Bolt on the TV crossbar",
+   "note": "The 77 in bar crosses three posts, {media.tv_bar as length} up. Set its left end flush with the desk post, so the spare 2 in stick out on the right.\nSlide the two nuts for the TV mount into its front slot, and three each into its top and bottom slots for the brackets, then press the cap on the right end. File the left end smooth.\nMiddle post, front slot, from the top: first the nut for the 26 in bar, then two for the crossbar. Right post: two.\nTwo TNUTZ brackets (green) at each post, one over and one under. The nut in the crossbar lies along the crossbar, not along the bracket. Do not use kit brackets here: no load rating was found for them.\nThe 26 in bar goes level on the middle post, with its middle on the post, on one more TNUTZ bracket. First slide two nuts into its front slot for the mount, and one into its bottom slot for the bracket. Leave its bracket loose until the mount is up.\nCap the post behind the TV.",
+   "moves": [
+    {
+     "add": "media.crossbar",
+     "on": "media.post_1",
+     "from": "-y"
+    },
+    {
+     "add": "media.cross_under_0",
+     "on": "media.crossbar",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.cross_under_1",
+     "on": "media.crossbar",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.cross_under_2",
+     "on": "media.crossbar",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.cross_over_0",
+     "on": "media.crossbar",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.cross_over_1",
+     "on": "media.crossbar",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.cross_over_2",
+     "on": "media.crossbar",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.tv_spacer",
+     "on": "media.post_1",
+     "from": "-y"
+    },
+    {
+     "add": "media.tv_spacer_under",
+     "on": "media.tv_spacer",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.crossbar_right_cap",
+     "on": "media.crossbar",
+     "from": "+x",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "media.top_1",
+     "on": "media.post_1",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    }
+   ]
+  },
+  {
+   "title": "Build the desk frame",
+   "note": "First slide seven end fasteners (orange) into the 65 in rail: two in the back slot for the left arms, two in the front slot for the elbow rails, three underneath for the legs. Into the back slot also go four nuts: one between the two left arms and three to their right, for the top brackets and the third arm. One more goes in the front slot, left of the elbow rails, for the return.\nBolt one 36 in rail to its right end now, turning the screw from the back. The third arm will cover that hole.\nBring the rail to the arms. Turn in the two left arms from the front. The third arm gets a TNUTZ bracket (green).\nHold up each leg and turn its screw in from above: one near each end, and a third by the elbow, about 60 in from the window wall.\nScrew the feet into the M6 ends by hand, with at least 1/4 in of stud inside. Set each on a steel fender washer and a rubber pad, so the desk slides less.\nIt is a desk, not a seat: do not sit or stand on it.",
+   "moves": [
+    {
+     "add": [
+      "desk.front_rail",
+      "desk.arm_1_tip",
+      "desk.arm_2_tip",
+      "desk.jut_left_near",
+      "desk.jut_right_near",
+      "desk.jut_right_rail",
+      "desk.front_left_hold",
+      "desk.front_mid_hold",
+      "desk.front_right_hold"
+     ],
+     "on": "desk.arm_1",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "desk.arm_3_tip",
+     "on": "desk.front_rail",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "desk.front_left_leg",
+     "on": "desk.front_rail",
+     "from": "-z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "desk.front_left_foot",
+     "on": "desk.front_left_leg",
+     "from": "-z",
+     "by": "screw",
+     "with": "hand"
+    },
+    {
+     "add": "desk.front_left_foot_pad",
+     "on": "desk.front_left_foot",
+     "from": "-z"
+    },
+    {
+     "add": "desk.front_right_leg",
+     "on": "desk.front_rail",
+     "from": "-z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "desk.front_right_foot",
+     "on": "desk.front_right_leg",
+     "from": "-z",
+     "by": "screw",
+     "with": "hand"
+    },
+    {
+     "add": "desk.front_right_foot_pad",
+     "on": "desk.front_right_foot",
+     "from": "-z"
+    },
+    {
+     "add": "desk.front_mid_leg",
+     "on": "desk.front_rail",
+     "from": "-z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "desk.front_mid_foot",
+     "on": "desk.front_mid_leg",
+     "from": "-z",
+     "by": "screw",
+     "with": "hand"
+    },
+    {
+     "add": "desk.front_mid_foot_pad",
+     "on": "desk.front_mid_foot",
+     "from": "-z"
+    }
+   ]
+  },
+  {
+   "title": "Add the elbow frame",
+   "note": "Bolt the other 36 in rail to the front rail, turning its screw from the back.\nSlide four end fasteners (orange) into the 26 in rail, two in its side and two underneath. Turn the side ones into the 36 in rails from the free end.\nTwo legs go under that rail, screwed in from above. Then put a cap on each of its ends.",
+   "moves": [
+    {
+     "add": "desk.jut_left_rail",
+     "on": "desk.front_rail",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": [
+      "desk.end_rail",
+      "desk.jut_left_far",
+      "desk.jut_right_far",
+      "desk.end_left_hold",
+      "desk.end_right_hold"
+     ],
+     "on": "desk.jut_left_rail",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "desk.end_left_leg",
+     "on": "desk.end_rail",
+     "from": "-z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "desk.end_left_foot",
+     "on": "desk.end_left_leg",
+     "from": "-z",
+     "by": "screw",
+     "with": "hand"
+    },
+    {
+     "add": "desk.end_left_foot_pad",
+     "on": "desk.end_left_foot",
+     "from": "-z"
+    },
+    {
+     "add": "desk.end_right_leg",
+     "on": "desk.end_rail",
+     "from": "-z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "desk.end_right_foot",
+     "on": "desk.end_right_leg",
+     "from": "-z",
+     "by": "screw",
+     "with": "hand"
+    },
+    {
+     "add": "desk.end_right_foot_pad",
+     "on": "desk.end_right_foot",
+     "from": "-z"
+    },
+    {
+     "add": "desk.end_rail_left_cap",
+     "on": "desk.end_rail",
+     "from": "-x",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "desk.end_rail_right_cap",
+     "on": "desk.end_rail",
+     "from": "+x",
+     "by": "press",
+     "with": "hand"
+    }
+   ]
+  },
+  {
+   "title": "Join the two window-side posts flat",
+   "note": "These three posts wrap the corner column. Build them on the floor.\nTake the two 77 in posts with side holes. Slide three end fasteners (orange) into the facing slot of each, one behind each hole.\nPut a drop of threadlocker on each screw, set a threaded 15 in bar between the posts at each height, and turn the screws in from the far side of the post.\nCheck with a square: the posts are 16 in apart, middle to middle.",
+   "moves": [
+    {
+     "add": "column_boards.left_post",
+     "on": "desk.end_rail",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "column_boards.left_low_a",
+      "column_boards.left_mid_a",
+      "column_boards.left_high_a"
+     ],
+     "on": "column_boards.left_post",
+     "from": "+x"
+    },
+    {
+     "add": "column_boards.left_low",
+     "on": "column_boards.left_post",
+     "from": "+x",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "column_boards.left_mid",
+     "on": "column_boards.left_post",
+     "from": "+x",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "column_boards.left_high",
+     "on": "column_boards.left_post",
+     "from": "+x",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": [
+      "column_boards.left_low_b",
+      "column_boards.left_mid_b",
+      "column_boards.left_high_b"
+     ],
+     "on": "column_boards.left_low",
+     "from": "+x"
+    },
+    {
+     "add": "column_boards.corner_post",
+     "on": "column_boards.left_low",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "Add the third post and the feet",
+   "note": "Bolt three 15 in bars between the corner post and the third post with TNUTZ brackets (green), one under each end.\nScrew the 26 in floor bar under those two posts and a 15 in one under the free post, from below, with end fasteners (orange) and threadlocker. Put a gusset (green) in front of the corner post and the free post, with short nuts.\nFeet go on as before: cut stud, jam nut, washer, M6 nut in the slot, then a fender washer and rubber pad below.\nLoad the slots before the caps, lowest nut first. Free post: four in front. Corner post: one low in front for the desk arm, then four, and five in the side that faces the desk. Third post: five in the side that faces the desk, and two in the side that faces the main wall, for the desk arm and the arm above it.\nThen press on the caps and the bumper.",
+   "moves": [
+    {
+     "add": "column_boards.side_low",
+     "on": "column_boards.corner_post",
+     "from": "+y"
+    },
+    {
+     "add": "column_boards.side_low_b",
+     "on": "column_boards.side_low",
+     "from": "-x",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "column_boards.side_mid",
+     "on": "column_boards.corner_post",
+     "from": "+y"
+    },
+    {
+     "add": "column_boards.side_mid_b",
+     "on": "column_boards.side_mid",
+     "from": "-x",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "column_boards.side_high",
+     "on": "column_boards.corner_post",
+     "from": "+y"
+    },
+    {
+     "add": "column_boards.side_high_b",
+     "on": "column_boards.side_high",
+     "from": "-x",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "column_boards.back_post",
+     "on": "column_boards.side_low",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "column_boards.side_low_a",
+      "column_boards.side_mid_a",
+      "column_boards.side_high_a"
+     ],
+     "on": "column_boards.back_post",
+     "from": "-x",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": [
+      "column_boards.floor_side",
+      "column_boards.back_post_hold",
+      "column_boards.corner_post_hold"
+     ],
+     "on": "column_boards.corner_post",
+     "from": "-z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": [
+      "column_boards.floor_left",
+      "column_boards.left_post_hold"
+     ],
+     "on": "column_boards.left_post",
+     "from": "-z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "column_boards.corner_gusset",
+     "on": "column_boards.corner_post",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "column_boards.left_gusset",
+     "on": "column_boards.left_post",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": [
+      "column_boards.foot_1_nut",
+      "column_boards.foot_2_nut"
+     ],
+     "on": "column_boards.floor_side",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "column_boards.foot_3_nut",
+      "column_boards.foot_4_nut"
+     ],
+     "on": "column_boards.floor_left",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "column_boards.foot_1",
+      "column_boards.foot_2"
+     ],
+     "on": "column_boards.floor_side",
+     "from": "-z",
+     "by": "screw",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "column_boards.foot_3",
+      "column_boards.foot_4"
+     ],
+     "on": "column_boards.floor_left",
+     "from": "-z",
+     "by": "screw",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "column_boards.foot_1_pad",
+      "column_boards.foot_2_pad",
+      "column_boards.foot_3_pad",
+      "column_boards.foot_4_pad"
+     ],
+     "on": "column_boards.foot_1",
+     "from": "-z"
+    },
+    {
+     "add": "column_boards.floor_side_tip",
+     "on": "column_boards.floor_side",
+     "from": "-y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "column_boards.floor_left_tip",
+     "on": "column_boards.floor_left",
+     "from": "-y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "column_boards.back_post_cap",
+     "on": "column_boards.back_post",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "column_boards.corner_post_cap",
+     "on": "column_boards.corner_post",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "column_boards.left_post_cap",
+     "on": "column_boards.left_post",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "column_boards.bumper",
+     "on": "column_boards.left_post",
+     "from": "+y",
+     "by": "press",
+     "with": "hand"
+    }
+   ]
+  },
+  {
+   "title": "Stand it round the column and tie it in",
+   "note": "It is tall and can fall until it is tied: two people.\nSlide it in from the room, with the two-post side between the column and the first desk arm. Nothing screws into the column.\nTie it with three TNUTZ brackets (green): two to the side of the first desk arm, one to the side of the arm over the desk, about 59 in up. The two at the back are tight, with about 1 3/4 in for the key, so use the short end.\nLevel the feet. The bumper should just touch the column.",
+   "moves": [
+    {
+     "add": "column_boards.tie_desk_front",
+     "on": "column_boards.corner_post",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "column_boards.tie_desk_back",
+     "on": "column_boards.back_post",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "column_boards.tie_arm",
+     "on": "column_boards.back_post",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "Add the return frame",
+   "note": "This is the short piece under the first window. It ends {desk.turn as length} from the main wall.\nThe 12 in rail starts at the front rail, about 28 in from the window wall. The 26 in rail closes the end, and the 15 in one runs back beside the window wall.\nUse a TNUTZ gusset (green), not a plain bracket, in each of the three inside corners. First slide three nuts into the side slot of the 12 in rail that faces the window: both its ends close. The 26 in rail takes three in its inner side, the 15 in rail two.\nSlide the end fasteners (orange) for the legs into the bottom slots first, and turn them in from above. Then cap the long rail.\nCheck that the window still opens and the heater or vents stay clear.",
+   "moves": [
+    {
+     "add": "desk.return_knee",
+     "on": "desk.front_rail",
+     "from": "-y"
+    },
+    {
+     "add": "desk.return_knee_near",
+     "on": "desk.return_knee",
+     "from": "-x",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": [
+      "desk.return_end",
+      "desk.return_back_hold",
+      "desk.return_front_hold"
+     ],
+     "on": "desk.return_knee",
+     "from": "-y"
+    },
+    {
+     "add": "desk.return_knee_far",
+     "on": "desk.return_end",
+     "from": "-x",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": [
+      "desk.return_wall",
+      "desk.return_near_hold"
+     ],
+     "on": "desk.return_end",
+     "from": "+z"
+    },
+    {
+     "add": "desk.return_wall_far",
+     "on": "desk.return_end",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "desk.return_near_leg",
+     "on": "desk.return_wall",
+     "from": "-z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "desk.return_near_foot",
+     "on": "desk.return_near_leg",
+     "from": "-z",
+     "by": "screw",
+     "with": "hand"
+    },
+    {
+     "add": "desk.return_near_foot_pad",
+     "on": "desk.return_near_foot",
+     "from": "-z"
+    },
+    {
+     "add": "desk.return_back_leg",
+     "on": "desk.return_end",
+     "from": "-z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "desk.return_back_foot",
+     "on": "desk.return_back_leg",
+     "from": "-z",
+     "by": "screw",
+     "with": "hand"
+    },
+    {
+     "add": "desk.return_back_foot_pad",
+     "on": "desk.return_back_foot",
+     "from": "-z"
+    },
+    {
+     "add": "desk.return_front_leg",
+     "on": "desk.return_end",
+     "from": "-z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "desk.return_front_foot",
+     "on": "desk.return_front_leg",
+     "from": "-z",
+     "by": "screw",
+     "with": "hand"
+    },
+    {
+     "add": "desk.return_front_foot_pad",
+     "on": "desk.return_front_foot",
+     "from": "-z"
+    },
+    {
+     "add": "desk.return_end_left_cap",
+     "on": "desk.return_end",
+     "from": "-x",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "desk.return_end_right_cap",
+     "on": "desk.return_end",
+     "from": "+x",
+     "by": "press",
+     "with": "hand"
+    }
+   ]
+  },
+  {
+   "title": "Lay the tops and screw them down",
+   "note": "Set all three tops on the frame and even out the gaps. The main top starts at the first desk arm, just clear of the column posts.\nGo round the leg and rail screws once more first: the tops cover their holes.\nBolt a small printed bracket to the rails at each place shown, then drive a #10 x 5/8 in screw up into the wood.\nUse no longer screw: the plywood is 3/4 in thick.",
+   "moves": [
+    {
+     "add": "desk.main_top",
+     "on": "desk.front_rail",
+     "from": "-y"
+    },
+    {
+     "add": "desk.jut_top",
+     "on": "desk.end_rail",
+     "from": "+z"
+    },
+    {
+     "add": "desk.return_top",
+     "on": "desk.return_end",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "desk.tie_1",
+      "desk.tie_2",
+      "desk.tie_3",
+      "desk.tie_4",
+      "desk.tie_5",
+      "desk.tie_6",
+      "desk.tie_7",
+      "desk.tie_8",
+      "desk.tie_9"
+     ],
+     "on": "desk.main_top",
+     "from": "-z",
+     "by": "screw",
+     "with": "screwdriver"
+    },
+    {
+     "add": [
+      "desk.tie_1_bolt",
+      "desk.tie_2_bolt",
+      "desk.tie_3_bolt",
+      "desk.tie_4_bolt",
+      "desk.tie_5_bolt",
+      "desk.tie_6_bolt",
+      "desk.tie_7_bolt",
+      "desk.tie_8_bolt",
+      "desk.tie_9_bolt"
+     ],
+     "on": "desk.tie_1",
+     "from": "-z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": [
+      "desk.tie_10",
+      "desk.tie_11",
+      "desk.tie_12"
+     ],
+     "on": "desk.return_top",
+     "from": "-z",
+     "by": "screw",
+     "with": "screwdriver"
+    },
+    {
+     "add": [
+      "desk.tie_10_bolt",
+      "desk.tie_11_bolt",
+      "desk.tie_12_bolt"
+     ],
+     "on": "desk.tie_10",
+     "from": "-z",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "Hang the column pegboards",
+   "note": "Cut two 24 x 48 in plastic sheets: one to 17 x 48 in, the other to 17 x 28 and 17 x 16 in. Cut so a column of holes runs 1/2 in inside each long edge, then sand the edges.\nLine up the holes with the slots and turn in 1/4-20 x 5/8 in bolts with washers: eight in the tall board, six in the lower side one, four in the upper. Snug, not hard: plastic creeps.\nHang light things: 25 lb in all on the tall board, 15 lb on the lower side board, 10 lb on the upper, and 5 lb on any one hook. Do not pull or climb on it.\nTo take a board off, undo its bolts and lift it away.",
+   "moves": [
+    {
+     "add": "column_boards.board_left",
+     "on": "column_boards.left_post",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "column_boards.left_screw_l1",
+      "column_boards.left_screw_r1",
+      "column_boards.left_screw_l2",
+      "column_boards.left_screw_r2",
+      "column_boards.left_screw_l3",
+      "column_boards.left_screw_r3",
+      "column_boards.left_screw_l4",
+      "column_boards.left_screw_r4"
+     ],
+     "on": "column_boards.board_left",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "column_boards.board_side",
+     "on": "column_boards.corner_post",
+     "from": "+x"
+    },
+    {
+     "add": [
+      "column_boards.side_screw_b1",
+      "column_boards.side_screw_f1",
+      "column_boards.side_screw_b2",
+      "column_boards.side_screw_f2",
+      "column_boards.side_screw_b3",
+      "column_boards.side_screw_f3"
+     ],
+     "on": "column_boards.board_side",
+     "from": "+x",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "column_boards.board_top",
+     "on": "column_boards.corner_post",
+     "from": "+x"
+    },
+    {
+     "add": [
+      "column_boards.top_screw_b1",
+      "column_boards.top_screw_f1",
+      "column_boards.top_screw_b2",
+      "column_boards.top_screw_f3"
+     ],
+     "on": "column_boards.board_top",
+     "from": "+x",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "Hang the TV mount",
+   "note": "A TV can fall on someone if its mount slips. Lift it with two people.\nWait until all six tethers hold: without them, a light pull at the top could tip the wall with a TV on it.\nThe TV, a Hisense 55A65H, is listed at about 25 lb without its stand, with M6 holes 200 mm apart across and 300 mm up. Check its label. A later TV should stay under 60 lb.\nGo round every bolt first, and pull each post gently: none should move.\nUse 1/2 in bolts with two washers each: two into the crossbar and two into the 26 in bar, 16 in apart. Slide that bar up or down until the slots meet it, then tighten its bracket. Longer ones hit the bottom of the slot and leave the mount loose. The plate must be pinched hard, with no gap or movement. A thicker plate needs fewer washers.\nBolt the plate through to slot nuts in the crossbar and the bar below, then follow the maker's steps for the TV.",
+   "moves": [
+    {
+     "add": "tv_mount",
+     "on": "media.crossbar",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "Bolt on the headphone perch",
+   "note": "Two bolts hold the head, and one holds the bow tie below it.\nThen push on the face, the glasses and the knot.\nWind the cord behind the bow tie.",
+   "moves": [
+    {
+     "add": "extras.perch_head",
+     "on": "media.post_3",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "extras.perch_bow_tie",
+     "on": "media.post_3",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "extras.perch_face",
+     "on": "extras.perch_head",
+     "from": "-y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "extras.perch_glasses",
+     "on": "extras.perch_face",
+     "from": "-y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "extras.perch_knot",
+     "on": "extras.perch_bow_tie",
+     "from": "-y",
+     "by": "press",
+     "with": "hand"
+    }
+   ]
+  },
+  {
+   "title": "Hang the hoop",
+   "note": "The spring side of the rim can pinch: keep fingers out while it moves.\nHang the 12 in bar from the last rail on two kit brackets (cheap kit, blue), then put two 1 1/4 in bolts through the mount and board into its slot.\nHinge the rim on the M5 bolt. Spring and 1 3/4 in bolt go through the slot above it.\nTie the net through the twelve holes.\nFoam balls only, and nobody hangs on the rim.\nThe rim is about 68 in up and sticks out 12 in, so a tall person can walk into it. Keep something on the floor below it.",
+   "moves": [
+    {
+     "add": "extras.hoop_bar",
+     "on": "media.tie_rail",
+     "from": "-z"
+    },
+    {
+     "add": [
+      "extras.hoop_bar_left",
+      "extras.hoop_bar_right"
+     ],
+     "on": "extras.hoop_bar",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "extras.hoop_bar_cap",
+     "on": "extras.hoop_bar",
+     "from": "-z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "extras.hoop_board",
+     "on": "extras.hoop_bar",
+     "from": "-y"
+    },
+    {
+     "add": "extras.hoop_mount",
+     "on": "extras.hoop_board",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "extras.hoop_rim",
+     "on": "extras.hoop_mount",
+     "from": "-y",
+     "by": "screw",
+     "with": "wrench"
+    }
+   ]
+  },
+  {
+   "title": "Fit the padded rest",
+   "note": "This is an open stand for one unloaded, locked rifle, or anything else tall. It is not a safe: a hex key takes the rest apart, and a child can climb the low shelves to reach it. Where children live or visit, use a locked cabinet in its place.\nWait until all six tethers hold.\nMeasure first: overall length, width and depth at the bottom, width where the hook goes, and weight. Set the tray, the hook gap and the heights to suit, then print.\nBolt the ledge bar on with a TNUTZ bracket (green) over and under it. Bolt the tray down, then lay the pad over the bolts.\nSlide the hook to height, tighten its two bolts, and press the liner in.\nBolt the steel eye beside the hook with its two pin-in bolts and a washer under each, which an ordinary hex key does not fit. Run a cable lock through it, and close the hook with the strap.\nKeep ammunition locked up somewhere else.\nWhen nothing more has to slide into the two posts right of the TV, cap them.",
+   "moves": [
+    {
+     "add": "extras.ledge_arm",
+     "on": "media.post_2",
+     "from": "-y"
+    },
+    {
+     "add": "extras.ledge_under",
+     "on": "extras.ledge_arm",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "extras.ledge_over",
+     "on": "extras.ledge_arm",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "extras.ledge_tip",
+     "on": "extras.ledge_arm",
+     "from": "-y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "extras.rest_ledge",
+     "on": "extras.ledge_arm",
+     "from": "+z"
+    },
+    {
+     "add": "extras.rest_ledge_bolts",
+     "on": "extras.rest_ledge",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "extras.rest_ledge_pad",
+     "on": "extras.rest_ledge",
+     "from": "+z"
+    },
+    {
+     "add": "extras.rest_hook",
+     "on": "media.post_2",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "extras.rest_hook_bolt_high",
+      "extras.rest_hook_bolt_low"
+     ],
+     "on": "extras.rest_hook",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "extras.rest_hook_pad",
+     "on": "extras.rest_hook",
+     "from": "-y",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "extras.lock_eye",
+     "on": "media.post_2",
+     "from": "+x",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "media.top_2",
+     "on": "media.post_2",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "media.top_3",
+     "on": "media.post_3",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    }
+   ]
+  },
+  {
+   "title": "Add the open frame over the desk",
+   "note": "Two 36 in rails lie across the left two arms, and a kit bracket (cheap kit, blue) at each crossing holds them: one rail against the posts, one flush with the arm tips.\nThey stick out about 1/2 in past the left post and 2 1/2 in past the other, so keep filament spools clear of that end.\nSlide the front rail in from the right, along the arm tips: its left end passes through the 4 in gap between the two column boards.\nCaps go on the back rail's ends, and soft noses on the front one's: they are at head height.\nIt has no shelf yet, and nothing else leans on it. A panel 30.6 x 10.5 in can go in later: take the front rail off, slide the panel into the back slot, and put the rail back over its other edge. It must be 0.22 to 0.25 in thick to fill the slot. What a panel can hold has not been worked out.",
+   "moves": [
+    {
+     "add": "over_desk.rail_back",
+     "on": "over_desk.mid_1",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "over_desk.rail_back_1",
+      "over_desk.rail_back_2"
+     ],
+     "on": "over_desk.rail_back",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.rail_back_left_cap",
+     "on": "over_desk.rail_back",
+     "from": "-x",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "over_desk.rail_back_right_cap",
+     "on": "over_desk.rail_back",
+     "from": "+x",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "over_desk.rail_front",
+     "on": "over_desk.mid_1",
+     "from": "+x"
+    },
+    {
+     "add": [
+      "over_desk.rail_front_1",
+      "over_desk.rail_front_2"
+     ],
+     "on": "over_desk.rail_front",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.rail_front_left_nose",
+     "on": "over_desk.rail_front",
+     "from": "-x",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "over_desk.rail_front_right_nose",
+     "on": "over_desk.rail_front",
+     "from": "+x",
+     "by": "press",
+     "with": "hand"
+    }
+   ]
+  },
+  {
+   "title": "Later: bolt in the display shelves",
+   "note": "Do this once the bent shelves arrive. The frame does not need them to stand.\nFour bolts to a shelf, two at each end, bottom edge about 46 in up.",
+   "moves": [
+    {
+     "add": "over_desk.low_a",
+     "on": "over_desk.post_1",
+     "from": "-y"
+    },
+    {
+     "add": "over_desk.low_a_left_bolts",
+     "on": "over_desk.low_a",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.low_a_right_bolts",
+     "on": "over_desk.low_a",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.low_b",
+     "on": "over_desk.post_2",
+     "from": "-y"
+    },
+    {
+     "add": "over_desk.low_b_left_bolts",
+     "on": "over_desk.low_b",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.low_b_right_bolts",
+     "on": "over_desk.low_b",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "Later: hang the pot shelves",
+   "note": "Two people: one holds, one bolts.\nFour bolts to a shelf, two at each end. The top edge sits about 1 1/4 in below the post tops.\nTry an empty pot in each hole before you add soil.\nUse pots with no drain holes, and lift them down to water: screens and plugs sit below.",
+   "moves": [
+    {
+     "add": "over_desk.high_a",
+     "on": "over_desk.post_1",
+     "from": "-y"
+    },
+    {
+     "add": "over_desk.high_a_left_bolts",
+     "on": "over_desk.high_a",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.high_a_right_bolts",
+     "on": "over_desk.high_a",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.high_b",
+     "on": "over_desk.post_2",
+     "from": "-y"
+    },
+    {
+     "add": "over_desk.high_b_left_bolts",
+     "on": "over_desk.high_b",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "over_desk.high_b_right_bolts",
+     "on": "over_desk.high_b",
+     "from": "-y",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "Later: hang the guitar cradle",
+   "note": "Hang the short bar from the middle of the guitar rail on two TNUTZ brackets (green), then bolt the steel bracket to its right side.\nBolt the fork to the bracket with the 3/8 in bolt, nylon washer and lock nut. The small screw limits its turn.\nClamp the printed hand over the fork and stick cork on the fingers.\nNobody has load tested it. Hang a bag of the same weight for a day before the guitar.",
+   "moves": [
+    {
+     "add": "extras.guitar_bar",
+     "on": "extras.rail_bar",
+     "from": "-z"
+    },
+    {
+     "add": [
+      "extras.guitar_bar_left",
+      "extras.guitar_bar_right"
+     ],
+     "on": "extras.guitar_bar",
+     "from": "-z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "extras.guitar_bar_cap",
+     "on": "extras.guitar_bar",
+     "from": "-z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "extras.cradle_bracket",
+     "on": "extras.guitar_bar",
+     "from": "-y"
+    },
+    {
+     "add": [
+      "extras.cradle_bolt_low",
+      "extras.cradle_bolt_high"
+     ],
+     "on": "extras.cradle_bracket",
+     "from": "+x",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "extras.cradle_fork",
+     "on": "extras.cradle_bracket",
+     "from": "-y",
+     "by": "screw",
+     "with": "wrench"
+    },
+    {
+     "add": "extras.cradle_hand_top",
+     "on": "extras.cradle_fork",
+     "from": "+z"
+    },
+    {
+     "add": "extras.cradle_hand_palm",
+     "on": "extras.cradle_fork",
+     "from": "-z",
+     "by": "screw",
+     "with": "screwdriver"
+    }
+   ]
+  },
+  {
+   "title": "Check it before you load it",
+   "note": "Do this after the frame is up, before the TV goes on, and again at the end.\nGo round every bolt you can reach once more, to 4 to 6 ft-lb. Twelve are out of reach now, nine under the floor bars and three behind the desk posts: that is what the threadlocker is for.\nLevel the feet so none hangs free, and the bumpers just touch the wall.\nPull each post gently toward you, high and low. None should move.\nLoad the low shelves first, then work up. Look again after a week.\nLook hardest at the kit brackets: they are the ones nobody has rated.\nTo swap a joint later, empty the shelves, take the TV off, and do one joint at a time.",
+   "do": {
+    "tool": "hex_key",
+    "on": "joints"
+   }
+  }
+ ]
+}

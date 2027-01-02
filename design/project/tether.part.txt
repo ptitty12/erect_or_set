@@ -1,0 +1,27 @@
+partdown 3
+part "Anti-tip tether" {
+  material "zinc-plated steel" (density: 7850 kg/m3, modulus: 29000000 psi, yield: 36000 psi, ultimate: 58000 psi)
+  color "#9fa5aa"
+  bought
+  designation "Steel corner brace, 2 in, 1 in wide and 1/8 in thick, with a #10 x 2 in wood screw and a 1/4-20 x 1/2 in bolt, two washers and slide-in nut. NOT CONFIRMED: brace not chosen"
+
+  // why: it carries no shelf weight. It is meant to stop the wall of shelves tipping forward if someone pulls or climbs on it
+  // rough: NOT CONFIRMED. No maker's drawing was found for a 2 x 1 x 1/8 in brace, and many braces this size are only 5/8 in wide and 0.07 thick. Buy one at least this wide and thick. Drill its two holes where they are drawn if yours sit elsewhere
+  // why: the screw is close to the bend, so a pull on the shelves pries on it less. The bolt goes into a slide-in nut in the top slot of a rail, so the brace slides along to a stud
+  let t = 0.125 inch
+  let leg = 2 inch
+  // why: the middle of the rail is this far from the wall: a 1 in gap and half a bar
+  let reach = 1.5 inch
+  sketch side on yz(-0.5 inch) { side = polygon([[0, 0], [-leg, 0], [-leg, t], [-t, t], [-t, leg], [0, leg]]) }
+  brace = extrude(side, 1 inch)
+  sketch screw_plan on xz(t) { screw = circle(d: 0.36 inch, center: [0, 0.5 inch]) }
+  screw = extrude(screw_plan, 0.1 inch)
+  sketch bolt_plan on xy(t) { bolt = circle(d: 0.44 inch, center: [0, -reach]) }
+  bolt = extrude(bolt_plan, 0.12 inch)
+  // why: two washers under the head keep the 1/2 in bolt off the bottom of the slot
+  sketch shank_plan on xy(-0.25 inch) { shank = circle(d: 0.25 inch, center: [0, -reach]) }
+  shank = extrude(shank_plan, 0.3 inch)
+  sketch nut_plan on xy(-0.211 inch) { nut = slot(from: [-0.2785 inch, -reach], to: [0.2785 inch, -reach], width: 0.443 inch) }
+  nut = extrude(nut_plan, 0.124 inch)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

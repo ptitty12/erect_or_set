@@ -73,7 +73,7 @@
     0.08,
     0.09
    ],
-   "source": "SendCutSend prices in handoff/04-costs.md and generator/tabs.py, and one on its blog",
+   "source": "SendCutSend prices, December 2026, and one on its blog",
    "seen": "2026-12-29",
    "confidence": "listed",
    "note": "No charge for cut length: a shelf with three big holes cost the same as one without. Slotted parts will cost more than this says."
@@ -195,7 +195,7 @@
  "hardware": {
   "bolt-1/4-20x3/8+nut": {
    "price": 0.31,
-   "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+   "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
    "seen": "2026-12-29",
    "confidence": "listed",
    "note": "Taken as the same price as the 1/2 in one. 80/20 asks $1.03 (part 3386).",
@@ -203,7 +203,7 @@
   },
   "bolt-1/4-20x1/2+nut": {
    "price": 0.31,
-   "source": "TNUTZ price kept in generator/tabs.py",
+   "source": "TNUTZ price, December 2026",
    "seen": "2026-12-29",
    "confidence": "listed",
    "note": "80/20 asks $0.87 (part 3321).",
@@ -225,7 +225,7 @@
   },
   "corner-bracket-10s": {
    "price": 2.92,
-   "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+   "source": "TNUTZ price, December 2026: CB-010-B at $2.30 with two bolts and nuts",
    "seen": "2026-12-29",
    "confidence": "listed",
    "note": "80/20 asks $5.25 for its 4119, with no bolts.",
@@ -233,14 +233,14 @@
   },
   "corner-plate-10s": {
    "price": 5.44,
-   "source": "TNUTZ price kept in generator/tabs.py: JP-010-G at $4.20 with four bolts and nuts",
+   "source": "TNUTZ price, December 2026: JP-010-G at $4.20 with four bolts and nuts",
    "seen": "2026-12-29",
    "confidence": "listed",
    "high": 14.82
   },
   "bar-1010-per-in": {
    "price": 0.26,
-   "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+   "source": "TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
    "seen": "2026-12-29",
    "confidence": "listed",
    "note": "80/20 1010 is $0.45 an inch plus $3 a cut.",
@@ -250,39 +250,39 @@
   },
   "nut-1/4-20-slide-in": {
    "price": 0.16,
-   "source": "TNUTZ price kept in generator/tabs.py",
+   "source": "TNUTZ price, December 2026",
    "seen": "2026-12-29",
    "confidence": "listed",
    "high": 1.3
   },
   "nut-1/4-20-roll-in": {
    "price": 2.73,
-   "source": "80/20 3923, in handoff/05-research-and-links.md",
+   "source": "80/20 3923",
    "seen": "2026-12-29",
    "confidence": "listed",
    "link": "https://8020.net/3923.html"
   },
   "end-cap-10s": {
    "price": 0.35,
-   "source": "TNUTZ price kept in generator/tabs.py",
+   "source": "TNUTZ price, December 2026",
    "seen": "2026-12-29",
    "confidence": "listed"
   },
   "foot-10s": {
    "price": 2.5,
-   "source": "TNUTZ price kept in generator/tabs.py: LF-010-A at $1.75 and a $0.75 end tap",
+   "source": "TNUTZ price, December 2026: LF-010-A at $1.75 and a $0.75 end tap",
    "seen": "2026-12-29",
    "confidence": "listed"
   },
   "bumper": {
    "price": 1.0,
-   "source": "generator/tabs.py",
+   "source": "our estimate",
    "seen": "2026-12-29",
    "confidence": "estimate"
   },
   "anti-tip-tether": {
    "price": 2.5,
-   "source": "generator/tabs.py",
+   "source": "our estimate",
    "seen": "2026-12-29",
    "confidence": "estimate"
   },

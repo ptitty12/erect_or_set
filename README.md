@@ -2,95 +2,86 @@
 
 A free-standing shelving wall with a corner desk, built from 1 in T-slot aluminum. It is meant to be a reasonably cheap, customizable replacement for the Vitsoe 606.
 
-**Nothing here has been built or load tested.** Have someone qualified check the design before you order, build or load it.
+**Nothing here has been built or load tested.** Have someone qualified check the design before you build or load it.
 
-![Design B in the room](designs/B-stands-on-its-own/room.png)
+![The design in the room](design/room.png)
 
-## Where it stands (December 30, 2026)
+## Where it stands (January 2, 2027)
 
-Design B is the one going forward. It costs about **$1,713**, before sales tax and most freight.
+There is one design, in [`design/`](design/). It costs about **$1,737**, before sales tax and most freight.
 
-| Where | Height | What | Count | Each |
-|---|---|---|---|---|
-| Over the desk | 71.5 in | Pot shelf, three 5.5 in holes | 2 | $86.13 |
-| Over the desk | 59 in | Tinted acrylic shelf in a T-slot frame | 1 | $128.80 |
-| Over the desk | 59 in and below | Filament rail with a pegboard under it | 1 | $37 |
-| Over the desk | 46 in | Display shelf, 15 degree lean | 2 | $77.50 |
-| Around the TV | 8 and 24 in | Tri-Boro S1236 steel shelf, 36 x 12 in, bought | 6 | $15.00 |
-| Right of the TV | 57 to 77 in | Guitar cradle, headphone perch, mini hoop, padded rest | 1 of each | $113, $6, $46, $24 |
+**Bought on January 1, 2027, from TNUTZ:** all 64 bars with their threads and counterbores, 36 end fasteners, 12 hidden anchors, 23 gussets, 22 brackets, 210 economy 1/4-20 nuts, a pack of 25 M6 nuts, and 130 flanged 1/4-20 x 1/2 in bolts.
 
-- **Seven posts** fill the main wall. The one behind the TV is 65 in long, and shows a few inches above the screen. The rest are 77 in.
-- **Seven bar lengths:** all 53 bars are 77, 65, 36, 26, 15, 12 or 6 in, cut square. Where a bar could run past a joint, it does, so nothing needs an odd length.
-- **What to order first:** [`order-list.csv`](designs/B-stands-on-its-own/order-list.csv) splits the skeleton (Now, about $1,193) from the laser-cut parts (Later, about $520).
-- **The desk** has a main top, an elbow into the room, and a short return under the first window.
-- **Made shelves:** SendCutSend's online prices at two pieces, in 0.090 in 5052 aluminum, deburred and bent, with free shipping. They are not a formal quote.
+**The bars cannot be changed or returned.** Every bar length, thread and counterbore is fixed now, so later changes have to fit round them.
 
-Every part, bar length and cost is in [`bom.csv`](designs/B-stands-on-its-own/bom.csv), and the CAD is [`design.step`](designs/B-stands-on-its-own/design.step). The website's room page shows it in 3D.
+[`design/order-list.csv`](design/order-list.csv) lists every part as Bought, To buy, Wait (with the reason) or Print. The website's room page shows the same list.
+
+## What it is
+
+| Where | Height | What | Count |
+|---|---|---|---|
+| Over the desk | 71.5 in | Pot shelf, three 5.5 in holes | 2 |
+| Over the desk | 59 in | Open frame that can take a 30.6 x 10.5 in panel, material not chosen | 1 |
+| Over the desk | 59 in and below | Filament rail with a pegboard under it | 1 |
+| Over the desk | 46 in | Display shelf, 15 degree lean | 2 |
+| Round the corner column | 29.5 to 77.5 in | White pegboards on their own three posts | 3 |
+| Around the TV | 8 and 24 in | Tri-Boro S1236 steel shelf, 36 x 12 in | 6 |
+| Right of the TV | 57 to 77 in | Guitar cradle, headphone perch, mini hoop, padded rest | 1 of each |
+
+The desk has a main top, an elbow into the room, and a short return under the first window. All bars are 77, 65, 36, 26, 15, 12 or 6 in, cut square.
+
+## Measured in the room
+
+| What | Size |
+|---|---|
+| Corner column, along the main wall | 17.15 in |
+| Column to hallway | 206.75 in |
+| Wood studs | about 16 in apart, the first about 5.75 in from the column, give or take 1 in |
+| First window | 31 1/8 in wide, starting 4 in from the corner |
+| Fire alarm | 79.5 in up, about 150 in from the column, 5 in wide |
+| Baseboard | 0.7 in thick, so the posts stand 1 in off the wall |
+| TV | Hisense 55A65H, listed at about 25 lb |
+
+**Still to measure:** how far the column comes out (drawn 18.5 in, and it must be 18.75 or less), the height of the baseboard (under 7.5 in), the true width of one steel shelf (36 in or less), a pot against the 5.5 in hole, and what goes on the display shelves and the padded rest.
 
 ## Decisions so far
 
 - The wall stands on the floor. Six small screws into studs, through sliding braces, are the only wall fixings.
-- T-slot aluminum is the system, bought from TNUTZ. Other makers' shelves are fine if they adapt to it, but not if they need their own rails.
-- Shelves are a mix of types, never all plywood. Being able to change them is the point.
-- Bare aluminum is fine for now. The desk uses cheap plywood because it is a work desk.
-- The white standing desk stays. The corner desk and jut are new. The desk also turns the corner at the left, across two thirds of the first window, and the standing desk keeps the space past that.
+- Metal only, apart from the plywood desk tops and the bought pegboard and hoop board.
+- Shelves are a mix of types, and can be swapped.
+- No acrylic over the desk. Its frame stays open until a panel is chosen.
 
 ## Before you build it
 
-- **Six braces are meant to stop the wall tipping.** They slide along rails to reach a stud, with one #10 x 2 in wood screw each. Hang no TV until all six hold. Without them, a pull of 5 to 15 lb at the top moves the frame in the calculations. Nobody has located the studs yet.
-- **The TV, by calculation:** a 45 lb set uses about 12% of the published test load of its joints. Keep it under 60 lb.
+- **Six braces are meant to stop the wall tipping**, with one #10 x 2 in wood screw into a stud each. Hang no TV until all six hold.
+- **The TV mount must be a fixed one.** Keep any TV under 60 lb.
+- **Low shelves:** plan on no more than 110 lb each. That is a calculation, not a load test. Nobody should climb on them.
 - **Bolt length matters.** A bolt that hits the bottom of the slot feels tight while the plate is loose. Add a washer if a plate moves.
-- **Low shelves:** plan on no more than 130 lb each, about a full row of records. Nobody should climb on them. That is a calculation, not a load test.
 - **Water and plugs.** Use pots with no drain holes, and lift them down to water.
 - **A post can fall sideways** until shelves or a rail join it to the next one.
-- **The last post** ends about 2 in short of the hallway. It stands on one foot, and needs both of its braces.
-- **The padded rest** is an open stand meant for one unloaded, locked rifle. It is not a safe, and a child can climb the low shelves to reach it. Where children live or visit, use a locked cabinet. Its sizes are guesses until someone measures.
-- **The hoop** is for a foam ball. Nobody should hang on it. Its rim is about 69 in up, so a tall person can walk into it.
-
-## Still a guess
-
-- The wall length, stud positions, TV size and pot size.
-- The bought shelf's true width and bolt hole positions. Measure one before setting the 37 in post spacing.
-- The display shelf's sizes.
-
-## Known issues
-
-- **Records are a tight fit** on the 46 in row. Lifting one over the lip leaves about 0.2 in under the shelf above.
-- **The TV mount must be a fixed one.** A swing-arm mount would put the TV's weight in front of the feet.
-- **The floor bars** stick out about 1.9 in past the low shelves, at toe height.
-- **The acrylic shelf rails** run about 1.5 in past their arms, near head height over the desk. The front ends have soft printed tips.
-- **The window corner of the desk** takes about 100 lb at its free corner by calculation. Do not sit or lean hard there.
+- **The padded rest** is an open stand, not a safe, and a child can climb the low shelves to reach it. Where children live or visit, use a locked cabinet.
+- **The hoop** is for a foam ball. Nobody should hang on it.
 
 ## Folders
 
 | Folder | What is in it |
 |---|---|
-| `designs/` | Four versions, each with its source files and pictures. B is current |
-| `shop-files/` | STEP files for the three made shelves, in millimeters |
-| `generator/` | Python that writes the parts, room scene and cost tab, plus part counts and working notes |
-| `comparison/` | The page that compared the four versions side by side |
-| `handoff/` | The earlier design pack: requests, history, research, load checks and older versions |
+| `design/project/` | The 3D project: parts, assemblies, costs, build steps and load checks |
+| `design/order-list.csv` | Everything to buy, and what is bought |
+| `design/design.step`, `design/shop-files/` | The whole design, and the two shelves a shop bends, in millimeters |
+| `groma-tslot/` | The catalog of shelves, hooks and mounts that fit this kind of bar |
+| `website/` | The website: the catalog, and the design in the room |
 
-| Design | Cost | Idea |
-|---|---|---|
-| A, bare bones | about $752 | Cheapest: plywood boards on T-slot |
-| **B, stands on its own** | about $1,713 | Free-standing, with mixed shelf types |
-| C, folded steel mix | about $1,535 | Folded galvanized shelves |
-| D, showpiece | about $2,193 | Best looking: folded aluminum |
+## When something is bought or arrives
 
-The comparison page is older than these figures. It shows B at $1,425, an older version, and C at $1,433, which left out some bends. C's own cost file still has the lower figure.
-
-## Using the files
-
-- The `project/` folders are 3D Builds projects. The `.part.txt`, `.asm.txt` and `.tab.txt` files are plain text, and the `.mesh.txt` files are generated.
-- To write a design's files again, run this from `generator/`. The folder must already exist. **Do not run it on B**: its files have since been edited past what the generator writes:
+Change its Status in `design/order-list.csv` to Bought or Arrived, then run:
 
 ```
-python -I gen.py C ../designs/C-folded-steel-mix/project all
+python -I design/update.py
 ```
 
-- The handoff's README lists a room photo, a project brief and a Word document that are not in this public copy.
+That updates the website's room page and the 3D project's "What's bought" tab.
 
-## Credits
+## Older designs
 
-The pot shelf and display shelf ideas come from [Groma](https://github.com/callil/groma), an open-source shelving system. The shelves here were drawn from scratch to bolt to T-slot posts, and no Groma files are included.
+The earlier versions (A, B, C and D), the comparison page and the first design pack were removed in January 2027. They are still in git, at commit `f7f4279`.

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-"""The big wall: design B of this repo (posts, floor bars, desk, TV), with the parts hung on it and plain props.
+"""The big wall: an earlier version of the one in this repo (posts, floor bars, desk, TV), with the parts hung on it and plain props.
 
 Inches here, measured as the design measures them: x from the corner of the room, y out from the wall (negative), z up.
 Writes hero.json in the format wall.js reads.

@@ -1,0 +1,39 @@
+partdown 3
+part "TNUTZ gusset" {
+  material "6105-T5 aluminum" (density: 0.0975 lb/in3, modulus: 10000000 psi, yield: 35000 psi, ultimate: 38000 psi)
+  // why: the color only says which kind of joint this is. The real part is plain metal
+  color "#0b7d3e"
+  bought
+  // TNUTZ says its CB-010-A-BLACK is 100% equivalent to 80/20 4132-BLACK, 0.875 x 1 x 1 in, wall 0.188, holes 0.281, 6105-T5. The plain CB-010-A was seen only as a price. The hole places are from the drawings of the equal parts
+  designation "BOUGHT: 10 series inside corner gusset, two holes, 1 in (TNUTZ CB-010-A, 80/20 4132 or T-Slots 653069, which is what is drawn), with two 1/4-20 x 1/2 in bolts and slide-in nuts"
+  // Drawn from the T-Slots catalog drawing of 653069, which has the same numbers as 80/20 4132: legs 1.000 in, 0.875 wide, 0.188 thick, holes 0.281 at 0.500 from the corner
+  // rough: the 0.09 in sloping wall and its 1/2 in key openings are read off that drawing.
+  let t = 0.188 inch
+  let w = 0.875 inch
+  // why: the sloping wall is the difference from a plain bracket. In 80/20's own test on this bar, a gusset held about three times the load of a bracket 5 in out
+  sketch side on yz(-w / 2) { side = polygon([[0, 0], [1 inch, 0], [1 inch, t], [t, 1 inch], [0, 1 inch]]) - polygon([[t, t], [0.873 inch, t], [t, 0.873 inch]]) }
+  gusset = extrude(side, w)
+  // why: each bolt and its key go in through a round opening in the sloping wall
+  sketch way_a_plan on xy(1.1 inch) { way = circle(d: 0.5 inch, center: [0, 0.5 inch]) }
+  way_a = cut(way_a_plan, depth: 1.1 inch - t)
+  sketch way_b_plan on xz(-t) { way = circle(d: 0.5 inch, center: [0, 0.5 inch]) }
+  way_b = cut(way_b_plan, depth: 1.1 inch - t)
+  // The bolts are 1/4-20 x 1/2 in button heads, 0.428 in across and 0.127 high. Each goes into a slide-in nut inside the slot, 1.000 x 0.443 x 0.124 in (80/20 3382)
+  sketch bolt_a_plan on xy(-0.312 inch) { bolt = circle(d: 0.25 inch, center: [0, 0.5 inch]) }
+  bolt_a = extrude(bolt_a_plan, 0.5 inch)
+  sketch head_a_plan on xy(t) { head = circle(d: 0.428 inch, center: [0, 0.5 inch]) }
+  head_a = extrude(head_a_plan, 0.127 inch, draft: 25 deg)
+  sketch key_a_plan on xy(t + 0.127 inch) { key = ngon(6, across: 0.156 inch, center: [0, 0.5 inch]) }
+  key_a = cut(key_a_plan, depth: 0.08 inch)
+  sketch nut_a_plan on xy(-0.211 inch) { nut = slot(from: [0, 0.2215 inch], to: [0, 0.7785 inch], width: 0.443 inch) }
+  nut_a = extrude(nut_a_plan, 0.124 inch)
+  sketch bolt_b_plan on xz(0.312 inch) { bolt = circle(d: 0.25 inch, center: [0, 0.5 inch]) }
+  bolt_b = extrude(bolt_b_plan, 0.5 inch, down: true)
+  sketch head_b_plan on xz(-t) { head = circle(d: 0.428 inch, center: [0, 0.5 inch]) }
+  head_b = extrude(head_b_plan, 0.127 inch, down: true, draft: 25 deg)
+  sketch key_b_plan on xz(-t - 0.047 inch) { key = ngon(6, across: 0.156 inch, center: [0, 0.5 inch]) }
+  key_b = cut(key_b_plan, depth: 0.2 inch)
+  sketch nut_b_plan on xz(0.087 inch) { nut = slot(from: [0, 0.2215 inch], to: [0, 0.7785 inch], width: 0.443 inch) }
+  nut_b = extrude(nut_b_plan, 0.124 inch)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

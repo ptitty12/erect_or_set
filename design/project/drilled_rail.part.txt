@@ -1,0 +1,35 @@
+partdown 3
+part "T-slot rail with key holes both ways" {
+  material "6063 aluminum" (density: 0.0975 lb/in3, modulus: 10000000 psi, yield: 25000 psi, ultimate: 30000 psi)
+  color "#bfc4c8"
+  bought
+  designation "BOUGHT: 1 in T-slot bar, 10 series, four slots, clear finish, {length:inch} in long (TNUTZ EX-1010 or equal), then drilled at home"
+
+  // Holes run up and down for the legs, and sideways for the bars that meet it. Holes you do not need share a place
+  param length = 65 inch in 2..96 inch "Length"
+  param up_1 = 2.5 inch in 0.4..96 inch "Leg hole 1"
+  param up_2 = 40.5 inch in 0.4..96 inch "Leg hole 2"
+  param up_3 = 62.5 inch in 0.4..96 inch "Leg hole 3"
+  param across_1 = 0.5 inch in 0.4..96 inch "Side hole 1"
+  param across_2 = 32.5 inch in 0.4..96 inch "Side hole 2"
+  param across_3 = 43.5 inch in 0.4..96 inch "Side hole 3"
+  param across_4 = 64.5 inch in 0.4..96 inch "Side hole 4"
+
+  // The slot sizes are from 80/20's catalog drawing of its 1010-S bar: opening 0.256 in, lip 0.087, inside width 0.584, depth 0.323, middle hole 0.205. TNUTZ says EX-1010 is fully compatible with 1010-S, but its own page has no slot drawing. Small corner radii are left out, so it weighs about 6% less here
+  // why: four open slots, so arms, plates and shelves can bolt on from any side
+  sketch section on xy {
+    right_slot = polygon([[0.51 inch, -0.128 inch], [0.51 inch, 0.128 inch], [0.413 inch, 0.128 inch], [0.413 inch, 0.292 inch], [0.3535 inch, 0.292 inch], [0.177 inch, 0.1155 inch], [0.177 inch, -0.1155 inch], [0.3535 inch, -0.292 inch], [0.413 inch, -0.292 inch], [0.413 inch, -0.128 inch]])
+    left_slot = polygon([[-0.51 inch, -0.128 inch], [-0.51 inch, 0.128 inch], [-0.413 inch, 0.128 inch], [-0.413 inch, 0.292 inch], [-0.3535 inch, 0.292 inch], [-0.177 inch, 0.1155 inch], [-0.177 inch, -0.1155 inch], [-0.3535 inch, -0.292 inch], [-0.413 inch, -0.292 inch], [-0.413 inch, -0.128 inch]])
+    back_slot = polygon([[0.128 inch, 0.51 inch], [-0.128 inch, 0.51 inch], [-0.128 inch, 0.413 inch], [-0.292 inch, 0.413 inch], [-0.292 inch, 0.3535 inch], [-0.1155 inch, 0.177 inch], [0.1155 inch, 0.177 inch], [0.292 inch, 0.3535 inch], [0.292 inch, 0.413 inch], [0.128 inch, 0.413 inch]])
+    front_slot = polygon([[-0.128 inch, -0.51 inch], [0.128 inch, -0.51 inch], [0.128 inch, -0.413 inch], [0.292 inch, -0.413 inch], [0.292 inch, -0.3535 inch], [0.1155 inch, -0.177 inch], [-0.1155 inch, -0.177 inch], [-0.292 inch, -0.3535 inch], [-0.292 inch, -0.413 inch], [-0.128 inch, -0.413 inch]])
+    core = circle(d: 0.205 inch, center: [0, 0 inch])
+    outline = rect(1 inch, 1 inch, center: [0, 0 inch]) - right_slot - left_slot - back_slot - front_slot - core
+  }
+  bar = extrude(section, length)
+  // why: the 1/4 in holes are for a 5/32 in hex key to reach the end fastener's screw on the far side. If a joint moves, drill a new hole there
+  sketch leg_keys_plan on xz { leg_keys = circle(d: 0.25 inch, center: [0, up_1]) + circle(d: 0.25 inch, center: [0, up_2]) + circle(d: 0.25 inch, center: [0, up_3]) }
+  leg_keys = cut(leg_keys_plan)
+  sketch side_keys_plan on yz { side_keys = circle(d: 0.25 inch, center: [0, across_1]) + circle(d: 0.25 inch, center: [0, across_2]) + circle(d: 0.25 inch, center: [0, across_3]) + circle(d: 0.25 inch, center: [0, across_4]) }
+  side_keys = cut(side_keys_plan)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

@@ -1,0 +1,31 @@
+partdown 3
+part "Floor post right of the TV" {
+  material "6063 aluminum" (density: 0.0975 lb/in3, modulus: 10000000 psi, yield: 25000 psi, ultimate: 30000 psi)
+  color "#bfc4c8"
+  bought
+  designation "BOUGHT: 1 in T-slot post, 10 series, four slots, clear finish, {length:inch} in long (TNUTZ EX-1010 or equal), 1/4-20 thread in the bottom end by the shop, key holes drilled at home"
+
+  // It stands on the floor, so the floor carries the shelves and the wall only steadies it
+  param length = 77 inch in 2..96 inch "Length"
+  param key_1 = 5.75 inch in 0.4..96 inch "Rail hole 1, from the bottom"
+  param key_2 = 69.25 inch in 0.4..96 inch "Rail hole 2, from the bottom"
+  param key_3 = 74.5 inch in 0.4..96 inch "Rail hole 3, from the bottom"
+
+  // The slot sizes are from 80/20's catalog drawing of its 1010-S bar: opening 0.256 in, lip 0.087, inside width 0.584, depth 0.323, middle hole 0.205. TNUTZ says EX-1010 is fully compatible with 1010-S, but its own page has no slot drawing. Small corner radii are left out, so it weighs about 6% less here
+  // why: four open slots, so arms, plates and shelves can bolt on from any side
+  sketch section on xy {
+    right_slot = polygon([[0.51 inch, -0.128 inch], [0.51 inch, 0.128 inch], [0.413 inch, 0.128 inch], [0.413 inch, 0.292 inch], [0.3535 inch, 0.292 inch], [0.177 inch, 0.1155 inch], [0.177 inch, -0.1155 inch], [0.3535 inch, -0.292 inch], [0.413 inch, -0.292 inch], [0.413 inch, -0.128 inch]])
+    left_slot = polygon([[-0.51 inch, -0.128 inch], [-0.51 inch, 0.128 inch], [-0.413 inch, 0.128 inch], [-0.413 inch, 0.292 inch], [-0.3535 inch, 0.292 inch], [-0.177 inch, 0.1155 inch], [-0.177 inch, -0.1155 inch], [-0.3535 inch, -0.292 inch], [-0.413 inch, -0.292 inch], [-0.413 inch, -0.128 inch]])
+    back_slot = polygon([[0.128 inch, 0.51 inch], [-0.128 inch, 0.51 inch], [-0.128 inch, 0.413 inch], [-0.292 inch, 0.413 inch], [-0.292 inch, 0.3535 inch], [-0.1155 inch, 0.177 inch], [0.1155 inch, 0.177 inch], [0.292 inch, 0.3535 inch], [0.292 inch, 0.413 inch], [0.128 inch, 0.413 inch]])
+    front_slot = polygon([[-0.128 inch, -0.51 inch], [0.128 inch, -0.51 inch], [0.128 inch, -0.413 inch], [0.292 inch, -0.413 inch], [0.292 inch, -0.3535 inch], [0.1155 inch, -0.177 inch], [-0.1155 inch, -0.177 inch], [-0.292 inch, -0.3535 inch], [-0.292 inch, -0.413 inch], [-0.128 inch, -0.413 inch]])
+    core = circle(d: 0.205 inch, center: [0, 0 inch])
+    outline = rect(1 inch, 1 inch, center: [0, 0 inch]) - right_slot - left_slot - back_slot - front_slot - core
+  }
+  post = extrude(section, length)
+  // why: a 1/4-20 thread for the end fastener's screw, cut at home in the hole that the bar already has. 3/4 in deep takes the 0.6 in of screw that reaches in
+  tap = thread(post.side(core), pitch: 1.27 mm, length: 0.75 inch, from: post.bottom, depth: 0.0225 inch)
+  // why: the 1/4 in holes are for a 5/32 in hex key to reach the end fastener's screw on the far side. If a joint moves, drill a new hole there
+  sketch keys_plan on yz { keys = circle(d: 0.25 inch, center: [0, key_1]) + circle(d: 0.25 inch, center: [0, key_2]) + circle(d: 0.25 inch, center: [0, key_3]) }
+  keys = cut(keys_plan)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

@@ -12,7 +12,7 @@
   "The strip down the front is 0.81 in longer, so the foot passes under the shelf's 1 in front fold."
  ],
  "warning": "Nothing here has been built or load tested.",
- "notes": "Fits base_shelf and pot_shelf in shop-files. It touches the folded edge from below in one line, not over a flat face, so it holds less firmly than Groma's. It does not fit the display shelf. On the pot shelf, keep it clear of the holes.",
+ "notes": "Fits base_shelf and pot_shelf in lib/shelves. It touches the folded edge from below in one line, not over a flat face, so it holds less firmly than Groma's. It does not fit the display shelf. On the pot shelf, keep it clear of the holes.",
  "sizes": {
   "one": {
    "files": [

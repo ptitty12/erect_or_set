@@ -1,0 +1,32 @@
+partdown 3
+part "Steel shelf" {
+  material "Painted steel" (density: 0.284 lb/in3, modulus: 29000000 psi, yield: 30000 psi, ultimate: 45000 psi)
+  color "#5d6166"
+  bought
+  designation "Tri-Boro S1236 flange shelf, 36 x 12 in, 20 ga, listed at 300 lb. NOT CONFIRMED: true width, edge height and holes"
+
+  // rough: NOT CONFIRMED. Tri-Boro's catalog gives 12 x 36 in, 20 gauge, bent edges on all four sides and 300 lb, and calls sizes nominal. It gives no true width, edge height or hole places. Measure one before you order any bar: other makers' 36 in shelves are 35 13/16 in wide
+  param width = 35.81 inch in 30..37 inch "Width"
+  param depth = 12 inch in 10..14 inch "Depth"
+  // rough: all four edges turn down about this far
+  param drop = 1.25 inch in 1..1.5 inch "Edge height"
+  // 20 gauge steel
+  let sheet = 0.036 inch
+  // rough: each end turns back in about this far at the bottom, and the front and back turn in less
+  let turn = 0.625 inch
+  let small = 0.375 inch
+  sketch plan on xy(-drop) { outline = rect(width, depth, center: [0, -depth / 2], corner: 0.1 inch) }
+  box = extrude(plan, drop)
+  hollow = shell(open: box.bottom, wall: sheet)
+  // The strips that turn in under the four edges
+  sketch under_plan on xy(-drop) { strips = rect(width, depth, center: [0, -depth / 2], corner: 0.1 inch) - rect(width - 2 * turn, depth - 2 * small, center: [0, -depth / 2]) }
+  returns = extrude(under_plan, sheet)
+  // rough: the maker does not publish where its own corner holes are. These two at each end are level with the slot in the side of an arm, 1/2 in below the top. Drill them 9/32 in where the bought holes do not line up
+  sketch hole_plan on yz { pair = circle(d: 0.28 inch, center: [-2 inch, -0.5 inch]) + circle(d: 0.28 inch, center: [-depth + 2 inch, -0.5 inch]) }
+  bolt_holes = cut(hole_plan)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame left_back = place(origin: [-width / 2 + sheet, -2 inch, -0.5 inch], z: [1, 0, 0], x: [0, 0, 1])
+  frame left_front = place(origin: [-width / 2 + sheet, -depth + 2 inch, -0.5 inch], z: [1, 0, 0], x: [0, 0, 1])
+  frame right_back = place(origin: [width / 2 - sheet, -2 inch, -0.5 inch], z: [-1, 0, 0], x: [0, 0, 1])
+  frame right_front = place(origin: [width / 2 - sheet, -depth + 2 inch, -0.5 inch], z: [-1, 0, 0], x: [0, 0, 1])
+}

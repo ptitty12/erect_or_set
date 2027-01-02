@@ -3,7 +3,7 @@
 Source: github.com/callil/groma, commit 722ccd3 (parts version 1.5), CERN-OHL-S v2. Changed parts here stay under that licence.
 Nothing here has been built or load tested. Never state a weight rating or call a part safe. Say what was checked, by what.
 
-## Our side (design B)
+## Our side
 - 1 x 1 in, 10 series, four slots, 1/4-20 hardware (TNUTZ EX-1010). The profile in the repo is approximate.
 - Posts 32 in apart over the desk and 37 in apart by the TV. 24 and 16 in bays are allowed for new builds.
 - Post front face is 1.7 in from the wall. Floor bars end 14.95 in from the wall. Front feet are centred 13.95 in from the wall. Anything loaded further out than that is a tipping concern and MUST carry a `warning`.

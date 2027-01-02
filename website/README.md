@@ -28,7 +28,7 @@ Python needs `cadquery`. The first run takes about a minute, later ones are quic
 esbuild room/viewer.js --bundle --minify --format=esm --outfile=site/room/room.js
 ```
 
-`living-room.glb` is exported from a model of the whole home that is not in this repo. `design.step` and `bom.csv` are copies of the files in `designs/B-stands-on-its-own/`, and `make_bom.py` there writes the page's tables.
+The room in `living-room.glb` comes from a model of the whole home that is not in this repo. `tools/room.py` puts the design into it, from a mesh export of `../design/project`. `design.step`, `order-list.csv` and the page's tables are written by `../design/update.py`, so don't change them here.
 
 ## What changed from Groma, December 2026
 
