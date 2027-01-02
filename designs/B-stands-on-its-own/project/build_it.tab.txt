@@ -6,11 +6,11 @@
  "before": [
   {
    "title": "Measure the wall",
-   "note": "These sizes come from a plan, a scan and photos, so tape them before you order anything.\nCorner column: drawn {main.column as length} along the main wall.\nThat column to the hallway: drawn 207 in.\nFire alarm: drawn 170.8 in from the window wall, 79.5 in up.\nFirst window: drawn from 23 to 54 in out from the main wall.\nIf one is off by more than 1/2 in, change the design first."
+   "note": "Corner column: taped at {main.column as length} along the main wall.\nThat column to the hallway: about 207 in, added up from studs. Tape it again before you order: under 206 in, the last post would reach the hallway, so change the last bay first.\nFire alarm: 5 in wide, 79.5 in up, starting about 150 in from the column.\nFirst window: starts 4 in past the column and is 31 1/8 in wide.\nBaseboard: the posts stand 0.7 in off the wall, so it must be thinner than that."
   },
   {
    "title": "Mark the studs",
-   "note": "Run a stud finder along the main wall, and tape the middle of each stud about 80, 77, 72 and 9 in up.\nYou need two studs behind the desk posts, two between the posts right of the TV, and one in the last bay.\nThe posts do not have to line up with them. The six braces slide along their rails to meet a stud, one small screw each.\nThese screws are for wood studs."
+   "note": "Run a stud finder along the main wall, and tape the middle of each stud about 80, 77, 72 and 9 in up.\nThey are wood, about 16 in apart. The braces are drawn on the ones about 21 3/4, 53 3/4, 149 3/4, 165 3/4 and 197 3/4 in from the corner column. Nails are not stud centers: poke a thin nail either side to find the edges.\nThe posts do not have to line up with them. The six braces slide along their rails to meet a stud, one small screw each.\nThese screws are for wood studs."
   },
   {
    "title": "Order the frame now, the rest later",
@@ -1101,7 +1101,7 @@
   },
   {
    "title": "Add the guitar rail and tether it",
-   "note": "The 36 in rail goes between the two posts right of the TV, {extras.rail as length} up to its middle. Put it in now, even without the guitar: it ties the TV's side to the wall.\nSlide its two braces to two studs, then drill, screw and bolt as before.\nThe fire alarm is above this rail. Keep screws clear of it and its wiring, leave it uncovered, and keep dust off it while you drill.",
+   "note": "The 36 in rail goes between the two posts right of the TV, {extras.rail as length} up to its middle. Put it in now, even without the guitar: it ties the TV's side to the wall.\nSlide its two braces to two studs, then drill, screw and bolt as before.\nThe fire alarm is above this rail, and the left brace lands on the stud beside it. Check that stud for a wire before you drill. Keep screws clear of the alarm and its wiring, leave it uncovered, and keep dust off it while you drill.",
    "moves": [
     {
      "add": "extras.rail_bar",
@@ -1146,7 +1146,7 @@
   },
   {
    "title": "Add the last post",
-   "note": "Measure the wall first: this post should end about 2 in short of the hallway.\nIt stands on one foot, so nothing sticks out to trip on by the opening. That also means it falls on its own, so have a helper hold it.\nTwo 26 in rails join it to its neighbor, one near the top and one level with the low shelves.\nPut a brace on each rail, into the same stud. If there is a choice of studs, use one at least 6 in from a post. Keep the low one clear of outlets.\nIts top ends 3/4 in lower than the others.\nThis post counts on both braces. If no stud falls between the two posts, stop and change the last bay first.\nNeither rail is a pull-up bar.",
+   "note": "Measure the wall first: this post should end about 1 1/2 in short of the hallway.\nIt stands on one foot, so nothing sticks out to trip on by the opening. That also means it falls on its own, so have a helper hold it.\nTwo 26 in rails join it to its neighbor, one near the top and one level with the low shelves.\nPut a brace on each rail, into the same stud. Use the one about 9 in from the hallway, not the one close to the other post. Keep the low one clear of outlets.\nIts top ends 3/4 in lower than the others.\nThis post counts on both braces. If no stud falls between the two posts, stop and change the last bay first.\nNeither rail is a pull-up bar.",
    "moves": [
     {
      "add": "media.post_4",

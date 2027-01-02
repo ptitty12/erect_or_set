@@ -131,8 +131,8 @@ assembly "Shelves around the TV" {
   use tie_right_over = part("corner_bracket.part")
   frame tie_right_over_at = place(origin: [3 * bay + last - 0.5 inch, -off - 0.5 inch, tie_at + 0.5 inch], z: [-1, 0, 0], x: [0, -1, 0])
   joint tie_right_over_fix = fixed(tie_right_over_at, tie_right_over.seat, same_way: true)
-  // rough: drawn for studs every 16 in, starting behind the first post over the desk. Find yours, then slide both tethers of this bay to one, at least 6 in from a post if there is a choice. In the load model a stud right beside a post left the low rail's joint at its limit
-  param stud = 17 inch in 2..35 inch "Stud, from the post before"
+  // rough: drawn for the last stud found with a magnet, about 9 in from the hallway and 197.75 in from the corner column. Find its middle, then slide both tethers of this bay to it. There is another about 4 in right of the post before, but keep at least 6 in from a post. In the load model a stud right beside a post left the low rail's joint at its limit
+  param stud = 19.9 inch in 2..35 inch "Stud, from the post before"
   use tether_tie = part("tether.part")
   frame tether_tie_at = place(origin: [3 * bay + stud, 0, tie_at + 0.5 inch], z: [0, 0, 1])
   joint tether_tie_fix = fixed(tether_tie_at, tether_tie.seat, same_way: true)

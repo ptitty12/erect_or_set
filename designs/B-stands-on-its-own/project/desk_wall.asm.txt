@@ -91,9 +91,9 @@ assembly "Shelves over the desk" {
   use bumper_3 = part("bumper.part")
   frame bumper_3_at = place(origin: [2 * bay, -off, foot + tall - 5 inch], z: [0, 1, 0], x: [1, 0, 0])
   joint bumper_3_fix = fixed(bumper_3_at, bumper_3.seat, same_way: true)
-  // rough: studs are drawn every 16 in, starting behind the first post. Find yours, then slide each tether to one
-  param stud_a = 16 inch in 2..62 inch "First stud, from the first post"
-  param stud_b = 48 inch in 2..62 inch "Second stud, from the first post"
+  // rough: drawn for the studs found with a magnet, 16 in apart and good to about 1 in. These two are about 21.75 and 53.75 in from the corner column. Find the middle of each, then slide a tether to it
+  param stud_a = 18.9 inch in 2..62 inch "First stud, from the first post"
+  param stud_b = 50.9 inch in 2..62 inch "Second stud, from the first post"
   let rail_at = foot + tall + 0.5 inch
   use top_rail = part("bar.part", length: 2 * bay + 1 inch)
   frame top_rail_at = place(origin: [-0.5 inch, -off - 0.5 inch, rail_at], z: [1, 0, 0], x: [0, 1, 0])

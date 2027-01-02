@@ -27,9 +27,9 @@ assembly "Hung on the open posts" {
   frame rail_right_over_at = place(origin: [wide - 0.5 inch, -off - 0.5 inch, rail + 0.5 inch], z: [-1, 0, 0], x: [0, -1, 0])
   joint rail_right_over_fix = fixed(rail_right_over_at, rail_right_over.seat, same_way: true)
   // why: two tethers here, so that either one is meant to hold the posts by the TV if the other lets go
-  // rough: drawn for studs every 16 in, starting behind the first post over the desk. Find yours, then slide each tether to one
-  param stud_a = 6 inch in 2..35 inch "First stud, from the post by the TV"
-  param stud_b = 22 inch in 2..35 inch "Second stud, from the post by the TV"
+  // rough: drawn for the studs found with a magnet, 16 in apart and good to about 1 in. These two are about 149.75 and 165.75 in from the corner column. Find the middle of each, then slide a tether to it
+  param stud_a = 8.9 inch in 2..35 inch "First stud, from the post by the TV"
+  param stud_b = 24.9 inch in 2..35 inch "Second stud, from the post by the TV"
   use rail_tether_a = part("tether.part")
   frame rail_tether_a_at = place(origin: [stud_a, 0, rail + 0.5 inch], z: [0, 0, 1])
   joint rail_tether_a_fix = fixed(rail_tether_a_at, rail_tether_a.seat, same_way: true)

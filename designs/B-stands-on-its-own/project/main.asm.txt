@@ -2,8 +2,8 @@ partdown 3
 assembly "Shelving B: stands on its own" {
   // why: every bar is one of seven lengths: 77, 65, 36, 26, 15, 12 and 6 in, all cut square, so the bars are easy to order and to swap. Sizes elsewhere give way to that. Before you change one, see if a bar can overlap a joint instead of ending at it
   // The main wall is the back wall, and the windows are on the left. Everything is measured from that corner.
-  // why: the column in the corner sticks out about this far along the main wall. Measure yours
-  param column = 17.5 inch in 0..36 inch "Corner column"
+  // why: the column in the corner sticks out about this far along the main wall, by tape
+  param column = 17.15 inch in 0..36 inch "Corner column"
   // why: the shelves set the post spacing, so few posts land on a stud. The tethers bolt to rails between the posts instead, and slide to where the studs are
   param first = 20 inch in 1..60 inch "First post"
   param bay = 32 inch in 16..36 inch "Post to post"
@@ -14,12 +14,13 @@ assembly "Shelving B: stands on its own" {
   joint over_desk_fix = fixed(over_desk_at, over_desk.first, same_way: true)
   // why: the bays by the TV are wider, for the bought 36 in shelf
   param wide = 37 inch in 16..40 inch "Post to post by the TV"
-  // why: 27 in takes a 26 in rail, and the last post stands about 2 in short of the hallway. Measure the wall before you place it
+  // why: 27 in takes a 26 in rail, and the last post stands about 1 1/2 in short of the hallway, which is about 207 in from the column. Measure that again before you place it
   param last = 27 inch in 16..37 inch "Last bay, by the hallway"
   use media = assembly("media_wall.asm", bay: wide, last: last, tv_bar: screen + 4 inch)
   frame media_at = place(origin: [first + 2 * bay, 0, 0], z: [0, 0, 1])
   joint media_fix = fixed(media_at, media.first, same_way: true)
-  use desk = assembly("desk.asm", start: column + 0.6 inch, first: first, bay: bay)
+  // why: just under 1 in from the column, so the frame and the desk can slide left a little if the wall runs short
+  use desk = assembly("desk.asm", start: column + 0.95 inch, first: first, bay: bay)
   frame desk_at = place(origin: [0, 0, 0], z: [0, 0, 1])
   joint desk_fix = fixed(desk_at, desk.corner, same_way: true)
   // why: nothing here screws into the wall to carry weight, so the TV hangs on a crossbar bolted across three posts
