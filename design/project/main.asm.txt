@@ -36,7 +36,7 @@ assembly "Shelving B: stands on its own – three-joint mix" {
   use tv_mount = part("tv_mount.part")
   frame tv_mount_at = place(origin: [first + 2 * bay + wide, -off - 2 inch, screen], z: [0, 0, 1])
   joint tv_mount_fix = fixed(tv_mount_at, tv_mount.middle, same_way: true)
-  // Guitar, headphones, hoop and padded rest, on the posts right of the TV
+  // The drawing machine, on the posts right of the TV
   use extras = assembly("extras.asm", wide: wide, last: last, off: off)
   frame extras_at = place(origin: [first + 2 * bay + 2 * wide, 0, 0], z: [0, 0, 1])
   joint extras_fix = fixed(extras_at, extras.first, same_way: true)

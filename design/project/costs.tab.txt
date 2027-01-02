@@ -1,6 +1,6 @@
 {
  "title": "What it costs",
- "about": "Price the wall, the desk with its return, and the pieces that hang on it",
+ "about": "Price the wall, the desk with its return, and the mount for the drawing machine",
  "show": "model",
  "format": "4.162",
  "headline": "${now:0} now, ${later:0} later",
@@ -15,23 +15,20 @@
   "spool": "38.17",
   "pots": "174.74",
   "show": "157.48",
-  "steel": "178.24",
+  "steel": "125.56",
   "posts": "257.56",
   "tip": "51.00 + petg * 0.0594 kg",
   "frames": "153.90 + jut * 53.54 + petg * 0.0594 kg",
   "tv": "81.92",
   "turn": "61.13 + petg * 0.0198 kg",
-  "guitar": "72.0 + 8 + 19.19 + petg * (cradle_hand_top.mass + cradle_hand_palm.mass)",
-  "cans": "1.17 + petg * (perch_head.mass + perch_face.mass + perch_glasses.mass + perch_bow_tie.mass + perch_knot.mass)",
-  "hoop": "19.68 + 12.02 + 3.62 + petg * (hoop_mount.mass + hoop_rim.mass)",
-  "rest": "2.06 + 5.36 + 1.56 + 4.62 + 1.50 + petg * (rest_ledge.mass + rest_hook.mass) + 33 / 1 kg * (rest_ledge_pad.mass + rest_hook_pad.mass)",
   "prep": "25.50 + 6.00",
   "kit": "20.86",
-  "later": "pots + show + 72.0 + 8 + 19.68",
-  "now": "frame + spool + steel + posts + tip + frames + tv + turn + 19.19 + petg * (cradle_hand_top.mass + cradle_hand_palm.mass) + cans + 12.02 + 3.62 + petg * (hoop_mount.mass + hoop_rim.mass) + rest + prep + kit + colpeg",
-  "total": "frame + spool + pots + show + steel + posts + tip + frames + tv + turn + guitar + cans + hoop + rest + prep + kit + colpeg",
-  "colpeg": "161 + 99",
-  "frame": "39.92"
+  "later": "pots + show",
+  "now": "frame + spool + steel + posts + tip + frames + tv + turn + mount + prep + kit + colpeg",
+  "total": "now + later",
+  "colpeg": "156 + 99",
+  "frame": "39.92",
+  "mount": "61.30"
  },
  "rows": [
   {
@@ -91,7 +88,7 @@
     "steel_shelf"
    ],
    "color": "orange",
-   "note": "6 Tri-Boro S1236 steel shelves, 36 x 12 in, $15.00 each on December 29 (elsewhere $17 to $43), with four bolts at $0.31. 8 arms of TNUTZ EX-1010, 12 in, $3.62, each with a $1.95 hidden anchor, $1.00 for its counterbore, and a plain gusset at $3.15 with $0.38 of bolts and nuts. No freight."
+   "note": "4 Tri-Boro S1236 steel shelves, 36 x 12 in, $15.00 each on December 29 (elsewhere $17 to $43), with four bolts at $0.31. 6 arms of TNUTZ EX-1010, 12 in, $3.62, each with a $1.95 hidden anchor, $1.00 for its counterbore, and a plain gusset at $3.15 with $0.38 of bolts and nuts. No freight."
   },
   {
    "name": "Posts, floor bars, rails",
@@ -129,7 +126,7 @@
     "poly_pegboard"
    ],
    "color": "#c9ced1",
-   "note": "Bar $99.62: 3 at 77 in, 1 at 26, 7 at 15. 9 end fasteners, 9 brackets, 2 gussets, 4 feet, 18 bolts: about $61. Boards $99: a two-pack of Triton DB-2, 24 x 48 in, a Walmart price in search results on December 31, 2026. Staples showed $179. Hardboard is about $36 for two, but it is wood."
+   "note": "Bar $99.62: 3 at 77 in, 1 at 26, 7 at 15. 9 end fasteners, 9 brackets, two of them from the kit, 2 gussets, 4 feet, 18 bolts: about $56. Boards $99: a two-pack of Triton DB-2, 24 x 48 in, a Walmart price in search results on December 31, 2026. Staples showed $179. Hardboard is about $36 for two, but it is wood."
   },
   {
    "name": "Bracket kit (estimate)",
@@ -138,7 +135,7 @@
     "kit_bracket"
    ],
    "color": "#1e88e5",
-   "note": "One kit of 20 brackets with M6 bolts and nuts, Amazon B0DB2RCV1M. $20.86 is from a search result: the screenshot of its page shows no price. Similar kits were $31 to $39. 18 used: 4 at the top rail, 8 in the last bay, 4 on the open frame, 2 on the hoop. 2 spare."
+   "note": "One kit of 20 brackets with M6 bolts and nuts, Amazon B0DB2RCV1M. $20.86 is from a search result: the screenshot of its page shows no price. Similar kits were $31 to $39. 18 used: 4 at the top rail, 8 in the last bay, 4 on the open frame, 2 in the column frame. 2 spare."
   },
   {
    "name": "Threads, threadlocker",
@@ -169,53 +166,18 @@
    "note": "6 anti-tip tethers in 1/8 in steel, about $4 each with a screw: they are meant to stop the wall tipping if someone pulls or climbs on it. 7 padded bumpers, about $7. 21 floor pads with steel washers, about $15. Filament for printed parts, about $5. All estimates. 27 end caps, printed."
   },
   {
-   "name": "Guitar hanger (estimate)",
-   "value": "${guitar:0}",
+   "name": "Mount, drawing machine",
+   "value": "${mount:0}",
    "parts": [
-    "cradle_bracket",
-    "cradle_fork",
-    "cradle_hand_top",
-    "cradle_hand_palm"
+    "extras.rail_bar",
+    "extras.ledge_a",
+    "extras.ledge_b",
+    "extras.stub_a",
+    "extras.stub_b",
+    "extras.stub_c"
    ],
    "color": "#ffb347",
-   "note": "Steel bracket about $32 and fork about $34, both modeled from shop prices at one piece. Bolts and cork $5.50, a can of spray paint $8, filament. Powder coat in its place adds about $22. Its rail: 36 in and 6 in of bar, 2 end fasteners, 2 corner brackets and a printed cap, $19.19."
-  },
-  {
-   "name": "Headphone perch",
-   "value": "${cans:0}",
-   "parts": [
-    "perch_head",
-    "perch_face",
-    "perch_glasses",
-    "perch_bow_tie",
-    "perch_knot"
-   ],
-   "color": "#4cb5ab",
-   "note": "Filament at $22.99 a kilogram plus a tenth for waste, and three bolts with nuts and washers. Printing at home, with no labor counted."
-  },
-  {
-   "name": "Mini hoop (estimate)",
-   "value": "${hoop:0}",
-   "parts": [
-    "hoop_board",
-    "hoop_mount",
-    "hoop_rim"
-   ],
-   "color": "#f0702a",
-   "note": "Backboard about $20 in 1/2 in birch plywood, cut and finished. Filament. Bolts, spring, net and a foam ball about $12, mostly guesses. Its hanger: 12 in of bar and a printed cap, $3.62."
-  },
-  {
-   "name": "Padded rest (estimate)",
-   "value": "${rest:0}",
-   "parts": [
-    "rest_ledge",
-    "rest_ledge_pad",
-    "rest_hook",
-    "rest_hook_pad",
-    "lock_eye"
-   ],
-   "color": "#3f5a4d",
-   "note": "6 in of bar with two corner brackets and a printed cap, $7.42. Four bolts with nuts and washers, $1.56. Steel eye about $4 plus its bolts, and a strap about $1.50, both guesses. Filament at $25 a kilogram, and about $33 for the soft pads. The cable lock is not in the price."
+   "note": "The rail behind it, 36 in, with 2 end fasteners. Two 12 in arms with an anchor and a gusset each, cut short. Two 6 in bars for the stubs. 7 TNUTZ brackets, 1 more gusset, and one 12 in bar left spare. All of that is bought. Five wood screws are not. The machine is yours, so it is not priced."
   }
  ]
 }

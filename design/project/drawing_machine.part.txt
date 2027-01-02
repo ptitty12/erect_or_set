@@ -1,0 +1,16 @@
+partdown 3
+part "Drawing machine" {
+  material "Birch plywood" (density: 42 lb/ft3)
+  color "#d9b27c"
+  bought
+  designation "The machine you already own: one 3/4 in plywood sheet. Drawn plain, with no cutouts"
+  // rough: the weight is a guess: 52 lb for a 3/4 in birch plywood sheet this size, plus 10 lb of motors, electronics and weights
+  mass 62 lb
+  param across = 48 inch in 40..62 inch "Side to side"
+  param tall = 60 inch in 30..62 inch "Up and down"
+  param thick = 0.75 inch in 0.5..1 inch "Sheet thickness"
+  sketch plan on xz { sheet = rect(across, tall, center: [0, tall / 2]) }
+  sheet = extrude(plan, thick)
+  // why: the bottom edge of the back face
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

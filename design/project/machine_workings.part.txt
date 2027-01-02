@@ -1,0 +1,41 @@
+partdown 3
+part "Drawing machine workings" {
+  material "PLA"
+  color "#3f5f8a"
+  bought
+  designation "Motors, belts, pen carriage and hanging weights of the machine you already own. Places and sizes are a guess"
+  mass 0.01 lb
+  param across = 48 inch in 40..62 inch "Side to side"
+  param tall = 60 inch in 30..62 inch "Up and down"
+  param thick = 0.75 inch in 0.5..1 inch "Sheet thickness"
+  // why: you gave 3 in as the depth. This takes the longer reading, 3 in behind the sheet
+  param behind = 3 inch in 1..3.4 inch "Motors, behind the sheet"
+  // why: this is their lowest point, 18 in below the machine
+  param drop = 16.75 inch in 0..20 inch "Weights, below the machine"
+  let mx = across / 2 - 3 inch
+  let mz = tall - 2 inch
+  let px = -6 inch
+  let pz = tall * 0.45
+  let wx = mx + 0.9 inch
+  sketch motor_plan on xz(-behind) { a = rect(1.7 inch, 1.7 inch, center: [-mx, mz])
+    b = rect(1.7 inch, 1.7 inch, center: [mx, mz]) }
+  motors = extrude(motor_plan, behind)
+  sketch pulley_plan on xz(thick) { a = circle(d: 0.9 inch, center: [-mx, mz])
+    b = circle(d: 0.9 inch, center: [mx, mz]) }
+  pulleys = extrude(pulley_plan, 0.7 inch)
+  sketch pen_plan on xz(thick) { pen = circle(d: 4 inch, center: [px, pz]) }
+  pen = extrude(pen_plan, 1.2 inch)
+  sketch belt_plan on xz(thick + 0.35 inch) { left = polygon([[-mx, mz - 0.1 inch], [-mx, mz + 0.1 inch], [px, pz + 0.1 inch], [px, pz - 0.1 inch]]) }
+  belt_left = extrude(belt_plan, 0.25 inch)
+  sketch belt_b_plan on xz(thick + 0.35 inch) { right = polygon([[mx, mz - 0.1 inch], [mx, mz + 0.1 inch], [px, pz + 0.1 inch], [px, pz - 0.1 inch]]) }
+  belt_right = extrude(belt_b_plan, 0.25 inch)
+  sketch hang_plan on xz(thick + 0.35 inch) { a = rect(1.2 inch, 0.15 inch, center: [-mx - 0.5 inch, mz])
+    b = rect(1.2 inch, 0.15 inch, center: [mx + 0.5 inch, mz])
+    c = rect(0.15 inch, mz + drop, center: [-wx, (mz - drop) / 2])
+    d = rect(0.15 inch, mz + drop, center: [wx, (mz - drop) / 2]) }
+  hang = extrude(hang_plan, 0.25 inch)
+  sketch weight_plan on xz(thick + 0.25 inch) { a = rect(1.25 inch, 2.5 inch, center: [-wx, -drop])
+    b = rect(1.25 inch, 2.5 inch, center: [wx, -drop]) }
+  weights = extrude(weight_plan, 1 inch)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

@@ -107,14 +107,14 @@
     "media.arm_2_2_anchor",
     "media.arm_2_1_anchor",
     "media.arm_2_0_anchor",
-    "media.arm_2_3_anchor",
     "media.arm_1_2_anchor",
     "media.arm_1_1_anchor",
     "media.arm_1_0_anchor",
-    "media.arm_1_3_anchor",
     "over_desk.mid_1_anchor",
     "over_desk.mid_2_anchor",
-    "over_desk.mid_3_anchor"
+    "over_desk.mid_3_anchor",
+    "extras.ledge_a_anchor",
+    "extras.ledge_b_anchor"
    ],
    "color": "#e0189a",
    "label": "Counterbore (shop)",
@@ -145,14 +145,6 @@
     },
     {
      "at": [
-      "media.arm_2_3_anchor.x",
-      "media.arm_2_3_anchor.y",
-      "media.arm_2_3_anchor.z"
-     ],
-     "color": "#e0189a"
-    },
-    {
-     "at": [
       "media.arm_1_2_anchor.x",
       "media.arm_1_2_anchor.y",
       "media.arm_1_2_anchor.z"
@@ -177,14 +169,6 @@
     },
     {
      "at": [
-      "media.arm_1_3_anchor.x",
-      "media.arm_1_3_anchor.y",
-      "media.arm_1_3_anchor.z"
-     ],
-     "color": "#e0189a"
-    },
-    {
-     "at": [
       "over_desk.mid_1_anchor.x",
       "over_desk.mid_1_anchor.y",
       "over_desk.mid_1_anchor.z"
@@ -204,6 +188,22 @@
       "over_desk.mid_3_anchor.x",
       "over_desk.mid_3_anchor.y",
       "over_desk.mid_3_anchor.z"
+     ],
+     "color": "#e0189a"
+    },
+    {
+     "at": [
+      "extras.ledge_a_anchor.x",
+      "extras.ledge_a_anchor.y",
+      "extras.ledge_a_anchor.z"
+     ],
+     "color": "#e0189a"
+    },
+    {
+     "at": [
+      "extras.ledge_b_anchor.x",
+      "extras.ledge_b_anchor.y",
+      "extras.ledge_b_anchor.z"
      ],
      "color": "#e0189a"
     }
