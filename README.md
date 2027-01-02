@@ -32,7 +32,7 @@ Every part, bar length and cost is in [`bom.csv`](designs/B-stands-on-its-own/bo
 | What | Size |
 |---|---|
 | Corner column, along the main wall | 17.15 in |
-| Column to the hallway | About 207 in, not yet taped in one go |
+| Column to the hallway | 206.75 in |
 | Studs, from the column | Wood, every 16 in from about 5.75 in |
 | Studs the six braces use, from the column | 21.75, 53.75, 149.75, 165.75, and 197.75 in for two |
 | Fire alarm | 5 in wide, 79.5 in up, from about 150 in past the column |
@@ -56,13 +56,12 @@ Every part, bar length and cost is in [`bom.csv`](designs/B-stands-on-its-own/bo
 - **Low shelves:** plan on no more than 130 lb each, about a full row of records. Nobody should climb on them. That is a calculation, not a load test.
 - **Water and plugs.** Use pots with no drain holes, and lift them down to water.
 - **A post can fall sideways** until shelves or a rail join it to the next one.
-- **The last post** ends about 1 1/2 in short of the hallway, if the wall is 207 in from the column. Tape that before ordering: under 206 in, the last bay must change. It stands on one foot, and needs both of its braces.
+- **The last post** ends about 1 1/2 in short of the hallway. It stands on one foot, and needs both of its braces.
 - **The padded rest** is an open stand meant for one unloaded, locked rifle. It is not a safe, and a child can climb the low shelves to reach it. Where children live or visit, use a locked cabinet. Its sizes are guesses until someone measures.
 - **The hoop** is for a foam ball. Nobody should hang on it. Its rim is about 69 in up, so a tall person can walk into it.
 
 ## Still a guess
 
-- The wall length, about 207 in from the column: added up from stud spacing, not taped.
 - How far the corner column comes out from the main wall, drawn 18.5 in, and the baseboard, which must be under 0.7 in thick.
 - The bought shelf's true width and bolt hole positions. Measure one before setting the 37 in post spacing.
 - The display shelf's sizes.

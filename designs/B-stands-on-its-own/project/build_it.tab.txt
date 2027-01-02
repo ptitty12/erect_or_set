@@ -6,7 +6,7 @@
  "before": [
   {
    "title": "Measure the wall",
-   "note": "Corner column: taped at {main.column as length} along the main wall.\nThat column to the hallway: about 207 in, added up from studs. Tape it again before you order: under 206 in, the last post would reach the hallway, so change the last bay first.\nFire alarm: 5 in wide, 79.5 in up, starting about 150 in from the column.\nFirst window: starts 4 in past the column and is 31 1/8 in wide.\nBaseboard: the posts stand 0.7 in off the wall, so it must be thinner than that."
+   "note": "Corner column: taped at {main.column as length} along the main wall.\nThat column to the hallway: taped at 206 3/4 in. The last post needs at least 206.\nFire alarm: 5 in wide, 79.5 in up, starting about 150 in from the column.\nFirst window: starts 4 in past the column and is 31 1/8 in wide.\nBaseboard: the posts stand 0.7 in off the wall, so it must be thinner than that."
   },
   {
    "title": "Mark the studs",

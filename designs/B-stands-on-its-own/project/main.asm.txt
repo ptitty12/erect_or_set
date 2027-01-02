@@ -14,7 +14,7 @@ assembly "Shelving B: stands on its own" {
   joint over_desk_fix = fixed(over_desk_at, over_desk.first, same_way: true)
   // why: the bays by the TV are wider, for the bought 36 in shelf
   param wide = 37 inch in 16..40 inch "Post to post by the TV"
-  // why: 27 in takes a 26 in rail, and the last post stands about 1 1/2 in short of the hallway, which is about 207 in from the column. Measure that again before you place it
+  // why: 27 in takes a 26 in rail, and the last post stands about 1 1/2 in short of the hallway, which is 206.75 in from the column
   param last = 27 inch in 16..37 inch "Last bay, by the hallway"
   use media = assembly("media_wall.asm", bay: wide, last: last, tv_bar: screen + 4 inch)
   frame media_at = place(origin: [first + 2 * bay, 0, 0], z: [0, 0, 1])
