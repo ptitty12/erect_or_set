@@ -1,0 +1,43 @@
+partdown 3
+assembly "Shelving B: stands on its own – three-joint mix" {
+  // why: the 64 bars were bought on January 1, 2027, already threaded and counterbored, and the seller does not change them or take them back. So their lengths and end work are fixed: fit any change around them
+  // why: every bar is one of seven lengths: 77, 65, 36, 26, 15, 12 and 6 in, all cut square, so the bars are easy to order and to swap. Sizes elsewhere give way to that. Before you change one, see if a bar can overlap a joint instead of ending at it
+  // The main wall is the back wall, and the windows are on the left. Everything is measured from that corner.
+  // why: the column in the corner sticks out this far along the main wall, by tape
+  param column = 17.15 inch in 0..36 inch "Corner column"
+  // why: the shelves set the post spacing, so few posts land on a stud. The tethers bolt to rails between the posts instead, and slide to where the studs are
+  param first = 20 inch in 1..60 inch "First post"
+  param bay = 32 inch in 16..36 inch "Post to post"
+  param screen = 49 inch in 44..60 inch "Middle of the TV"
+
+  // why: the baseboard is 0.7 in thick. This leaves 0.3 in for a wall that is not quite flat
+  param off = 1 inch in 0.5..1.5 inch "Posts off the wall"
+
+  use over_desk = assembly("desk_wall.asm", bay: bay, off: off)
+  frame over_desk_at = place(origin: [first, 0, 0], z: [0, 0, 1])
+  joint over_desk_fix = fixed(over_desk_at, over_desk.first, same_way: true)
+  // why: the bays by the TV are wider, for the bought 36 in shelf
+  param wide = 37 inch in 16..40 inch "Post to post by the TV"
+  // why: 27 in takes a 26 in rail, and the last post stands about 1 1/2 in short of the hallway, which is 206.75 in from the column
+  param last = 27 inch in 16..37 inch "Last bay, by the hallway"
+  use media = assembly("media_wall.asm", bay: wide, last: last, tv_bar: screen + 4 inch, off: off)
+  frame media_at = place(origin: [first + 2 * bay, 0, 0], z: [0, 0, 1])
+  joint media_fix = fixed(media_at, media.first, same_way: true)
+  use desk = assembly("desk.asm", start: first - 0.4 inch, long: 67.75 inch, first: first, bay: bay, off: off)
+  frame desk_at = place(origin: [0, 0, 0], z: [0, 0, 1])
+  joint desk_fix = fixed(desk_at, desk.corner, same_way: true)
+  // why: the desk top starts almost 2 1/2 in from the column, so the posts of the column pegboards pass down beside it
+  // rough: not taped yet
+  param column_deep = 18.5 inch in 10..24 inch "Corner column, out from the main wall"
+  use column_boards = assembly("column_boards.asm", first: first, deep: column_deep, off: off)
+  frame column_boards_at = place(origin: [0, 0, 0], z: [0, 0, 1])
+  joint column_boards_fix = fixed(column_boards_at, column_boards.corner, same_way: true)
+  // why: nothing here screws into the wall to carry weight, so the TV hangs on a crossbar bolted across three posts
+  use tv_mount = part("tv_mount.part")
+  frame tv_mount_at = place(origin: [first + 2 * bay + wide, -off - 2 inch, screen], z: [0, 0, 1])
+  joint tv_mount_fix = fixed(tv_mount_at, tv_mount.middle, same_way: true)
+  // Guitar, headphones, hoop and padded rest, on the posts right of the TV
+  use extras = assembly("extras.asm", wide: wide, last: last, off: off)
+  frame extras_at = place(origin: [first + 2 * bay + 2 * wide, 0, 0], z: [0, 0, 1])
+  joint extras_fix = fixed(extras_at, extras.first, same_way: true)
+}

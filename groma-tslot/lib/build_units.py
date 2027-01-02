@@ -450,8 +450,8 @@ def build_tv_mount():
            "0.34 in narrower than Groma's in a 32 in bay, taken out of the plain bars beside the two outer windows. All 24 TV holes have not moved.", "The 37 in size is new. Only the outer windows are wider."],
           "Mild steel, 3/16 in", "laser cut, 2 bends, zinc plated",
           "The 37 in size is wider than Groma's one size, 32 in. That span has not been tested. Weigh your TV and have the frame and posts checked before you hang it. Never add a swing arm: it puts the TV in front of the feet.",
-          GAP + "Against our TV wall: design B already has a T-slot crossbar over two 37 in bays with a bought fixed mount, about $77. That one puts the TV on the middle post, takes most TVs, and comes with a rating from its maker. "
-          "This one puts the TV in the middle of one bay, only fits holes 200, 300 or 400 mm across, is a heavy single plate, and has no rating. Keep the crossbar for design B. This suits a new wall where the TV sits between two posts. "
+          GAP + "Our wall already has a T-slot crossbar over two 37 in bays with a bought fixed mount, about $77. That one puts the TV on the middle post, takes most TVs, and comes with a rating from its maker. "
+          "This one puts the TV in the middle of one bay, only fits holes 200, 300 or 400 mm across, is a heavy single plate, and has no rating. Keep the crossbar on our wall. This suits a new wall where the TV sits between two posts. "
           "Its front is 3.7 in from the wall, before the TV. Use the four M6 or the four M8 screws, whichever your TV takes. " + UNTESTED, ["hook-strip"])
 
 
@@ -494,7 +494,7 @@ def build_desk():
           [ONE_POST.replace("The plate runs", "Each end runs") + " Three bolts an end.", "The ash top is 0.4 in shorter, 30.32 in, to fit between the ends in our 32 in bay.", "There is now a left and a right end, so the screw heads sink into the outside faces."],
           "Mild steel ends, 1/4 in, and an ash top, 3/4 in", "ends laser cut, countersunk, zinc plated; top cut by a woodworker",
           past(s["front_from_wall_in"], "Leaning on its front edge, or a heavy load there, can tip the wall forward. Do not use it unless the tethers hold the wall to studs and someone qualified has checked it."),
-          GAP + "Groma's desk hangs from a wall. Our wall stands on its feet, and design B already has a separate desk on its own legs, which is the better way here. Not made for a 37 in bay: the top hangs on three small screws an end. " + UNTESTED, ["hook-strip"])
+          GAP + "Groma's desk hangs from a wall. Our wall stands on its feet, and already has a separate desk on its own legs, which is the better way here. Not made for a 37 in bay: the top hangs on three small screws an end. " + UNTESTED, ["hook-strip"])
 
 
 def build_long_arm():
@@ -586,7 +586,7 @@ def build_crate_arms():
            "The strips that overlap at the back are 0.17 in shorter each. Their holes still line up."],
           "Mild steel, 3/16 in", "laser cut, 3 bends each, tapped M4, zinc plated",
           past(s["front_from_wall_in"], "An open crate reaches further still. A full crate pulls the wall forward. Do not use it on the free-standing wall unless someone qualified has checked it."),
-          GAP + "For a 16 in bay only, because the crate is a bought size. Design B has no 16 in bay. The two bends that make the sideways step are close together, as in Groma's: ask the shop. " + UNTESTED, ["hook-strip"])
+          GAP + "For a 16 in bay only, because the crate is a bought size. Our wall has no 16 in bay. The two bends that make the sideways step are close together, as in Groma's: ask the shop. " + UNTESTED, ["hook-strip"])
 
 
 # ---------- drawers under the desk ----------

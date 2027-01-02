@@ -1,0 +1,31 @@
+partdown 3
+part "Hidden anchor (counterbore)" {
+  material "zinc-plated steel" (density: 7850 kg/m3, modulus: 29000000 psi, yield: 36000 psi, ultimate: 58000 psi)
+  // why: the color only says which kind of joint this is. The real part is plain metal
+  color "#e0189a"
+  bought
+  // TNUTZ says its AF-010 is 100% equivalent to 80/20 3395 and T-Slots 651173, with a 10-32 x 3/4 in screw and a standard slot nut, and gives the same pocket
+  designation "BOUGHT: 10 series hidden anchor with its 10-32 x 3/4 in screw and slot nut (TNUTZ AF-010, or 80/20 3395, which is what is drawn)"
+  // why: it slides in the post's slot, so an arm goes to any height with no new hole
+  // Drawn from 80/20's catalog drawing of 3395: body 0.562 in across and 0.406 deep, 0.730 long with its tab, tab 0.245 wide, nut 0.490 x 0.431 x 0.171, screw 10-32 x 3/4 in. The T-Slots catalog lists the same part within 0.013 in
+  // rough: the tab's thickness and the screw's height in the body are read off that drawing, which gives no figure for them.
+  // The round body fills the pocket in the arm, level with the arm's face
+  sketch body_plan on yz(0.094 inch) { round_body = circle(d: 0.562 inch, center: [0, 0.406 inch]) }
+  body = extrude(body_plan, 0.406 inch)
+  // why: the tab lies in the arm's slot and just enters the post's slot, which is meant to stop the arm twisting
+  sketch tab_plan on yz(0.4 inch) { strip = rect(0.245 inch, 0.443 inch, center: [0, 0.1785 inch]) }
+  tab = extrude(tab_plan, 0.1 inch)
+  // why: the screw's head sits in here, and the key comes in along the arm's slot
+  sketch room_plan on xy(0.7 inch) { room = slot(from: [0.3 inch, 0], to: [0.6 inch, 0], width: 0.34 inch) }
+  room = cut(room_plan, depth: 0.23 inch)
+  sketch shank_plan on xy(-0.28 inch) { shank = circle(d: 0.19 inch, center: [0.3 inch, 0]) }
+  shank = extrude(shank_plan, 0.76 inch)
+  sketch head_plan on xy(0.47 inch) { head = circle(d: 0.312 inch, center: [0.3 inch, 0]) }
+  head = extrude(head_plan, 0.19 inch)
+  sketch key_plan on xy(0.66 inch) { key = ngon(6, across: 0.156 inch, center: [0.3 inch, 0]) }
+  key = cut(key_plan, depth: 0.09 inch)
+  // The nut sits behind the lips of the post's slot
+  sketch nut_plan on yz(0.01 inch) { nut = polygon([[-0.2155 inch, -0.087 inch], [0.2155 inch, -0.087 inch], [0.2155 inch, -0.157 inch], [0.13 inch, -0.258 inch], [-0.13 inch, -0.258 inch], [-0.2155 inch, -0.157 inch]]) }
+  nut = extrude(nut_plan, 0.49 inch)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

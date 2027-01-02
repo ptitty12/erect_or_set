@@ -1,0 +1,36 @@
+partdown 3
+part "Kit bracket (cheap kit) – size NOT confirmed" {
+  material "6063 aluminum" (density: 0.0975 lb/in3, modulus: 10000000 psi, yield: 25000 psi, ultimate: 30000 psi)
+  // why: the color only says which kind of joint this is. The real part is plain metal
+  color "#1e88e5"
+  bought
+  // The kit is Amazon B0DB2RCV1M, brand BLCCLOY: 20 aluminum brackets for 10 series with M6 stainless screws and steel slide nuts. Its page gives no bracket size and no load rating that was seen
+  designation "Corner bracket from a 20-set kit for 1010 (1 in) bar, with two bolts and two slide-in nuts. NOT CONFIRMED: no drawing or load rating found"
+  // rough: NOT CONFIRMED. It is drawn as an 80/20 4119 bracket with 80/20 nuts, because the kit's seller gives no drawing. Kits differ. Try one before you use the rest
+  // why: where two bars cross, the slot under one leg runs the other way, so its nut is turned 90 degrees to lie along that slot
+  param turn_a = 0 deg in 0..90 deg "Turn of the nut under the flat leg"
+  param turn_b = 0 deg in 0..90 deg "Turn of the nut behind the upright leg"
+  let t = 0.188 inch
+  let w = 0.875 inch
+  // why: sits in the corner under an arm, or where two bars cross, and stops the joint turning
+  sketch side on yz(-w / 2) { side = polygon([[0, 0], [1 inch, 0], [1 inch, t], [t, t], [t, 1 inch], [0, 1 inch]]) }
+  bracket = extrude(side, w)
+  // The bolts are 1/4-20 x 1/2 in button heads, 0.428 in across and 0.127 high. Each goes into a slide-in nut inside the slot, 1.000 x 0.443 x 0.124 in (80/20 3382)
+  sketch bolt_a_plan on xy(-0.312 inch) { bolt = circle(d: 0.25 inch, center: [0, 0.5 inch]) }
+  bolt_a = extrude(bolt_a_plan, 0.5 inch)
+  sketch head_a_plan on xy(t) { head = circle(d: 0.428 inch, center: [0, 0.5 inch]) }
+  head_a = extrude(head_a_plan, 0.127 inch, draft: 25 deg)
+  sketch key_a_plan on xy(t + 0.127 inch) { key = ngon(6, across: 0.156 inch, center: [0, 0.5 inch]) }
+  key_a = cut(key_a_plan, depth: 0.08 inch)
+  sketch nut_a_plan on xy(-0.211 inch) { nut = slot(from: [-0.2785 inch * sin(turn_a), 0.5 inch - 0.2785 inch * cos(turn_a)], to: [0.2785 inch * sin(turn_a), 0.5 inch + 0.2785 inch * cos(turn_a)], width: 0.443 inch) }
+  nut_a = extrude(nut_a_plan, 0.124 inch)
+  sketch bolt_b_plan on xz(0.312 inch) { bolt = circle(d: 0.25 inch, center: [0, 0.5 inch]) }
+  bolt_b = extrude(bolt_b_plan, 0.5 inch, down: true)
+  sketch head_b_plan on xz(-t) { head = circle(d: 0.428 inch, center: [0, 0.5 inch]) }
+  head_b = extrude(head_b_plan, 0.127 inch, down: true, draft: 25 deg)
+  sketch key_b_plan on xz(-t - 0.047 inch) { key = ngon(6, across: 0.156 inch, center: [0, 0.5 inch]) }
+  key_b = cut(key_b_plan, depth: 0.2 inch)
+  sketch nut_b_plan on xz(0.087 inch) { nut = slot(from: [-0.2785 inch * sin(turn_b), 0.5 inch - 0.2785 inch * cos(turn_b)], to: [0.2785 inch * sin(turn_b), 0.5 inch + 0.2785 inch * cos(turn_b)], width: 0.443 inch) }
+  nut_b = extrude(nut_b_plan, 0.124 inch)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

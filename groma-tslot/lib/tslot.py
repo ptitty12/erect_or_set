@@ -11,7 +11,7 @@ POST = 1.0                 # post is 1 x 1 in
 SLOT_HALF = 0.128          # half the slot opening
 SLOT_DEPTH = 0.33          # post face to slot floor (from the repo's rough profile, not the maker's drawing)
 HOLE = 0.28                # clearance for 1/4-20
-SIDE_GAP = 0.06            # shelf end to post side, so outside width = bay - 1.12, as in design B
+SIDE_GAP = 0.06            # shelf end to post side, so outside width = bay - 1.12
 NATIVE_FACE = -0.25        # bolt-on parts: y of the post's front face
 STRIP_FACE = 0.188         # hook strip: y of the post's front face, behind the spacer
 COL = 0.4845               # hook column, from the post's middle

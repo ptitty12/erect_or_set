@@ -346,7 +346,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 6,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -390,7 +390,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 12,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -457,7 +457,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -530,7 +530,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 8,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -603,7 +603,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 8,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -678,21 +678,21 @@
       "what": "bar-1010-per-in",
       "qty": 72,
       "each": 0.26,
-      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
       "what": "Saw cut",
       "qty": 1,
       "each": 0.5,
-      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
       "what": "corner-bracket-10s",
       "qty": 8,
       "each": 2.92,
-      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "source": "TNUTZ price, December 2026: CB-010-B at $2.30 with two bolts and nuts",
       "confidence": "listed"
      }
     ]
@@ -804,7 +804,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -851,7 +851,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -898,7 +898,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -1211,7 +1211,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 8,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -1355,7 +1355,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -1534,7 +1534,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -1701,7 +1701,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -1911,7 +1911,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -2121,7 +2121,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -2365,7 +2365,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 2,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -2435,7 +2435,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 2,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -2515,7 +2515,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 10,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -2576,7 +2576,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 6,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      }
     ],
@@ -3582,7 +3582,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 2,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -3723,7 +3723,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 6,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -3786,7 +3786,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 6,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -3856,7 +3856,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 8,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -3919,7 +3919,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -4317,7 +4317,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 2,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -4391,7 +4391,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -4438,7 +4438,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -4485,7 +4485,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -4532,7 +4532,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -4588,7 +4588,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -4649,7 +4649,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -4705,7 +4705,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -4767,7 +4767,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 6,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -4829,7 +4829,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 6,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -4891,7 +4891,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -4953,7 +4953,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -5307,7 +5307,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -5401,7 +5401,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -5495,7 +5495,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -5640,7 +5640,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -6253,7 +6253,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -6466,7 +6466,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -6590,7 +6590,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -6637,7 +6637,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -6684,7 +6684,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -6731,7 +6731,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -6852,14 +6852,14 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 2,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 2,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -6918,7 +6918,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 2,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -6996,7 +6996,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -7075,7 +7075,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -7154,7 +7154,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -7228,7 +7228,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 2,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -7369,7 +7369,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 2,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -7510,7 +7510,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 2,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -7653,7 +7653,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 2,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -7772,7 +7772,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 3,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -8139,7 +8139,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -8270,7 +8270,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -8528,7 +8528,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 2,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -8578,7 +8578,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -8625,7 +8625,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -8672,7 +8672,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -8719,7 +8719,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -8789,7 +8789,7 @@
       "what": "light-loom-bar-32-in",
       "qty": 2,
       "each": 8.56,
-      "source": "31 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "31 in of 1 x 1 in T-slot bar, one cut. TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
@@ -8831,21 +8831,21 @@
       "what": "corner-bracket-10s",
       "qty": 8,
       "each": 2.92,
-      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "source": "TNUTZ price, December 2026: CB-010-B at $2.30 with two bolts and nuts",
       "confidence": "listed"
      },
      {
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 24,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 3,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -8903,7 +8903,7 @@
       "what": "light-loom-bar-37-in",
       "qty": 2,
       "each": 9.86,
-      "source": "36 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "36 in of 1 x 1 in T-slot bar, one cut. TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
@@ -8945,21 +8945,21 @@
       "what": "corner-bracket-10s",
       "qty": 8,
       "each": 2.92,
-      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "source": "TNUTZ price, December 2026: CB-010-B at $2.30 with two bolts and nuts",
       "confidence": "listed"
      },
      {
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 32,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 3,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -9033,7 +9033,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -9099,7 +9099,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -9186,7 +9186,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -9273,7 +9273,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -9360,7 +9360,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -9449,7 +9449,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      }
     ]
@@ -9505,7 +9505,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -9581,7 +9581,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -9657,7 +9657,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -9733,7 +9733,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -9832,7 +9832,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -9886,7 +9886,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -9940,7 +9940,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -9994,7 +9994,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -10113,7 +10113,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 6,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -10315,7 +10315,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -10531,7 +10531,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -10643,7 +10643,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -10763,7 +10763,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -10883,7 +10883,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -10991,7 +10991,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 3,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -11364,7 +11364,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -11551,7 +11551,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -11719,7 +11719,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -11832,7 +11832,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -11955,7 +11955,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -12078,7 +12078,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -12306,7 +12306,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 1,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -12416,7 +12416,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 1,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -12495,7 +12495,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 1,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -12602,7 +12602,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 1,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -12681,7 +12681,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 1,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -12795,7 +12795,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 1,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -12848,7 +12848,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -12895,7 +12895,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -12942,7 +12942,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -12989,7 +12989,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -13045,7 +13045,7 @@
       "what": "pour-over-bar-mast",
       "qty": 2,
       "each": 4.14,
-      "source": "14 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "14 in of 1 x 1 in T-slot bar, one cut. TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
@@ -13066,7 +13066,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 8,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -13133,7 +13133,7 @@
       "what": "pour-over-bar-mast",
       "qty": 2,
       "each": 4.14,
-      "source": "14 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "14 in of 1 x 1 in T-slot bar, one cut. TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
@@ -13154,7 +13154,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 8,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -13230,21 +13230,21 @@
       "what": "bar-1010-per-in",
       "qty": 36,
       "each": 0.26,
-      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
       "what": "Saw cut",
       "qty": 1,
       "each": 0.5,
-      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
       "what": "corner-bracket-10s",
       "qty": 4,
       "each": 2.92,
-      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "source": "TNUTZ price, December 2026: CB-010-B at $2.30 with two bolts and nuts",
       "confidence": "listed"
      }
     ]
@@ -13298,21 +13298,21 @@
       "what": "bar-1010-per-in",
       "qty": 31,
       "each": 0.26,
-      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
       "what": "Saw cut",
       "qty": 1,
       "each": 0.5,
-      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
       "what": "corner-bracket-10s",
       "qty": 4,
       "each": 2.92,
-      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "source": "TNUTZ price, December 2026: CB-010-B at $2.30 with two bolts and nuts",
       "confidence": "listed"
      }
     ]
@@ -13366,21 +13366,21 @@
       "what": "bar-1010-per-in",
       "qty": 23,
       "each": 0.26,
-      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
       "what": "Saw cut",
       "qty": 1,
       "each": 0.5,
-      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
       "what": "corner-bracket-10s",
       "qty": 4,
       "each": 2.92,
-      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "source": "TNUTZ price, December 2026: CB-010-B at $2.30 with two bolts and nuts",
       "confidence": "listed"
      }
     ]
@@ -13434,21 +13434,21 @@
       "what": "bar-1010-per-in",
       "qty": 15,
       "each": 0.26,
-      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
       "what": "Saw cut",
       "qty": 1,
       "each": 0.5,
-      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
       "what": "corner-bracket-10s",
       "qty": 4,
       "each": 2.92,
-      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "source": "TNUTZ price, December 2026: CB-010-B at $2.30 with two bolts and nuts",
       "confidence": "listed"
      }
     ]
@@ -13490,7 +13490,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 2,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -13554,7 +13554,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -13601,7 +13601,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -13648,7 +13648,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -13727,7 +13727,7 @@
       "what": "remote-dock-bar-32-in",
       "qty": 1,
       "each": 8.56,
-      "source": "31 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "31 in of 1 x 1 in T-slot bar, one cut. TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
@@ -13755,7 +13755,7 @@
       "what": "corner-bracket-10s",
       "qty": 4,
       "each": 2.92,
-      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "source": "TNUTZ price, December 2026: CB-010-B at $2.30 with two bolts and nuts",
       "confidence": "listed"
      }
     ],
@@ -13785,7 +13785,7 @@
       "what": "remote-dock-bar-37-in",
       "qty": 1,
       "each": 9.86,
-      "source": "36 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "36 in of 1 x 1 in T-slot bar, one cut. TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
@@ -13813,7 +13813,7 @@
       "what": "corner-bracket-10s",
       "qty": 4,
       "each": 2.92,
-      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "source": "TNUTZ price, December 2026: CB-010-B at $2.30 with two bolts and nuts",
       "confidence": "listed"
      }
     ],
@@ -13859,7 +13859,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -13906,7 +13906,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -13953,7 +13953,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -14000,7 +14000,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -14035,7 +14035,7 @@
       "what": "rifle-rest-bar-32-in",
       "qty": 1,
       "each": 8.56,
-      "source": "31 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "31 in of 1 x 1 in T-slot bar, one cut. TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
@@ -14070,14 +14070,14 @@
       "what": "corner-bracket-10s",
       "qty": 4,
       "each": 2.92,
-      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "source": "TNUTZ price, December 2026: CB-010-B at $2.30 with two bolts and nuts",
       "confidence": "listed"
      },
      {
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -14099,7 +14099,7 @@
       "what": "nut-1/4-20-slide-in",
       "qty": 2,
       "each": 0.16,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -14160,7 +14160,7 @@
       "what": "rifle-rest-bar-37-in",
       "qty": 1,
       "each": 9.86,
-      "source": "36 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "36 in of 1 x 1 in T-slot bar, one cut. TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
@@ -14195,14 +14195,14 @@
       "what": "corner-bracket-10s",
       "qty": 4,
       "each": 2.92,
-      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "source": "TNUTZ price, December 2026: CB-010-B at $2.30 with two bolts and nuts",
       "confidence": "listed"
      },
      {
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -14224,7 +14224,7 @@
       "what": "nut-1/4-20-slide-in",
       "qty": 2,
       "each": 0.16,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -14322,7 +14322,7 @@
       "what": "sand-swinger-bar-32-in",
       "qty": 1,
       "each": 8.46,
-      "source": "30.62 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "30.62 in of 1 x 1 in T-slot bar, one cut. TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
@@ -14371,7 +14371,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 8,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -14393,7 +14393,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 2,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -14494,7 +14494,7 @@
       "what": "sand-swinger-bar-37-in",
       "qty": 1,
       "each": 9.76,
-      "source": "35.62 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "35.62 in of 1 x 1 in T-slot bar, one cut. TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
@@ -14543,7 +14543,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 8,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -14565,7 +14565,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 2,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -14647,7 +14647,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -14708,7 +14708,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -14771,7 +14771,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -14832,7 +14832,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -15197,7 +15197,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -15244,7 +15244,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -15291,7 +15291,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -15338,7 +15338,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -15394,7 +15394,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 2,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -15740,7 +15740,7 @@
       "what": "sliding-screen-bar-32-in",
       "qty": 2,
       "each": 8.46,
-      "source": "30.63 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "30.63 in of 1 x 1 in T-slot bar, one cut. TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
@@ -15782,7 +15782,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 8,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -15873,7 +15873,7 @@
       "what": "sliding-screen-bar-37-in",
       "qty": 2,
       "each": 9.76,
-      "source": "35.63 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "35.63 in of 1 x 1 in T-slot bar, one cut. TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
@@ -15915,7 +15915,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 8,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -16008,7 +16008,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -16055,7 +16055,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -16102,7 +16102,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -16149,7 +16149,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -16198,7 +16198,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -16245,7 +16245,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -16292,7 +16292,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -16339,7 +16339,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -16713,7 +16713,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -16846,7 +16846,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -16979,7 +16979,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -17121,7 +17121,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -17201,7 +17201,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -17281,7 +17281,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -17454,7 +17454,7 @@
       "what": "split-flap-frame-bar-32-in",
       "qty": 1,
       "each": 8.56,
-      "source": "31 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "31 in of 1 x 1 in T-slot bar, one cut. TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
@@ -17552,14 +17552,14 @@
       "what": "corner-bracket-10s",
       "qty": 4,
       "each": 2.92,
-      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "source": "TNUTZ price, December 2026: CB-010-B at $2.30 with two bolts and nuts",
       "confidence": "listed"
      },
      {
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -17651,7 +17651,7 @@
       "what": "split-flap-frame-bar-37-in",
       "qty": 1,
       "each": 9.86,
-      "source": "36 in of 1 x 1 in T-slot bar, one cut. TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "36 in of 1 x 1 in T-slot bar, one cut. TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
@@ -17749,14 +17749,14 @@
       "what": "corner-bracket-10s",
       "qty": 4,
       "each": 2.92,
-      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "source": "TNUTZ price, December 2026: CB-010-B at $2.30 with two bolts and nuts",
       "confidence": "listed"
      },
      {
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -17864,7 +17864,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -17911,7 +17911,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -17958,7 +17958,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -18005,7 +18005,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -18061,7 +18061,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 3,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -18421,7 +18421,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -18482,7 +18482,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -18545,7 +18545,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -18606,7 +18606,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -18704,7 +18704,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 2,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -18796,7 +18796,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -18843,7 +18843,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -18890,7 +18890,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -18937,7 +18937,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -19007,7 +19007,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 2,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -19459,7 +19459,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -19506,7 +19506,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -19553,7 +19553,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -19602,7 +19602,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 6,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -19670,7 +19670,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 6,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -19740,7 +19740,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -19787,7 +19787,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -19834,7 +19834,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -19881,7 +19881,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -19986,7 +19986,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -20162,7 +20162,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -20319,7 +20319,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -20379,28 +20379,28 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
       "what": "bar-1010-per-in",
       "qty": 39,
       "each": 0.26,
-      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
       "what": "Saw cut",
       "qty": 1,
       "each": 0.5,
-      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
       "what": "corner-bracket-10s",
       "qty": 2,
       "each": 2.92,
-      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "source": "TNUTZ price, December 2026: CB-010-B at $2.30 with two bolts and nuts",
       "confidence": "listed"
      },
      {
@@ -20470,28 +20470,28 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
       "what": "bar-1010-per-in",
       "qty": 39,
       "each": 0.26,
-      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
       "what": "Saw cut",
       "qty": 1,
       "each": 0.5,
-      "source": "TNUTZ price kept in generator/tabs.py: EX-1010, plus $0.50 a cut",
+      "source": "TNUTZ price, December 2026: EX-1010, plus $0.50 a cut",
       "confidence": "listed"
      },
      {
       "what": "corner-bracket-10s",
       "qty": 2,
       "each": 2.92,
-      "source": "TNUTZ price kept in generator/tabs.py: CB-010-B at $2.30 with two bolts and nuts",
+      "source": "TNUTZ price, December 2026: CB-010-B at $2.30 with two bolts and nuts",
       "confidence": "listed"
      },
      {
@@ -20844,7 +20844,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -21009,7 +21009,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -21078,7 +21078,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -21149,7 +21149,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -21220,7 +21220,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -21291,7 +21291,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -21378,7 +21378,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 2,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -21475,7 +21475,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 2,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -21674,7 +21674,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -21841,7 +21841,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {
@@ -21933,7 +21933,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -21980,7 +21980,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -22027,7 +22027,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -22074,7 +22074,7 @@
       "what": "bolt-1/4-20x1/2+nut",
       "qty": 4,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py",
+      "source": "TNUTZ price, December 2026",
       "confidence": "listed"
      },
      {
@@ -22179,7 +22179,7 @@
       "what": "bolt-1/4-20x3/8+nut",
       "qty": 2,
       "each": 0.31,
-      "source": "TNUTZ price kept in generator/tabs.py (its 1/2 in bolt and T-nut)",
+      "source": "TNUTZ price, December 2026 (its 1/2 in bolt and T-nut)",
       "confidence": "listed"
      },
      {

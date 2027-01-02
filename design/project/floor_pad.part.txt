@@ -1,0 +1,13 @@
+partdown 3
+part "Floor pad" {
+  material "Rubber" (density: 1200 kg/m3)
+  color "#2b2d30"
+  bought
+  designation "Rubber pad, 1 1/2 in across and 1/8 in thick, under a steel fender washer, 1/4 x 1 1/2 in and 1/16 in thick"
+  // why: the foot is a bare 14 mm steel hex. The washer spreads its load, so it should not dent the floor, and the rubber keeps it from sliding
+  // Common trade sizes, not from a maker's document
+  param drop = 1 inch in 0.7..1.25 inch "Floor to the bar"
+  sketch plan on xy(0) { disc = circle(d: 1.5 inch) }
+  disc = extrude(plan, 0.1875 inch)
+  frame seat = place(origin: [0, 0, drop], z: [0, 0, 1])
+}

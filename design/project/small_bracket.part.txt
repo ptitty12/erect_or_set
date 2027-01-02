@@ -1,0 +1,16 @@
+partdown 3
+part "Small bracket" {
+  material "PETG"
+  color "#bfc4c8"
+  // why: printed, not bought. These only hold the desk tops down on the frame, and carry no weight
+  made by print(walls: 5, infill: 50)
+  let t = 0.188 inch
+  // why: holds the desk top down on its frame, and ties two tops to one rail
+  sketch side on yz(-0.5 inch) { side = polygon([[0, 0], [1 inch, 0], [1 inch, -t], [t, -t], [t, -1 inch], [0, -1 inch]]) }
+  bracket = extrude(side, 1 inch)
+  // A 1/4-20 bolt goes into the bar's slot, and a #10 x 5/8 in wood screw up through the other hole into the desk top
+  bolt_hole = hole(bracket.front, at: [0, -0.5 inch], d: 0.27 inch)
+  screw_hole = hole(bracket.top, at: [[0, 0.6 inch]], d: 0.2 inch)
+  frame bolt_seat = place(origin: [0, t, -0.5 inch], z: [0, 1, 0], x: [0, 0, 1])
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

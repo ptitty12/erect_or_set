@@ -1,0 +1,8722 @@
+{
+ "title": "Try it",
+ "about": "Your measured room, with the desk return and the hung pieces in it",
+ "show": "world",
+ "format": "4.163",
+ "physics": 8,
+ "result": "simulated",
+ "floor": {
+  "material": "weathered_wood",
+  "z": 0
+ },
+ "place": {
+  "sky": "daylight",
+  "walls": {
+   "x": [
+    0,
+    "223.9 in"
+   ],
+   "y": [
+    "-244 in",
+    0
+   ],
+   "high": "117.4 in",
+   "material": "plaster",
+   "color": "#cfcac1"
+  }
+ },
+ "design": {
+  "fixed": true,
+  "standIns": {
+   "over_desk.pegboard": [
+    {
+     "box": [
+      "33 in",
+      "0.25 in",
+      "13 in"
+     ],
+     "at": [
+      0,
+      "-0.125 in",
+      "6.5 in"
+     ]
+    }
+   ],
+   "column_boards.board_left": [
+    {
+     "box": [
+      "17 in",
+      "0.25 in",
+      "48 in"
+     ],
+     "at": [
+      0,
+      "-0.125 in",
+      "24.0 in"
+     ]
+    }
+   ],
+   "column_boards.board_side": [
+    {
+     "box": [
+      "17 in",
+      "0.25 in",
+      "28 in"
+     ],
+     "at": [
+      0,
+      "-0.125 in",
+      "14.0 in"
+     ]
+    }
+   ],
+   "column_boards.board_top": [
+    {
+     "box": [
+      "17 in",
+      "0.25 in",
+      "16 in"
+     ],
+     "at": [
+      0,
+      "-0.125 in",
+      "8.0 in"
+     ]
+    }
+   ]
+  },
+  "hollow": [
+   "extras.hoop_rim"
+  ]
+ },
+ "sounds": {
+  "flaps": [
+   {
+    "wave": "noise",
+    "t": [
+     "0.00 s",
+     "0.09 s",
+     "0.18 s",
+     "0.27 s",
+     "0.36 s",
+     "0.45 s"
+    ],
+    "for": "0.03 s",
+    "frequency": "2600 Hz",
+    "level": [
+     0.16,
+     0
+    ]
+   }
+  ],
+  "keys": [
+   {
+    "wave": "noise",
+    "t": [
+     "0 s",
+     "0.17 s",
+     "0.33 s",
+     "0.52 s",
+     "0.66 s"
+    ],
+    "for": "0.035 s",
+    "frequency": "1500 Hz",
+    "level": [
+     0.22,
+     0
+    ]
+   }
+  ]
+ },
+ "props": {
+  "corner_column": {
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "17.15 in",
+      "18.5 in",
+      "117.4 in"
+     ],
+     "at": [
+      "8.575 in",
+      "-9.25 in",
+      "58.7 in"
+     ],
+     "color": "#cfcac1"
+    }
+   ],
+   "material": "plaster"
+  },
+  "baseboards": {
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "206.75 in",
+      "0.7 in",
+      "5.25 in"
+     ],
+     "at": [
+      "120.525 in",
+      "-0.35 in",
+      "2.625 in"
+     ],
+     "color": "#f2f0ea"
+    },
+    {
+     "box": [
+      "0.7 in",
+      "117.5 in",
+      "5.25 in"
+     ],
+     "at": [
+      "0.35 in",
+      "-77.25 in",
+      "2.625 in"
+     ],
+     "color": "#f2f0ea"
+    },
+    {
+     "box": [
+      "0.7 in",
+      "18.5 in",
+      "5.25 in"
+     ],
+     "at": [
+      "17.5 in",
+      "-9.25 in",
+      "2.625 in"
+     ],
+     "color": "#f2f0ea"
+    },
+    {
+     "box": [
+      "17.85 in",
+      "0.7 in",
+      "5.25 in"
+     ],
+     "at": [
+      "8.925 in",
+      "-18.85 in",
+      "2.625 in"
+     ],
+     "color": "#f2f0ea"
+    }
+   ],
+   "material": "plaster"
+  },
+  "window_1": {
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "0.08 in",
+      "31 in",
+      "95.9 in"
+     ],
+     "at": [
+      "0.12 in",
+      "-116.8 in",
+      "59.45 in"
+     ],
+     "color": "#eef4f7",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "box": [
+      "0.08 in",
+      "31 in",
+      "44.5 in"
+     ],
+     "at": [
+      "0.2 in",
+      "-116.8 in",
+      "33.75 in"
+     ],
+     "color": "#cfd8cf",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "box": [
+      "0.08 in",
+      "31 in",
+      "35 in"
+     ],
+     "at": [
+      "0.26 in",
+      "-116.8 in",
+      "29 in"
+     ],
+     "color": "#a9c78c",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "box": [
+      "0.08 in",
+      "5.89 in",
+      "17.5 in"
+     ],
+     "at": [
+      "0.23 in",
+      "-127.65 in",
+      "48.75 in"
+     ],
+     "color": "#b9bcbd",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "box": [
+      "0.08 in",
+      "5.89 in",
+      "16.1 in"
+     ],
+     "at": [
+      "0.23 in",
+      "-120.427 in",
+      "48.05 in"
+     ],
+     "color": "#a9adb0",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "box": [
+      "0.08 in",
+      "5.89 in",
+      "16.4 in"
+     ],
+     "at": [
+      "0.23 in",
+      "-113.204 in",
+      "48.2 in"
+     ],
+     "color": "#a9adb0",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "box": [
+      "0.08 in",
+      "5.89 in",
+      "16.7 in"
+     ],
+     "at": [
+      "0.23 in",
+      "-105.981 in",
+      "48.35 in"
+     ],
+     "color": "#a9adb0",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "ball": [
+      "0.3 in",
+      "10.54 in",
+      "8.1 in"
+     ],
+     "at": [
+      "0.3 in",
+      "-129.2 in",
+      "45.8 in"
+     ],
+     "color": "#8fb56d",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "ball": [
+      "0.3 in",
+      "12.09 in",
+      "9.4 in"
+     ],
+     "at": [
+      "0.3 in",
+      "-123 in",
+      "43.4 in"
+     ],
+     "color": "#7fa560",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "ball": [
+      "0.3 in",
+      "9.3 in",
+      "8.2 in"
+     ],
+     "at": [
+      "0.3 in",
+      "-116.8 in",
+      "43.7 in"
+     ],
+     "color": "#8fb56d",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "ball": [
+      "0.3 in",
+      "9.92 in",
+      "8.6 in"
+     ],
+     "at": [
+      "0.3 in",
+      "-110.6 in",
+      "44.5 in"
+     ],
+     "color": "#7fa560",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "ball": [
+      "0.3 in",
+      "11.47 in",
+      "10 in"
+     ],
+     "at": [
+      "0.3 in",
+      "-104.4 in",
+      "44.2 in"
+     ],
+     "color": "#8fb56d",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "box": [
+      "1.2 in",
+      "1.4 in",
+      "95.9 in"
+     ],
+     "at": [
+      "0.6 in",
+      "-131.6 in",
+      "59.45 in"
+     ],
+     "color": "#f2f0ea"
+    },
+    {
+     "box": [
+      "1.2 in",
+      "1.4 in",
+      "95.9 in"
+     ],
+     "at": [
+      "0.6 in",
+      "-102 in",
+      "59.45 in"
+     ],
+     "color": "#f2f0ea"
+    },
+    {
+     "box": [
+      "1.2 in",
+      "31 in",
+      "1.4 in"
+     ],
+     "at": [
+      "0.6 in",
+      "-116.8 in",
+      "12.2 in"
+     ],
+     "color": "#f2f0ea"
+    },
+    {
+     "box": [
+      "1.2 in",
+      "31 in",
+      "9.5 in"
+     ],
+     "at": [
+      "0.6 in",
+      "-116.8 in",
+      "34.75 in"
+     ],
+     "color": "#f2f0ea"
+    },
+    {
+     "box": [
+      "1.2 in",
+      "31 in",
+      "1.4 in"
+     ],
+     "at": [
+      "0.6 in",
+      "-116.8 in",
+      "106.7 in"
+     ],
+     "color": "#f2f0ea"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-116.8 in",
+      "104.6 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-116.8 in",
+      "102.2 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-116.8 in",
+      "99.8 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-116.8 in",
+      "97.4 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-116.8 in",
+      "95 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-116.8 in",
+      "92.6 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-116.8 in",
+      "90.2 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-116.8 in",
+      "87.8 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-116.8 in",
+      "85.4 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-116.8 in",
+      "83 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-116.8 in",
+      "80.6 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-116.8 in",
+      "78.2 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-116.8 in",
+      "75.8 in"
+     ],
+     "color": "#fbfaf6"
+    }
+   ],
+   "material": "painted wood"
+  },
+  "window_2": {
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "0.08 in",
+      "31 in",
+      "95.9 in"
+     ],
+     "at": [
+      "0.12 in",
+      "-77.7 in",
+      "59.45 in"
+     ],
+     "color": "#eef4f7",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "box": [
+      "0.08 in",
+      "31 in",
+      "44.5 in"
+     ],
+     "at": [
+      "0.2 in",
+      "-77.7 in",
+      "33.75 in"
+     ],
+     "color": "#cfd8cf",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "box": [
+      "0.08 in",
+      "31 in",
+      "35 in"
+     ],
+     "at": [
+      "0.26 in",
+      "-77.7 in",
+      "29 in"
+     ],
+     "color": "#a9c78c",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "box": [
+      "0.08 in",
+      "5.89 in",
+      "17.5 in"
+     ],
+     "at": [
+      "0.23 in",
+      "-88.55 in",
+      "48.75 in"
+     ],
+     "color": "#b9bcbd",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "box": [
+      "0.08 in",
+      "5.89 in",
+      "16.1 in"
+     ],
+     "at": [
+      "0.23 in",
+      "-81.327 in",
+      "48.05 in"
+     ],
+     "color": "#a9adb0",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "box": [
+      "0.08 in",
+      "5.89 in",
+      "16.4 in"
+     ],
+     "at": [
+      "0.23 in",
+      "-74.104 in",
+      "48.2 in"
+     ],
+     "color": "#a9adb0",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "box": [
+      "0.08 in",
+      "5.89 in",
+      "16.7 in"
+     ],
+     "at": [
+      "0.23 in",
+      "-66.881 in",
+      "48.35 in"
+     ],
+     "color": "#a9adb0",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "ball": [
+      "0.3 in",
+      "10.54 in",
+      "8.1 in"
+     ],
+     "at": [
+      "0.3 in",
+      "-90.1 in",
+      "45.8 in"
+     ],
+     "color": "#8fb56d",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "ball": [
+      "0.3 in",
+      "12.09 in",
+      "9.4 in"
+     ],
+     "at": [
+      "0.3 in",
+      "-83.9 in",
+      "43.4 in"
+     ],
+     "color": "#7fa560",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "ball": [
+      "0.3 in",
+      "9.3 in",
+      "8.2 in"
+     ],
+     "at": [
+      "0.3 in",
+      "-77.7 in",
+      "43.7 in"
+     ],
+     "color": "#8fb56d",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "ball": [
+      "0.3 in",
+      "9.92 in",
+      "8.6 in"
+     ],
+     "at": [
+      "0.3 in",
+      "-71.5 in",
+      "44.5 in"
+     ],
+     "color": "#7fa560",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "ball": [
+      "0.3 in",
+      "11.47 in",
+      "10 in"
+     ],
+     "at": [
+      "0.3 in",
+      "-65.3 in",
+      "44.2 in"
+     ],
+     "color": "#8fb56d",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "box": [
+      "1.2 in",
+      "1.4 in",
+      "95.9 in"
+     ],
+     "at": [
+      "0.6 in",
+      "-92.5 in",
+      "59.45 in"
+     ],
+     "color": "#f2f0ea"
+    },
+    {
+     "box": [
+      "1.2 in",
+      "1.4 in",
+      "95.9 in"
+     ],
+     "at": [
+      "0.6 in",
+      "-62.9 in",
+      "59.45 in"
+     ],
+     "color": "#f2f0ea"
+    },
+    {
+     "box": [
+      "1.2 in",
+      "31 in",
+      "1.4 in"
+     ],
+     "at": [
+      "0.6 in",
+      "-77.7 in",
+      "12.2 in"
+     ],
+     "color": "#f2f0ea"
+    },
+    {
+     "box": [
+      "1.2 in",
+      "31 in",
+      "9.5 in"
+     ],
+     "at": [
+      "0.6 in",
+      "-77.7 in",
+      "34.75 in"
+     ],
+     "color": "#f2f0ea"
+    },
+    {
+     "box": [
+      "1.2 in",
+      "31 in",
+      "1.4 in"
+     ],
+     "at": [
+      "0.6 in",
+      "-77.7 in",
+      "106.7 in"
+     ],
+     "color": "#f2f0ea"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-77.7 in",
+      "104.6 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-77.7 in",
+      "102.2 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-77.7 in",
+      "99.8 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-77.7 in",
+      "97.4 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-77.7 in",
+      "95 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-77.7 in",
+      "92.6 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-77.7 in",
+      "90.2 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-77.7 in",
+      "87.8 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-77.7 in",
+      "85.4 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-77.7 in",
+      "83 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-77.7 in",
+      "80.6 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-77.7 in",
+      "78.2 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-77.7 in",
+      "75.8 in"
+     ],
+     "color": "#fbfaf6"
+    }
+   ],
+   "material": "painted wood"
+  },
+  "window_3": {
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "0.08 in",
+      "31.125 in",
+      "95.9 in"
+     ],
+     "at": [
+      "0.12 in",
+      "-38.06 in",
+      "59.45 in"
+     ],
+     "color": "#eef4f7",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "box": [
+      "0.08 in",
+      "31.125 in",
+      "44.5 in"
+     ],
+     "at": [
+      "0.2 in",
+      "-38.06 in",
+      "33.75 in"
+     ],
+     "color": "#cfd8cf",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "box": [
+      "0.08 in",
+      "31.125 in",
+      "35 in"
+     ],
+     "at": [
+      "0.26 in",
+      "-38.06 in",
+      "29 in"
+     ],
+     "color": "#a9c78c",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "box": [
+      "0.08 in",
+      "5.89 in",
+      "17.5 in"
+     ],
+     "at": [
+      "0.23 in",
+      "-48.91 in",
+      "48.75 in"
+     ],
+     "color": "#b9bcbd",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "box": [
+      "0.08 in",
+      "5.89 in",
+      "16.1 in"
+     ],
+     "at": [
+      "0.23 in",
+      "-41.687 in",
+      "48.05 in"
+     ],
+     "color": "#a9adb0",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "box": [
+      "0.08 in",
+      "5.89 in",
+      "16.4 in"
+     ],
+     "at": [
+      "0.23 in",
+      "-34.464 in",
+      "48.2 in"
+     ],
+     "color": "#a9adb0",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "box": [
+      "0.08 in",
+      "5.89 in",
+      "16.7 in"
+     ],
+     "at": [
+      "0.23 in",
+      "-27.241 in",
+      "48.35 in"
+     ],
+     "color": "#a9adb0",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "ball": [
+      "0.3 in",
+      "10.54 in",
+      "8.1 in"
+     ],
+     "at": [
+      "0.3 in",
+      "-50.46 in",
+      "45.8 in"
+     ],
+     "color": "#8fb56d",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "ball": [
+      "0.3 in",
+      "12.09 in",
+      "9.4 in"
+     ],
+     "at": [
+      "0.3 in",
+      "-44.26 in",
+      "43.4 in"
+     ],
+     "color": "#7fa560",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "ball": [
+      "0.3 in",
+      "9.3 in",
+      "8.2 in"
+     ],
+     "at": [
+      "0.3 in",
+      "-38.06 in",
+      "43.7 in"
+     ],
+     "color": "#8fb56d",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "ball": [
+      "0.3 in",
+      "9.92 in",
+      "8.6 in"
+     ],
+     "at": [
+      "0.3 in",
+      "-31.86 in",
+      "44.5 in"
+     ],
+     "color": "#7fa560",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "ball": [
+      "0.3 in",
+      "11.47 in",
+      "10 in"
+     ],
+     "at": [
+      "0.3 in",
+      "-25.66 in",
+      "44.2 in"
+     ],
+     "color": "#8fb56d",
+     "ghost": true,
+     "finish": "glow"
+    },
+    {
+     "box": [
+      "1.2 in",
+      "1.4 in",
+      "95.9 in"
+     ],
+     "at": [
+      "0.6 in",
+      "-52.86 in",
+      "59.45 in"
+     ],
+     "color": "#f2f0ea"
+    },
+    {
+     "box": [
+      "1.2 in",
+      "1.4 in",
+      "95.9 in"
+     ],
+     "at": [
+      "0.6 in",
+      "-23.26 in",
+      "59.45 in"
+     ],
+     "color": "#f2f0ea"
+    },
+    {
+     "box": [
+      "1.2 in",
+      "31.125 in",
+      "1.4 in"
+     ],
+     "at": [
+      "0.6 in",
+      "-38.06 in",
+      "12.2 in"
+     ],
+     "color": "#f2f0ea"
+    },
+    {
+     "box": [
+      "1.2 in",
+      "31.125 in",
+      "9.5 in"
+     ],
+     "at": [
+      "0.6 in",
+      "-38.06 in",
+      "34.75 in"
+     ],
+     "color": "#f2f0ea"
+    },
+    {
+     "box": [
+      "1.2 in",
+      "31.125 in",
+      "1.4 in"
+     ],
+     "at": [
+      "0.6 in",
+      "-38.06 in",
+      "106.7 in"
+     ],
+     "color": "#f2f0ea"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-38.06 in",
+      "104.6 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-38.06 in",
+      "102.2 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-38.06 in",
+      "99.8 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-38.06 in",
+      "97.4 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-38.06 in",
+      "95 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-38.06 in",
+      "92.6 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-38.06 in",
+      "90.2 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-38.06 in",
+      "87.8 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-38.06 in",
+      "85.4 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-38.06 in",
+      "83 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-38.06 in",
+      "80.6 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-38.06 in",
+      "78.2 in"
+     ],
+     "color": "#fbfaf6"
+    },
+    {
+     "box": [
+      "0.5 in",
+      "28 in",
+      "1.7 in"
+     ],
+     "at": [
+      "1.1 in",
+      "-38.06 in",
+      "75.8 in"
+     ],
+     "color": "#fbfaf6"
+    }
+   ],
+   "material": "painted wood"
+  },
+  "fire_alarm": {
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "5 in",
+      "1.8 in",
+      "5.8 in"
+     ],
+     "round": "0.4 in",
+     "at": [
+      "169.5 in",
+      "-0.9 in",
+      "79.5 in"
+     ],
+     "color": "#f5f4ee"
+    },
+    {
+     "cylinder": [
+      "2.4 in",
+      "0.3 in"
+     ],
+     "turn": [
+      "90 deg",
+      0,
+      0
+     ],
+     "at": [
+      "169.5 in",
+      "-1.95 in",
+      "80.1 in"
+     ],
+     "color": "#c9c8c0"
+    },
+    {
+     "box": [
+      "3.2 in",
+      "0.5 in",
+      "1 in"
+     ],
+     "at": [
+      "169.5 in",
+      "-1.95 in",
+      "77.5 in"
+     ],
+     "color": "#e8f1f5",
+     "finish": "gloss"
+    }
+   ],
+   "material": "plastic"
+  },
+  "ceiling_fan": {
+   "fixed": true,
+   "shapes": [
+    {
+     "cylinder": [
+      "6 in",
+      "1.4 in"
+     ],
+     "at": [
+      0,
+      0,
+      "-0.7 in"
+     ],
+     "color": "#a6a8a8",
+     "finish": "metal"
+    },
+    {
+     "cylinder": [
+      "0.9 in",
+      "12 in"
+     ],
+     "at": [
+      0,
+      0,
+      "-7 in"
+     ],
+     "color": "#a6a8a8",
+     "finish": "metal"
+    },
+    {
+     "cylinder": [
+      "9 in",
+      "5 in"
+     ],
+     "at": [
+      0,
+      0,
+      "-15 in"
+     ],
+     "color": "#a6a8a8",
+     "finish": "metal"
+    },
+    {
+     "box": [
+      "23 in",
+      "5 in",
+      "0.3 in"
+     ],
+     "at": [
+      "14.489 in",
+      "3.882 in",
+      "-15 in"
+     ],
+     "turn": [
+      0,
+      0,
+      "15 deg"
+     ],
+     "color": "#8d8f8f"
+    },
+    {
+     "box": [
+      "23 in",
+      "5 in",
+      "0.3 in"
+     ],
+     "at": [
+      "-10.607 in",
+      "10.607 in",
+      "-15 in"
+     ],
+     "turn": [
+      0,
+      0,
+      "135 deg"
+     ],
+     "color": "#8d8f8f"
+    },
+    {
+     "box": [
+      "23 in",
+      "5 in",
+      "0.3 in"
+     ],
+     "at": [
+      "-3.882 in",
+      "-14.489 in",
+      "-15 in"
+     ],
+     "turn": [
+      0,
+      0,
+      "255 deg"
+     ],
+     "color": "#8d8f8f"
+    }
+   ],
+   "at": [
+    "118 in",
+    "-65.9 in",
+    "117.4 in"
+   ],
+   "material": "aluminum"
+  },
+  "sofa_1": {
+   "fixed": true,
+   "model": "sofa",
+   "size": [
+    "54 in",
+    "37 in",
+    "34 in"
+   ],
+   "at": [
+    "134 in",
+    "-141 in",
+    0
+   ],
+   "turn": [
+    0,
+    0,
+    "180 deg"
+   ],
+   "color": "#b5a78d"
+  },
+  "sofa_2": {
+   "fixed": true,
+   "model": "sofa",
+   "size": [
+    "76 in",
+    "38 in",
+    "34 in"
+   ],
+   "at": [
+    "188 in",
+    "-121 in",
+    0
+   ],
+   "turn": [
+    0,
+    0,
+    "-90 deg"
+   ],
+   "color": "#b5a78d"
+  },
+  "pillow": {
+   "fixed": true,
+   "model": "cushion",
+   "at": [
+    "114 in",
+    "-148 in",
+    "26 in"
+   ],
+   "turn": [
+    "70 deg",
+    0,
+    "180 deg"
+   ],
+   "color": "#e6dcc0"
+  },
+  "blanket": {
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "26 in",
+      "34 in",
+      "1.2 in"
+     ],
+     "round": "0.5 in",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "color": "#a7a7ab",
+     "finish": "fabric"
+    }
+   ],
+   "at": [
+    "178 in",
+    "-104 in",
+    "18.6 in"
+   ],
+   "turn": [
+    0,
+    0,
+    "8 deg"
+   ],
+   "material": "linen"
+  },
+  "coffee_table": {
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "50 in",
+      "28 in",
+      "1.5 in"
+     ],
+     "at": [
+      0,
+      0,
+      "17 in"
+     ],
+     "color": "#a98d6c"
+    },
+    {
+     "box": [
+      "31 in",
+      "22 in",
+      "0.4 in"
+     ],
+     "at": [
+      "2 in",
+      0,
+      "17.9 in"
+     ],
+     "color": "#8b6d4c"
+    },
+    {
+     "box": [
+      "28.5 in",
+      "19.5 in",
+      "0.1 in"
+     ],
+     "at": [
+      "2 in",
+      0,
+      "18.15 in"
+     ],
+     "color": "#dfeee4"
+    },
+    {
+     "box": [
+      "18 in",
+      "0.1 in",
+      "0.05 in"
+     ],
+     "at": [
+      "2 in",
+      "3 in",
+      "18.22 in"
+     ],
+     "color": "#7f9a8c"
+    },
+    {
+     "box": [
+      "0.1 in",
+      "12 in",
+      "0.05 in"
+     ],
+     "at": [
+      "-3 in",
+      0,
+      "18.22 in"
+     ],
+     "color": "#7f9a8c"
+    },
+    {
+     "box": [
+      "12 in",
+      "0.1 in",
+      "0.05 in"
+     ],
+     "at": [
+      "5 in",
+      "-4 in",
+      "18.22 in"
+     ],
+     "color": "#7f9a8c"
+    },
+    {
+     "tube": [
+      [
+       "-22.6 in",
+       "-11 in",
+       "16.2 in"
+      ],
+      [
+       "-21 in",
+       "-11 in",
+       "0.3 in"
+      ],
+      [
+       "-19.4 in",
+       "-11 in",
+       "16.2 in"
+      ]
+     ],
+     "d": "0.4 in",
+     "color": "#1d1e1f"
+    },
+    {
+     "tube": [
+      [
+       "19.4 in",
+       "-11 in",
+       "16.2 in"
+      ],
+      [
+       "21 in",
+       "-11 in",
+       "0.3 in"
+      ],
+      [
+       "22.6 in",
+       "-11 in",
+       "16.2 in"
+      ]
+     ],
+     "d": "0.4 in",
+     "color": "#1d1e1f"
+    },
+    {
+     "tube": [
+      [
+       "-22.6 in",
+       "11 in",
+       "16.2 in"
+      ],
+      [
+       "-21 in",
+       "11 in",
+       "0.3 in"
+      ],
+      [
+       "-19.4 in",
+       "11 in",
+       "16.2 in"
+      ]
+     ],
+     "d": "0.4 in",
+     "color": "#1d1e1f"
+    },
+    {
+     "tube": [
+      [
+       "19.4 in",
+       "11 in",
+       "16.2 in"
+      ],
+      [
+       "21 in",
+       "11 in",
+       "0.3 in"
+      ],
+      [
+       "22.6 in",
+       "11 in",
+       "16.2 in"
+      ]
+     ],
+     "d": "0.4 in",
+     "color": "#1d1e1f"
+    }
+   ],
+   "at": [
+    "121 in",
+    "-99 in",
+    0
+   ],
+   "turn": [
+    0,
+    0,
+    "-4 deg"
+   ],
+   "material": "wood"
+  },
+  "rug": {
+   "model": "rug",
+   "at": [
+    "140 in",
+    "-98 in",
+    0
+   ],
+   "size": [
+    "92 in",
+    "66 in",
+    "0.24 in"
+   ],
+   "color": "#8f8577"
+  },
+  "money_tree": {
+   "fixed": true,
+   "model": "fig_plant",
+   "size": [
+    "28 in",
+    "26 in",
+    "74 in"
+   ],
+   "at": [
+    "25 in",
+    "-121.5 in",
+    0
+   ]
+  },
+  "chairs": {
+   "fixed": true,
+   "model": "office_chair",
+   "copies": [
+    {
+     "at": [
+      "44 in",
+      "-80 in",
+      0
+     ],
+     "turn": [
+      0,
+      0,
+      "-84 deg"
+     ]
+    },
+    {
+     "at": [
+      "45 in",
+      "-46 in",
+      0
+     ],
+     "turn": [
+      0,
+      0,
+      "168 deg"
+     ]
+    }
+   ],
+   "color": "#25272a"
+  },
+  "golf_bag": {
+   "fixed": true,
+   "shapes": [
+    {
+     "cylinder": [
+      "10 in",
+      "33 in"
+     ],
+     "at": [
+      0,
+      0,
+      "17 in"
+     ],
+     "color": "#23262b"
+    },
+    {
+     "box": [
+      "5 in",
+      "1.4 in",
+      "20 in"
+     ],
+     "round": "0.6 in",
+     "at": [
+      0,
+      "-4.7 in",
+      "15 in"
+     ],
+     "color": "#d8d9d6"
+    },
+    {
+     "cylinder": [
+      "10.4 in",
+      "2 in"
+     ],
+     "at": [
+      0,
+      0,
+      "34 in"
+     ],
+     "color": "#3a3e45"
+    },
+    {
+     "cylinder": [
+      "0.45 in",
+      "13 in"
+     ],
+     "at": [
+      "-2.6 in",
+      "1 in",
+      "40 in"
+     ],
+     "color": "#b9bdc0",
+     "finish": "metal"
+    },
+    {
+     "cylinder": [
+      "0.45 in",
+      "13 in"
+     ],
+     "at": [
+      0,
+      "2.4 in",
+      "40 in"
+     ],
+     "color": "#b9bdc0",
+     "finish": "metal"
+    },
+    {
+     "cylinder": [
+      "0.45 in",
+      "13 in"
+     ],
+     "at": [
+      "2.6 in",
+      "1 in",
+      "40 in"
+     ],
+     "color": "#b9bdc0",
+     "finish": "metal"
+    },
+    {
+     "cylinder": [
+      "0.45 in",
+      "13 in"
+     ],
+     "at": [
+      "1.2 in",
+      "-2 in",
+      "40 in"
+     ],
+     "color": "#b9bdc0",
+     "finish": "metal"
+    },
+    {
+     "cylinder": [
+      "0.45 in",
+      "13 in"
+     ],
+     "at": [
+      "-1.4 in",
+      "-1.8 in",
+      "40 in"
+     ],
+     "color": "#b9bdc0",
+     "finish": "metal"
+    },
+    {
+     "ball": [
+      "4.2 in",
+      "3.4 in",
+      "2.6 in"
+     ],
+     "at": [
+      "-2.6 in",
+      "0.2 in",
+      "47 in"
+     ],
+     "color": "#17191c"
+    },
+    {
+     "ball": [
+      "4.2 in",
+      "3.4 in",
+      "2.6 in"
+     ],
+     "at": [
+      0,
+      "1.6 in",
+      "47 in"
+     ],
+     "color": "#17191c"
+    },
+    {
+     "box": [
+      "2.8 in",
+      "0.6 in",
+      "1.8 in"
+     ],
+     "round": "0.2 in",
+     "at": [
+      "2.6 in",
+      "1 in",
+      "46.6 in"
+     ],
+     "color": "#9ea3a6",
+     "finish": "metal"
+    },
+    {
+     "box": [
+      "2.8 in",
+      "0.6 in",
+      "1.8 in"
+     ],
+     "round": "0.2 in",
+     "at": [
+      "1.2 in",
+      "-2 in",
+      "46.6 in"
+     ],
+     "color": "#9ea3a6",
+     "finish": "metal"
+    },
+    {
+     "box": [
+      "2.8 in",
+      "0.6 in",
+      "1.8 in"
+     ],
+     "round": "0.2 in",
+     "at": [
+      "-1.4 in",
+      "-1.8 in",
+      "46.6 in"
+     ],
+     "color": "#9ea3a6",
+     "finish": "metal"
+    }
+   ],
+   "at": [
+    "216 in",
+    "-60 in",
+    0
+   ],
+   "material": "nylon"
+  },
+  "pouf": {
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "24 in",
+      "22 in",
+      "17 in"
+     ],
+     "round": "2.5 in",
+     "at": [
+      0,
+      0,
+      "8.5 in"
+     ],
+     "color": "#6d3f33"
+    }
+   ],
+   "at": [
+    "197 in",
+    "-66 in",
+    0
+   ],
+   "turn": [
+    0,
+    0,
+    "-20 deg"
+   ],
+   "material": "leather"
+  },
+  "standing_desk": {
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "30 in",
+      "60 in",
+      "1 in"
+     ],
+     "round": "0.3 in",
+     "at": [
+      0,
+      0,
+      "28.5 in"
+     ],
+     "color": "#f4f3ee"
+    },
+    {
+     "box": [
+      "3 in",
+      "2.4 in",
+      "27 in"
+     ],
+     "at": [
+      "1 in",
+      "-22 in",
+      "14 in"
+     ],
+     "color": "#e4e3dd"
+    },
+    {
+     "box": [
+      "26 in",
+      "2.8 in",
+      "1 in"
+     ],
+     "at": [
+      0,
+      "-22 in",
+      "0.5 in"
+     ],
+     "color": "#e4e3dd"
+    },
+    {
+     "box": [
+      "22 in",
+      "2.4 in",
+      "1 in"
+     ],
+     "at": [
+      0,
+      "-22 in",
+      "27.5 in"
+     ],
+     "color": "#e4e3dd"
+    },
+    {
+     "box": [
+      "3 in",
+      "2.4 in",
+      "27 in"
+     ],
+     "at": [
+      "1 in",
+      "22 in",
+      "14 in"
+     ],
+     "color": "#e4e3dd"
+    },
+    {
+     "box": [
+      "26 in",
+      "2.8 in",
+      "1 in"
+     ],
+     "at": [
+      0,
+      "22 in",
+      "0.5 in"
+     ],
+     "color": "#e4e3dd"
+    },
+    {
+     "box": [
+      "22 in",
+      "2.4 in",
+      "1 in"
+     ],
+     "at": [
+      0,
+      "22 in",
+      "27.5 in"
+     ],
+     "color": "#e4e3dd"
+    },
+    {
+     "box": [
+      "2 in",
+      "44 in",
+      "3 in"
+     ],
+     "at": [
+      "1 in",
+      0,
+      "24 in"
+     ],
+     "color": "#e4e3dd"
+    }
+   ],
+   "at": [
+    "16 in",
+    "-76 in",
+    0
+   ],
+   "material": "steel"
+  },
+  "monitor_small": {
+   "fixed": true,
+   "model": "monitor",
+   "size": [
+    "20 in",
+    "7 in",
+    "17 in"
+   ],
+   "at": [
+    "10 in",
+    "-97 in",
+    "29 in"
+   ],
+   "turn": [
+    0,
+    0,
+    "82 deg"
+   ]
+  },
+  "monitor_wide": {
+   "fixed": true,
+   "model": "monitor",
+   "size": [
+    "34 in",
+    "8 in",
+    "18.5 in"
+   ],
+   "at": [
+    "9 in",
+    "-68 in",
+    "29 in"
+   ],
+   "turn": [
+    0,
+    0,
+    "92 deg"
+   ]
+  },
+  "keyboard": {
+   "fixed": true,
+   "model": "keyboard",
+   "at": [
+    "21 in",
+    "-80 in",
+    "29.02 in"
+   ],
+   "turn": [
+    0,
+    0,
+    "90 deg"
+   ]
+  },
+  "mouse": {
+   "fixed": true,
+   "model": "computer_mouse",
+   "at": [
+    "21 in",
+    "-68 in",
+    "29.02 in"
+   ],
+   "turn": [
+    0,
+    0,
+    "90 deg"
+   ]
+  },
+  "mug": {
+   "fixed": true,
+   "model": "mug",
+   "at": [
+    "24 in",
+    "-52 in",
+    "29.02 in"
+   ],
+   "color": "#3e6b57"
+  },
+  "lamp": {
+   "fixed": true,
+   "model": "desk_lamp",
+   "at": [
+    "8 in",
+    "-51 in",
+    "29.02 in"
+   ],
+   "color": "#f1f1ec"
+  },
+  "pc": {
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "9 in",
+      "19 in",
+      "18.5 in"
+     ],
+     "round": "0.3 in",
+     "at": [
+      0,
+      0,
+      "10 in"
+     ],
+     "color": "#1a1c1f"
+    },
+    {
+     "box": [
+      "0.1 in",
+      "16 in",
+      "15 in"
+     ],
+     "at": [
+      "4.56 in",
+      0,
+      "10.5 in"
+     ],
+     "color": "#2b3036",
+     "finish": "gloss"
+    },
+    {
+     "cylinder": [
+      "4.6 in",
+      "0.1 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "4.62 in",
+      "4 in",
+      "13 in"
+     ],
+     "color": "#5b8fb0",
+     "finish": "glow"
+    },
+    {
+     "cylinder": [
+      "4.6 in",
+      "0.1 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "4.62 in",
+      "4 in",
+      "7.6 in"
+     ],
+     "color": "#5b8fb0",
+     "finish": "glow"
+    }
+   ],
+   "at": [
+    "9 in",
+    "-76 in",
+    0
+   ],
+   "material": "steel"
+  },
+  "notebook": {
+   "model": "notebook",
+   "at": [
+    "28 in",
+    "-17 in",
+    "28.77 in"
+   ]
+  },
+  "printer": {
+   "fixed": true,
+   "model": "printer_3d",
+   "size": 0.85,
+   "at": [
+    "77 in",
+    "-42 in",
+    "28.87 in"
+   ],
+   "turn": [
+    0,
+    0,
+    "-90 deg"
+   ]
+  },
+  "parts_drawers": {
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "12.5 in",
+      "6.2 in",
+      "15 in"
+     ],
+     "round": "0.2 in",
+     "at": [
+      0,
+      0,
+      "7.5 in"
+     ],
+     "color": "#1d1f22"
+    },
+    {
+     "box": [
+      "2.55 in",
+      "0.3 in",
+      "4.2 in"
+     ],
+     "round": "0.08 in",
+     "at": [
+      "-4.35 in",
+      "-3.15 in",
+      "2.7 in"
+     ],
+     "color": "#aeb4b8",
+     "finish": "frosted"
+    },
+    {
+     "box": [
+      "2.55 in",
+      "0.3 in",
+      "4.2 in"
+     ],
+     "round": "0.08 in",
+     "at": [
+      "-1.45 in",
+      "-3.15 in",
+      "2.7 in"
+     ],
+     "color": "#aeb4b8",
+     "finish": "frosted"
+    },
+    {
+     "box": [
+      "2.55 in",
+      "0.3 in",
+      "4.2 in"
+     ],
+     "round": "0.08 in",
+     "at": [
+      "1.45 in",
+      "-3.15 in",
+      "2.7 in"
+     ],
+     "color": "#aeb4b8",
+     "finish": "frosted"
+    },
+    {
+     "box": [
+      "2.55 in",
+      "0.3 in",
+      "4.2 in"
+     ],
+     "round": "0.08 in",
+     "at": [
+      "4.35 in",
+      "-3.15 in",
+      "2.7 in"
+     ],
+     "color": "#aeb4b8",
+     "finish": "frosted"
+    },
+    {
+     "box": [
+      "5.45 in",
+      "0.3 in",
+      "4.4 in"
+     ],
+     "round": "0.08 in",
+     "at": [
+      "-2.9 in",
+      "-3.15 in",
+      "7.5 in"
+     ],
+     "color": "#aeb4b8",
+     "finish": "frosted"
+    },
+    {
+     "box": [
+      "5.45 in",
+      "0.3 in",
+      "4.4 in"
+     ],
+     "round": "0.08 in",
+     "at": [
+      "2.9 in",
+      "-3.15 in",
+      "7.5 in"
+     ],
+     "color": "#aeb4b8",
+     "finish": "frosted"
+    },
+    {
+     "box": [
+      "2.55 in",
+      "0.3 in",
+      "4.2 in"
+     ],
+     "round": "0.08 in",
+     "at": [
+      "-4.35 in",
+      "-3.15 in",
+      "12.3 in"
+     ],
+     "color": "#aeb4b8",
+     "finish": "frosted"
+    },
+    {
+     "box": [
+      "2.55 in",
+      "0.3 in",
+      "4.2 in"
+     ],
+     "round": "0.08 in",
+     "at": [
+      "-1.45 in",
+      "-3.15 in",
+      "12.3 in"
+     ],
+     "color": "#aeb4b8",
+     "finish": "frosted"
+    },
+    {
+     "box": [
+      "2.55 in",
+      "0.3 in",
+      "4.2 in"
+     ],
+     "round": "0.08 in",
+     "at": [
+      "1.45 in",
+      "-3.15 in",
+      "12.3 in"
+     ],
+     "color": "#aeb4b8",
+     "finish": "frosted"
+    },
+    {
+     "box": [
+      "2.55 in",
+      "0.3 in",
+      "4.2 in"
+     ],
+     "round": "0.08 in",
+     "at": [
+      "4.35 in",
+      "-3.15 in",
+      "12.3 in"
+     ],
+     "color": "#aeb4b8",
+     "finish": "frosted"
+    }
+   ],
+   "at": [
+    "79.5 in",
+    "-64 in",
+    "28.75 in"
+   ],
+   "turn": [
+    0,
+    0,
+    "-8 deg"
+   ],
+   "material": "plastic"
+  },
+  "mat": {
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "20 in",
+      "31 in",
+      "0.12 in"
+     ],
+     "round": "0.05 in",
+     "at": [
+      0,
+      0,
+      "0.06 in"
+     ],
+     "color": "#4d6f7c"
+    }
+   ],
+   "at": [
+    "75.4 in",
+    "-43.5 in",
+    "28.75 in"
+   ],
+   "material": "silicone rubber"
+  },
+  "iron": {
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "4 in",
+      "3.4 in",
+      "2.6 in"
+     ],
+     "round": "0.3 in",
+     "at": [
+      0,
+      0,
+      "1.3 in"
+     ],
+     "color": "#2a5f8f"
+    },
+    {
+     "tube": [
+      [
+       "3.5 in",
+       "1 in",
+       "0.6 in"
+      ],
+      [
+       "4.6 in",
+       "0.6 in",
+       "3.4 in"
+      ],
+      [
+       "5.4 in",
+       "0.3 in",
+       "5.6 in"
+      ]
+     ],
+     "d": "0.9 in",
+     "color": "#3a3d40"
+    },
+    {
+     "tube": [
+      [
+       "5.2 in",
+       "0.35 in",
+       "5.2 in"
+      ],
+      [
+       "6.4 in",
+       0,
+       "8.6 in"
+      ]
+     ],
+     "d": "0.7 in",
+     "color": "#d9a441"
+    }
+   ],
+   "at": [
+    "69.5 in",
+    "-51 in",
+    "28.87 in"
+   ],
+   "turn": [
+    0,
+    0,
+    "-60 deg"
+   ],
+   "material": "plastic"
+  },
+  "pliers": {
+   "model": "pliers",
+   "at": [
+    "69.1 in",
+    "-64 in",
+    "28.77 in"
+   ],
+   "turn": [
+    0,
+    0,
+    "40 deg"
+   ]
+  },
+  "screwdriver": {
+   "model": "screwdriver",
+   "at": [
+    "70 in",
+    "-69 in",
+    "28.77 in"
+   ],
+   "turn": [
+    0,
+    0,
+    "4 deg"
+   ]
+  },
+  "bins": {
+   "fixed": true,
+   "model": "parts_bin",
+   "copies": [
+    {
+     "at": [
+      "72.5 in",
+      "-20 in",
+      "28.77 in"
+     ]
+    },
+    {
+     "at": [
+      "78 in",
+      "-20 in",
+      "28.77 in"
+     ]
+    }
+   ]
+  },
+  "typewriter": {
+   "shapes": [
+    {
+     "box": [
+      "13.4 in",
+      "13 in",
+      "1.9 in"
+     ],
+     "round": "0.6 in",
+     "at": [
+      0,
+      0,
+      "1.25 in"
+     ],
+     "color": "#9fae9f"
+    },
+    {
+     "box": [
+      "13 in",
+      "6.6 in",
+      "2.9 in"
+     ],
+     "round": "0.9 in",
+     "at": [
+      0,
+      "2.9 in",
+      "3.3 in"
+     ],
+     "color": "#9fae9f"
+    },
+    {
+     "box": [
+      "11.2 in",
+      "0.5 in",
+      "0.3 in"
+     ],
+     "round": "0.12 in",
+     "at": [
+      0,
+      "-5.75 in",
+      "2.1 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "1.6 in",
+      "11.6 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      0,
+      "4 in",
+      "5.7 in"
+     ],
+     "color": "#1d1f20",
+     "material": "rubber"
+    },
+    {
+     "cylinder": [
+      "1.4 in",
+      "0.8 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "6.6 in",
+      "4 in",
+      "5.7 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "1.4 in",
+      "0.8 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "-6.6 in",
+      "4 in",
+      "5.7 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "tube": [
+      [
+       "-6.4 in",
+       "3.4 in",
+       "6 in"
+      ],
+      [
+       "-7.3 in",
+       "1.9 in",
+       "6.2 in"
+      ],
+      [
+       "-7.8 in",
+       "0.4 in",
+       "6.3 in"
+      ]
+     ],
+     "d": "0.22 in",
+     "color": "#d5d8da",
+     "finish": "metal"
+    },
+    {
+     "box": [
+      "8.5 in",
+      "0.02 in",
+      "7 in"
+     ],
+     "turn": [
+      "14 deg",
+      0,
+      0
+     ],
+     "at": [
+      0,
+      "5.7 in",
+      "9 in"
+     ],
+     "color": "#fbf9f2",
+     "material": "paper",
+     "ghost": true
+    },
+    {
+     "box": [
+      "3 in",
+      "0.42 in",
+      "0.02 in"
+     ],
+     "turn": [
+      "104 deg",
+      0,
+      0
+     ],
+     "at": [
+      0,
+      "5.25 in",
+      "7.7 in"
+     ],
+     "color": "#fbf9f2",
+     "text": "HI PAT",
+     "ink": "#2c2f31",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "1.9 in",
+      "0.12 in"
+     ],
+     "at": [
+      "-3.2 in",
+      "2.2 in",
+      "4.75 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "1.9 in",
+      "0.12 in"
+     ],
+     "at": [
+      "3.2 in",
+      "2.2 in",
+      "4.75 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "-3.52 in",
+      "-5 in",
+      "2.35 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "-2.66 in",
+      "-5 in",
+      "2.35 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "-1.8 in",
+      "-5 in",
+      "2.35 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "-0.94 in",
+      "-5 in",
+      "2.35 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "-0.08 in",
+      "-5 in",
+      "2.35 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "0.78 in",
+      "-5 in",
+      "2.35 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "1.64 in",
+      "-5 in",
+      "2.35 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "2.5 in",
+      "-5 in",
+      "2.35 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "3.36 in",
+      "-5 in",
+      "2.35 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "4.22 in",
+      "-5 in",
+      "2.35 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "-3.77 in",
+      "-4.14 in",
+      "2.71 in"
+     ],
+     "color": "#b5432a"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "-2.91 in",
+      "-4.14 in",
+      "2.71 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "-2.05 in",
+      "-4.14 in",
+      "2.71 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "-1.19 in",
+      "-4.14 in",
+      "2.71 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "-0.33 in",
+      "-4.14 in",
+      "2.71 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "0.53 in",
+      "-4.14 in",
+      "2.71 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "1.39 in",
+      "-4.14 in",
+      "2.71 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "2.25 in",
+      "-4.14 in",
+      "2.71 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "3.11 in",
+      "-4.14 in",
+      "2.71 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "3.97 in",
+      "-4.14 in",
+      "2.71 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "-4.3 in",
+      "-3.28 in",
+      "3.07 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "-3.44 in",
+      "-3.28 in",
+      "3.07 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "-2.58 in",
+      "-3.28 in",
+      "3.07 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "-1.72 in",
+      "-3.28 in",
+      "3.07 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "-0.86 in",
+      "-3.28 in",
+      "3.07 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      0,
+      "-3.28 in",
+      "3.07 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "0.86 in",
+      "-3.28 in",
+      "3.07 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "1.72 in",
+      "-3.28 in",
+      "3.07 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "2.58 in",
+      "-3.28 in",
+      "3.07 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "3.44 in",
+      "-3.28 in",
+      "3.07 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "4.3 in",
+      "-3.28 in",
+      "3.07 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "-4.45 in",
+      "-2.42 in",
+      "3.43 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "-3.59 in",
+      "-2.42 in",
+      "3.43 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "-2.73 in",
+      "-2.42 in",
+      "3.43 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "-1.87 in",
+      "-2.42 in",
+      "3.43 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "-1.01 in",
+      "-2.42 in",
+      "3.43 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "-0.15 in",
+      "-2.42 in",
+      "3.43 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "0.71 in",
+      "-2.42 in",
+      "3.43 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "1.57 in",
+      "-2.42 in",
+      "3.43 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "2.43 in",
+      "-2.42 in",
+      "3.43 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "3.29 in",
+      "-2.42 in",
+      "3.43 in"
+     ],
+     "color": "#2c2f31"
+    },
+    {
+     "cylinder": [
+      "0.55 in",
+      "0.16 in"
+     ],
+     "at": [
+      "4.15 in",
+      "-2.42 in",
+      "3.43 in"
+     ],
+     "color": "#2c2f31"
+    }
+   ],
+   "mass": "15 lb",
+   "material": "steel",
+   "at": [
+    "43 in",
+    "-15 in",
+    "28.77 in"
+   ]
+  },
+  "flap_cases": {
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "3.2 in",
+      "4.6 in",
+      "5.6 in"
+     ],
+     "at": [
+      "-8.13 in",
+      0,
+      "2.85 in"
+     ],
+     "color": "#1b1c1e"
+    },
+    {
+     "box": [
+      "3.2 in",
+      "4.6 in",
+      "5.6 in"
+     ],
+     "at": [
+      "-4.878 in",
+      0,
+      "2.85 in"
+     ],
+     "color": "#1b1c1e"
+    },
+    {
+     "box": [
+      "3.2 in",
+      "4.6 in",
+      "5.6 in"
+     ],
+     "at": [
+      "-1.626 in",
+      0,
+      "2.85 in"
+     ],
+     "color": "#1b1c1e"
+    },
+    {
+     "box": [
+      "3.2 in",
+      "4.6 in",
+      "5.6 in"
+     ],
+     "at": [
+      "1.626 in",
+      0,
+      "2.85 in"
+     ],
+     "color": "#1b1c1e"
+    },
+    {
+     "box": [
+      "3.2 in",
+      "4.6 in",
+      "5.6 in"
+     ],
+     "at": [
+      "4.878 in",
+      0,
+      "2.85 in"
+     ],
+     "color": "#1b1c1e"
+    },
+    {
+     "box": [
+      "3.2 in",
+      "4.6 in",
+      "5.6 in"
+     ],
+     "at": [
+      "8.13 in",
+      0,
+      "2.85 in"
+     ],
+     "color": "#1b1c1e"
+    },
+    {
+     "box": [
+      "19.6 in",
+      "4.8 in",
+      "0.12 in"
+     ],
+     "at": [
+      0,
+      0,
+      "5.72 in"
+     ],
+     "color": "#141516"
+    }
+   ],
+   "at": [
+    "31 in",
+    "-5 in",
+    "28.77 in"
+   ],
+   "material": "plastic"
+  },
+  "old_1": {
+   "at": [
+    "22.87 in",
+    "-7.34 in",
+    "31.7 in"
+   ],
+   "shapes": [
+    {
+     "box": [
+      "2.15 in",
+      "3.4 in",
+      "0.06 in"
+     ],
+     "round": "0.02 in",
+     "turn": [
+      "90 deg",
+      0,
+      0
+     ],
+     "color": "#26282b",
+     "ghost": true,
+     "text": "H",
+     "ink": "#f6f2e6"
+    }
+   ]
+  },
+  "new_1": {
+   "at": [
+    "22.87 in",
+    "-7.34 in",
+    "31.7 in"
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "box": [
+      "2.15 in",
+      "3.4 in",
+      "0.06 in"
+     ],
+     "round": "0.02 in",
+     "turn": [
+      "90 deg",
+      0,
+      0
+     ],
+     "color": "#26282b",
+     "ghost": true,
+     "text": "H",
+     "ink": "#f6f2e6"
+    }
+   ]
+  },
+  "old_2": {
+   "at": [
+    "26.122 in",
+    "-7.34 in",
+    "31.7 in"
+   ],
+   "shapes": [
+    {
+     "box": [
+      "2.15 in",
+      "3.4 in",
+      "0.06 in"
+     ],
+     "round": "0.02 in",
+     "turn": [
+      "90 deg",
+      0,
+      0
+     ],
+     "color": "#26282b",
+     "ghost": true,
+     "text": "E",
+     "ink": "#f6f2e6"
+    }
+   ]
+  },
+  "new_2": {
+   "at": [
+    "26.122 in",
+    "-7.34 in",
+    "31.7 in"
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "box": [
+      "2.15 in",
+      "3.4 in",
+      "0.06 in"
+     ],
+     "round": "0.02 in",
+     "turn": [
+      "90 deg",
+      0,
+      0
+     ],
+     "color": "#26282b",
+     "ghost": true,
+     "text": "I",
+     "ink": "#f6f2e6"
+    }
+   ]
+  },
+  "old_3": {
+   "at": [
+    "29.374 in",
+    "-7.34 in",
+    "31.7 in"
+   ],
+   "shapes": [
+    {
+     "box": [
+      "2.15 in",
+      "3.4 in",
+      "0.06 in"
+     ],
+     "round": "0.02 in",
+     "turn": [
+      "90 deg",
+      0,
+      0
+     ],
+     "color": "#26282b",
+     "ghost": true,
+     "text": "L",
+     "ink": "#f6f2e6"
+    }
+   ]
+  },
+  "new_3": {
+   "at": [
+    "29.374 in",
+    "-7.34 in",
+    "31.7 in"
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "box": [
+      "2.15 in",
+      "3.4 in",
+      "0.06 in"
+     ],
+     "round": "0.02 in",
+     "turn": [
+      "90 deg",
+      0,
+      0
+     ],
+     "color": "#26282b",
+     "ghost": true
+    }
+   ]
+  },
+  "old_4": {
+   "at": [
+    "32.626 in",
+    "-7.34 in",
+    "31.7 in"
+   ],
+   "shapes": [
+    {
+     "box": [
+      "2.15 in",
+      "3.4 in",
+      "0.06 in"
+     ],
+     "round": "0.02 in",
+     "turn": [
+      "90 deg",
+      0,
+      0
+     ],
+     "color": "#26282b",
+     "ghost": true,
+     "text": "L",
+     "ink": "#f6f2e6"
+    }
+   ]
+  },
+  "new_4": {
+   "at": [
+    "32.626 in",
+    "-7.34 in",
+    "31.7 in"
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "box": [
+      "2.15 in",
+      "3.4 in",
+      "0.06 in"
+     ],
+     "round": "0.02 in",
+     "turn": [
+      "90 deg",
+      0,
+      0
+     ],
+     "color": "#26282b",
+     "ghost": true,
+     "text": "P",
+     "ink": "#f6f2e6"
+    }
+   ]
+  },
+  "old_5": {
+   "at": [
+    "35.878 in",
+    "-7.34 in",
+    "31.7 in"
+   ],
+   "shapes": [
+    {
+     "box": [
+      "2.15 in",
+      "3.4 in",
+      "0.06 in"
+     ],
+     "round": "0.02 in",
+     "turn": [
+      "90 deg",
+      0,
+      0
+     ],
+     "color": "#26282b",
+     "ghost": true,
+     "text": "O",
+     "ink": "#f6f2e6"
+    }
+   ]
+  },
+  "new_5": {
+   "at": [
+    "35.878 in",
+    "-7.34 in",
+    "31.7 in"
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "box": [
+      "2.15 in",
+      "3.4 in",
+      "0.06 in"
+     ],
+     "round": "0.02 in",
+     "turn": [
+      "90 deg",
+      0,
+      0
+     ],
+     "color": "#26282b",
+     "ghost": true,
+     "text": "A",
+     "ink": "#f6f2e6"
+    }
+   ]
+  },
+  "old_6": {
+   "at": [
+    "39.13 in",
+    "-7.34 in",
+    "31.7 in"
+   ],
+   "shapes": [
+    {
+     "box": [
+      "2.15 in",
+      "3.4 in",
+      "0.06 in"
+     ],
+     "round": "0.02 in",
+     "turn": [
+      "90 deg",
+      0,
+      0
+     ],
+     "color": "#26282b",
+     "ghost": true
+    }
+   ]
+  },
+  "new_6": {
+   "at": [
+    "39.13 in",
+    "-7.34 in",
+    "31.7 in"
+   ],
+   "opacity": 0,
+   "shapes": [
+    {
+     "box": [
+      "2.15 in",
+      "3.4 in",
+      "0.06 in"
+     ],
+     "round": "0.02 in",
+     "turn": [
+      "90 deg",
+      0,
+      0
+     ],
+     "color": "#26282b",
+     "ghost": true,
+     "text": "T",
+     "ink": "#f6f2e6"
+    }
+   ]
+  },
+  "flap_seams": {
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "2.2 in",
+      "0.03 in",
+      "0.07 in"
+     ],
+     "at": [
+      "22.87 in",
+      "-7.4 in",
+      "31.7 in"
+     ],
+     "color": "#0c0d0e",
+     "ghost": true
+    },
+    {
+     "box": [
+      "2.2 in",
+      "0.03 in",
+      "0.07 in"
+     ],
+     "at": [
+      "26.122 in",
+      "-7.4 in",
+      "31.7 in"
+     ],
+     "color": "#0c0d0e",
+     "ghost": true
+    },
+    {
+     "box": [
+      "2.2 in",
+      "0.03 in",
+      "0.07 in"
+     ],
+     "at": [
+      "29.374 in",
+      "-7.4 in",
+      "31.7 in"
+     ],
+     "color": "#0c0d0e",
+     "ghost": true
+    },
+    {
+     "box": [
+      "2.2 in",
+      "0.03 in",
+      "0.07 in"
+     ],
+     "at": [
+      "32.626 in",
+      "-7.4 in",
+      "31.7 in"
+     ],
+     "color": "#0c0d0e",
+     "ghost": true
+    },
+    {
+     "box": [
+      "2.2 in",
+      "0.03 in",
+      "0.07 in"
+     ],
+     "at": [
+      "35.878 in",
+      "-7.4 in",
+      "31.7 in"
+     ],
+     "color": "#0c0d0e",
+     "ghost": true
+    },
+    {
+     "box": [
+      "2.2 in",
+      "0.03 in",
+      "0.07 in"
+     ],
+     "at": [
+      "39.13 in",
+      "-7.4 in",
+      "31.7 in"
+     ],
+     "color": "#0c0d0e",
+     "ghost": true
+    }
+   ]
+  },
+  "books": {
+   "fixed": true,
+   "model": "book_row",
+   "copies": [
+    {
+     "at": [
+      "91.135 in",
+      "-8.15 in",
+      "8.03 in"
+     ],
+     "color": "#a59a86"
+    },
+    {
+     "at": [
+      "102.205 in",
+      "-8.15 in",
+      "8.03 in"
+     ],
+     "color": "#6b4a5a"
+    }
+   ]
+  },
+  "book_stacks": {
+   "fixed": true,
+   "model": "book_stack",
+   "copies": [
+    {
+     "at": [
+      "113 in",
+      "-8.15 in",
+      "8.03 in"
+     ]
+    },
+    {
+     "at": [
+      "163 in",
+      "-8.15 in",
+      "24.03 in"
+     ]
+    }
+   ]
+  },
+  "records": {
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "12.114 in"
+     ],
+     "at": [
+      "-7.123 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#7d9db5"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "12.013 in"
+     ],
+     "at": [
+      "-6.737 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#d8d2c4"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "11.947 in"
+     ],
+     "at": [
+      "-6.353 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#8c3b4a"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "12.019 in"
+     ],
+     "at": [
+      "-5.968 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#d8d2c4"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "12.098 in"
+     ],
+     "at": [
+      "-5.583 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#b5432a"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "12.012 in"
+     ],
+     "at": [
+      "-5.197 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#e0b04a"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "11.923 in"
+     ],
+     "at": [
+      "-4.812 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#2f4858"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "12.049 in"
+     ],
+     "at": [
+      "-4.428 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#c98b6b"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "12.141 in"
+     ],
+     "at": [
+      "-4.043 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#d8d2c4"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "12.063 in"
+     ],
+     "at": [
+      "-3.658 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#d8d2c4"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "11.904 in"
+     ],
+     "at": [
+      "-3.272 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#8c3b4a"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "11.916 in"
+     ],
+     "at": [
+      "-2.888 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#2f4858"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "11.948 in"
+     ],
+     "at": [
+      "-2.502 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#efe6d2"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "12.05 in"
+     ],
+     "at": [
+      "-2.118 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#7d9db5"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "11.982 in"
+     ],
+     "at": [
+      "-1.732 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#d8d2c4"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "12.111 in"
+     ],
+     "at": [
+      "-1.348 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#8c3b4a"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "11.958 in"
+     ],
+     "at": [
+      "-0.963 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#5b7f73"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "12.025 in"
+     ],
+     "at": [
+      "-0.578 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#b5432a"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "12.014 in"
+     ],
+     "at": [
+      "-0.193 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#5b7f73"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "12.002 in"
+     ],
+     "at": [
+      "0.193 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#8c3b4a"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "12.149 in"
+     ],
+     "at": [
+      "0.578 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#b5432a"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "12.077 in"
+     ],
+     "at": [
+      "0.963 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#1f2a36"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "12.089 in"
+     ],
+     "at": [
+      "1.348 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#8c3b4a"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "11.972 in"
+     ],
+     "at": [
+      "1.732 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#b5432a"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "12.041 in"
+     ],
+     "at": [
+      "2.118 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#b5432a"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "12 in"
+     ],
+     "at": [
+      "2.502 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#5b7f73"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "11.997 in"
+     ],
+     "at": [
+      "2.888 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#2f4858"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "12.112 in"
+     ],
+     "at": [
+      "3.272 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#2f4858"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "11.953 in"
+     ],
+     "at": [
+      "3.658 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#2f4858"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "12.017 in"
+     ],
+     "at": [
+      "4.043 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#c98b6b"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "12.005 in"
+     ],
+     "at": [
+      "4.428 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#d8d2c4"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "12.057 in"
+     ],
+     "at": [
+      "4.812 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#5b7f73"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "11.984 in"
+     ],
+     "at": [
+      "5.197 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#5b7f73"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "11.983 in"
+     ],
+     "at": [
+      "5.583 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#c98b6b"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "12.09 in"
+     ],
+     "at": [
+      "5.968 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#b5432a"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "11.934 in"
+     ],
+     "at": [
+      "6.353 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#b5432a"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "11.903 in"
+     ],
+     "at": [
+      "6.737 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#7d9db5"
+    },
+    {
+     "box": [
+      "0.35 in",
+      "12.2 in",
+      "12.099 in"
+     ],
+     "at": [
+      "7.123 in",
+      0,
+      "6.1 in"
+     ],
+     "color": "#e0b04a"
+    }
+   ],
+   "material": "cardboard",
+   "copies": [
+    {
+     "at": [
+      "129.2 in",
+      "-8.15 in",
+      "8.03 in"
+     ]
+    }
+   ]
+  },
+  "succulents": {
+   "fixed": true,
+   "model": "succulent",
+   "size": 1.25,
+   "copies": [
+    {
+     "at": [
+      "135.5 in",
+      "-8.15 in",
+      "24.03 in"
+     ]
+    }
+   ]
+  },
+  "photo": {
+   "fixed": true,
+   "model": "photo_frame",
+   "size": 0.9,
+   "copies": [
+    {
+     "at": [
+      "171 in",
+      "-8.15 in",
+      "24.03 in"
+     ]
+    }
+   ]
+  },
+  "console": {
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "15.5 in",
+      "10.5 in",
+      "2.4 in"
+     ],
+     "round": "0.3 in",
+     "at": [
+      0,
+      0,
+      "1.2 in"
+     ],
+     "color": "#1b1d20"
+    },
+    {
+     "box": [
+      "2 in",
+      "0.05 in",
+      "0.12 in"
+     ],
+     "at": [
+      "-5.4 in",
+      "-5.27 in",
+      "1.4 in"
+     ],
+     "color": "#dfe9f2",
+     "finish": "glow"
+    }
+   ],
+   "at": [
+    "95.5 in",
+    "-8.35 in",
+    "24.03 in"
+   ],
+   "material": "plastic"
+  },
+  "game_pad": {
+   "fixed": true,
+   "model": "game_controller",
+   "at": [
+    "107.3 in",
+    "-9.15 in",
+    "24.02 in"
+   ]
+  },
+  "soundbar": {
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "20 in",
+      "3.6 in",
+      "2.6 in"
+     ],
+     "round": "0.8 in",
+     "at": [
+      0,
+      0,
+      "1.35 in"
+     ],
+     "color": "#2a2d30",
+     "finish": "fabric"
+    }
+   ],
+   "at": [
+    "121 in",
+    "-9.15 in",
+    "24.03 in"
+   ],
+   "material": "plastic"
+  },
+  "basket": {
+   "fixed": true,
+   "model": "basket",
+   "size": [
+    "13.6 in",
+    "11.2 in",
+    "10.5 in"
+   ],
+   "copies": [
+    {
+     "at": [
+      "145 in",
+      "-8.45 in",
+      "8.03 in"
+     ]
+    },
+    {
+     "at": [
+      "164.5 in",
+      "-8.45 in",
+      "8.03 in"
+     ]
+    },
+    {
+     "at": [
+      "178.4 in",
+      "-8.45 in",
+      "8.03 in"
+     ]
+    }
+   ],
+   "color": "#e4dfd2"
+  },
+  "amp": {
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "15 in",
+      "11 in",
+      "4.6 in"
+     ],
+     "round": "0.15 in",
+     "at": [
+      0,
+      0,
+      "2.6 in"
+     ],
+     "color": "#2b2e31",
+     "finish": "metal"
+    },
+    {
+     "cylinder": [
+      "1.7 in",
+      "0.8 in"
+     ],
+     "turn": [
+      "90 deg",
+      0,
+      0
+     ],
+     "at": [
+      "4.8 in",
+      "-5.8 in",
+      "2.7 in"
+     ],
+     "color": "#8f9498",
+     "finish": "metal"
+    },
+    {
+     "box": [
+      "5 in",
+      "0.1 in",
+      "2 in"
+     ],
+     "at": [
+      "-3.6 in",
+      "-5.5 in",
+      "2.8 in"
+     ],
+     "color": "#f3d9a0",
+     "finish": "glow"
+    }
+   ],
+   "material": "steel",
+   "at": [
+    "146.5 in",
+    "-8.35 in",
+    "24.02 in"
+   ]
+  },
+  "turntable": {
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "17 in",
+      "11.6 in",
+      "3 in"
+     ],
+     "round": "0.3 in",
+     "at": [
+      0,
+      0,
+      "2 in"
+     ],
+     "color": "#7d5a43"
+    },
+    {
+     "cylinder": [
+      "11.2 in",
+      "0.5 in"
+     ],
+     "at": [
+      "-1.8 in",
+      0,
+      "3.8 in"
+     ],
+     "color": "#141516",
+     "finish": "gloss"
+    },
+    {
+     "cylinder": [
+      "3.8 in",
+      "0.04 in"
+     ],
+     "at": [
+      "-1.8 in",
+      0,
+      "4.08 in"
+     ],
+     "color": "#d9532c"
+    },
+    {
+     "tube": [
+      [
+       "6.8 in",
+       "4.4 in",
+       "4.6 in"
+      ],
+      [
+       "6.6 in",
+       "-0.6 in",
+       "4.5 in"
+      ],
+      [
+       "3.2 in",
+       "-3.6 in",
+       "4.3 in"
+      ]
+     ],
+     "d": "0.3 in",
+     "color": "#d5d8da",
+     "finish": "metal"
+    }
+   ],
+   "material": "mdf",
+   "at": [
+    "185.5 in",
+    "-8.35 in",
+    "24.02 in"
+   ]
+  },
+  "speaker": {
+   "fixed": true,
+   "model": "speaker",
+   "size": 1.35,
+   "copies": [
+    {
+     "at": [
+      "190.3 in",
+      "-8.55 in",
+      "8.03 in"
+     ]
+    }
+   ]
+  },
+  "face_out": {
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "12.3 in",
+      "0.2 in",
+      "12.3 in"
+     ],
+     "turn": [
+      "-15 deg",
+      0,
+      0
+     ],
+     "at": [
+      "27.5 in",
+      "-2.755 in",
+      "52.046 in"
+     ],
+     "color": "#b5432a"
+    },
+    {
+     "box": [
+      "12.3 in",
+      "0.2 in",
+      "12.3 in"
+     ],
+     "turn": [
+      "-15 deg",
+      0,
+      0
+     ],
+     "at": [
+      "41.5 in",
+      "-2.755 in",
+      "52.046 in"
+     ],
+     "color": "#2f4858"
+    },
+    {
+     "box": [
+      "12.3 in",
+      "0.2 in",
+      "12.3 in"
+     ],
+     "turn": [
+      "-15 deg",
+      0,
+      0
+     ],
+     "at": [
+      "60 in",
+      "-2.755 in",
+      "52.046 in"
+     ],
+     "color": "#e0b04a"
+    },
+    {
+     "box": [
+      "7 in",
+      "1 in",
+      "9.6 in"
+     ],
+     "turn": [
+      "-15 deg",
+      0,
+      0
+     ],
+     "at": [
+      "71.2 in",
+      "-3.491 in",
+      "50.846 in"
+     ],
+     "color": "#5b7f73"
+    },
+    {
+     "box": [
+      "6.4 in",
+      "0.9 in",
+      "9 in"
+     ],
+     "turn": [
+      "-15 deg",
+      0,
+      0
+     ],
+     "at": [
+      "78.6 in",
+      "-3.52 in",
+      "50.543 in"
+     ],
+     "color": "#8c3b4a"
+    }
+   ],
+   "material": "cardboard"
+  },
+  "pots": {
+   "fixed": true,
+   "shapes": [
+    {
+     "cylinder": [
+      "5.3 in",
+      "5.2 in"
+     ],
+     "at": [
+      0,
+      0,
+      "-2.55 in"
+     ],
+     "color": "#b86b4b"
+    },
+    {
+     "cylinder": [
+      "6.2 in",
+      "0.4 in"
+     ],
+     "at": [
+      0,
+      0,
+      "0.25 in"
+     ],
+     "color": "#a85f42"
+    },
+    {
+     "ball": [
+      "8 in",
+      "8 in",
+      "6.5 in"
+     ],
+     "at": [
+      0,
+      0,
+      "4 in"
+     ],
+     "color": "#4f8a5b"
+    }
+   ],
+   "material": "plastic",
+   "copies": [
+    {
+     "at": [
+      "26.9 in",
+      "-6.36 in",
+      "71.5 in"
+     ]
+    },
+    {
+     "at": [
+      "36 in",
+      "-6.36 in",
+      "71.5 in"
+     ]
+    },
+    {
+     "at": [
+      "45.1 in",
+      "-6.36 in",
+      "71.5 in"
+     ]
+    },
+    {
+     "at": [
+      "58.9 in",
+      "-6.36 in",
+      "71.5 in"
+     ]
+    },
+    {
+     "at": [
+      "77.1 in",
+      "-6.36 in",
+      "71.5 in"
+     ]
+    }
+   ]
+  },
+  "spools": {
+   "fixed": true,
+   "shapes": [
+    {
+     "cylinder": [
+      "7.874 in",
+      "0.14 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "55.451 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#2b2d30",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "2.087 in",
+      "0.16 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "55.451 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#0e0f10",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "7.874 in",
+      "0.14 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "57.949 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#2b2d30",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "2.087 in",
+      "0.16 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "57.949 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#0e0f10",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "6.974 in",
+      "2.358 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "56.7 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#d9532c",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "7.874 in",
+      "0.14 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "58.251 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#2b2d30",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "2.087 in",
+      "0.16 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "58.251 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#0e0f10",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "7.874 in",
+      "0.14 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "60.749 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#2b2d30",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "2.087 in",
+      "0.16 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "60.749 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#0e0f10",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "6.974 in",
+      "2.358 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "59.5 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#efe6d2",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "7.874 in",
+      "0.14 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "61.051 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#2b2d30",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "2.087 in",
+      "0.16 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "61.051 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#0e0f10",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "7.874 in",
+      "0.14 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "63.549 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#2b2d30",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "2.087 in",
+      "0.16 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "63.549 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#0e0f10",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "6.974 in",
+      "2.358 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "62.3 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#2f8f62",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "7.874 in",
+      "0.14 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "63.851 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#2b2d30",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "2.087 in",
+      "0.16 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "63.851 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#0e0f10",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "7.874 in",
+      "0.14 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "66.349 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#2b2d30",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "2.087 in",
+      "0.16 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "66.349 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#0e0f10",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "6.974 in",
+      "2.358 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "65.1 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#3f7fae",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "7.874 in",
+      "0.14 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "75.551 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#2b2d30",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "2.087 in",
+      "0.16 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "75.551 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#0e0f10",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "7.874 in",
+      "0.14 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "78.049 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#2b2d30",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "2.087 in",
+      "0.16 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "78.049 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#0e0f10",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "6.974 in",
+      "2.358 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "76.8 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#e0b04a",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "7.874 in",
+      "0.14 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "78.351 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#2b2d30",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "2.087 in",
+      "0.16 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "78.351 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#0e0f10",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "7.874 in",
+      "0.14 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "80.849 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#2b2d30",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "2.087 in",
+      "0.16 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "80.849 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#0e0f10",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "6.974 in",
+      "2.358 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "79.6 in",
+      "-6.05 in",
+      "59.41 in"
+     ],
+     "color": "#8c3b4a",
+     "ghost": true
+    }
+   ],
+   "material": "plastic"
+  },
+  "peg_tools": {
+   "fixed": true,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "56.2 in",
+       "-2.25 in",
+       "40.6 in"
+      ],
+      [
+       "56.2 in",
+       "-3.55 in",
+       "40.6 in"
+      ],
+      [
+       "56.2 in",
+       "-3.75 in",
+       "40.95 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "57.8 in",
+       "-2.25 in",
+       "40.6 in"
+      ],
+      [
+       "57.8 in",
+       "-3.55 in",
+       "40.6 in"
+      ],
+      [
+       "57.8 in",
+       "-3.75 in",
+       "40.95 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "box": [
+      "1.1 in",
+      "0.8 in",
+      "9 in"
+     ],
+     "round": "0.3 in",
+     "at": [
+      "57 in",
+      "-3 in",
+      "36.4 in"
+     ],
+     "color": "#c8a26a",
+     "ghost": true
+    },
+    {
+     "box": [
+      "4.2 in",
+      "1.1 in",
+      "1.3 in"
+     ],
+     "round": "0.2 in",
+     "at": [
+      "57 in",
+      "-3 in",
+      "41.4 in"
+     ],
+     "color": "#55595d",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "box": [
+      "8 in",
+      "1.4 in",
+      "0.3 in"
+     ],
+     "at": [
+      "65 in",
+      "-2.95 in",
+      "39.4 in"
+     ],
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "72.2 in",
+       "-2.25 in",
+       "41.4 in"
+      ],
+      [
+       "72.2 in",
+       "-3.55 in",
+       "41.4 in"
+      ],
+      [
+       "72.2 in",
+       "-3.75 in",
+       "41.75 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "4.4 in",
+      "1 in"
+     ],
+     "turn": [
+      "90 deg",
+      0,
+      0
+     ],
+     "at": [
+      "72.2 in",
+      "-2.95 in",
+      "39.4 in"
+     ],
+     "color": "#d9a441",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "3 in",
+      "1.04 in"
+     ],
+     "turn": [
+      "90 deg",
+      0,
+      0
+     ],
+     "at": [
+      "72.2 in",
+      "-2.95 in",
+      "39.4 in"
+     ],
+     "color": "#8b6b4c",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "77 in",
+       "-2.25 in",
+       "35.2 in"
+      ],
+      [
+       "77 in",
+       "-3.55 in",
+       "35.2 in"
+      ],
+      [
+       "77 in",
+       "-3.75 in",
+       "35.55 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "81 in",
+       "-2.25 in",
+       "35.2 in"
+      ],
+      [
+       "81 in",
+       "-3.55 in",
+       "35.2 in"
+      ],
+      [
+       "81 in",
+       "-3.75 in",
+       "35.55 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "box": [
+      "6 in",
+      "2.6 in",
+      "2.6 in"
+     ],
+     "round": "0.2 in",
+     "at": [
+      "79 in",
+      "-3.6 in",
+      "36.4 in"
+     ],
+     "color": "#3f7fae",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "60 in",
+       "-2.25 in",
+       "34.3 in"
+      ],
+      [
+       "60 in",
+       "-3.55 in",
+       "34.3 in"
+      ],
+      [
+       "60 in",
+       "-3.75 in",
+       "34.65 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "70 in",
+       "-2.25 in",
+       "34.3 in"
+      ],
+      [
+       "70 in",
+       "-3.55 in",
+       "34.3 in"
+      ],
+      [
+       "70 in",
+       "-3.75 in",
+       "34.65 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "box": [
+      "12 in",
+      "0.1 in",
+      "1.2 in"
+     ],
+     "at": [
+      "65 in",
+      "-2.75 in",
+      "33.6 in"
+     ],
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "1 in",
+      "3.4 in"
+     ],
+     "at": [
+      "62 in",
+      "-2.95 in",
+      "41.3 in"
+     ],
+     "color": "#b5432a",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "0.22 in",
+      "4.6 in"
+     ],
+     "at": [
+      "62 in",
+      "-2.95 in",
+      "37.3 in"
+     ],
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "1 in",
+      "3.4 in"
+     ],
+     "at": [
+      "64 in",
+      "-2.95 in",
+      "41.3 in"
+     ],
+     "color": "#2f4858",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "0.22 in",
+      "4.6 in"
+     ],
+     "at": [
+      "64 in",
+      "-2.95 in",
+      "37.3 in"
+     ],
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "1 in",
+      "3.4 in"
+     ],
+     "at": [
+      "66 in",
+      "-2.95 in",
+      "41.3 in"
+     ],
+     "color": "#e0b04a",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "0.22 in",
+      "4.6 in"
+     ],
+     "at": [
+      "66 in",
+      "-2.95 in",
+      "37.3 in"
+     ],
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "1 in",
+      "3.4 in"
+     ],
+     "at": [
+      "68 in",
+      "-2.95 in",
+      "41.3 in"
+     ],
+     "color": "#5b7f73",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "0.22 in",
+      "4.6 in"
+     ],
+     "at": [
+      "68 in",
+      "-2.95 in",
+      "37.3 in"
+     ],
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    }
+   ],
+   "material": "steel"
+  },
+  "planning_sheets": {
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "10.8 in",
+      "0.04 in",
+      "8.4 in"
+     ],
+     "at": [
+      "26.6 in",
+      "-0.08 in",
+      "39.6 in"
+     ],
+     "color": "#f6f4ee",
+     "ghost": true
+    },
+    {
+     "box": [
+      "10.8 in",
+      "0.04 in",
+      "8.4 in"
+     ],
+     "at": [
+      "37.6 in",
+      "-0.08 in",
+      "39.6 in"
+     ],
+     "color": "#f6f4ee",
+     "ghost": true
+    },
+    {
+     "box": [
+      "2.9 in",
+      "0.04 in",
+      "2.9 in"
+     ],
+     "at": [
+      "24 in",
+      "-0.08 in",
+      "33 in"
+     ],
+     "color": "#f1e27a",
+     "ghost": true
+    },
+    {
+     "box": [
+      "2.9 in",
+      "0.04 in",
+      "2.9 in"
+     ],
+     "at": [
+      "27.4 in",
+      "-0.08 in",
+      "32.8 in"
+     ],
+     "color": "#b6dd8c",
+     "ghost": true
+    }
+   ],
+   "material": "paper"
+  },
+  "tv": {
+   "shapes": [
+    {
+     "box": [
+      "48.54 in",
+      "2.91 in",
+      "27.99 in"
+     ],
+     "round": "0.25 in",
+     "color": "#17191c",
+     "finish": "gloss"
+    }
+   ],
+   "material": "plastic",
+   "on": "tv_mount",
+   "at": [
+    "tv_mount.off",
+    "-2.6 in",
+    0
+   ]
+  },
+  "picture": {
+   "on": "tv",
+   "at": [
+    0,
+    "-1.485 in",
+    0
+   ],
+   "shapes": [
+    {
+     "box": [
+      "47.7 in",
+      "0.03 in",
+      "27.2 in"
+     ],
+     "color": "#f3c79a",
+     "finish": "glow"
+    },
+    {
+     "cylinder": [
+      "5 in",
+      "0.05 in"
+     ],
+     "turn": [
+      "90 deg",
+      0,
+      0
+     ],
+     "at": [
+      "7 in",
+      "-0.05 in",
+      "1.5 in"
+     ],
+     "color": "#fff2cf",
+     "finish": "glow"
+    },
+    {
+     "prism": [
+      [
+       "-23.85 in",
+       "-13.6 in"
+      ],
+      [
+       "23.85 in",
+       "-13.6 in"
+      ],
+      [
+       "23.85 in",
+       "-1 in"
+      ],
+      [
+       "12 in",
+       "3 in"
+      ],
+      [
+       "3 in",
+       "-3 in"
+      ],
+      [
+       "-7 in",
+       "4 in"
+      ],
+      [
+       "-17 in",
+       "-1 in"
+      ],
+      [
+       "-23.85 in",
+       "2 in"
+      ]
+     ],
+     "width": "0.04 in",
+     "at": [
+      0,
+      "-0.07 in",
+      0
+     ],
+     "color": "#8b6f8e",
+     "finish": "glow"
+    },
+    {
+     "prism": [
+      [
+       "-23.85 in",
+       "-13.6 in"
+      ],
+      [
+       "23.85 in",
+       "-13.6 in"
+      ],
+      [
+       "23.85 in",
+       "-6 in"
+      ],
+      [
+       "14 in",
+       "-3 in"
+      ],
+      [
+       "2 in",
+       "-7 in"
+      ],
+      [
+       "-10 in",
+       "-3.5 in"
+      ],
+      [
+       "-23.85 in",
+       "-7 in"
+      ]
+     ],
+     "width": "0.04 in",
+     "at": [
+      0,
+      "-0.1 in",
+      0
+     ],
+     "color": "#4c5878",
+     "finish": "glow"
+    },
+    {
+     "prism": [
+      [
+       "-23.85 in",
+       "-13.6 in"
+      ],
+      [
+       "23.85 in",
+       "-13.6 in"
+      ],
+      [
+       "23.85 in",
+       "-9.5 in"
+      ],
+      [
+       "8 in",
+       "-8 in"
+      ],
+      [
+       "-5 in",
+       "-10.8 in"
+      ],
+      [
+       "-23.85 in",
+       "-8.6 in"
+      ]
+     ],
+     "width": "0.04 in",
+     "at": [
+      0,
+      "-0.13 in",
+      0
+     ],
+     "color": "#27374a",
+     "finish": "glow"
+    }
+   ]
+  },
+  "kitchen_corner": {
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "17.5 in",
+      "108 in",
+      "117.4 in"
+     ],
+     "at": [
+      "8.75 in",
+      "-190 in",
+      "58.7 in"
+     ],
+     "color": "#cfcac1"
+    },
+    {
+     "box": [
+      "17 in",
+      "90 in",
+      "117.4 in"
+     ],
+     "at": [
+      "26 in",
+      "-199 in",
+      "58.7 in"
+     ],
+     "color": "#cfcac1"
+    },
+    {
+     "box": [
+      "0.1 in",
+      "35.5 in",
+      "70.7 in"
+     ],
+     "at": [
+      "34.58 in",
+      "-196.75 in",
+      "54.15 in"
+     ],
+     "color": "#eef4f7",
+     "ghost": true,
+     "finish": "glow"
+    }
+   ],
+   "material": "plaster"
+  },
+  "hallway": {
+   "fixed": true,
+   "shapes": [
+    {
+     "box": [
+      "0.1 in",
+      "43 in",
+      "103.5 in"
+     ],
+     "at": [
+      "223.82 in",
+      "-24.5 in",
+      "51.75 in"
+     ],
+     "color": "#8f8a80",
+     "ghost": true
+    },
+    {
+     "box": [
+      "0.6 in",
+      "2.5 in",
+      "106 in"
+     ],
+     "at": [
+      "223.6 in",
+      "-1.75 in",
+      "53 in"
+     ],
+     "color": "#f2f0ea",
+     "ghost": true
+    },
+    {
+     "box": [
+      "0.6 in",
+      "2.5 in",
+      "106 in"
+     ],
+     "at": [
+      "223.6 in",
+      "-47.25 in",
+      "53 in"
+     ],
+     "color": "#f2f0ea",
+     "ghost": true
+    },
+    {
+     "box": [
+      "0.6 in",
+      "48 in",
+      "2.5 in"
+     ],
+     "at": [
+      "223.6 in",
+      "-24.5 in",
+      "104.75 in"
+     ],
+     "color": "#f2f0ea",
+     "ghost": true
+    }
+   ],
+   "material": "painted wood"
+  },
+  "laptop": {
+   "model": "laptop",
+   "at": [
+    "desk.return_top.xmin + 11 in",
+    "desk.return_top.ymin + 10.5 in",
+    "desk.return_top.zmax + 0.02 in"
+   ],
+   "turn": [
+    0,
+    0,
+    "70 deg"
+   ]
+  },
+  "guitar": {
+   "fixed": true,
+   "at": [
+    "(extras.cradle_fork.xmin + extras.cradle_fork.xmax) / 2",
+    "extras.cradle_fork.ymin + 1.35 in",
+    "extras.cradle_fork.zmin - 29.6 in"
+   ],
+   "shapes": [
+    {
+     "prism": [
+      [
+       "5.2 in",
+       "0 in"
+      ],
+      [
+       "6.6 in",
+       "1.2 in"
+      ],
+      [
+       "7.2 in",
+       "3.2 in"
+      ],
+      [
+       "6.9 in",
+       "5.6 in"
+      ],
+      [
+       "5.6 in",
+       "8 in"
+      ],
+      [
+       "4.9 in",
+       "9.6 in"
+      ],
+      [
+       "5 in",
+       "11.4 in"
+      ],
+      [
+       "5.5 in",
+       "13.4 in"
+      ],
+      [
+       "5.3 in",
+       "15.2 in"
+      ],
+      [
+       "4 in",
+       "16.6 in"
+      ],
+      [
+       "2 in",
+       "17.2 in"
+      ],
+      [
+       "-2 in",
+       "17.2 in"
+      ],
+      [
+       "-4 in",
+       "16.6 in"
+      ],
+      [
+       "-5.3 in",
+       "15.2 in"
+      ],
+      [
+       "-5.5 in",
+       "13.4 in"
+      ],
+      [
+       "-5 in",
+       "11.4 in"
+      ],
+      [
+       "-4.9 in",
+       "9.6 in"
+      ],
+      [
+       "-5.6 in",
+       "8 in"
+      ],
+      [
+       "-6.9 in",
+       "5.6 in"
+      ],
+      [
+       "-7.2 in",
+       "3.2 in"
+      ],
+      [
+       "-6.6 in",
+       "1.2 in"
+      ],
+      [
+       "-5.2 in",
+       "0 in"
+      ]
+     ],
+     "width": "4 in",
+     "color": "#c98f4e",
+     "finish": "gloss"
+    },
+    {
+     "cylinder": [
+      "3.7 in",
+      "0.06 in"
+     ],
+     "turn": [
+      "90 deg",
+      0,
+      0
+     ],
+     "at": [
+      0,
+      "-2.02 in",
+      "11 in"
+     ],
+     "color": "#2a1d14",
+     "ghost": true
+    },
+    {
+     "box": [
+      "5.4 in",
+      "0.35 in",
+      "1 in"
+     ],
+     "at": [
+      0,
+      "-2.15 in",
+      "5 in"
+     ],
+     "color": "#3a261a",
+     "ghost": true
+    },
+    {
+     "box": [
+      "1.8 in",
+      "0.9 in",
+      "15 in"
+     ],
+     "at": [
+      0,
+      "-1.75 in",
+      "23.2 in"
+     ],
+     "color": "#4a3122"
+    },
+    {
+     "box": [
+      "2.7 in",
+      "0.6 in",
+      "5.6 in"
+     ],
+     "round": "0.15 in",
+     "at": [
+      0,
+      "-1.6 in",
+      "33.9 in"
+     ],
+     "color": "#3a261a"
+    },
+    {
+     "box": [
+      "0.03 in",
+      "0.03 in",
+      "26 in"
+     ],
+     "at": [
+      "-0.75 in",
+      "-2.35 in",
+      "18 in"
+     ],
+     "color": "#d9d5c8",
+     "ghost": true
+    },
+    {
+     "box": [
+      "0.03 in",
+      "0.03 in",
+      "26 in"
+     ],
+     "at": [
+      "-0.45 in",
+      "-2.35 in",
+      "18 in"
+     ],
+     "color": "#d9d5c8",
+     "ghost": true
+    },
+    {
+     "box": [
+      "0.03 in",
+      "0.03 in",
+      "26 in"
+     ],
+     "at": [
+      "-0.15 in",
+      "-2.35 in",
+      "18 in"
+     ],
+     "color": "#d9d5c8",
+     "ghost": true
+    },
+    {
+     "box": [
+      "0.03 in",
+      "0.03 in",
+      "26 in"
+     ],
+     "at": [
+      "0.15 in",
+      "-2.35 in",
+      "18 in"
+     ],
+     "color": "#d9d5c8",
+     "ghost": true
+    },
+    {
+     "box": [
+      "0.03 in",
+      "0.03 in",
+      "26 in"
+     ],
+     "at": [
+      "0.45 in",
+      "-2.35 in",
+      "18 in"
+     ],
+     "color": "#d9d5c8",
+     "ghost": true
+    },
+    {
+     "box": [
+      "0.03 in",
+      "0.03 in",
+      "26 in"
+     ],
+     "at": [
+      "0.75 in",
+      "-2.35 in",
+      "18 in"
+     ],
+     "color": "#d9d5c8",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "0.5 in",
+      "0.9 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "-1.7 in",
+      "-1.6 in",
+      "32.6 in"
+     ],
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "0.5 in",
+      "0.9 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "-1.7 in",
+      "-1.6 in",
+      "34 in"
+     ],
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "0.5 in",
+      "0.9 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "-1.7 in",
+      "-1.6 in",
+      "35.4 in"
+     ],
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "0.5 in",
+      "0.9 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "1.7 in",
+      "-1.6 in",
+      "32.6 in"
+     ],
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "0.5 in",
+      "0.9 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "1.7 in",
+      "-1.6 in",
+      "34 in"
+     ],
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "0.5 in",
+      "0.9 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "1.7 in",
+      "-1.6 in",
+      "35.4 in"
+     ],
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    }
+   ],
+   "material": "spruce"
+  },
+  "cans": {
+   "fixed": true,
+   "at": [
+    "extras.perch_head.xmin / 2 + extras.perch_head.xmax / 2",
+    "(extras.perch_head.ymin + extras.perch_head.ymax) / 2 - 0.1 in",
+    "extras.perch_head.zmax"
+   ],
+   "shapes": [
+    {
+     "tube": [
+      [
+       "-3.05 in",
+       0,
+       "-3 in"
+      ],
+      [
+       "-2.95 in",
+       0,
+       "-0.9 in"
+      ],
+      [
+       "-1.8 in",
+       0,
+       "0.35 in"
+      ],
+      [
+       0,
+       0,
+       "0.62 in"
+      ],
+      [
+       "1.8 in",
+       0,
+       "0.35 in"
+      ],
+      [
+       "2.95 in",
+       0,
+       "-0.9 in"
+      ],
+      [
+       "3.05 in",
+       0,
+       "-3 in"
+      ]
+     ],
+     "d": "0.5 in",
+     "color": "#24262a"
+    },
+    {
+     "cylinder": [
+      "3 in",
+      "1 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "-3.05 in",
+      0,
+      "-3.6 in"
+     ],
+     "color": "#2f3237"
+    },
+    {
+     "cylinder": [
+      "3 in",
+      "1 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "3.05 in",
+      0,
+      "-3.6 in"
+     ],
+     "color": "#2f3237"
+    }
+   ],
+   "material": "plastic"
+  },
+  "ball": {
+   "shapes": [
+    {
+     "ball": "4 in",
+     "color": "#e07b39"
+    }
+   ],
+   "material": "foam",
+   "mass": "30 g",
+   "at": [
+    "(extras.hoop_rim.xmin + extras.hoop_rim.xmax) / 2",
+    "extras.hoop_rim.ymin + 4.3 in",
+    "extras.hoop_rim.zmax + 3.2 in"
+   ]
+  },
+  "ball_basket": {
+   "fixed": true,
+   "model": "basket",
+   "size": [
+    "16 in",
+    "15 in",
+    "13 in"
+   ],
+   "at": [
+    "(extras.hoop_rim.xmin + extras.hoop_rim.xmax) / 2",
+    "-9 in",
+    0
+   ],
+   "color": "#e4dfd2"
+  },
+  "column_tools": {
+   "fixed": true,
+   "shapes": [
+    {
+     "tube": [
+      [
+       "6 in",
+       "-20.77 in",
+       "70 in"
+      ],
+      [
+       "6 in",
+       "-22.15 in",
+       "70 in"
+      ],
+      [
+       "6 in",
+       "-22.35 in",
+       "70.35 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "4.4 in",
+      "1 in"
+     ],
+     "turn": [
+      "90 deg",
+      0,
+      0
+     ],
+     "at": [
+      "6 in",
+      "-21.55 in",
+      "68.2 in"
+     ],
+     "color": "#d9a441",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "3 in",
+      "1.04 in"
+     ],
+     "turn": [
+      "90 deg",
+      0,
+      0
+     ],
+     "at": [
+      "6 in",
+      "-21.55 in",
+      "68.2 in"
+     ],
+     "color": "#8b6b4c",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "11.5 in",
+       "-20.77 in",
+       "71 in"
+      ],
+      [
+       "11.5 in",
+       "-22.15 in",
+       "71 in"
+      ],
+      [
+       "11.5 in",
+       "-22.35 in",
+       "71.35 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "3.4 in",
+      "1 in"
+     ],
+     "turn": [
+      "90 deg",
+      0,
+      0
+     ],
+     "at": [
+      "11.5 in",
+      "-21.55 in",
+      "69.6 in"
+     ],
+     "color": "#5b7f73",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "2.4 in",
+      "1.04 in"
+     ],
+     "turn": [
+      "90 deg",
+      0,
+      0
+     ],
+     "at": [
+      "11.5 in",
+      "-21.55 in",
+      "69.6 in"
+     ],
+     "color": "#e6e2d8",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "16 in",
+       "-20.77 in",
+       "71 in"
+      ],
+      [
+       "16 in",
+       "-22.15 in",
+       "71 in"
+      ],
+      [
+       "16 in",
+       "-22.35 in",
+       "71.35 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "box": [
+      "1.2 in",
+      "0.1 in",
+      "12 in"
+     ],
+     "at": [
+      "16 in",
+      "-21.05 in",
+      "64.6 in"
+     ],
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "4.5 in",
+       "-20.77 in",
+       "60 in"
+      ],
+      [
+       "4.5 in",
+       "-21.25 in",
+       "60 in"
+      ],
+      [
+       "4.5 in",
+       "-21.45 in",
+       "60.35 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "1 in",
+      "3.4 in"
+     ],
+     "at": [
+      "4.5 in",
+      "-21.5 in",
+      "58 in"
+     ],
+     "color": "#b5432a",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "0.22 in",
+      "4.6 in"
+     ],
+     "at": [
+      "4.5 in",
+      "-21.5 in",
+      "54.1 in"
+     ],
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "6.7 in",
+       "-20.77 in",
+       "60 in"
+      ],
+      [
+       "6.7 in",
+       "-21.25 in",
+       "60 in"
+      ],
+      [
+       "6.7 in",
+       "-21.45 in",
+       "60.35 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "1 in",
+      "3.4 in"
+     ],
+     "at": [
+      "6.7 in",
+      "-21.5 in",
+      "58 in"
+     ],
+     "color": "#2f4858",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "0.22 in",
+      "4.6 in"
+     ],
+     "at": [
+      "6.7 in",
+      "-21.5 in",
+      "54.1 in"
+     ],
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "8.9 in",
+       "-20.77 in",
+       "60 in"
+      ],
+      [
+       "8.9 in",
+       "-21.25 in",
+       "60 in"
+      ],
+      [
+       "8.9 in",
+       "-21.45 in",
+       "60.35 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "1 in",
+      "3.4 in"
+     ],
+     "at": [
+      "8.9 in",
+      "-21.5 in",
+      "58 in"
+     ],
+     "color": "#e0b04a",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "0.22 in",
+      "4.6 in"
+     ],
+     "at": [
+      "8.9 in",
+      "-21.5 in",
+      "54.1 in"
+     ],
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "11.1 in",
+       "-20.77 in",
+       "60 in"
+      ],
+      [
+       "11.1 in",
+       "-21.25 in",
+       "60 in"
+      ],
+      [
+       "11.1 in",
+       "-21.45 in",
+       "60.35 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "1 in",
+      "3.4 in"
+     ],
+     "at": [
+      "11.1 in",
+      "-21.5 in",
+      "58 in"
+     ],
+     "color": "#3f7fae",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "0.22 in",
+      "4.6 in"
+     ],
+     "at": [
+      "11.1 in",
+      "-21.5 in",
+      "54.1 in"
+     ],
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "6 in",
+       "-20.77 in",
+       "49.3 in"
+      ],
+      [
+       "6 in",
+       "-22.15 in",
+       "49.3 in"
+      ],
+      [
+       "6 in",
+       "-22.35 in",
+       "49.65 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "6.0 in",
+       "-21.15 in",
+       "49.3 in"
+      ],
+      [
+       "6.88 in",
+       "-21.15 in",
+       "49.125 in"
+      ],
+      [
+       "7.626 in",
+       "-21.15 in",
+       "48.626 in"
+      ],
+      [
+       "8.125 in",
+       "-21.15 in",
+       "47.88 in"
+      ],
+      [
+       "8.3 in",
+       "-21.15 in",
+       "47.0 in"
+      ],
+      [
+       "8.125 in",
+       "-21.15 in",
+       "46.12 in"
+      ],
+      [
+       "7.626 in",
+       "-21.15 in",
+       "45.374 in"
+      ],
+      [
+       "6.88 in",
+       "-21.15 in",
+       "44.875 in"
+      ],
+      [
+       "6.0 in",
+       "-21.15 in",
+       "44.7 in"
+      ],
+      [
+       "5.12 in",
+       "-21.15 in",
+       "44.875 in"
+      ],
+      [
+       "4.374 in",
+       "-21.15 in",
+       "45.374 in"
+      ],
+      [
+       "3.875 in",
+       "-21.15 in",
+       "46.12 in"
+      ],
+      [
+       "3.7 in",
+       "-21.15 in",
+       "47.0 in"
+      ],
+      [
+       "3.875 in",
+       "-21.15 in",
+       "47.88 in"
+      ],
+      [
+       "4.374 in",
+       "-21.15 in",
+       "48.626 in"
+      ],
+      [
+       "5.12 in",
+       "-21.15 in",
+       "49.125 in"
+      ],
+      [
+       "6.0 in",
+       "-21.15 in",
+       "49.3 in"
+      ]
+     ],
+     "d": "0.26 in",
+     "color": "#2f3237",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "6.0 in",
+       "-21.45 in",
+       "49.18 in"
+      ],
+      [
+       "6.834 in",
+       "-21.45 in",
+       "49.014 in"
+      ],
+      [
+       "7.541 in",
+       "-21.45 in",
+       "48.541 in"
+      ],
+      [
+       "8.014 in",
+       "-21.45 in",
+       "47.834 in"
+      ],
+      [
+       "8.18 in",
+       "-21.45 in",
+       "47.0 in"
+      ],
+      [
+       "8.014 in",
+       "-21.45 in",
+       "46.166 in"
+      ],
+      [
+       "7.541 in",
+       "-21.45 in",
+       "45.459 in"
+      ],
+      [
+       "6.834 in",
+       "-21.45 in",
+       "44.986 in"
+      ],
+      [
+       "6.0 in",
+       "-21.45 in",
+       "44.82 in"
+      ],
+      [
+       "5.166 in",
+       "-21.45 in",
+       "44.986 in"
+      ],
+      [
+       "4.459 in",
+       "-21.45 in",
+       "45.459 in"
+      ],
+      [
+       "3.986 in",
+       "-21.45 in",
+       "46.166 in"
+      ],
+      [
+       "3.82 in",
+       "-21.45 in",
+       "47.0 in"
+      ],
+      [
+       "3.986 in",
+       "-21.45 in",
+       "47.834 in"
+      ],
+      [
+       "4.459 in",
+       "-21.45 in",
+       "48.541 in"
+      ],
+      [
+       "5.166 in",
+       "-21.45 in",
+       "49.014 in"
+      ],
+      [
+       "6.0 in",
+       "-21.45 in",
+       "49.18 in"
+      ]
+     ],
+     "d": "0.26 in",
+     "color": "#2f3237",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "6.0 in",
+       "-21.75 in",
+       "49.06 in"
+      ],
+      [
+       "6.788 in",
+       "-21.75 in",
+       "48.903 in"
+      ],
+      [
+       "7.457 in",
+       "-21.75 in",
+       "48.457 in"
+      ],
+      [
+       "7.903 in",
+       "-21.75 in",
+       "47.788 in"
+      ],
+      [
+       "8.06 in",
+       "-21.75 in",
+       "47.0 in"
+      ],
+      [
+       "7.903 in",
+       "-21.75 in",
+       "46.212 in"
+      ],
+      [
+       "7.457 in",
+       "-21.75 in",
+       "45.543 in"
+      ],
+      [
+       "6.788 in",
+       "-21.75 in",
+       "45.097 in"
+      ],
+      [
+       "6.0 in",
+       "-21.75 in",
+       "44.94 in"
+      ],
+      [
+       "5.212 in",
+       "-21.75 in",
+       "45.097 in"
+      ],
+      [
+       "4.543 in",
+       "-21.75 in",
+       "45.543 in"
+      ],
+      [
+       "4.097 in",
+       "-21.75 in",
+       "46.212 in"
+      ],
+      [
+       "3.94 in",
+       "-21.75 in",
+       "47.0 in"
+      ],
+      [
+       "4.097 in",
+       "-21.75 in",
+       "47.788 in"
+      ],
+      [
+       "4.543 in",
+       "-21.75 in",
+       "48.457 in"
+      ],
+      [
+       "5.212 in",
+       "-21.75 in",
+       "48.903 in"
+      ],
+      [
+       "6.0 in",
+       "-21.75 in",
+       "49.06 in"
+      ]
+     ],
+     "d": "0.26 in",
+     "color": "#2f3237",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "13.5 in",
+       "-20.77 in",
+       "48.7 in"
+      ],
+      [
+       "13.5 in",
+       "-22.15 in",
+       "48.7 in"
+      ],
+      [
+       "13.5 in",
+       "-22.35 in",
+       "49.05 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "13.5 in",
+       "-21.15 in",
+       "48.7 in"
+      ],
+      [
+       "14.304 in",
+       "-21.15 in",
+       "48.54 in"
+      ],
+      [
+       "14.985 in",
+       "-21.15 in",
+       "48.085 in"
+      ],
+      [
+       "15.44 in",
+       "-21.15 in",
+       "47.404 in"
+      ],
+      [
+       "15.6 in",
+       "-21.15 in",
+       "46.6 in"
+      ],
+      [
+       "15.44 in",
+       "-21.15 in",
+       "45.796 in"
+      ],
+      [
+       "14.985 in",
+       "-21.15 in",
+       "45.115 in"
+      ],
+      [
+       "14.304 in",
+       "-21.15 in",
+       "44.66 in"
+      ],
+      [
+       "13.5 in",
+       "-21.15 in",
+       "44.5 in"
+      ],
+      [
+       "12.696 in",
+       "-21.15 in",
+       "44.66 in"
+      ],
+      [
+       "12.015 in",
+       "-21.15 in",
+       "45.115 in"
+      ],
+      [
+       "11.56 in",
+       "-21.15 in",
+       "45.796 in"
+      ],
+      [
+       "11.4 in",
+       "-21.15 in",
+       "46.6 in"
+      ],
+      [
+       "11.56 in",
+       "-21.15 in",
+       "47.404 in"
+      ],
+      [
+       "12.015 in",
+       "-21.15 in",
+       "48.085 in"
+      ],
+      [
+       "12.696 in",
+       "-21.15 in",
+       "48.54 in"
+      ],
+      [
+       "13.5 in",
+       "-21.15 in",
+       "48.7 in"
+      ]
+     ],
+     "d": "0.26 in",
+     "color": "#e07b39",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "13.5 in",
+       "-21.45 in",
+       "48.58 in"
+      ],
+      [
+       "14.258 in",
+       "-21.45 in",
+       "48.429 in"
+      ],
+      [
+       "14.9 in",
+       "-21.45 in",
+       "48.0 in"
+      ],
+      [
+       "15.329 in",
+       "-21.45 in",
+       "47.358 in"
+      ],
+      [
+       "15.48 in",
+       "-21.45 in",
+       "46.6 in"
+      ],
+      [
+       "15.329 in",
+       "-21.45 in",
+       "45.842 in"
+      ],
+      [
+       "14.9 in",
+       "-21.45 in",
+       "45.2 in"
+      ],
+      [
+       "14.258 in",
+       "-21.45 in",
+       "44.771 in"
+      ],
+      [
+       "13.5 in",
+       "-21.45 in",
+       "44.62 in"
+      ],
+      [
+       "12.742 in",
+       "-21.45 in",
+       "44.771 in"
+      ],
+      [
+       "12.1 in",
+       "-21.45 in",
+       "45.2 in"
+      ],
+      [
+       "11.671 in",
+       "-21.45 in",
+       "45.842 in"
+      ],
+      [
+       "11.52 in",
+       "-21.45 in",
+       "46.6 in"
+      ],
+      [
+       "11.671 in",
+       "-21.45 in",
+       "47.358 in"
+      ],
+      [
+       "12.1 in",
+       "-21.45 in",
+       "48.0 in"
+      ],
+      [
+       "12.742 in",
+       "-21.45 in",
+       "48.429 in"
+      ],
+      [
+       "13.5 in",
+       "-21.45 in",
+       "48.58 in"
+      ]
+     ],
+     "d": "0.26 in",
+     "color": "#e07b39",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "13.5 in",
+       "-21.75 in",
+       "48.46 in"
+      ],
+      [
+       "14.212 in",
+       "-21.75 in",
+       "48.318 in"
+      ],
+      [
+       "14.815 in",
+       "-21.75 in",
+       "47.915 in"
+      ],
+      [
+       "15.218 in",
+       "-21.75 in",
+       "47.312 in"
+      ],
+      [
+       "15.36 in",
+       "-21.75 in",
+       "46.6 in"
+      ],
+      [
+       "15.218 in",
+       "-21.75 in",
+       "45.888 in"
+      ],
+      [
+       "14.815 in",
+       "-21.75 in",
+       "45.285 in"
+      ],
+      [
+       "14.212 in",
+       "-21.75 in",
+       "44.882 in"
+      ],
+      [
+       "13.5 in",
+       "-21.75 in",
+       "44.74 in"
+      ],
+      [
+       "12.788 in",
+       "-21.75 in",
+       "44.882 in"
+      ],
+      [
+       "12.185 in",
+       "-21.75 in",
+       "45.285 in"
+      ],
+      [
+       "11.782 in",
+       "-21.75 in",
+       "45.888 in"
+      ],
+      [
+       "11.64 in",
+       "-21.75 in",
+       "46.6 in"
+      ],
+      [
+       "11.782 in",
+       "-21.75 in",
+       "47.312 in"
+      ],
+      [
+       "12.185 in",
+       "-21.75 in",
+       "47.915 in"
+      ],
+      [
+       "12.788 in",
+       "-21.75 in",
+       "48.318 in"
+      ],
+      [
+       "13.5 in",
+       "-21.75 in",
+       "48.46 in"
+      ]
+     ],
+     "d": "0.26 in",
+     "color": "#e07b39",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "4.5 in",
+       "-20.77 in",
+       "34.5 in"
+      ],
+      [
+       "4.5 in",
+       "-21.25 in",
+       "34.5 in"
+      ],
+      [
+       "4.5 in",
+       "-21.45 in",
+       "34.85 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "7.5 in",
+       "-20.77 in",
+       "34.5 in"
+      ],
+      [
+       "7.5 in",
+       "-21.25 in",
+       "34.5 in"
+      ],
+      [
+       "7.5 in",
+       "-21.45 in",
+       "34.85 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "box": [
+      "5.6 in",
+      "3 in",
+      "3 in"
+     ],
+     "at": [
+      "6 in",
+      "-22.5 in",
+      "34.4 in"
+     ],
+     "color": "#3f7fae",
+     "round": "0.2 in",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "12.0 in",
+       "-20.77 in",
+       "34.5 in"
+      ],
+      [
+       "12.0 in",
+       "-21.25 in",
+       "34.5 in"
+      ],
+      [
+       "12.0 in",
+       "-21.45 in",
+       "34.85 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "15.0 in",
+       "-20.77 in",
+       "34.5 in"
+      ],
+      [
+       "15.0 in",
+       "-21.25 in",
+       "34.5 in"
+      ],
+      [
+       "15.0 in",
+       "-21.45 in",
+       "34.85 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "box": [
+      "5.6 in",
+      "3 in",
+      "3 in"
+     ],
+     "at": [
+      "13.5 in",
+      "-22.5 in",
+      "34.4 in"
+     ],
+     "color": "#3f7fae",
+     "round": "0.2 in",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "19.77 in",
+       "-15.3 in",
+       "56 in"
+      ],
+      [
+       "22.35 in",
+       "-15.3 in",
+       "56 in"
+      ],
+      [
+       "22.55 in",
+       "-15.3 in",
+       "56.35 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "21.15 in",
+       "-18.25 in",
+       "51.8 in"
+      ],
+      [
+       "21.15 in",
+       "-18.1 in",
+       "54.0 in"
+      ],
+      [
+       "21.15 in",
+       "-17 in",
+       "55.3 in"
+      ],
+      [
+       "21.15 in",
+       "-15.3 in",
+       "55.6 in"
+      ],
+      [
+       "21.15 in",
+       "-13.6 in",
+       "55.3 in"
+      ],
+      [
+       "21.15 in",
+       "-12.5 in",
+       "54.0 in"
+      ],
+      [
+       "21.15 in",
+       "-12.35 in",
+       "51.8 in"
+      ]
+     ],
+     "d": "0.45 in",
+     "color": "#24262a",
+     "ghost": true
+    },
+    {
+     "box": [
+      "2.6 in",
+      "0.9 in",
+      "3 in"
+     ],
+     "at": [
+      "21.15 in",
+      "-18.2 in",
+      "51.0 in"
+     ],
+     "color": "#2f3237",
+     "round": "0.4 in",
+     "ghost": true
+    },
+    {
+     "box": [
+      "2.6 in",
+      "0.9 in",
+      "3 in"
+     ],
+     "at": [
+      "21.15 in",
+      "-12.4 in",
+      "51.0 in"
+     ],
+     "color": "#2f3237",
+     "round": "0.4 in",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "19.77 in",
+       "-8.3 in",
+       "42.5 in"
+      ],
+      [
+       "21.15 in",
+       "-8.3 in",
+       "42.5 in"
+      ],
+      [
+       "21.35 in",
+       "-8.3 in",
+       "42.85 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "box": [
+      "0.5 in",
+      "0.9 in",
+      "7 in"
+     ],
+     "at": [
+      "20.45 in",
+      "-8.3 in",
+      "39 in"
+     ],
+     "color": "#b5432a",
+     "round": "0.2 in",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "19.77 in",
+       "-11.8 in",
+       "42.5 in"
+      ],
+      [
+       "21.15 in",
+       "-11.8 in",
+       "42.5 in"
+      ],
+      [
+       "21.35 in",
+       "-11.8 in",
+       "42.85 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "box": [
+      "0.6 in",
+      "1 in",
+      "7.8 in"
+     ],
+     "at": [
+      "20.45 in",
+      "-11.8 in",
+      "38.6 in"
+     ],
+     "color": "#c8a26a",
+     "round": "0.2 in",
+     "ghost": true
+    },
+    {
+     "box": [
+      "0.05 in",
+      "5 in",
+      "6 in"
+     ],
+     "at": [
+      "19.81 in",
+      "-15.8 in",
+      "40 in"
+     ],
+     "color": "#f1e27a",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "19.77 in",
+       "-6.6 in",
+       "34 in"
+      ],
+      [
+       "20.25 in",
+       "-6.6 in",
+       "34 in"
+      ],
+      [
+       "20.45 in",
+       "-6.6 in",
+       "34.35 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "19.77 in",
+       "-9.6 in",
+       "34 in"
+      ],
+      [
+       "20.25 in",
+       "-9.6 in",
+       "34 in"
+      ],
+      [
+       "20.45 in",
+       "-9.6 in",
+       "34.35 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "box": [
+      "2.3 in",
+      "5.6 in",
+      "2.8 in"
+     ],
+     "at": [
+      "21.15 in",
+      "-8.1 in",
+      "33.9 in"
+     ],
+     "color": "#d9a441",
+     "round": "0.2 in",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "19.77 in",
+       "-17.8 in",
+       "74 in"
+      ],
+      [
+       "21.15 in",
+       "-17.8 in",
+       "74 in"
+      ],
+      [
+       "21.35 in",
+       "-17.8 in",
+       "74.35 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      "3.6 in",
+      "1 in"
+     ],
+     "turn": [
+      0,
+      "90 deg",
+      0
+     ],
+     "at": [
+      "20.55 in",
+      "-17.8 in",
+      "72.4 in"
+     ],
+     "color": "#8c3b4a",
+     "ghost": true
+    },
+    {
+     "tube": [
+      [
+       "19.77 in",
+       "-17.3 in",
+       "68 in"
+      ],
+      [
+       "21.15 in",
+       "-17.3 in",
+       "68 in"
+      ],
+      [
+       "21.35 in",
+       "-17.3 in",
+       "68.35 in"
+      ]
+     ],
+     "d": "0.15 in",
+     "color": "#c9ccd0",
+     "finish": "metal",
+     "ghost": true
+    },
+    {
+     "box": [
+      "0.6 in",
+      "1 in",
+      "6.4 in"
+     ],
+     "at": [
+      "20.45 in",
+      "-17.3 in",
+      "64.8 in"
+     ],
+     "color": "#4f8a5b",
+     "round": "0.2 in",
+     "ghost": true
+    }
+   ],
+   "material": "steel"
+  }
+ },
+ "scenes": [
+  {
+   "title": "Your room",
+   "duration": "5 s",
+   "expect": [
+    "typewriter on desk.main_top",
+    "notebook on desk.main_top",
+    "screwdriver on desk.jut_top",
+    "laptop on desk.return_top"
+   ],
+   "inputs": [
+    "main.column = 17.15 in",
+    "main.first = 20 in",
+    "main.bay = 32 in",
+    "over_desk.row_1 = 46 in",
+    "over_desk.row_3 = 71.5 in",
+    "media.row_1 = 8 in",
+    "media.row_2 = 24 in",
+    "desk.high = 28 in",
+    "main.screen = 49 in",
+    "main.wide = 37 in",
+    "over_desk.row_2 = 59.5 in",
+    "26 in <= main.last <= 28 in",
+    "desk.turn <= 45 in",
+    "desk.side <= 4 in",
+    "extras.rail = 71 in",
+    "extras.perch = 58 in",
+    "extras.tie = 76.25 in",
+    "main.column_deep = 18.5 in",
+    "main.off = 1 in"
+   ],
+   "camera": {
+    "from": [
+     "28 deg",
+     "10 deg"
+    ],
+    "at": [
+     "114 in",
+     "-30 in",
+     "46 in"
+    ],
+    "span": "270 in"
+   },
+   "steps": [
+    {
+     "t": "0.8 s",
+     "for": "0.3 s",
+     "change": "picture",
+     "opacity": 0,
+     "button": "Switch the TV off"
+    },
+    {
+     "t": "3 s",
+     "for": "0.3 s",
+     "change": "picture",
+     "opacity": 1,
+     "button": "Switch the TV on"
+    }
+   ],
+   "props": {
+    "ball": {
+     "at": [
+      "(extras.hoop_rim.xmin + extras.hoop_rim.xmax) / 2",
+      "-9 in",
+      "4 in"
+     ]
+    }
+   }
+  },
+  {
+   "title": "Desk and return",
+   "duration": "7 s",
+   "expect": [
+    "typewriter on desk.main_top",
+    "notebook on desk.main_top",
+    "screwdriver on desk.jut_top",
+    "laptop on desk.return_top"
+   ],
+   "inputs": [
+    "main.column = 17.15 in",
+    "main.first = 20 in",
+    "main.bay = 32 in",
+    "over_desk.row_1 = 46 in",
+    "over_desk.row_3 = 71.5 in",
+    "media.row_1 = 8 in",
+    "media.row_2 = 24 in",
+    "desk.high = 28 in",
+    "main.screen = 49 in",
+    "main.wide = 37 in",
+    "over_desk.row_2 = 59.5 in",
+    "26 in <= main.last <= 28 in",
+    "desk.turn <= 45 in",
+    "desk.side <= 4 in",
+    "extras.rail = 71 in",
+    "extras.perch = 58 in",
+    "extras.tie = 76.25 in",
+    "main.column_deep = 18.5 in",
+    "main.off = 1 in"
+   ],
+   "camera": {
+    "from": [
+     "40 deg",
+     "24 deg"
+    ],
+    "at": [
+     "45 in",
+     "-34 in",
+     "38 in"
+    ],
+    "span": "146 in"
+   },
+   "props": {
+    "chairs": {
+     "copies": [
+      {
+       "at": [
+        "45 in",
+        "-46 in",
+        0
+       ],
+       "turn": [
+        0,
+        0,
+        "168 deg"
+       ]
+      }
+     ]
+    },
+    "sofa_1": null,
+    "pillow": null,
+    "coffee_table": null,
+    "ball": {
+     "at": [
+      "(extras.hoop_rim.xmin + extras.hoop_rim.xmax) / 2",
+      "-9 in",
+      "4 in"
+     ]
+    }
+   },
+   "steps": [
+    {
+     "t": "0.5 s",
+     "for": "0.12 s",
+     "push": [
+      "typewriter",
+      "-0.6 in",
+      "-3.3 in",
+      "3.2 in"
+     ],
+     "force": [
+      0,
+      0,
+      "-1 lbf"
+     ],
+     "button": "Type a line",
+     "sound": "keys"
+    },
+    {
+     "t": "0.9 s",
+     "for": "0.12 s",
+     "push": [
+      "typewriter",
+      "1.6 in",
+      "-3.3 in",
+      "3.2 in"
+     ],
+     "force": [
+      0,
+      0,
+      "-1 lbf"
+     ]
+    },
+    {
+     "t": "1.50 s",
+     "for": "0.04 s",
+     "change": "old_1",
+     "opacity": 0,
+     "sound": "flaps"
+    },
+    {
+     "t": "1.50 s",
+     "for": "0.04 s",
+     "change": "new_1",
+     "opacity": 1
+    },
+    {
+     "t": "1.59 s",
+     "for": "0.04 s",
+     "change": "old_2",
+     "opacity": 0
+    },
+    {
+     "t": "1.59 s",
+     "for": "0.04 s",
+     "change": "new_2",
+     "opacity": 1
+    },
+    {
+     "t": "1.68 s",
+     "for": "0.04 s",
+     "change": "old_3",
+     "opacity": 0
+    },
+    {
+     "t": "1.68 s",
+     "for": "0.04 s",
+     "change": "new_3",
+     "opacity": 1
+    },
+    {
+     "t": "1.77 s",
+     "for": "0.04 s",
+     "change": "old_4",
+     "opacity": 0
+    },
+    {
+     "t": "1.77 s",
+     "for": "0.04 s",
+     "change": "new_4",
+     "opacity": 1
+    },
+    {
+     "t": "1.86 s",
+     "for": "0.04 s",
+     "change": "old_5",
+     "opacity": 0
+    },
+    {
+     "t": "1.86 s",
+     "for": "0.04 s",
+     "change": "new_5",
+     "opacity": 1
+    },
+    {
+     "t": "1.95 s",
+     "for": "0.04 s",
+     "change": "old_6",
+     "opacity": 0
+    },
+    {
+     "t": "1.95 s",
+     "for": "0.04 s",
+     "change": "new_6",
+     "opacity": 1
+    },
+    {
+     "t": "4.60 s",
+     "for": "0.04 s",
+     "change": "new_1",
+     "opacity": 0,
+     "sound": "flaps",
+     "button": "Clear the sign"
+    },
+    {
+     "t": "4.60 s",
+     "for": "0.04 s",
+     "change": "old_1",
+     "opacity": 1
+    },
+    {
+     "t": "4.69 s",
+     "for": "0.04 s",
+     "change": "new_2",
+     "opacity": 0
+    },
+    {
+     "t": "4.69 s",
+     "for": "0.04 s",
+     "change": "old_2",
+     "opacity": 1
+    },
+    {
+     "t": "4.78 s",
+     "for": "0.04 s",
+     "change": "new_3",
+     "opacity": 0
+    },
+    {
+     "t": "4.78 s",
+     "for": "0.04 s",
+     "change": "old_3",
+     "opacity": 1
+    },
+    {
+     "t": "4.87 s",
+     "for": "0.04 s",
+     "change": "new_4",
+     "opacity": 0
+    },
+    {
+     "t": "4.87 s",
+     "for": "0.04 s",
+     "change": "old_4",
+     "opacity": 1
+    },
+    {
+     "t": "4.96 s",
+     "for": "0.04 s",
+     "change": "new_5",
+     "opacity": 0
+    },
+    {
+     "t": "4.96 s",
+     "for": "0.04 s",
+     "change": "old_5",
+     "opacity": 1
+    },
+    {
+     "t": "5.05 s",
+     "for": "0.04 s",
+     "change": "new_6",
+     "opacity": 0
+    },
+    {
+     "t": "5.05 s",
+     "for": "0.04 s",
+     "change": "old_6",
+     "opacity": 1
+    }
+   ]
+  },
+  {
+   "title": "Column pegboards",
+   "duration": "4 s",
+   "expect": [
+    "typewriter on desk.main_top",
+    "notebook on desk.main_top",
+    "screwdriver on desk.jut_top",
+    "laptop on desk.return_top"
+   ],
+   "inputs": [
+    "main.column = 17.15 in",
+    "main.first = 20 in",
+    "main.bay = 32 in",
+    "over_desk.row_1 = 46 in",
+    "over_desk.row_3 = 71.5 in",
+    "media.row_1 = 8 in",
+    "media.row_2 = 24 in",
+    "desk.high = 28 in",
+    "main.screen = 49 in",
+    "main.wide = 37 in",
+    "over_desk.row_2 = 59.5 in",
+    "26 in <= main.last <= 28 in",
+    "desk.turn <= 45 in",
+    "desk.side <= 4 in",
+    "extras.rail = 71 in",
+    "extras.perch = 58 in",
+    "extras.tie = 76.25 in",
+    "main.column_deep = 18.5 in",
+    "main.off = 1 in"
+   ],
+   "camera": {
+    "from": [
+     "47 deg",
+     "14 deg"
+    ],
+    "at": [
+     "14 in",
+     "-17 in",
+     "53 in"
+    ],
+    "span": "92 in"
+   },
+   "props": {
+    "chairs": {
+     "copies": [
+      {
+       "at": [
+        "45 in",
+        "-46 in",
+        0
+       ],
+       "turn": [
+        0,
+        0,
+        "168 deg"
+       ]
+      }
+     ]
+    },
+    "sofa_1": null,
+    "pillow": null,
+    "coffee_table": null,
+    "ball": {
+     "at": [
+      "(extras.hoop_rim.xmin + extras.hoop_rim.xmax) / 2",
+      "-9 in",
+      "4 in"
+     ]
+    }
+   },
+   "steps": []
+  },
+  {
+   "title": "Hung pieces",
+   "duration": "5 s",
+   "expect": [
+    "typewriter on desk.main_top",
+    "notebook on desk.main_top",
+    "screwdriver on desk.jut_top",
+    "laptop on desk.return_top"
+   ],
+   "inputs": [
+    "main.column = 17.15 in",
+    "main.first = 20 in",
+    "main.bay = 32 in",
+    "over_desk.row_1 = 46 in",
+    "over_desk.row_3 = 71.5 in",
+    "media.row_1 = 8 in",
+    "media.row_2 = 24 in",
+    "desk.high = 28 in",
+    "main.screen = 49 in",
+    "main.wide = 37 in",
+    "over_desk.row_2 = 59.5 in",
+    "26 in <= main.last <= 28 in",
+    "desk.turn <= 45 in",
+    "desk.side <= 4 in",
+    "extras.rail = 71 in",
+    "extras.perch = 58 in",
+    "extras.tie = 76.25 in",
+    "main.column_deep = 18.5 in",
+    "main.off = 1 in"
+   ],
+   "camera": {
+    "from": [
+     "-14 deg",
+     "6 deg"
+    ],
+    "at": [
+     "190 in",
+     "-8 in",
+     "54 in"
+    ],
+    "span": "92 in"
+   },
+   "props": {
+    "sofa_1": null,
+    "sofa_2": null,
+    "pillow": null,
+    "blanket": null,
+    "coffee_table": null,
+    "chairs": null,
+    "rug": null,
+    "pouf": null,
+    "golf_bag": null
+   },
+   "steps": [
+    {
+     "t": 0,
+     "button": "Drop the ball",
+     "restarts": true
+    },
+    {
+     "t": "3 s",
+     "for": "0.5 s",
+     "push": [
+      "extras.hoop_rim",
+      0,
+      "-9.5 in",
+      "-0.1 in"
+     ],
+     "force": [
+      0,
+      0,
+      "-2.5 lbf"
+     ],
+     "button": "Pull the rim"
+    }
+   ]
+  },
+  {
+   "title": "Main wall",
+   "duration": "4 s",
+   "expect": [
+    "typewriter on desk.main_top",
+    "notebook on desk.main_top",
+    "screwdriver on desk.jut_top",
+    "laptop on desk.return_top"
+   ],
+   "inputs": [
+    "main.column = 17.15 in",
+    "main.first = 20 in",
+    "main.bay = 32 in",
+    "over_desk.row_1 = 46 in",
+    "over_desk.row_3 = 71.5 in",
+    "media.row_1 = 8 in",
+    "media.row_2 = 24 in",
+    "desk.high = 28 in",
+    "main.screen = 49 in",
+    "main.wide = 37 in",
+    "over_desk.row_2 = 59.5 in",
+    "26 in <= main.last <= 28 in",
+    "desk.turn <= 45 in",
+    "desk.side <= 4 in",
+    "extras.rail = 71 in",
+    "extras.perch = 58 in",
+    "extras.tie = 76.25 in",
+    "main.column_deep = 18.5 in",
+    "main.off = 1 in"
+   ],
+   "camera": {
+    "from": [
+     "8 deg",
+     "3 deg"
+    ],
+    "at": [
+     "120 in",
+     "-6 in",
+     "48 in"
+    ],
+    "span": "226 in"
+   },
+   "props": {
+    "sofa_1": null,
+    "sofa_2": null,
+    "pillow": null,
+    "blanket": null,
+    "coffee_table": null,
+    "chairs": null,
+    "rug": null,
+    "ball": {
+     "at": [
+      "(extras.hoop_rim.xmin + extras.hoop_rim.xmax) / 2",
+      "-9 in",
+      "4 in"
+     ]
+    }
+   },
+   "steps": [
+    {
+     "t": "0.8 s",
+     "for": "0.3 s",
+     "change": "picture",
+     "opacity": 0,
+     "button": "Switch the TV off"
+    },
+    {
+     "t": "2.6 s",
+     "for": "0.3 s",
+     "change": "picture",
+     "opacity": 1,
+     "button": "Switch the TV on"
+    }
+   ]
+  }
+ ],
+ "joints": {
+  "extras.hoop_tip": {
+   "spring": "0.11 N·m/deg",
+   "damping": "0.004 N·m·s/deg",
+   "rest": "-6 deg"
+  }
+ }
+}

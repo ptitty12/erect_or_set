@@ -1,0 +1,20 @@
+partdown 3
+part "Leveling foot" {
+  material "zinc-plated steel" (density: 7850 kg/m3)
+  color "#55595d"
+  bought
+  // why: the back foot behind the TV carries about 320 lb at rest and about 490 lb at worst by calculation
+  designation "M6 x 30 mm economy leveling foot with jam nut, 14 mm hex, listed at 475 kg (80/20 25-2193 or Parco H21939M)"
+  // 80/20 lists its 25-2193 at 475 kg (1,047 lb), M6 x 30 mm, with the same 14 mm size. Drawn from Parco's catalog of December 2026, page 222: hex 14 mm across, 2.4 mm thick, stud 30 mm. T-Slots 651527 has the same sizes, listed at 1000 lb
+  // rough: the jam nut is drawn as a common 5 mm one, since its thickness is not given
+  param tall = 1 inch in 0.7..1.25 inch "Floor to the bar"
+  param stud = 0.457 inch in 0.2..0.75 inch "Stud above the bar's face"
+  param pad = 0.1875 inch in 0..0.4 inch "Thickness of the floor pad below"
+  sketch hex_plan on xy(pad) { hex = ngon(6, across: 14 mm) }
+  hex = extrude(hex_plan, 2.4 mm)
+  sketch stud_plan on xy(pad + 2.4 mm) { rod = circle(d: 0.236 inch) }
+  rod = extrude(stud_plan, tall + stud - pad - 2.4 mm)
+  sketch nut_plan on xy(tall - 0.197 inch) { nut = ngon(6, across: 0.394 inch) }
+  jam_nut = extrude(nut_plan, 0.197 inch)
+  frame head = place(origin: [0, 0, tall], z: [0, 0, 1])
+}

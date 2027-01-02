@@ -16,7 +16,7 @@
   "The strips that overlap at the back are 0.17 in shorter each. Their holes still line up."
  ],
  "warning": "It reaches 19.6 in from the wall, 5.6 in past the front feet. An open crate reaches further still. A full crate pulls the wall forward. Do not use it on the free-standing wall unless someone qualified has checked it.",
- "notes": "A 1/16 in washer goes on each bolt between the end panel and the post, to fill the gap there. Without it, tightening bends the panel. For a 16 in bay only, because the crate is a bought size. Design B has no 16 in bay. The two bends that make the sideways step are close together, as in Groma's: ask the shop. Nothing here has been built or load tested.",
+ "notes": "A 1/16 in washer goes on each bolt between the end panel and the post, to fill the gap there. Without it, tightening bends the panel. For a 16 in bay only, because the crate is a bought size. Our wall has no 16 in bay. The two bends that make the sideways step are close together, as in Groma's: ask the shop. Nothing here has been built or load tested.",
  "sizes": {
   "16": {
    "files": [

@@ -1,0 +1,11 @@
+partdown 3
+part "M6 slide-in nut" {
+  material "zinc-plated steel" (density: 7850 kg/m3, modulus: 29000000 psi, yield: 36000 psi, ultimate: 58000 psi)
+  color "#9fa5aa"
+  bought
+  designation "BOUGHT: M6 x 1.0 slide-in nut, 10 series, centered (80/20 3859 or equal)"
+  // Drawn from 80/20's catalog: 1.000 x 0.443 x 0.124 in. It sits in the slot under a floor bar and takes a leveling foot's stud
+  sketch plan on xy(0.087 inch) { nut = slot(from: [0, -0.2785 inch], to: [0, 0.2785 inch], width: 0.443 inch) - circle(d: 0.24 inch, center: [0, 0 inch]) }
+  nut = extrude(plan, 0.124 inch)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

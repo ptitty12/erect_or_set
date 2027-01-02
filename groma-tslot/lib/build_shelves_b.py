@@ -281,7 +281,7 @@ def bookend(_):
     t.save(n, out / 'slide-on-bookend-tall-grip.step')
     res = {}
     for k in ('base_shelf', 'pot_shelf'):
-        s = shift(t.load(ROOT.parent / 'shop-files' / f'{k}.step'), 0, 12 - 8.327, 1.2036)      # front edge and top where Groma's are
+        s = shift(t.load(ROOT / 'lib/shelves' / f'{k}.step'), 0, 12 - 8.327, 1.2036)      # front edge and top where Groma's are
         res[k] = test(shift(n, 3 if k == 'pot_shelf' else 0), s, 0, 0); print('tall grip on', k, res[k], flush=True)
     c = dict(res['base_shelf'], pot_shelf=res['pot_shelf'], grip_opening_in=1.0245); c['ok'] = all(v['ok'] for v in res.values())
     r = row('parts/slide-on-bookend-tall-grip/slide-on-bookend-tall-grip.step', n, 'ours', [round(bl[0] + e, 1), 7.4]); r['front_from_wall_in'] = 12.9
@@ -289,7 +289,7 @@ def bookend(_):
         line='The same bookend with a taller grip, for our 0.090 in folded shelves.',
         changes=['The strip down the front is 0.81 in longer, so the foot passes under the shelf\'s 1 in front fold.'],
         warning='Nothing here has been built or load tested.',
-        notes='Fits base_shelf and pot_shelf in shop-files. It touches the folded edge from below in one line, not over a flat face, so it holds less firmly than Groma\'s. It does not fit the display shelf. On the pot shelf, keep it clear of the holes.',
+        notes='Fits base_shelf and pot_shelf in lib/shelves. It touches the folded edge from below in one line, not over a flat face, so it holds less firmly than Groma\'s. It does not fit the display shelf. On the pot shelf, keep it clear of the holes.',
         sizes={'one': dict(r, check=c)}))
 
 

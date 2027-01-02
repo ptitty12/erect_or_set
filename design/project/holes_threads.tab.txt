@@ -1,0 +1,811 @@
+{
+ "title": "Holes and threads",
+ "about": "What is cut in the bars, and who does it",
+ "show": "model",
+ "format": "4.162",
+ "headline": "54 by the shop, 34 by you",
+ "note": "Click a row to see every place. All of these are cut in the model now. The colors and dots are only labels.",
+ "look": "home",
+ "faint": "rest",
+ "rows": [
+  {
+   "name": "M6 threads, by TNUTZ",
+   "value": "{parts.count}",
+   "parts": [
+    "desk.front_left_foot",
+    "desk.front_mid_foot",
+    "desk.front_right_foot",
+    "desk.end_left_foot",
+    "desk.end_right_foot",
+    "desk.return_back_foot",
+    "desk.return_front_foot",
+    "desk.return_near_foot",
+    "media.foot_4"
+   ],
+   "color": "#7b3fe4",
+   "label": "M6 threads (shop)",
+   "marks": [
+    {
+     "at": [
+      "desk.front_left_foot.x",
+      "desk.front_left_foot.y",
+      "desk.front_left_foot.zmax"
+     ],
+     "color": "#7b3fe4"
+    },
+    {
+     "at": [
+      "desk.front_mid_foot.x",
+      "desk.front_mid_foot.y",
+      "desk.front_mid_foot.zmax"
+     ],
+     "color": "#7b3fe4"
+    },
+    {
+     "at": [
+      "desk.front_right_foot.x",
+      "desk.front_right_foot.y",
+      "desk.front_right_foot.zmax"
+     ],
+     "color": "#7b3fe4"
+    },
+    {
+     "at": [
+      "desk.end_left_foot.x",
+      "desk.end_left_foot.y",
+      "desk.end_left_foot.zmax"
+     ],
+     "color": "#7b3fe4"
+    },
+    {
+     "at": [
+      "desk.end_right_foot.x",
+      "desk.end_right_foot.y",
+      "desk.end_right_foot.zmax"
+     ],
+     "color": "#7b3fe4"
+    },
+    {
+     "at": [
+      "desk.return_back_foot.x",
+      "desk.return_back_foot.y",
+      "desk.return_back_foot.zmax"
+     ],
+     "color": "#7b3fe4"
+    },
+    {
+     "at": [
+      "desk.return_front_foot.x",
+      "desk.return_front_foot.y",
+      "desk.return_front_foot.zmax"
+     ],
+     "color": "#7b3fe4"
+    },
+    {
+     "at": [
+      "desk.return_near_foot.x",
+      "desk.return_near_foot.y",
+      "desk.return_near_foot.zmax"
+     ],
+     "color": "#7b3fe4"
+    },
+    {
+     "at": [
+      "media.foot_4.x",
+      "media.foot_4.y",
+      "media.foot_4.zmax"
+     ],
+     "color": "#7b3fe4"
+    }
+   ],
+   "note": "In the bottom end of the eight 26 in desk legs and of one 77 in post, the last one. The leveling feet screw into them. Bought with the bars, so they come done."
+  },
+  {
+   "name": "Counterbores, by TNUTZ",
+   "value": "{parts.count}",
+   "parts": [
+    "media.arm_2_2_anchor",
+    "media.arm_2_1_anchor",
+    "media.arm_2_0_anchor",
+    "media.arm_2_3_anchor",
+    "media.arm_1_2_anchor",
+    "media.arm_1_1_anchor",
+    "media.arm_1_0_anchor",
+    "media.arm_1_3_anchor",
+    "over_desk.mid_1_anchor",
+    "over_desk.mid_2_anchor",
+    "over_desk.mid_3_anchor"
+   ],
+   "color": "#e0189a",
+   "label": "Counterbore (shop)",
+   "marks": [
+    {
+     "at": [
+      "media.arm_2_2_anchor.x",
+      "media.arm_2_2_anchor.y",
+      "media.arm_2_2_anchor.z"
+     ],
+     "color": "#e0189a"
+    },
+    {
+     "at": [
+      "media.arm_2_1_anchor.x",
+      "media.arm_2_1_anchor.y",
+      "media.arm_2_1_anchor.z"
+     ],
+     "color": "#e0189a"
+    },
+    {
+     "at": [
+      "media.arm_2_0_anchor.x",
+      "media.arm_2_0_anchor.y",
+      "media.arm_2_0_anchor.z"
+     ],
+     "color": "#e0189a"
+    },
+    {
+     "at": [
+      "media.arm_2_3_anchor.x",
+      "media.arm_2_3_anchor.y",
+      "media.arm_2_3_anchor.z"
+     ],
+     "color": "#e0189a"
+    },
+    {
+     "at": [
+      "media.arm_1_2_anchor.x",
+      "media.arm_1_2_anchor.y",
+      "media.arm_1_2_anchor.z"
+     ],
+     "color": "#e0189a"
+    },
+    {
+     "at": [
+      "media.arm_1_1_anchor.x",
+      "media.arm_1_1_anchor.y",
+      "media.arm_1_1_anchor.z"
+     ],
+     "color": "#e0189a"
+    },
+    {
+     "at": [
+      "media.arm_1_0_anchor.x",
+      "media.arm_1_0_anchor.y",
+      "media.arm_1_0_anchor.z"
+     ],
+     "color": "#e0189a"
+    },
+    {
+     "at": [
+      "media.arm_1_3_anchor.x",
+      "media.arm_1_3_anchor.y",
+      "media.arm_1_3_anchor.z"
+     ],
+     "color": "#e0189a"
+    },
+    {
+     "at": [
+      "over_desk.mid_1_anchor.x",
+      "over_desk.mid_1_anchor.y",
+      "over_desk.mid_1_anchor.z"
+     ],
+     "color": "#e0189a"
+    },
+    {
+     "at": [
+      "over_desk.mid_2_anchor.x",
+      "over_desk.mid_2_anchor.y",
+      "over_desk.mid_2_anchor.z"
+     ],
+     "color": "#e0189a"
+    },
+    {
+     "at": [
+      "over_desk.mid_3_anchor.x",
+      "over_desk.mid_3_anchor.y",
+      "over_desk.mid_3_anchor.z"
+     ],
+     "color": "#e0189a"
+    }
+   ],
+   "note": "9/16 in (0.563) counterbore, 0.425 in deep, center 0.406 in from one end, in eleven of the 12 in arms. Bought with the bars, so they come done. Every arm goes on pocket up."
+  },
+  {
+   "name": "1/4-20 threads, by TNUTZ",
+   "value": "{parts.count}",
+   "parts": [
+    "desk.front_left_hold",
+    "desk.front_mid_hold",
+    "desk.front_right_hold",
+    "desk.end_left_hold",
+    "desk.end_right_hold",
+    "desk.return_back_hold",
+    "desk.return_front_hold",
+    "desk.return_near_hold",
+    "over_desk.foot_hold_1",
+    "over_desk.foot_hold_2",
+    "over_desk.foot_hold_3",
+    "media.foot_hold_1",
+    "media.foot_hold_2",
+    "media.foot_hold_3",
+    "desk.arm_1_hold",
+    "desk.arm_2_hold",
+    "desk.arm_3_hold",
+    "desk.arm_1_tip",
+    "desk.arm_2_tip",
+    "desk.jut_left_near",
+    "desk.jut_left_far",
+    "desk.jut_right_near",
+    "desk.jut_right_far",
+    "extras.rail_left",
+    "extras.rail_right",
+    "column_boards.back_post_hold",
+    "column_boards.corner_post_hold",
+    "column_boards.left_post_hold",
+    "column_boards.left_low_a",
+    "column_boards.left_low_b",
+    "column_boards.left_mid_a",
+    "column_boards.left_mid_b",
+    "column_boards.left_high_a",
+    "column_boards.left_high_b"
+   ],
+   "color": "#ff8a00",
+   "label": "1/4-20 thread (shop)",
+   "marks": [
+    {
+     "at": [
+      "desk.front_left_hold.x",
+      "desk.front_left_hold.y",
+      "desk.front_left_hold.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "desk.front_mid_hold.x",
+      "desk.front_mid_hold.y",
+      "desk.front_mid_hold.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "desk.front_right_hold.x",
+      "desk.front_right_hold.y",
+      "desk.front_right_hold.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "desk.end_left_hold.x",
+      "desk.end_left_hold.y",
+      "desk.end_left_hold.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "desk.end_right_hold.x",
+      "desk.end_right_hold.y",
+      "desk.end_right_hold.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "desk.return_back_hold.x",
+      "desk.return_back_hold.y",
+      "desk.return_back_hold.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "desk.return_front_hold.x",
+      "desk.return_front_hold.y",
+      "desk.return_front_hold.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "desk.return_near_hold.x",
+      "desk.return_near_hold.y",
+      "desk.return_near_hold.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "over_desk.foot_hold_1.x",
+      "over_desk.foot_hold_1.y",
+      "over_desk.foot_hold_1.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "over_desk.foot_hold_2.x",
+      "over_desk.foot_hold_2.y",
+      "over_desk.foot_hold_2.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "over_desk.foot_hold_3.x",
+      "over_desk.foot_hold_3.y",
+      "over_desk.foot_hold_3.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "media.foot_hold_1.x",
+      "media.foot_hold_1.y",
+      "media.foot_hold_1.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "media.foot_hold_2.x",
+      "media.foot_hold_2.y",
+      "media.foot_hold_2.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "media.foot_hold_3.x",
+      "media.foot_hold_3.y",
+      "media.foot_hold_3.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "desk.arm_1_hold.x",
+      "desk.arm_1_hold.y",
+      "desk.arm_1_hold.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "desk.arm_2_hold.x",
+      "desk.arm_2_hold.y",
+      "desk.arm_2_hold.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "desk.arm_3_hold.x",
+      "desk.arm_3_hold.y",
+      "desk.arm_3_hold.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "desk.arm_1_tip.x",
+      "desk.arm_1_tip.y",
+      "desk.arm_1_tip.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "desk.arm_2_tip.x",
+      "desk.arm_2_tip.y",
+      "desk.arm_2_tip.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "desk.jut_left_near.x",
+      "desk.jut_left_near.y",
+      "desk.jut_left_near.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "desk.jut_left_far.x",
+      "desk.jut_left_far.y",
+      "desk.jut_left_far.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "desk.jut_right_near.x",
+      "desk.jut_right_near.y",
+      "desk.jut_right_near.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "desk.jut_right_far.x",
+      "desk.jut_right_far.y",
+      "desk.jut_right_far.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "extras.rail_left.x",
+      "extras.rail_left.y",
+      "extras.rail_left.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "extras.rail_right.x",
+      "extras.rail_right.y",
+      "extras.rail_right.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "column_boards.back_post_hold.x",
+      "column_boards.back_post_hold.y",
+      "column_boards.back_post_hold.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "column_boards.corner_post_hold.x",
+      "column_boards.corner_post_hold.y",
+      "column_boards.corner_post_hold.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "column_boards.left_post_hold.x",
+      "column_boards.left_post_hold.y",
+      "column_boards.left_post_hold.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "column_boards.left_low_a.x",
+      "column_boards.left_low_a.y",
+      "column_boards.left_low_a.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "column_boards.left_low_b.x",
+      "column_boards.left_low_b.y",
+      "column_boards.left_low_b.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "column_boards.left_mid_a.x",
+      "column_boards.left_mid_a.y",
+      "column_boards.left_mid_a.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "column_boards.left_mid_b.x",
+      "column_boards.left_mid_b.y",
+      "column_boards.left_mid_b.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "column_boards.left_high_a.x",
+      "column_boards.left_high_a.y",
+      "column_boards.left_high_a.z"
+     ],
+     "color": "#ff8a00"
+    },
+    {
+     "at": [
+      "column_boards.left_high_b.x",
+      "column_boards.left_high_b.y",
+      "column_boards.left_high_b.z"
+     ],
+     "color": "#ff8a00"
+    }
+   ],
+   "note": "In the bar end that each end fastener screws into, 1 in deep. Bought with the bars, so they come done. Try a screw in each by hand."
+  },
+  {
+   "name": "Key holes, by you",
+   "value": "34",
+   "note": "1/4 in, right through the bar that the clip sits in, so a hex key can reach the screw. Red dots show where the key goes in. Drill in the order in Build it.",
+   "marks": [
+    {
+     "at": [
+      "desk.front_left_hold.x",
+      "desk.front_left_hold.y",
+      "desk.front_left_hold.z + 1.1 inch"
+     ],
+     "color": "#c62828",
+     "text": "Key hole (you)"
+    },
+    {
+     "at": [
+      "desk.front_mid_hold.x",
+      "desk.front_mid_hold.y",
+      "desk.front_mid_hold.z + 1.1 inch"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "desk.front_right_hold.x",
+      "desk.front_right_hold.y",
+      "desk.front_right_hold.z + 1.1 inch"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "desk.end_left_hold.x",
+      "desk.end_left_hold.y",
+      "desk.end_left_hold.z + 1.1 inch"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "desk.end_right_hold.x",
+      "desk.end_right_hold.y",
+      "desk.end_right_hold.z + 1.1 inch"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "desk.return_back_hold.x",
+      "desk.return_back_hold.y",
+      "desk.return_back_hold.z + 1.1 inch"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "desk.return_front_hold.x",
+      "desk.return_front_hold.y",
+      "desk.return_front_hold.z + 1.1 inch"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "desk.return_near_hold.x",
+      "desk.return_near_hold.y",
+      "desk.return_near_hold.z + 1.1 inch"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "over_desk.foot_hold_1.x",
+      "over_desk.foot_hold_1.y",
+      "over_desk.foot_hold_1.z - 1.1 inch"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "over_desk.foot_hold_2.x",
+      "over_desk.foot_hold_2.y",
+      "over_desk.foot_hold_2.z - 1.1 inch"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "over_desk.foot_hold_3.x",
+      "over_desk.foot_hold_3.y",
+      "over_desk.foot_hold_3.z - 1.1 inch"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "media.foot_hold_1.x",
+      "media.foot_hold_1.y",
+      "media.foot_hold_1.z - 1.1 inch"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "media.foot_hold_2.x",
+      "media.foot_hold_2.y",
+      "media.foot_hold_2.z - 1.1 inch"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "media.foot_hold_3.x",
+      "media.foot_hold_3.y",
+      "media.foot_hold_3.z - 1.1 inch"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "desk.arm_1_hold.x",
+      "desk.arm_1_hold.y + 1.1 inch",
+      "desk.arm_1_hold.z"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "desk.arm_2_hold.x",
+      "desk.arm_2_hold.y + 1.1 inch",
+      "desk.arm_2_hold.z"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "desk.arm_3_hold.x",
+      "desk.arm_3_hold.y + 1.1 inch",
+      "desk.arm_3_hold.z"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "desk.arm_1_tip.x",
+      "desk.arm_1_tip.y - 1.1 inch",
+      "desk.arm_1_tip.z"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "desk.arm_2_tip.x",
+      "desk.arm_2_tip.y - 1.1 inch",
+      "desk.arm_2_tip.z"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "desk.jut_left_near.x",
+      "desk.jut_left_near.y + 1.1 inch",
+      "desk.jut_left_near.z"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "desk.jut_left_far.x",
+      "desk.jut_left_far.y - 1.1 inch",
+      "desk.jut_left_far.z"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "desk.jut_right_near.x",
+      "desk.jut_right_near.y + 1.1 inch",
+      "desk.jut_right_near.z"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "desk.jut_right_far.x",
+      "desk.jut_right_far.y - 1.1 inch",
+      "desk.jut_right_far.z"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "extras.rail_left.x - 1.1 inch",
+      "extras.rail_left.y",
+      "extras.rail_left.z"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "extras.rail_right.x + 1.1 inch",
+      "extras.rail_right.y",
+      "extras.rail_right.z"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "column_boards.back_post_hold.x",
+      "column_boards.back_post_hold.y",
+      "column_boards.back_post_hold.z - 1.1 inch"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "column_boards.corner_post_hold.x",
+      "column_boards.corner_post_hold.y",
+      "column_boards.corner_post_hold.z - 1.1 inch"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "column_boards.left_post_hold.x",
+      "column_boards.left_post_hold.y",
+      "column_boards.left_post_hold.z - 1.1 inch"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "column_boards.left_low_a.x - 1.1 inch",
+      "column_boards.left_low_a.y",
+      "column_boards.left_low_a.z"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "column_boards.left_low_b.x + 1.1 inch",
+      "column_boards.left_low_b.y",
+      "column_boards.left_low_b.z"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "column_boards.left_mid_a.x - 1.1 inch",
+      "column_boards.left_mid_a.y",
+      "column_boards.left_mid_a.z"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "column_boards.left_mid_b.x + 1.1 inch",
+      "column_boards.left_mid_b.y",
+      "column_boards.left_mid_b.z"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "column_boards.left_high_a.x - 1.1 inch",
+      "column_boards.left_high_a.y",
+      "column_boards.left_high_a.z"
+     ],
+     "color": "#c62828"
+    },
+    {
+     "at": [
+      "column_boards.left_high_b.x + 1.1 inch",
+      "column_boards.left_high_b.y",
+      "column_boards.left_high_b.z"
+     ],
+     "color": "#c62828"
+    }
+   ]
+  }
+ ]
+}

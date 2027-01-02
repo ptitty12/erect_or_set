@@ -1,0 +1,25 @@
+partdown 3
+part "End fastener (thread + key hole)" {
+  material "zinc-plated steel" (density: 7850 kg/m3, modulus: 29000000 psi, yield: 36000 psi, ultimate: 58000 psi)
+  // why: the color only says which kind of joint this is. The real part is plain metal
+  color "#ff8a00"
+  bought
+  // TNUTZ says its EF-010-1/4-20 is 100% equivalent to 80/20 3381, with the clip and a 1/4-20 x 3/4 in button head screw
+  designation "BOUGHT: 10 series end fastener: 1/4-20 x 3/4 in button head screw with a spring clip (TNUTZ EF-010-1/4-20, or 80/20 3381, which is what is drawn)"
+  // why: it costs under a third of a corner bracket. The screw goes into a 1/4-20 thread in one bar's end, and the clip pulls on the inside of the other bar's slot
+  // Drawn from 80/20's catalog drawing of 3381: clip 0.625 in long and 0.431 wide, 0.937 with its tabs, tabs 0.240 wide, 0.293 deep overall, screw 1/4-20 x 3/4 in
+  // rough: the clip's 0.06 in metal is read off that drawing, and its curled tabs are drawn as straight ones.
+  sketch clip_plan on xy(-0.147 inch) { clip = rect(0.625 inch, 0.431 inch, center: [0, 0 inch], corner: 0.04 inch) }
+  clip = extrude(clip_plan, 0.06 inch)
+  // why: the tabs come through the slot into the slots of the threaded bar, which is meant to stop it turning
+  sketch tab_plan on xz(-0.12 inch) {
+    right_tab = polygon([[0.28 inch, -0.147 inch], [0.4685 inch, -0.147 inch], [0.4685 inch, 0.146 inch], [0.4085 inch, 0.146 inch], [0.4085 inch, -0.087 inch], [0.28 inch, -0.087 inch]])
+    left_tab = polygon([[-0.28 inch, -0.147 inch], [-0.28 inch, -0.087 inch], [-0.4085 inch, -0.087 inch], [-0.4085 inch, 0.146 inch], [-0.4685 inch, 0.146 inch], [-0.4685 inch, -0.147 inch]])
+  }
+  tabs = extrude(tab_plan, 0.24 inch)
+  sketch half on xz { half = path([0, 0.603 inch], line([0.095 inch, 0.603 inch]), line([0.125 inch, 0.573 inch]), line([0.125 inch, -0.147 inch]), line([0.214 inch, -0.147 inch]), line([0.214 inch, -0.175 inch]), arc([0.11 inch, -0.274 inch], radius: 0.16 inch, way: cw), line([0, -0.274 inch])) }
+  screw = revolve(half, axis: y)
+  sketch key_plan on xy(-0.274 inch) { key = ngon(6, across: 0.156 inch) }
+  key = cut(key_plan, depth: 0.16 inch, both: true)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

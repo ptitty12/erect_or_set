@@ -1,0 +1,26 @@
+partdown 3
+part "Shelf arm with its counterbore" {
+  material "6063 aluminum" (density: 0.0975 lb/in3, modulus: 10000000 psi, yield: 25000 psi, ultimate: 30000 psi)
+  color "#bfc4c8"
+  bought
+  designation "BOUGHT: 1 in T-slot bar, 10 series, four slots, clear finish, {length:inch} in long (TNUTZ EX-1010 or equal), 9/16 in (0.563) counterbore, 0.425 in deep, center 0.406 in from one end, cut by the shop"
+
+  // Cut to length by the seller. The same bar makes arms, legs and rails
+  param length = 11 inch in 2..96 inch "Length"
+
+  // The slot sizes are from 80/20's catalog drawing of its 1010-S bar: opening 0.256 in, lip 0.087, inside width 0.584, depth 0.323, middle hole 0.205. TNUTZ says EX-1010 is fully compatible with 1010-S, but its own page has no slot drawing. Small corner radii are left out, so it weighs about 6% less here
+  // why: four open slots, so arms, plates and shelves can bolt on from any side
+  sketch section on xy {
+    right_slot = polygon([[0.51 inch, -0.128 inch], [0.51 inch, 0.128 inch], [0.413 inch, 0.128 inch], [0.413 inch, 0.292 inch], [0.3535 inch, 0.292 inch], [0.177 inch, 0.1155 inch], [0.177 inch, -0.1155 inch], [0.3535 inch, -0.292 inch], [0.413 inch, -0.292 inch], [0.413 inch, -0.128 inch]])
+    left_slot = polygon([[-0.51 inch, -0.128 inch], [-0.51 inch, 0.128 inch], [-0.413 inch, 0.128 inch], [-0.413 inch, 0.292 inch], [-0.3535 inch, 0.292 inch], [-0.177 inch, 0.1155 inch], [-0.177 inch, -0.1155 inch], [-0.3535 inch, -0.292 inch], [-0.413 inch, -0.292 inch], [-0.413 inch, -0.128 inch]])
+    back_slot = polygon([[0.128 inch, 0.51 inch], [-0.128 inch, 0.51 inch], [-0.128 inch, 0.413 inch], [-0.292 inch, 0.413 inch], [-0.292 inch, 0.3535 inch], [-0.1155 inch, 0.177 inch], [0.1155 inch, 0.177 inch], [0.292 inch, 0.3535 inch], [0.292 inch, 0.413 inch], [0.128 inch, 0.413 inch]])
+    front_slot = polygon([[-0.128 inch, -0.51 inch], [0.128 inch, -0.51 inch], [0.128 inch, -0.413 inch], [0.292 inch, -0.413 inch], [0.292 inch, -0.3535 inch], [0.1155 inch, -0.177 inch], [-0.1155 inch, -0.177 inch], [-0.292 inch, -0.3535 inch], [-0.292 inch, -0.413 inch], [-0.128 inch, -0.413 inch]])
+    core = circle(d: 0.205 inch, center: [0, 0 inch])
+    outline = rect(1 inch, 1 inch, center: [0, 0 inch]) - right_slot - left_slot - back_slot - front_slot - core
+  }
+  bar = extrude(section, length)
+  // why: the round pocket that the hidden anchor sits in. The shop cuts it
+  // 80/20's catalog gives 0.563 in wide, 0.425 deep, with its middle 0.406 in from the end of the bar and centered on the slot, for its 3395 anchor. Forces Inc. lists the same three numbers. TNUTZ gives the same three on its AF-010 page
+  pocket = hole(place(origin: [0, 0.5 inch, 0.406 inch], z: [0, 1, 0]), at: [0, 0], d: 0.563 inch, depth: 0.425 inch)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

@@ -1,0 +1,27 @@
+partdown 3
+part "TV wall mount" {
+  material "1018 steel"
+  color "#4a4d50"
+  bought
+  designation "Fixed TV wall mount, VESA 75 x 75 to 400 x 400 mm, listed at 100 lb (Mounting Dream MD2361-K or equal). NOT CONFIRMED: plate size and slots are from a store listing"
+  mass 5 lb
+  // rough: NOT CONFIRMED. A store lists this mount's plate at 17.44 x 9.49 in, with bolts 12 or 16 in apart. The slots' places are a guess. The TV is listed at 24.9 lb with M6 holes 200 mm apart across and 300 mm up
+  param wide = 17.5 inch in 16..34 inch "Wall plate width"
+  param tall = 9.5 inch in 6..18 inch "Wall plate height"
+  param arm = 16.5 inch in 9..24 inch "Arm height"
+  param studs = 16 inch in 12..24 inch "Between the bolts into the crossbar"
+  // why: the plate's top rail bolts to the crossbar and its bottom rail to a second bar on the post behind, so the TV sits on the middle
+  param off = 0 inch in -7..7 inch "TV's middle from the plate's middle"
+  let lag_mid = off
+  let bar = 2 inch
+
+  sketch plate_plan on xz {
+    outline = repeat(rect(wide, bar), at: [[0, -tall / 2 + bar / 2], [0, tall / 2 - bar / 2]]) + repeat(rect(1.5 inch, tall), at: [[-wide / 2 + 0.75 inch, 0], [wide / 2 - 0.75 inch, 0]])
+  }
+  plate = extrude(plate_plan, 0.1 inch)
+  // The arms bolt to the TV and hook over the plate
+  sketch arm_plan on xz(0.1 inch) { arms = repeat(rect(1.2 inch, arm), at: [[off - 3.94 inch, 0], [off + 3.94 inch, 0]]) }
+  arms = extrude(arm_plan, 0.9 inch)
+  lags = hole(plate.front.near([0, -0.1 inch, tall / 2 - bar / 2]), at: [[lag_mid - studs / 2, tall / 2 - bar / 2], [lag_mid + studs / 2, tall / 2 - bar / 2], [lag_mid - studs / 2, -tall / 2 + bar / 2], [lag_mid + studs / 2, -tall / 2 + bar / 2]], d: 0.33 inch, depth: 0.1 inch)
+  frame middle = place(origin: [off, 0, 0], z: [0, 0, 1])
+}

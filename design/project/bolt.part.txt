@@ -1,0 +1,22 @@
+partdown 3
+part "Bolt and slot nut" {
+  material "zinc-plated steel" (density: 7850 kg/m3, modulus: 29000000 psi, yield: 36000 psi, ultimate: 58000 psi)
+  color "#9fa5aa"
+  bought
+  designation "1/4-20 x {long:inch} in flanged button head bolt with slide-in slot nut, 10 series"
+  // Drawn from 80/20's catalog: flanged button head 3390, 0.560 in across and 0.132 high, 5/32 in key, and slide-in nut 3382, 1.000 x 0.443 x 0.124 in
+  // why: 3/8 in for shelves and 1/2 in for the thicker brackets, so each fills its nut without touching the bottom of the slot, 0.323 in down
+  param long = 0.375 inch in 0.25..1.5 inch "Bolt length"
+  // why: thin metal needs a washer under the head, to spread the pressure
+  param washer = 0.0625 inch in 0.01..0.2 inch "Washer"
+  // From the washer's underside to the inside of the slot
+  param grip = 0.21 inch in 0.1..1 inch "Grip"
+  param wide = 0.62 inch in 0.5..1.5 inch "Washer diameter"
+  sketch half on xz { half = path([0, washer - long], line([0.125 inch, washer - long]), line([0.125 inch, 0]), line([wide / 2, 0]), line([wide / 2, washer]), line([0.28 inch, washer]), line([0.28 inch, washer + 0.046 inch]), line([0.21 inch, washer + 0.046 inch]), arc([0.1 inch, washer + 0.132 inch], radius: 0.16 inch, way: ccw), line([0, washer + 0.132 inch])) }
+  bolt = revolve(half, axis: y)
+  sketch nut_plan on xy(-grip - 0.124 inch) { nut = slot(from: [0, -0.2785 inch], to: [0, 0.2785 inch], width: 0.443 inch) }
+  nut = extrude(nut_plan, 0.124 inch)
+  sketch key_plan on xy(washer + 0.132 inch) { key = ngon(6, across: 0.156 inch) }
+  key = cut(key_plan, depth: 0.08 inch)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

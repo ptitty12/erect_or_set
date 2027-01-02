@@ -1,6 +1,0 @@
-partdown 3
-assembly "Rail with its screws" {
-  use rail = part("rail.part")
-  use screws = part("wall_screw.part", copies: 6)
-  joint screwed = fixed(rail.screw_spots, screws.seat, same_way: true)
-}

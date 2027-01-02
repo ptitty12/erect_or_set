@@ -1,0 +1,21 @@
+partdown 3
+part "Plastic pegboard panel" {
+  material "Polypropylene" (density: 0.0325 lb/in3, modulus: 200000 psi, yield: 4500 psi, ultimate: 4800 psi)
+  color "#f1f1ec"
+  bought
+  designation "1/4 in white polypropylene pegboard, 9/32 in holes at 1 in pitch, 24 x 48 in sheet (Triton DuraBoard DB-2 or equal), cut to {width:inch} x {tall:inch} in"
+  // why: plastic, not hardboard, to keep wood down. Its holes already pass a 1/4-20 screw, so none need drilling out
+
+  // rough: cut it so a column of holes runs 1/2 in inside each long edge. Those two columns are then 16 in apart, which is the post spacing
+  param width = 17 inch in 9..24 inch "Width"
+  param tall = 48 inch in 5..48 inch "Height"
+  param rows: count = 48 in 5..48 "Rows of holes"
+  param thick = 0.25 inch in 0.11..0.3 inch "Thickness"
+  // why: rounded corners, since hands pass them. Sand the cut edges
+  sketch front_plan on xz { outline = rect(width, tall, center: [0, tall / 2], corner: 0.5 inch) }
+  board = extrude(front_plan, thick)
+  // rough: a real sheet starts its holes where the maker chose, so line up your cut with the holes, not with the edge
+  sketch grid_plan on xz { pegs = repeat(circle(d: 0.281 inch, center: [0, 0 inch]), at: grid(center: [0, tall / 2], count: [17, rows], step: [1 inch, 1 inch])) }
+  peg_holes = cut(grid_plan)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}
